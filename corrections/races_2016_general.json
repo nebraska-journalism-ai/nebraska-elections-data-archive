@@ -1,0 +1,9 @@
+{
+ "_note": "Hand fixes for the 2016 general (Dec 2026). The District 3 president table printed the presidential names on a line the reader dropped; full tickets match Districts 1 and 2.",
+ "renames": {
+  "& Michael R. Pence": "Donald J. Trump & Michael R. Pence",
+  "& Tim Kaine": "Hillary Clinton & Tim Kaine",
+  "& Bill Weld": "Gary Johnson & Bill Weld",
+  "& Ajamu Baraka": "Jill Stein & Ajamu Baraka"
+ }
+}

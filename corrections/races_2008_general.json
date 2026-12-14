@@ -1,0 +1,13 @@
+{
+ "_note": "Hand fixes for the 2008 general (Dec 2026). The statewide president table ran Nader's party and the write-in heading together.",
+ "renames": {
+  "Ralph Nader By Petition Write": {
+   "name": "Ralph Nader",
+   "party": "By Petition"
+  },
+  "_____ In": {
+   "name": "Write-In",
+   "write_in": true
+  }
+ }
+}

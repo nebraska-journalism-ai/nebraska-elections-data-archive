@@ -53,7 +53,7 @@ PARTY_RE = re.compile(r"\(([^()]*)\)\s*$")
 BALLOT_RE = re.compile(r"(republican|democratic|democrat|libertarian|legal marijuana now|green|nonpartisan|nebraska)\s+(party\s+)?"
                        r"(nomination|primary|ballot|candidates)", re.I)
 VG_RE = re.compile(r"(nonpartisan\s+)?(republican|democratic|democrat|libertarian|green|nebraska)(?:\s+party)?\s+voters", re.I)
-VG2_RE = re.compile(r"^(nonpartisan\s+)?(republican|democratic|democrat|libertarian)\s+party$", re.I)  # 2002 primary
+VG2_RE = re.compile(r"^(nonpartisan\s+)?(republican|democratic|democrat|libertarian|nebraska)\s+party$", re.I)  # 2002 primary
 PARTY_NORM = {"republican": "Republican", "democratic": "Democratic", "democrat": "Democratic",
               "libertarian": "Libertarian", "legal marijuana now": "Legal Marijuana NOW",
               "nonpartisan": "Nonpartisan", "by petition": "By Petition", "green": "Green",
@@ -346,6 +346,11 @@ def build_races(stem, tables):
         if mv:  # the 2012 primary prints each partisan race once per kind of voter
             ballot = PARTY_NORM[mv.group(2).lower()]
             vgroup = ("Nonpartisan voters (%s ballot)" % ballot) if mv.group(1) else ("%s voters" % ballot)
+            if mv.re is VG2_RE and not mv.group(1):
+                # 2002: a bare "Republican Party" heading names the ballot. It is a voter group only where the
+                # book also prints a "Nonpartisan / Republican Party" table for the race (U.S. Senate and House);
+                # the keyset pass below adds "Republican voters" there.
+                vgroup = ""
         if not mv and not mb and cur is not None and cur["vgroup"] and t["page"] - cur["tables"][-1]["page"] <= 1 \
                 and district and district != cur["district"]:
             ballot, vgroup = cur["ballot"], cur["vgroup"]  # "District Two" under a "Nonpartisan ... Voters" heading
@@ -354,6 +359,7 @@ def build_races(stem, tables):
         own_labels = [s for s in t["labels"] if not re.match(r"^page\b", s, re.I)]
         if (cur is not None and prev["page"] == t["page"] and not own_labels and not t.get("text_only")
                 and t["office"] in (None, cur["office"]) and not same_header(prev, t)
+                and not (mv and ballot != cur["ballot"])  # 2002: its own "Democratic Party" heading starts a new race
                 and sorted(r[0] for r in t["rows"]) == sorted(set(r[0] for tb in cur["tables"] if not tb.get("extension")
                                                                for r in tb["rows"]))):
             t["extension"] = True  # more candidate columns of the same race (same county rows)
@@ -378,10 +384,11 @@ def build_races(stem, tables):
             if r["office"] and words and all(w in names for w in words) and abs(r["page"] - t["page"]) <= 1:
                 r["tables"].append(t)
                 break
-    keyset = {(r["office"], r["district"], r["term"], r["ballot"]) for r in races if r["vgroup"].startswith("Nonpartisan")}
-    infer_districts(races)
+    infer_districts(races)  # before the keyset, so a district printed only on the first table counts
+    rkey = lambda r: (r["office"], norm_district(r["district"]), r["term"], r["ballot"])
+    keyset = {rkey(r) for r in races if r["vgroup"].startswith("Nonpartisan")}
     for r in races:
-        if not r["vgroup"] and (r["office"], r["district"], r["term"], r["ballot"]) in keyset:
+        if not r["vgroup"] and rkey(r) in keyset:
             r["vgroup"] = "%s voters" % r["ballot"]
     return races
 
@@ -441,7 +448,10 @@ def race_rows(stem, race):
     for cd in cands.values():
         for old, new_ in renames.items():
             if cd["name"] == old or cd["as_printed"] == old:
-                cd["name"] = new_
+                if isinstance(new_, dict):  # {"name": ..., "party": ..., "write_in": ...}
+                    cd.update(new_)
+                else:
+                    cd["name"] = new_
     named = [c["name"].strip() for c in cands.values() if c["name"].strip()]
     if named and all(re.fullmatch(r"for|against|yes|no|retain|repeal", n, re.I) for n in named):
         return [], []  # a ballot measure or retention question, out of scope

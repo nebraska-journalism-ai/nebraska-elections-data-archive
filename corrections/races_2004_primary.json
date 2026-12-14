@@ -1,0 +1,368 @@
+{
+ "_note": "Hand fixes for the 2004 primary, checked against the PDF's text layer (Dec 2026). renames: candidate names the table reader split across wrapped header lines; the vote columns were already right. replace_tables: Board of Regents District 7, where the reader kept one of four candidate columns.",
+ "renames": {
+  "F. Kerry": "John F. Kerry",
+  "John John Edwards": "John Edwards",
+  "Al Lyndon Sharpton LaRouche,": "Al Sharpton",
+  "H. Jr.": "Lyndon H. LaRouche, Jr.",
+  "L. Heidemann": "Lavon L. Heidemann",
+  "Mike Lavon Powers": "Mike Powers",
+  "Dave Bloomfield Machelle": "Dave Bloomfield",
+  "Bowman Dass": "Machelle Bowman Dass",
+  "Deb Warren Fischer": "Deb Fischer",
+  "R. Arganbright": "Warren R. Arganbright",
+  "Louis Howard Stithem": "Louis Stithem",
+  "R. Gaffney": "Howard R. Gaffney",
+  "Elmer Vogel Slagle,": "Elmer Vogel",
+  "Floyd Jr.": "Floyd Slagle, Jr.",
+  "Kirk Randall Brumbaugh": "Kirk Brumbaugh",
+  "E. Plagmann": "Randall E. Plagmann",
+  "Kent": "Kent Schroeder",
+  "Schroeder Jay C. Stoddard": "Jay C. Stoddard"
+ },
+ "replace_tables": [
+  {
+   "table": [
+    28,
+    0,
+    1
+   ],
+   "candidates": [
+    "Don Blank",
+    "Frank B. Svoboda",
+    "Clark Anderson",
+    "C. David Hergert"
+   ],
+   "rows": [
+    [
+     "TOTAL",
+     [
+      13174,
+      3264,
+      8115,
+      9278
+     ]
+    ],
+    [
+     "Arthur",
+     [
+      11,
+      10,
+      87,
+      39
+     ]
+    ],
+    [
+     "Banner",
+     [
+      36,
+      6,
+      43,
+      149
+     ]
+    ],
+    [
+     "Blaine",
+     [
+      81,
+      38,
+      33,
+      61
+     ]
+    ],
+    [
+     "Box Butte",
+     [
+      622,
+      119,
+      211,
+      667
+     ]
+    ],
+    [
+     "Brown",
+     [
+      538,
+      147,
+      61,
+      208
+     ]
+    ],
+    [
+     "Chase",
+     [
+      335,
+      88,
+      215,
+      147
+     ]
+    ],
+    [
+     "Cherry",
+     [
+      712,
+      187,
+      216,
+      418
+     ]
+    ],
+    [
+     "Cheyenne",
+     [
+      360,
+      111,
+      304,
+      346
+     ]
+    ],
+    [
+     "Dawes",
+     [
+      264,
+      74,
+      150,
+      317
+     ]
+    ],
+    [
+     "Dawson",
+     [
+      1315,
+      404,
+      758,
+      348
+     ]
+    ],
+    [
+     "Deuel",
+     [
+      79,
+      74,
+      197,
+      124
+     ]
+    ],
+    [
+     "Dundy",
+     [
+      263,
+      22,
+      138,
+      44
+     ]
+    ],
+    [
+     "Frontier",
+     [
+      421,
+      26,
+      112,
+      110
+     ]
+    ],
+    [
+     "Furnas",
+     [
+      456,
+      92,
+      202,
+      87
+     ]
+    ],
+    [
+     "Garden",
+     [
+      180,
+      78,
+      165,
+      174
+     ]
+    ],
+    [
+     "Gosper",
+     [
+      187,
+      49,
+      70,
+      84
+     ]
+    ],
+    [
+     "Grant",
+     [
+      84,
+      30,
+      75,
+      47
+     ]
+    ],
+    [
+     "Hayes",
+     [
+      86,
+      15,
+      33,
+      36
+     ]
+    ],
+    [
+     "Hitchcock",
+     [
+      266,
+      38,
+      52,
+      96
+     ]
+    ],
+    [
+     "Hooker",
+     [
+      108,
+      55,
+      36,
+      54
+     ]
+    ],
+    [
+     "Keith",
+     [
+      99,
+      106,
+      1050,
+      150
+     ]
+    ],
+    [
+     "Keya Paha",
+     [
+      146,
+      42,
+      35,
+      71
+     ]
+    ],
+    [
+     "Kimball",
+     [
+      134,
+      100,
+      133,
+      390
+     ]
+    ],
+    [
+     "Lincoln",
+     [
+      2540,
+      464,
+      1808,
+      1478
+     ]
+    ],
+    [
+     "Logan",
+     [
+      62,
+      13,
+      33,
+      30
+     ]
+    ],
+    [
+     "Loup",
+     [
+      27,
+      37,
+      17,
+      21
+     ]
+    ],
+    [
+     "McPherson",
+     [
+      62,
+      24,
+      50,
+      54
+     ]
+    ],
+    [
+     "Morrill",
+     [
+      163,
+      77,
+      133,
+      464
+     ]
+    ],
+    [
+     "Perkins",
+     [
+      54,
+      91,
+      379,
+      29
+     ]
+    ],
+    [
+     "Red Willow",
+     [
+      2228,
+      150,
+      289,
+      432
+     ]
+    ],
+    [
+     "Rock",
+     [
+      251,
+      90,
+      32,
+      49
+     ]
+    ],
+    [
+     "Scotts Bluff",
+     [
+      583,
+      209,
+      663,
+      2174
+     ]
+    ],
+    [
+     "Sheridan",
+     [
+      268,
+      112,
+      194,
+      185
+     ]
+    ],
+    [
+     "Sioux",
+     [
+      47,
+      39,
+      57,
+      164
+     ]
+    ],
+    [
+     "Thomas",
+     [
+      106,
+      47,
+      84,
+      31
+     ]
+    ]
+   ],
+   "force": {
+    "office": "University Regents",
+    "district": "District Seven"
+   }
+  }
+ ]
+}
