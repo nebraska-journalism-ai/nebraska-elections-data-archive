@@ -8,8 +8,8 @@ legislative offices.** The coverage section says exactly which, and why.
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 56,341 rows,
-1,075 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 56,449 rows,
+1,077 races.
 
 | column | meaning |
 |---|---|
@@ -22,7 +22,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `district_inferred` | `True` where the book prints no district label for a U.S. House race and I assigned the one congressional district whose counties (taken from the labelled House races in the same book) contain all of the race's counties. This affects the 2002 and 2004 primaries and some Democratic and Libertarian House primaries in 2018-2024. Treat these districts as inferred, not printed |
 | `term` | `Two Year Term`, `Four Year Term`, `Six Year Term`, or empty when the book doesn't say |
 | `primary_ballot` | for primaries, the party whose nomination the race decides (`Republican`, `Democratic`, `Libertarian`, `Nonpartisan`); empty in general elections |
-| `voter_group` | only in the 2002, 2004 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot: `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
+| `voter_group` | only in the 2002, 2004 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2002 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
 | `is_recount` | `True` for the separate recount table some books print (2022 primary Legislative District 18). Recounts are separate races in this file; don't add them to the original |
 | `jurisdiction` | county name, or `Total` for the race total |
 | `jurisdiction_type` | `county` or `race_total` |
@@ -92,12 +92,28 @@ Nothing from those books is in the CSV. Their absence says nothing about the res
 
 ## Corrections to earlier releases
 
-Four defects in the first published versions of this file were found and fixed:
+Defects in the first published versions of this file were found and fixed:
 
 * **2010 general:** a ballot measure (For / Against) was filed under `State Treasurer`; those 188 rows are removed.
 * **Voter groups:** a label fragment such as "Democratic Party" in 2014-2024 primaries was mistaken for a voter-group
   heading, giving those races a spurious `voter_group` (and a different `race_id`). `voter_group` is now empty
   outside the 2002, 2004 and 2012 primaries.
+* **2002 primary ballots (Dec 2026):** the state offices print one table per party ballot, headed only "Republican Party",
+  "Democratic Party" or "Nebraska Party". They were given a voter group they don't have, the Nebraska Party races had an
+  empty `primary_ballot`, and the nonpartisan Legislature, State Board of Education and Regents races were filed under
+  the Democratic ballot with `party` Democratic. Now: state offices carry the ballot and no `voter_group`; Nebraska Party
+  races carry `Nebraska Party`; nonpartisan offices have empty `primary_ballot` and `party`. In U.S. House District 2 the
+  party-voter tables for Jim Simon and Dave Stock had been filed under another party's nonpartisan-voter race; each is now
+  its own race. These change `race_id` for the affected races (two more races than before).
+* **Candidate names split across header lines (Dec 2026):** in the 2004 primary (President Democratic; Legislative
+  Districts 1, 17, 43 and 45; Regents District 6) the table reader joined pieces of neighbouring names, giving
+  "F. Kerry", "Mike Lavon Powers" and the like. The votes were right; the names are now corrected
+  (`corrections/races_2004_primary.json`). The 2016 general President District 3 tickets lost the presidential names
+  ("& Tim Kaine"); they are now the full tickets. In the 2008 general statewide President table, "Ralph Nader By
+  Petition Write" is now Ralph Nader (By Petition) and "_____ In" is the write-in row.
+* **2004 primary Regents District 7 (Dec 2026):** only Don Blank's column was kept, under the name "Don Blank Frank B.
+  Svoboda". The race is now transcribed from the PDF's text layer with all four candidates (Frank B. Svoboda, Clark
+  Anderson and C. David Hergert added); every column adds up to its printed Total.
 * **District labels:** side-by-side tables share one line of labels ("District Fifteen   District Seventeen"), and some
   were given their neighbour's district (2016 and 2010 legislative and Regents races, 2024 House primaries). Labels
   are now matched to tables by position, and I checked that no two different races share a `race_id`.
