@@ -2,21 +2,21 @@
 
 Nebraska's Secretary of State publishes past election results as canvass-book PDFs: page after page of
 display-formatted tables, some of them scans of paper. This project archives those PDFs and converts the
-tables into **tidy, analysis-ready long CSVs**, one file per topic, with every election from 2000 to 2024
-combined into each file.
+tables into **tidy, analysis-ready long CSVs**, one file per topic, with every election from 2000 to 2024, plus the
+2026 general, combined into each file.
 
-The archive covers who was registered, how people voted, which party's primary they voted in, and, for 21 of
-the 26 elections so far, who got how many votes in each county for statewide, federal and legislative
+The archive covers who was registered, how people voted, which party's primary they voted in, and, for 22 of
+the 27 elections so far, who got how many votes in each county for statewide, federal and legislative
 races.
 
 ## The datasets
 
 | file | what it holds | elections | rows |
 |---|---|---|---|
-| [`data/voter_registration.csv`](data/voter_registration.csv) | Registered voters by county and party, plus number of precincts | 26 (13 primary, 13 general) | 14,471 |
-| [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 26 | 12,784 |
+| [`data/voter_registration.csv`](data/voter_registration.csv) | Registered voters by county and party, plus number of precincts | 27 (13 primary, 14 general) | 15,223 |
+| [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 27 | 13,348 |
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 13 (primaries only) | 7,426 |
-| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | **21 of 26** (2002 primary; 2004 primary and general; 2006 general; 2008 general; 2010-2024 primary and general) | 50,299 |
+| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | **22 of 27** (2002 primary; 2004 primary and general; 2006 general; 2008 general; 2010-2024 primary and general; 2026 general) | 52,878 |
 
 Each dataset has an **ERRATA file next to it** (`data/<name>.ERRATA.md`). Read it before you analyze the
 data. It records the schema, the method, every judgment call, every inconsistency in the source, and every
@@ -57,12 +57,12 @@ Race results add `race_id`, `office`, `district`, `candidate`, `party` and `vote
 
 ### Examples
 
-Statewide U.S. Senate results, 2024 general:
+Statewide U.S. Senate results, 2026 general:
 
 ```python
 import pandas as pd
 rr = pd.read_csv("data/race_results.csv")
-q = rr[(rr.election_date == "2024-11-05") & (rr.office == "U.S. Senate") & (rr.jurisdiction_type == "race_total")]
+q = rr[(rr.election_date == "2026-11-03") & (rr.office == "U.S. Senate") & (rr.jurisdiction_type == "race_total")]
 print(q[["term", "candidate", "party", "votes"]])
 ```
 
@@ -100,7 +100,7 @@ See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) for the full approach.
 ## Repository layout
 
 ```
-pdfs/                      the 26 source canvass books (general and primary, 2000-2024)
+pdfs/                      the 27 source canvass books (general and primary 2000-2024, general 2026)
 manifest.csv               source URL, file size and SHA-256 of every PDF
 data/                      the tidy CSVs and their ERRATA files
   ocr_raw*/                cached OCR candidates for the scanned books
@@ -139,6 +139,7 @@ only restructures them. If you find an error, please open an issue with the elec
   2002 general and 2006 primary are scans that need much more OCR repair and hand transcription (the 2006 general
   is done and shows the method).
 * Ballot measures, judicial retention and local contests.
+* The 2026 primary canvass book.
 * Special elections, which this project does not yet cover.
 
 ## License

@@ -81,6 +81,9 @@ def office_of(line):
     return None
 
 
+WINNER_MARK = re.compile("[\u2713\u2714]")
+
+
 def parse_candidate(cell_lines):
     cell_lines = list(cell_lines)
     party_line = ""
@@ -93,8 +96,9 @@ def parse_candidate(cell_lines):
     text = " ".join(cell_lines)
     if not party_line and re.search(r"\bBy Petition$", text):
         text, party_line = re.sub(r"\s*\bBy Petition$", "", text), "By Petition"
-    winner = "✔" in text
-    text = re.sub(r"\s+", " ", text.replace("✔", "")).strip()
+    winner = bool(WINNER_MARK.search(text))  # a heavy check mark in 2024, a light one in 2026
+    text = re.sub(r"\s+", " ", WINNER_MARK.sub("", text)).strip()
+    text = re.sub(r"(?<=\w)- (?=[A-Z])", "-", text)  # a hyphenated surname wrapped onto two lines
     party = ""
     m = PARTY_RE.search(text)
     if party_line:
@@ -103,7 +107,7 @@ def parse_candidate(cell_lines):
         raw = m.group(1).strip()
         party = PARTY_NORM.get(raw.lower(), raw)
         text = text[:m.start()].strip()
-    return {"as_printed": " ".join(cell_lines).replace("✔", "").strip(), "name": text, "party": party,
+    return {"as_printed": re.sub(r"\s+", " ", WINNER_MARK.sub("", " ".join(cell_lines))).strip(), "name": text, "party": party,
             "winner": winner, "write_in": bool(re.match(r"write[- ]?in|scattering", text, re.I)),
             "noise": bool(NOISE_HEADER.match(text.strip()))}
 
@@ -853,7 +857,7 @@ KNOWN_SOURCE_ISSUES = {
         "county rows sum to 35,549 but the printed Total is 33,549",
 }
 # Elections included in the published CSV (all checks pass apart from KNOWN_SOURCE_ISSUES).
-PUBLISH = ["2024_general", "2024_primary", "2022_general", "2022_primary", "2020_general", "2020_primary",
+PUBLISH = ["2026_general", "2024_general", "2024_primary", "2022_general", "2022_primary", "2020_general", "2020_primary",
            "2018_general", "2018_primary", "2016_general", "2016_primary", "2014_general", "2014_primary", "2012_general", "2012_primary",
            "2010_general", "2010_primary", "2008_general", "2006_general", "2004_general", "2004_primary", "2002_primary"]
 COLUMNS = ["election_date", "election_type", "race_id", "office", "office_level", "office_as_printed", "district",

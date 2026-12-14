@@ -1,15 +1,15 @@
 # ERRATA: `race_results.csv`
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
-and every known limitation. **This dataset is partial: 21 of 26 elections, and only statewide, federal and
+and every known limitation. **This dataset is partial: 22 of 27 elections, and only statewide, federal and
 legislative offices.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 50,299 rows,
-977 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 52,878 rows,
+1,019 races.
 
 | column | meaning |
 |---|---|
@@ -31,7 +31,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `party` | the candidate's party as printed (`Republican`, `Democratic`, `Libertarian`, `By Petition`, ...); empty for nonpartisan offices (Legislature, Regents, State Board of Education) and write-ins. **In primaries, where the book prints no per-candidate party, it is set to the `primary_ballot`** |
 | `candidate_as_printed` | the heading text for that column, kept so you can re-derive the above |
 | `is_write_in` | `True` for "Write-In Scatterings" rows. These are the sum of all write-in votes, not a person |
-| `winner` | `True`/`False` only in the 2024 general, the one book that marks winners (a check mark). **Empty in every other election; empty means unknown, not "lost"** |
+| `winner` | `True`/`False` only in the 2024 and 2026 generals, the books that mark winners (a check mark). **Empty in every other election; empty means unknown, not "lost"** |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
 | `total_derived` | `True` for 57 rows where the book prints no Total row (see below) |
@@ -56,7 +56,7 @@ boards, and ballot measures. Special elections are not in the archive at all.
 Included (every check passes, apart from the five source issues listed below):
 
 2002 primary; 2004 primary and general; 2006 general; 2008 general; 2010 primary and general; 2012 primary and general; 2014
-primary and general; 2016, 2018, 2020, 2022 and 2024 primaries and generals.
+primary and general; 2016, 2018, 2020, 2022 and 2024 primaries and generals; 2026 general.
 
 **Not yet included**, and why:
 
@@ -122,6 +122,16 @@ Residual risk: a mis-read digit that the sum check cannot see (two offsetting er
 and candidate names read by OCR on the non-transcribed pages (statewide races, Senate, House Districts 1 and 2,
 Governor) were checked by eye against the images but not exhaustively.
 
+## 2026 general
+
+* The 2026 primary is **not** in the archive yet, so 2026 has no primary rows in any dataset.
+* The book prints no write-in columns for these races, so there are no `is_write_in` rows for 2026. Candidate
+  vote shares computed from this file therefore exclude any write-ins.
+* Judicial retention, local contests and the ballot measures (Amendment 1, Initiatives 440-442) are not extracted.
+* New party labels: `Nebraska Working People` and `America First`.
+* The book's "Reported Problems" page notes that some ballot styles omitted two local contests (ESU 7 District 7 in
+  Butler County, Upper Republican NRD At Large in Dundy County); neither is in scope here.
+
 ## Judgment calls
 
 * **Single-county races print no Total.** When a district lies within one county the book omits the Total
@@ -152,7 +162,7 @@ Governor) were checked by eye against the images but not exhaustively.
 
 * **Column assignment of names is not independently checked.** The sum checks catch a wrong number, a missing
   row and a wrong table. They cannot catch two adjacent candidates' names being swapped. I checked this on the
-  2024 general (where the winner mark must be on the top vote-getter: all 44 races) and spot-checked other
+  2024 general (where the winner mark must be on the top vote-getter: all 44 races) and the 2026 general (all 42) and spot-checked other
   years against the PDFs, but I did not hand-verify every name.
 * **Completeness is checked by census, not proof.** I tabulated races per office per election and looked for
   gaps. A race the parser never found would not trigger a sum failure.

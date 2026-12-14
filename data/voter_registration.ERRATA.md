@@ -5,10 +5,10 @@ the extraction, so a later researcher doesn't have to rediscover them.
 
 ## What the dataset is
 
-Registered voters by county and party for every Nebraska **primary and general election, 2000–2024**
-(26 elections), taken from the "Number of Registered Voters" table in each Nebraska Secretary of State
+Registered voters by county and party for every Nebraska **primary and general election, 2000–2024, plus the 2026 general**
+(27 elections; the 2026 primary is not in the archive yet), taken from the "Number of Registered Voters" table in each Nebraska Secretary of State
 canvass book (the "Official Results" PDFs at <https://sos.nebraska.gov/previous-elections>, archived in
-`pdfs/`). One row per election × jurisdiction × party. 14,471 rows.
+`pdfs/`). One row per election × jurisdiction × party. 15,223 rows.
 
 | column | meaning |
 |---|---|
@@ -29,9 +29,10 @@ state used for that election, not a single date-stamped statewide file.
 
 ## How it was built
 
-* **2002 primary through 2024 general (21 elections):** the PDFs have a text layer.
+* **2002 primary through 2026 general (22 elections):** the PDFs have a text layer.
   `extract_voter_registration.py` locates each table's columns by the x-position of the header words and
-  assigns each number to a column.
+  assigns each number to a column. The 2026 general sets its headings vertically, so its nine columns are listed
+  in the script in print order (checked against the page image).
 * **2000 primary, 2000 general, 2002 general, 2006 primary, 2006 general (5 elections):** the PDFs are
   scanned images. Rows were read with OCR (`ocr_registration.py`); an OCR row was accepted only if its
   party counts summed exactly to its printed Total. Every other row was **transcribed by hand from the
@@ -41,7 +42,7 @@ state used for that election, not a single date-stamped statewide file.
 ## Validation performed
 
 For every election: exactly 93 counties; each row's party counts sum to its `Total`; the county rows sum to
-the `Statewide` row for every party column and for `Total`. All 26 elections pass, except the items listed
+the `Statewide` row for every party column and for `Total`. All 27 elections pass, except the items listed
 below under "Source inconsistencies". Precinct counts are checked the same way (county sum vs. statewide)
 and reported as warnings.
 
@@ -55,7 +56,8 @@ they are only covered by the statewide precinct check (which caught three misrea
 * **Party names are standardized across years.** "Democrat" → `Democratic`. The older "Nebraska" party is
   `Nebraska Party`, to keep it distinct from `No Labels Nebraska` (2024 general). Other names used:
   `Republican`, `Libertarian`, `Nonpartisan`, `Legal Marijuana NOW`, `Green`, `Natural Law`,
-  `Americans Elect`, `Reform Party`, `Last Party`.
+  `Americans Elect`, `Reform Party`, `Last Party`, and, new in 2026, `Nebraska Working People` and
+  `America First`.
 * **The set of parties differs by election**, matching the printed table. A party absent from a book has
   no rows for that election (it is not zero-filled).
 * **Blank cells are stored as 0.** Some books leave a cell empty rather than printing 0. Every such case

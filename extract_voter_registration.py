@@ -19,6 +19,7 @@ ROOT = Path(__file__).parent
 PDF_DIR = ROOT / "pdfs"
 
 ELECTIONS = {  # pdf stem -> election date
+    "2026_general": "2026-11-03",
     "2024_primary": "2024-05-14", "2024_general": "2024-11-05",
     "2022_primary": "2022-05-10", "2022_general": "2022-11-08",
     "2020_primary": "2020-05-12", "2020_general": "2020-11-03",
@@ -62,6 +63,14 @@ FOOTNOTE_COUNTS = {
     ("2002_primary", "Douglas"): {"Green": 25},
     ("2002_primary", "Sarpy"): {"Green": 1},
     ("2002_primary", "Statewide"): {"Green": 26},
+}
+
+
+# Books whose column headings are set vertically (read backwards by the text layer): columns in print order, checked
+# against the page image. 2026 adds the Nebraska Working People and America First parties.
+FIXED_COLUMNS = {
+    "2026_general": ["precincts", "Republican", "Democratic", "Libertarian", "Legal Marijuana NOW",
+                     "Nebraska Working People", "America First", "Nonpartisan", "Total"],
 }
 
 
@@ -202,9 +211,13 @@ def extract(stem):
         idx = [i for i, ws in enumerate(lines) if parse_row(ws)]
         if not idx:
             continue
-        page_cols = header_columns(lines, idx[0])
-        if len(page_cols) > 2:
-            cols = page_cols
+        fixed = FIXED_COLUMNS.get(stem)
+        if fixed:
+            cols = fixed
+        else:
+            page_cols = header_columns(lines, idx[0])
+            if len(page_cols) > 2:
+                cols = page_cols
         if cols is None:
             raise RuntimeError(f"{stem} p{pno}: no header found")
         for i in idx:
@@ -217,7 +230,12 @@ def extract(stem):
                 name = "Statewide"
             else:
                 seen.add(name)
-            vals = assign(nums, cols)
+            if fixed:
+                if len(nums) != len(fixed):
+                    raise RuntimeError(f"{stem} p{pno}: {name} has {len(nums)} numbers, expected {len(fixed)}")
+                vals = {c: int(w["text"].replace(",", "")) for c, w in zip(fixed, nums)}
+            else:
+                vals = assign(nums, cols)
             vals.update(FOOTNOTE_COUNTS.get((stem, name), {}))
             rows.append((name, vals))
     extra = [p for (st, _), d in FOOTNOTE_COUNTS.items() if st == stem for p in d]
@@ -226,7 +244,7 @@ def extract(stem):
 
 PARTY_ORDER = ["Republican", "Democratic", "Libertarian", "Legal Marijuana NOW", "No Labels Nebraska",
                "Green", "Nebraska Party", "Natural Law", "Reform Party", "Last Party", "Americans Elect",
-               "Nonpartisan", "Total"]
+               "Nebraska Working People", "America First", "Nonpartisan", "Total"]
 
 
 def to_long(stem, rows, colnames):

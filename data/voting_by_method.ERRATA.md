@@ -6,8 +6,8 @@ the extraction. (The companion dataset is `voter_registration.csv`; see `voter_r
 ## What the dataset is
 
 Ballots cast, by county and by method of voting, for every Nebraska **primary and general election,
-2000–2024** (26 elections), from the "Total Voting by Method / Location" table in each Secretary of State
-canvass book (archived in `pdfs/`). One row per election × jurisdiction × method. 12,784 rows.
+2000–2024, plus the 2026 general** (27 elections; the 2026 primary is not in the archive yet), from the "Total Voting by Method / Location" table in each Secretary of State
+canvass book (archived in `pdfs/`). One row per election × jurisdiction × method. 13,348 rows.
 
 | column | meaning |
 |---|---|
@@ -44,7 +44,7 @@ print has **no rows** for that election.
 
 ## How it was built
 
-* **2002 primary through 2024 general (21 elections):** text-layer PDFs; `extract_voting_by_method.py`
+* **2002 primary through 2026 general (22 elections):** text-layer PDFs; `extract_voting_by_method.py`
   locates columns by header position on each page.
 * **2000 primary, 2000 general, 2002 general, 2006 primary, 2006 general (5 elections):** scanned images.
   Rows were read with OCR (`ocr_voting_by_method.py`) and accepted only if the method columns summed
@@ -58,7 +58,9 @@ print has **no rows** for that election.
 Per election: 93 counties; each row's methods sum to its `Total` (except the 2018 military column, below);
 county rows sum to `Statewide` for every method; no two counties with identical numbers (guards against
 OCR attaching one county's numbers to its neighbour's name; this happened for 2 counties in the 2000
-general and was caught and fixed). All 26 elections pass, except the source inconsistencies listed below.
+general and was caught and fixed). All 27 elections pass, except the source inconsistencies listed below.
+
+The 2026 general prints no `New/Former Resident` column. Its `Military & Overseas` count is included in `Total`.
 
 ## Blank cells
 

@@ -85,7 +85,8 @@ def header_anchors(lines, first_row_idx):
 def printed_names(lines, first_row_idx, anchors):
     """Rebuild each column's printed heading from the header words nearest its anchor x."""
     words = [w for ws in lines[:first_row_idx] for w in ws
-             if not any("location" in x["text"].lower() for x in ws)]
+             if not any("location" in x["text"].lower() or x["text"].lower() in ("method", "continued") for x in ws)
+             or any(x["text"].lower().startswith("provisional") for x in ws)]
     out = {}
     order = sorted(anchors, key=lambda m: anchors[m])
     for i, m in enumerate(order):

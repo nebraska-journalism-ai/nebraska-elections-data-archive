@@ -5733,1129 +5733,1129 @@ election_date,election_type,jurisdiction,jurisdiction_type,method,method_as_prin
 2012-11-06,general,York,county,Military & Overseas,Military,TRUE,2
 2012-11-06,general,York,county,New/Former Resident,New/Former Resident,TRUE,1
 2012-11-06,general,York,county,Total,Page 6 Total Voting,TRUE,6446
-2014-05-13,primary,Statewide,state,Polling Place,Total Voting By At Polls,TRUE,256069
+2014-05-13,primary,Statewide,state,Polling Place,At Polls,TRUE,256069
 2014-05-13,primary,Statewide,state,Early/Absentee,Early Voting,TRUE,59958
 2014-05-13,primary,Statewide,state,All Mail Precincts,Mail Precincts,TRUE,6307
 2014-05-13,primary,Statewide,state,Provisional,Provisional,TRUE,1831
 2014-05-13,primary,Statewide,state,Military & Overseas,Military/Overseas,TRUE,62
 2014-05-13,primary,Statewide,state,Total,Page 8 Total Voting,TRUE,324227
-2014-05-13,primary,Adams,county,Polling Place,Total Voting By At Polls,TRUE,5812
+2014-05-13,primary,Adams,county,Polling Place,At Polls,TRUE,5812
 2014-05-13,primary,Adams,county,Early/Absentee,Early Voting,TRUE,780
 2014-05-13,primary,Adams,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Adams,county,Provisional,Provisional,TRUE,45
 2014-05-13,primary,Adams,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Adams,county,Total,Page 8 Total Voting,TRUE,6638
-2014-05-13,primary,Antelope,county,Polling Place,Total Voting By At Polls,TRUE,1691
+2014-05-13,primary,Antelope,county,Polling Place,At Polls,TRUE,1691
 2014-05-13,primary,Antelope,county,Early/Absentee,Early Voting,TRUE,226
 2014-05-13,primary,Antelope,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Antelope,county,Provisional,Provisional,TRUE,9
 2014-05-13,primary,Antelope,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Antelope,county,Total,Page 8 Total Voting,TRUE,1926
-2014-05-13,primary,Arthur,county,Polling Place,Total Voting By At Polls,TRUE,127
+2014-05-13,primary,Arthur,county,Polling Place,At Polls,TRUE,127
 2014-05-13,primary,Arthur,county,Early/Absentee,Early Voting,TRUE,9
 2014-05-13,primary,Arthur,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Arthur,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Arthur,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Arthur,county,Total,Page 8 Total Voting,TRUE,136
-2014-05-13,primary,Banner,county,Polling Place,Total Voting By At Polls,TRUE,248
+2014-05-13,primary,Banner,county,Polling Place,At Polls,TRUE,248
 2014-05-13,primary,Banner,county,Early/Absentee,Early Voting,TRUE,76
 2014-05-13,primary,Banner,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Banner,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Banner,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Banner,county,Total,Page 8 Total Voting,TRUE,325
-2014-05-13,primary,Blaine,county,Polling Place,Total Voting By At Polls,TRUE,112
+2014-05-13,primary,Blaine,county,Polling Place,At Polls,TRUE,112
 2014-05-13,primary,Blaine,county,Early/Absentee,Early Voting,TRUE,52
 2014-05-13,primary,Blaine,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Blaine,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Blaine,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Blaine,county,Total,Page 8 Total Voting,TRUE,164
-2014-05-13,primary,Boone,county,Polling Place,Total Voting By At Polls,TRUE,1105
+2014-05-13,primary,Boone,county,Polling Place,At Polls,TRUE,1105
 2014-05-13,primary,Boone,county,Early/Absentee,Early Voting,TRUE,182
 2014-05-13,primary,Boone,county,All Mail Precincts,Mail Precincts,TRUE,256
 2014-05-13,primary,Boone,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Boone,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Boone,county,Total,Page 8 Total Voting,TRUE,1543
-2014-05-13,primary,Box Butte,county,Polling Place,Total Voting By At Polls,TRUE,2013
+2014-05-13,primary,Box Butte,county,Polling Place,At Polls,TRUE,2013
 2014-05-13,primary,Box Butte,county,Early/Absentee,Early Voting,TRUE,454
 2014-05-13,primary,Box Butte,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Box Butte,county,Provisional,Provisional,TRUE,28
 2014-05-13,primary,Box Butte,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Box Butte,county,Total,Page 8 Total Voting,TRUE,2495
-2014-05-13,primary,Boyd,county,Polling Place,Total Voting By At Polls,TRUE,718
+2014-05-13,primary,Boyd,county,Polling Place,At Polls,TRUE,718
 2014-05-13,primary,Boyd,county,Early/Absentee,Early Voting,TRUE,152
 2014-05-13,primary,Boyd,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Boyd,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Boyd,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Boyd,county,Total,Page 8 Total Voting,TRUE,871
-2014-05-13,primary,Brown,county,Polling Place,Total Voting By At Polls,TRUE,980
+2014-05-13,primary,Brown,county,Polling Place,At Polls,TRUE,980
 2014-05-13,primary,Brown,county,Early/Absentee,Early Voting,TRUE,261
 2014-05-13,primary,Brown,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Brown,county,Provisional,Provisional,TRUE,6
 2014-05-13,primary,Brown,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Brown,county,Total,Page 8 Total Voting,TRUE,1247
-2014-05-13,primary,Buffalo,county,Polling Place,Total Voting By At Polls,TRUE,6880
+2014-05-13,primary,Buffalo,county,Polling Place,At Polls,TRUE,6880
 2014-05-13,primary,Buffalo,county,Early/Absentee,Early Voting,TRUE,801
 2014-05-13,primary,Buffalo,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Buffalo,county,Provisional,Provisional,TRUE,49
 2014-05-13,primary,Buffalo,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-05-13,primary,Buffalo,county,Total,Page 8 Total Voting,TRUE,7732
-2014-05-13,primary,Burt,county,Polling Place,Total Voting By At Polls,TRUE,1273
+2014-05-13,primary,Burt,county,Polling Place,At Polls,TRUE,1273
 2014-05-13,primary,Burt,county,Early/Absentee,Early Voting,TRUE,108
 2014-05-13,primary,Burt,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Burt,county,Provisional,Provisional,TRUE,6
 2014-05-13,primary,Burt,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Burt,county,Total,Page 8 Total Voting,TRUE,1387
-2014-05-13,primary,Butler,county,Polling Place,Total Voting By At Polls,TRUE,1781
+2014-05-13,primary,Butler,county,Polling Place,At Polls,TRUE,1781
 2014-05-13,primary,Butler,county,Early/Absentee,Early Voting,TRUE,135
 2014-05-13,primary,Butler,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Butler,county,Provisional,Provisional,TRUE,3
 2014-05-13,primary,Butler,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Butler,county,Total,Page 8 Total Voting,TRUE,1919
-2014-05-13,primary,Cass,county,Polling Place,Total Voting By At Polls,TRUE,3877
+2014-05-13,primary,Cass,county,Polling Place,At Polls,TRUE,3877
 2014-05-13,primary,Cass,county,Early/Absentee,Early Voting,TRUE,1186
 2014-05-13,primary,Cass,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Cass,county,Provisional,Provisional,TRUE,33
 2014-05-13,primary,Cass,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Cass,county,Total,Page 8 Total Voting,TRUE,5097
-2014-05-13,primary,Cedar,county,Polling Place,Total Voting By At Polls,TRUE,1195
+2014-05-13,primary,Cedar,county,Polling Place,At Polls,TRUE,1195
 2014-05-13,primary,Cedar,county,Early/Absentee,Early Voting,TRUE,199
 2014-05-13,primary,Cedar,county,All Mail Precincts,Mail Precincts,TRUE,988
 2014-05-13,primary,Cedar,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Cedar,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Cedar,county,Total,Page 8 Total Voting,TRUE,2383
-2014-05-13,primary,Chase,county,Polling Place,Total Voting By At Polls,TRUE,857
+2014-05-13,primary,Chase,county,Polling Place,At Polls,TRUE,857
 2014-05-13,primary,Chase,county,Early/Absentee,Early Voting,TRUE,125
 2014-05-13,primary,Chase,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Chase,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Chase,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Chase,county,Total,Page 8 Total Voting,TRUE,983
-2014-05-13,primary,Cherry,county,Polling Place,Total Voting By At Polls,TRUE,866
+2014-05-13,primary,Cherry,county,Polling Place,At Polls,TRUE,866
 2014-05-13,primary,Cherry,county,Early/Absentee,Early Voting,TRUE,309
 2014-05-13,primary,Cherry,county,All Mail Precincts,Mail Precincts,TRUE,942
 2014-05-13,primary,Cherry,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Cherry,county,Military & Overseas,Military/Overseas,TRUE,3
 2014-05-13,primary,Cherry,county,Total,Page 8 Total Voting,TRUE,2120
-2014-05-13,primary,Cheyenne,county,Polling Place,Total Voting By At Polls,TRUE,1986
+2014-05-13,primary,Cheyenne,county,Polling Place,At Polls,TRUE,1986
 2014-05-13,primary,Cheyenne,county,Early/Absentee,Early Voting,TRUE,409
 2014-05-13,primary,Cheyenne,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Cheyenne,county,Provisional,Provisional,TRUE,16
 2014-05-13,primary,Cheyenne,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Cheyenne,county,Total,Page 8 Total Voting,TRUE,2411
-2014-05-13,primary,Clay,county,Polling Place,Total Voting By At Polls,TRUE,1238
+2014-05-13,primary,Clay,county,Polling Place,At Polls,TRUE,1238
 2014-05-13,primary,Clay,county,Early/Absentee,Early Voting,TRUE,131
 2014-05-13,primary,Clay,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Clay,county,Provisional,Provisional,TRUE,15
 2014-05-13,primary,Clay,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Clay,county,Total,Page 8 Total Voting,TRUE,1384
-2014-05-13,primary,Colfax,county,Polling Place,Total Voting By At Polls,TRUE,1032
+2014-05-13,primary,Colfax,county,Polling Place,At Polls,TRUE,1032
 2014-05-13,primary,Colfax,county,Early/Absentee,Early Voting,TRUE,162
 2014-05-13,primary,Colfax,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Colfax,county,Provisional,Provisional,TRUE,2
 2014-05-13,primary,Colfax,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Colfax,county,Total,Page 8 Total Voting,TRUE,1196
-2014-05-13,primary,Cuming,county,Polling Place,Total Voting By At Polls,TRUE,1472
+2014-05-13,primary,Cuming,county,Polling Place,At Polls,TRUE,1472
 2014-05-13,primary,Cuming,county,Early/Absentee,Early Voting,TRUE,211
 2014-05-13,primary,Cuming,county,All Mail Precincts,Mail Precincts,TRUE,308
 2014-05-13,primary,Cuming,county,Provisional,Provisional,TRUE,6
 2014-05-13,primary,Cuming,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Cuming,county,Total,Page 8 Total Voting,TRUE,1998
-2014-05-13,primary,Custer,county,Polling Place,Total Voting By At Polls,TRUE,2628
+2014-05-13,primary,Custer,county,Polling Place,At Polls,TRUE,2628
 2014-05-13,primary,Custer,county,Early/Absentee,Early Voting,TRUE,372
 2014-05-13,primary,Custer,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Custer,county,Provisional,Provisional,TRUE,14
 2014-05-13,primary,Custer,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Custer,county,Total,Page 8 Total Voting,TRUE,3014
-2014-05-13,primary,Dakota,county,Polling Place,Total Voting By At Polls,TRUE,1395
+2014-05-13,primary,Dakota,county,Polling Place,At Polls,TRUE,1395
 2014-05-13,primary,Dakota,county,Early/Absentee,Early Voting,TRUE,114
 2014-05-13,primary,Dakota,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Dakota,county,Provisional,Provisional,TRUE,16
 2014-05-13,primary,Dakota,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Dakota,county,Total,Page 8 Total Voting,TRUE,1525
-2014-05-13,primary,Dawes,county,Polling Place,Total Voting By At Polls,TRUE,1094
+2014-05-13,primary,Dawes,county,Polling Place,At Polls,TRUE,1094
 2014-05-13,primary,Dawes,county,Early/Absentee,Early Voting,TRUE,250
 2014-05-13,primary,Dawes,county,All Mail Precincts,Mail Precincts,TRUE,175
 2014-05-13,primary,Dawes,county,Provisional,Provisional,TRUE,10
 2014-05-13,primary,Dawes,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Dawes,county,Total,Page 8 Total Voting,TRUE,1529
-2014-05-13,primary,Dawson,county,Polling Place,Total Voting By At Polls,TRUE,3950
+2014-05-13,primary,Dawson,county,Polling Place,At Polls,TRUE,3950
 2014-05-13,primary,Dawson,county,Early/Absentee,Early Voting,TRUE,639
 2014-05-13,primary,Dawson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Dawson,county,Provisional,Provisional,TRUE,9
 2014-05-13,primary,Dawson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Dawson,county,Total,Page 8 Total Voting,TRUE,4598
-2014-05-13,primary,Deuel,county,Polling Place,Total Voting By At Polls,TRUE,484
+2014-05-13,primary,Deuel,county,Polling Place,At Polls,TRUE,484
 2014-05-13,primary,Deuel,county,Early/Absentee,Early Voting,TRUE,32
 2014-05-13,primary,Deuel,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Deuel,county,Provisional,Provisional,TRUE,2
 2014-05-13,primary,Deuel,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Deuel,county,Total,Page 8 Total Voting,TRUE,518
-2014-05-13,primary,Dixon,county,Polling Place,Total Voting By At Polls,TRUE,1197
+2014-05-13,primary,Dixon,county,Polling Place,At Polls,TRUE,1197
 2014-05-13,primary,Dixon,county,Early/Absentee,Early Voting,TRUE,150
 2014-05-13,primary,Dixon,county,All Mail Precincts,Mail Precincts,TRUE,551
 2014-05-13,primary,Dixon,county,Provisional,Provisional,TRUE,4
 2014-05-13,primary,Dixon,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Dixon,county,Total,Page 8 Total Voting,TRUE,1902
-2014-05-13,primary,Dodge,county,Polling Place,Total Voting By At Polls,TRUE,6536
+2014-05-13,primary,Dodge,county,Polling Place,At Polls,TRUE,6536
 2014-05-13,primary,Dodge,county,Early/Absentee,Early Voting,TRUE,590
 2014-05-13,primary,Dodge,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Dodge,county,Provisional,Provisional,TRUE,30
 2014-05-13,primary,Dodge,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Dodge,county,Total,Page 8 Total Voting,TRUE,7156
-2014-05-13,primary,Douglas,county,Polling Place,Total Voting By At Polls,TRUE,52165
+2014-05-13,primary,Douglas,county,Polling Place,At Polls,TRUE,52165
 2014-05-13,primary,Douglas,county,Early/Absentee,Early Voting,TRUE,14078
 2014-05-13,primary,Douglas,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Douglas,county,Provisional,Provisional,TRUE,486
 2014-05-13,primary,Douglas,county,Military & Overseas,Military/Overseas,TRUE,5
 2014-05-13,primary,Douglas,county,Total,Page 8 Total Voting,TRUE,66734
-2014-05-13,primary,Dundy,county,Polling Place,Total Voting By At Polls,TRUE,472
+2014-05-13,primary,Dundy,county,Polling Place,At Polls,TRUE,472
 2014-05-13,primary,Dundy,county,Early/Absentee,Early Voting,TRUE,73
 2014-05-13,primary,Dundy,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Dundy,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Dundy,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Dundy,county,Total,Page 8 Total Voting,TRUE,545
-2014-05-13,primary,Fillmore,county,Polling Place,Total Voting By At Polls,TRUE,1255
+2014-05-13,primary,Fillmore,county,Polling Place,At Polls,TRUE,1255
 2014-05-13,primary,Fillmore,county,Early/Absentee,Early Voting,TRUE,220
 2014-05-13,primary,Fillmore,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Fillmore,county,Provisional,Provisional,TRUE,3
 2014-05-13,primary,Fillmore,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Fillmore,county,Total,Page 8 Total Voting,TRUE,1478
-2014-05-13,primary,Franklin,county,Polling Place,Total Voting By At Polls,TRUE,660
+2014-05-13,primary,Franklin,county,Polling Place,At Polls,TRUE,660
 2014-05-13,primary,Franklin,county,Early/Absentee,Early Voting,TRUE,136
 2014-05-13,primary,Franklin,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Franklin,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Franklin,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Franklin,county,Total,Page 8 Total Voting,TRUE,796
-2014-05-13,primary,Frontier,county,Polling Place,Total Voting By At Polls,TRUE,598
+2014-05-13,primary,Frontier,county,Polling Place,At Polls,TRUE,598
 2014-05-13,primary,Frontier,county,Early/Absentee,Early Voting,TRUE,67
 2014-05-13,primary,Frontier,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Frontier,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Frontier,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Frontier,county,Total,Page 8 Total Voting,TRUE,665
-2014-05-13,primary,Furnas,county,Polling Place,Total Voting By At Polls,TRUE,1063
+2014-05-13,primary,Furnas,county,Polling Place,At Polls,TRUE,1063
 2014-05-13,primary,Furnas,county,Early/Absentee,Early Voting,TRUE,58
 2014-05-13,primary,Furnas,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Furnas,county,Provisional,Provisional,TRUE,5
 2014-05-13,primary,Furnas,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Furnas,county,Total,Page 8 Total Voting,TRUE,1126
-2014-05-13,primary,Gage,county,Polling Place,Total Voting By At Polls,TRUE,2504
+2014-05-13,primary,Gage,county,Polling Place,At Polls,TRUE,2504
 2014-05-13,primary,Gage,county,Early/Absentee,Early Voting,TRUE,2452
 2014-05-13,primary,Gage,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Gage,county,Provisional,Provisional,TRUE,12
 2014-05-13,primary,Gage,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Gage,county,Total,Page 8 Total Voting,TRUE,4968
-2014-05-13,primary,Garden,county,Polling Place,Total Voting By At Polls,TRUE,347
+2014-05-13,primary,Garden,county,Polling Place,At Polls,TRUE,347
 2014-05-13,primary,Garden,county,Early/Absentee,Early Voting,TRUE,73
 2014-05-13,primary,Garden,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Garden,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Garden,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Garden,county,Total,Page 8 Total Voting,TRUE,421
-2014-05-13,primary,Garfield,county,Polling Place,Total Voting By At Polls,TRUE,537
+2014-05-13,primary,Garfield,county,Polling Place,At Polls,TRUE,537
 2014-05-13,primary,Garfield,county,Early/Absentee,Early Voting,TRUE,47
 2014-05-13,primary,Garfield,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Garfield,county,Provisional,Provisional,TRUE,3
 2014-05-13,primary,Garfield,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Garfield,county,Total,Page 8 Total Voting,TRUE,587
-2014-05-13,primary,Gosper,county,Polling Place,Total Voting By At Polls,TRUE,482
+2014-05-13,primary,Gosper,county,Polling Place,At Polls,TRUE,482
 2014-05-13,primary,Gosper,county,Early/Absentee,Early Voting,TRUE,38
 2014-05-13,primary,Gosper,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Gosper,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Gosper,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Gosper,county,Total,Page 8 Total Voting,TRUE,520
-2014-05-13,primary,Grant,county,Polling Place,Total Voting By At Polls,TRUE,171
+2014-05-13,primary,Grant,county,Polling Place,At Polls,TRUE,171
 2014-05-13,primary,Grant,county,Early/Absentee,Early Voting,TRUE,16
 2014-05-13,primary,Grant,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Grant,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Grant,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Grant,county,Total,Page 8 Total Voting,TRUE,187
-2014-05-13,primary,Greeley,county,Polling Place,Total Voting By At Polls,TRUE,812
+2014-05-13,primary,Greeley,county,Polling Place,At Polls,TRUE,812
 2014-05-13,primary,Greeley,county,Early/Absentee,Early Voting,TRUE,111
 2014-05-13,primary,Greeley,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Greeley,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Greeley,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Greeley,county,Total,Page 8 Total Voting,TRUE,924
-2014-05-13,primary,Hall,county,Polling Place,Total Voting By At Polls,TRUE,7895
+2014-05-13,primary,Hall,county,Polling Place,At Polls,TRUE,7895
 2014-05-13,primary,Hall,county,Early/Absentee,Early Voting,TRUE,1647
 2014-05-13,primary,Hall,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Hall,county,Provisional,Provisional,TRUE,53
 2014-05-13,primary,Hall,county,Military & Overseas,Military/Overseas,TRUE,4
 2014-05-13,primary,Hall,county,Total,Page 8 Total Voting,TRUE,9599
-2014-05-13,primary,Hamilton,county,Polling Place,Total Voting By At Polls,TRUE,1298
+2014-05-13,primary,Hamilton,county,Polling Place,At Polls,TRUE,1298
 2014-05-13,primary,Hamilton,county,Early/Absentee,Early Voting,TRUE,270
 2014-05-13,primary,Hamilton,county,All Mail Precincts,Mail Precincts,TRUE,1401
 2014-05-13,primary,Hamilton,county,Provisional,Provisional,TRUE,6
 2014-05-13,primary,Hamilton,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Hamilton,county,Total,Page 8 Total Voting,TRUE,2976
-2014-05-13,primary,Harlan,county,Polling Place,Total Voting By At Polls,TRUE,915
+2014-05-13,primary,Harlan,county,Polling Place,At Polls,TRUE,915
 2014-05-13,primary,Harlan,county,Early/Absentee,Early Voting,TRUE,102
 2014-05-13,primary,Harlan,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Harlan,county,Provisional,Provisional,TRUE,5
 2014-05-13,primary,Harlan,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Harlan,county,Total,Page 8 Total Voting,TRUE,1022
-2014-05-13,primary,Hayes,county,Polling Place,Total Voting By At Polls,TRUE,292
+2014-05-13,primary,Hayes,county,Polling Place,At Polls,TRUE,292
 2014-05-13,primary,Hayes,county,Early/Absentee,Early Voting,TRUE,97
 2014-05-13,primary,Hayes,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Hayes,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Hayes,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Hayes,county,Total,Page 8 Total Voting,TRUE,390
-2014-05-13,primary,Hitchcock,county,Polling Place,Total Voting By At Polls,TRUE,607
+2014-05-13,primary,Hitchcock,county,Polling Place,At Polls,TRUE,607
 2014-05-13,primary,Hitchcock,county,Early/Absentee,Early Voting,TRUE,65
 2014-05-13,primary,Hitchcock,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Hitchcock,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Hitchcock,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Hitchcock,county,Total,Page 8 Total Voting,TRUE,673
-2014-05-13,primary,Holt,county,Polling Place,Total Voting By At Polls,TRUE,2992
+2014-05-13,primary,Holt,county,Polling Place,At Polls,TRUE,2992
 2014-05-13,primary,Holt,county,Early/Absentee,Early Voting,TRUE,553
 2014-05-13,primary,Holt,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Holt,county,Provisional,Provisional,TRUE,20
 2014-05-13,primary,Holt,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Holt,county,Total,Page 8 Total Voting,TRUE,3565
-2014-05-13,primary,Hooker,county,Polling Place,Total Voting By At Polls,TRUE,281
+2014-05-13,primary,Hooker,county,Polling Place,At Polls,TRUE,281
 2014-05-13,primary,Hooker,county,Early/Absentee,Early Voting,TRUE,58
 2014-05-13,primary,Hooker,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Hooker,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Hooker,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Hooker,county,Total,Page 8 Total Voting,TRUE,339
-2014-05-13,primary,Howard,county,Polling Place,Total Voting By At Polls,TRUE,1152
+2014-05-13,primary,Howard,county,Polling Place,At Polls,TRUE,1152
 2014-05-13,primary,Howard,county,Early/Absentee,Early Voting,TRUE,161
 2014-05-13,primary,Howard,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Howard,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Howard,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Howard,county,Total,Page 8 Total Voting,TRUE,1313
-2014-05-13,primary,Jefferson,county,Polling Place,Total Voting By At Polls,TRUE,1678
+2014-05-13,primary,Jefferson,county,Polling Place,At Polls,TRUE,1678
 2014-05-13,primary,Jefferson,county,Early/Absentee,Early Voting,TRUE,237
 2014-05-13,primary,Jefferson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Jefferson,county,Provisional,Provisional,TRUE,5
 2014-05-13,primary,Jefferson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Jefferson,county,Total,Page 8 Total Voting,TRUE,1920
-2014-05-13,primary,Johnson,county,Polling Place,Total Voting By At Polls,TRUE,939
+2014-05-13,primary,Johnson,county,Polling Place,At Polls,TRUE,939
 2014-05-13,primary,Johnson,county,Early/Absentee,Early Voting,TRUE,109
 2014-05-13,primary,Johnson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Johnson,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Johnson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Johnson,county,Total,Page 8 Total Voting,TRUE,1049
-2014-05-13,primary,Kearney,county,Polling Place,Total Voting By At Polls,TRUE,1380
+2014-05-13,primary,Kearney,county,Polling Place,At Polls,TRUE,1380
 2014-05-13,primary,Kearney,county,Early/Absentee,Early Voting,TRUE,113
 2014-05-13,primary,Kearney,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Kearney,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Kearney,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Kearney,county,Total,Page 8 Total Voting,TRUE,1493
-2014-05-13,primary,Keith,county,Polling Place,Total Voting By At Polls,TRUE,2131
+2014-05-13,primary,Keith,county,Polling Place,At Polls,TRUE,2131
 2014-05-13,primary,Keith,county,Early/Absentee,Early Voting,TRUE,269
 2014-05-13,primary,Keith,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Keith,county,Provisional,Provisional,TRUE,15
 2014-05-13,primary,Keith,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-05-13,primary,Keith,county,Total,Page 8 Total Voting,TRUE,2417
-2014-05-13,primary,Keya Paha,county,Polling Place,Total Voting By At Polls,TRUE,254
+2014-05-13,primary,Keya Paha,county,Polling Place,At Polls,TRUE,254
 2014-05-13,primary,Keya Paha,county,Early/Absentee,Early Voting,TRUE,62
 2014-05-13,primary,Keya Paha,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Keya Paha,county,Provisional,Provisional,TRUE,2
 2014-05-13,primary,Keya Paha,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Keya Paha,county,Total,Page 8 Total Voting,TRUE,318
-2014-05-13,primary,Kimball,county,Polling Place,Total Voting By At Polls,TRUE,519
+2014-05-13,primary,Kimball,county,Polling Place,At Polls,TRUE,519
 2014-05-13,primary,Kimball,county,Early/Absentee,Early Voting,TRUE,104
 2014-05-13,primary,Kimball,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Kimball,county,Provisional,Provisional,TRUE,3
 2014-05-13,primary,Kimball,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Kimball,county,Total,Page 8 Total Voting,TRUE,626
-2014-05-13,primary,Knox,county,Polling Place,Total Voting By At Polls,TRUE,2109
+2014-05-13,primary,Knox,county,Polling Place,At Polls,TRUE,2109
 2014-05-13,primary,Knox,county,Early/Absentee,Early Voting,TRUE,248
 2014-05-13,primary,Knox,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Knox,county,Provisional,Provisional,TRUE,9
 2014-05-13,primary,Knox,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Knox,county,Total,Page 8 Total Voting,TRUE,2367
-2014-05-13,primary,Lancaster,county,Polling Place,Total Voting By At Polls,TRUE,37231
+2014-05-13,primary,Lancaster,county,Polling Place,At Polls,TRUE,37231
 2014-05-13,primary,Lancaster,county,Early/Absentee,Early Voting,TRUE,14556
 2014-05-13,primary,Lancaster,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Lancaster,county,Provisional,Provisional,TRUE,376
 2014-05-13,primary,Lancaster,county,Military & Overseas,Military/Overseas,TRUE,7
 2014-05-13,primary,Lancaster,county,Total,Page 8 Total Voting,TRUE,52170
-2014-05-13,primary,Lincoln,county,Polling Place,Total Voting By At Polls,TRUE,5792
+2014-05-13,primary,Lincoln,county,Polling Place,At Polls,TRUE,5792
 2014-05-13,primary,Lincoln,county,Early/Absentee,Early Voting,TRUE,1721
 2014-05-13,primary,Lincoln,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Lincoln,county,Provisional,Provisional,TRUE,50
 2014-05-13,primary,Lincoln,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-05-13,primary,Lincoln,county,Total,Page 8 Total Voting,TRUE,7565
-2014-05-13,primary,Logan,county,Polling Place,Total Voting By At Polls,TRUE,242
+2014-05-13,primary,Logan,county,Polling Place,At Polls,TRUE,242
 2014-05-13,primary,Logan,county,Early/Absentee,Early Voting,TRUE,35
 2014-05-13,primary,Logan,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Logan,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Logan,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Logan,county,Total,Page 8 Total Voting,TRUE,277
-2014-05-13,primary,Loup,county,Polling Place,Total Voting By At Polls,TRUE,266
+2014-05-13,primary,Loup,county,Polling Place,At Polls,TRUE,266
 2014-05-13,primary,Loup,county,Early/Absentee,Early Voting,TRUE,49
 2014-05-13,primary,Loup,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Loup,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Loup,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Loup,county,Total,Page 8 Total Voting,TRUE,315
-2014-05-13,primary,Madison,county,Polling Place,Total Voting By At Polls,TRUE,5139
+2014-05-13,primary,Madison,county,Polling Place,At Polls,TRUE,5139
 2014-05-13,primary,Madison,county,Early/Absentee,Early Voting,TRUE,538
 2014-05-13,primary,Madison,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Madison,county,Provisional,Provisional,TRUE,29
 2014-05-13,primary,Madison,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Madison,county,Total,Page 8 Total Voting,TRUE,5707
-2014-05-13,primary,McPherson,county,Polling Place,Total Voting By At Polls,TRUE,188
+2014-05-13,primary,McPherson,county,Polling Place,At Polls,TRUE,188
 2014-05-13,primary,McPherson,county,Early/Absentee,Early Voting,TRUE,57
 2014-05-13,primary,McPherson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,McPherson,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,McPherson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,McPherson,county,Total,Page 8 Total Voting,TRUE,245
-2014-05-13,primary,Merrick,county,Polling Place,Total Voting By At Polls,TRUE,1141
+2014-05-13,primary,Merrick,county,Polling Place,At Polls,TRUE,1141
 2014-05-13,primary,Merrick,county,Early/Absentee,Early Voting,TRUE,260
 2014-05-13,primary,Merrick,county,All Mail Precincts,Mail Precincts,TRUE,1049
 2014-05-13,primary,Merrick,county,Provisional,Provisional,TRUE,26
 2014-05-13,primary,Merrick,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Merrick,county,Total,Page 8 Total Voting,TRUE,2476
-2014-05-13,primary,Morrill,county,Polling Place,Total Voting By At Polls,TRUE,869
+2014-05-13,primary,Morrill,county,Polling Place,At Polls,TRUE,869
 2014-05-13,primary,Morrill,county,Early/Absentee,Early Voting,TRUE,114
 2014-05-13,primary,Morrill,county,All Mail Precincts,Mail Precincts,TRUE,222
 2014-05-13,primary,Morrill,county,Provisional,Provisional,TRUE,6
 2014-05-13,primary,Morrill,county,Military & Overseas,Military/Overseas,TRUE,3
 2014-05-13,primary,Morrill,county,Total,Page 8 Total Voting,TRUE,1214
-2014-05-13,primary,Nance,county,Polling Place,Total Voting By At Polls,TRUE,750
+2014-05-13,primary,Nance,county,Polling Place,At Polls,TRUE,750
 2014-05-13,primary,Nance,county,Early/Absentee,Early Voting,TRUE,115
 2014-05-13,primary,Nance,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Nance,county,Provisional,Provisional,TRUE,5
 2014-05-13,primary,Nance,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Nance,county,Total,Page 8 Total Voting,TRUE,870
-2014-05-13,primary,Nemaha,county,Polling Place,Total Voting By At Polls,TRUE,1161
+2014-05-13,primary,Nemaha,county,Polling Place,At Polls,TRUE,1161
 2014-05-13,primary,Nemaha,county,Early/Absentee,Early Voting,TRUE,194
 2014-05-13,primary,Nemaha,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Nemaha,county,Provisional,Provisional,TRUE,8
 2014-05-13,primary,Nemaha,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Nemaha,county,Total,Page 8 Total Voting,TRUE,1363
-2014-05-13,primary,Nuckolls,county,Polling Place,Total Voting By At Polls,TRUE,1191
+2014-05-13,primary,Nuckolls,county,Polling Place,At Polls,TRUE,1191
 2014-05-13,primary,Nuckolls,county,Early/Absentee,Early Voting,TRUE,88
 2014-05-13,primary,Nuckolls,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Nuckolls,county,Provisional,Provisional,TRUE,3
 2014-05-13,primary,Nuckolls,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Nuckolls,county,Total,Page 8 Total Voting,TRUE,1282
-2014-05-13,primary,Otoe,county,Polling Place,Total Voting By At Polls,TRUE,2312
+2014-05-13,primary,Otoe,county,Polling Place,At Polls,TRUE,2312
 2014-05-13,primary,Otoe,county,Early/Absentee,Early Voting,TRUE,404
 2014-05-13,primary,Otoe,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Otoe,county,Provisional,Provisional,TRUE,12
 2014-05-13,primary,Otoe,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Otoe,county,Total,Page 8 Total Voting,TRUE,2729
-2014-05-13,primary,Pawnee,county,Polling Place,Total Voting By At Polls,TRUE,751
+2014-05-13,primary,Pawnee,county,Polling Place,At Polls,TRUE,751
 2014-05-13,primary,Pawnee,county,Early/Absentee,Early Voting,TRUE,111
 2014-05-13,primary,Pawnee,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Pawnee,county,Provisional,Provisional,TRUE,3
 2014-05-13,primary,Pawnee,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Pawnee,county,Total,Page 8 Total Voting,TRUE,865
-2014-05-13,primary,Perkins,county,Polling Place,Total Voting By At Polls,TRUE,662
+2014-05-13,primary,Perkins,county,Polling Place,At Polls,TRUE,662
 2014-05-13,primary,Perkins,county,Early/Absentee,Early Voting,TRUE,334
 2014-05-13,primary,Perkins,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Perkins,county,Provisional,Provisional,TRUE,5
 2014-05-13,primary,Perkins,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Perkins,county,Total,Page 8 Total Voting,TRUE,1001
-2014-05-13,primary,Phelps,county,Polling Place,Total Voting By At Polls,TRUE,1873
+2014-05-13,primary,Phelps,county,Polling Place,At Polls,TRUE,1873
 2014-05-13,primary,Phelps,county,Early/Absentee,Early Voting,TRUE,357
 2014-05-13,primary,Phelps,county,All Mail Precincts,Mail Precincts,TRUE,164
 2014-05-13,primary,Phelps,county,Provisional,Provisional,TRUE,3
 2014-05-13,primary,Phelps,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Phelps,county,Total,Page 8 Total Voting,TRUE,2397
-2014-05-13,primary,Pierce,county,Polling Place,Total Voting By At Polls,TRUE,1251
+2014-05-13,primary,Pierce,county,Polling Place,At Polls,TRUE,1251
 2014-05-13,primary,Pierce,county,Early/Absentee,Early Voting,TRUE,151
 2014-05-13,primary,Pierce,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Pierce,county,Provisional,Provisional,TRUE,2
 2014-05-13,primary,Pierce,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Pierce,county,Total,Page 8 Total Voting,TRUE,1404
-2014-05-13,primary,Platte,county,Polling Place,Total Voting By At Polls,TRUE,7310
+2014-05-13,primary,Platte,county,Polling Place,At Polls,TRUE,7310
 2014-05-13,primary,Platte,county,Early/Absentee,Early Voting,TRUE,1305
 2014-05-13,primary,Platte,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Platte,county,Provisional,Provisional,TRUE,54
 2014-05-13,primary,Platte,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Platte,county,Total,Page 8 Total Voting,TRUE,8670
-2014-05-13,primary,Polk,county,Polling Place,Total Voting By At Polls,TRUE,1317
+2014-05-13,primary,Polk,county,Polling Place,At Polls,TRUE,1317
 2014-05-13,primary,Polk,county,Early/Absentee,Early Voting,TRUE,310
 2014-05-13,primary,Polk,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Polk,county,Provisional,Provisional,TRUE,4
 2014-05-13,primary,Polk,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Polk,county,Total,Page 8 Total Voting,TRUE,1631
-2014-05-13,primary,Red Willow,county,Polling Place,Total Voting By At Polls,TRUE,2280
+2014-05-13,primary,Red Willow,county,Polling Place,At Polls,TRUE,2280
 2014-05-13,primary,Red Willow,county,Early/Absentee,Early Voting,TRUE,366
 2014-05-13,primary,Red Willow,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Red Willow,county,Provisional,Provisional,TRUE,13
 2014-05-13,primary,Red Willow,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Red Willow,county,Total,Page 8 Total Voting,TRUE,2660
-2014-05-13,primary,Richardson,county,Polling Place,Total Voting By At Polls,TRUE,1558
+2014-05-13,primary,Richardson,county,Polling Place,At Polls,TRUE,1558
 2014-05-13,primary,Richardson,county,Early/Absentee,Early Voting,TRUE,227
 2014-05-13,primary,Richardson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Richardson,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Richardson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Richardson,county,Total,Page 8 Total Voting,TRUE,1786
-2014-05-13,primary,Rock,county,Polling Place,Total Voting By At Polls,TRUE,425
+2014-05-13,primary,Rock,county,Polling Place,At Polls,TRUE,425
 2014-05-13,primary,Rock,county,Early/Absentee,Early Voting,TRUE,177
 2014-05-13,primary,Rock,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Rock,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Rock,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Rock,county,Total,Page 8 Total Voting,TRUE,603
-2014-05-13,primary,Saline,county,Polling Place,Total Voting By At Polls,TRUE,1977
+2014-05-13,primary,Saline,county,Polling Place,At Polls,TRUE,1977
 2014-05-13,primary,Saline,county,Early/Absentee,Early Voting,TRUE,324
 2014-05-13,primary,Saline,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Saline,county,Provisional,Provisional,TRUE,7
 2014-05-13,primary,Saline,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Saline,county,Total,Page 8 Total Voting,TRUE,2308
-2014-05-13,primary,Sarpy,county,Polling Place,Total Voting By At Polls,TRUE,14532
+2014-05-13,primary,Sarpy,county,Polling Place,At Polls,TRUE,14532
 2014-05-13,primary,Sarpy,county,Early/Absentee,Early Voting,TRUE,4224
 2014-05-13,primary,Sarpy,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Sarpy,county,Provisional,Provisional,TRUE,111
 2014-05-13,primary,Sarpy,county,Military & Overseas,Military/Overseas,TRUE,12
 2014-05-13,primary,Sarpy,county,Total,Page 8 Total Voting,TRUE,18879
-2014-05-13,primary,Saunders,county,Polling Place,Total Voting By At Polls,TRUE,4476
+2014-05-13,primary,Saunders,county,Polling Place,At Polls,TRUE,4476
 2014-05-13,primary,Saunders,county,Early/Absentee,Early Voting,TRUE,593
 2014-05-13,primary,Saunders,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Saunders,county,Provisional,Provisional,TRUE,23
 2014-05-13,primary,Saunders,county,Military & Overseas,Military/Overseas,TRUE,6
 2014-05-13,primary,Saunders,county,Total,Page 8 Total Voting,TRUE,5098
-2014-05-13,primary,Scotts Bluff,county,Polling Place,Total Voting By At Polls,TRUE,4311
+2014-05-13,primary,Scotts Bluff,county,Polling Place,At Polls,TRUE,4311
 2014-05-13,primary,Scotts Bluff,county,Early/Absentee,Early Voting,TRUE,1139
 2014-05-13,primary,Scotts Bluff,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Scotts Bluff,county,Provisional,Provisional,TRUE,29
 2014-05-13,primary,Scotts Bluff,county,Military & Overseas,Military/Overseas,TRUE,3
 2014-05-13,primary,Scotts Bluff,county,Total,Page 8 Total Voting,TRUE,5482
-2014-05-13,primary,Seward,county,Polling Place,Total Voting By At Polls,TRUE,2749
+2014-05-13,primary,Seward,county,Polling Place,At Polls,TRUE,2749
 2014-05-13,primary,Seward,county,Early/Absentee,Early Voting,TRUE,281
 2014-05-13,primary,Seward,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Seward,county,Provisional,Provisional,TRUE,25
 2014-05-13,primary,Seward,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Seward,county,Total,Page 8 Total Voting,TRUE,3055
-2014-05-13,primary,Sheridan,county,Polling Place,Total Voting By At Polls,TRUE,1289
+2014-05-13,primary,Sheridan,county,Polling Place,At Polls,TRUE,1289
 2014-05-13,primary,Sheridan,county,Early/Absentee,Early Voting,TRUE,158
 2014-05-13,primary,Sheridan,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Sheridan,county,Provisional,Provisional,TRUE,10
 2014-05-13,primary,Sheridan,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-05-13,primary,Sheridan,county,Total,Page 8 Total Voting,TRUE,1459
-2014-05-13,primary,Sherman,county,Polling Place,Total Voting By At Polls,TRUE,952
+2014-05-13,primary,Sherman,county,Polling Place,At Polls,TRUE,952
 2014-05-13,primary,Sherman,county,Early/Absentee,Early Voting,TRUE,83
 2014-05-13,primary,Sherman,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Sherman,county,Provisional,Provisional,TRUE,6
 2014-05-13,primary,Sherman,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Sherman,county,Total,Page 8 Total Voting,TRUE,1041
-2014-05-13,primary,Sioux,county,Polling Place,Total Voting By At Polls,TRUE,328
+2014-05-13,primary,Sioux,county,Polling Place,At Polls,TRUE,328
 2014-05-13,primary,Sioux,county,Early/Absentee,Early Voting,TRUE,60
 2014-05-13,primary,Sioux,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Sioux,county,Provisional,Provisional,TRUE,4
 2014-05-13,primary,Sioux,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Sioux,county,Total,Page 8 Total Voting,TRUE,392
-2014-05-13,primary,Stanton,county,Polling Place,Total Voting By At Polls,TRUE,779
+2014-05-13,primary,Stanton,county,Polling Place,At Polls,TRUE,779
 2014-05-13,primary,Stanton,county,Early/Absentee,Early Voting,TRUE,94
 2014-05-13,primary,Stanton,county,All Mail Precincts,Mail Precincts,TRUE,251
 2014-05-13,primary,Stanton,county,Provisional,Provisional,TRUE,1
 2014-05-13,primary,Stanton,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Stanton,county,Total,Page 8 Total Voting,TRUE,1125
-2014-05-13,primary,Thayer,county,Polling Place,Total Voting By At Polls,TRUE,1605
+2014-05-13,primary,Thayer,county,Polling Place,At Polls,TRUE,1605
 2014-05-13,primary,Thayer,county,Early/Absentee,Early Voting,TRUE,321
 2014-05-13,primary,Thayer,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Thayer,county,Provisional,Provisional,TRUE,22
 2014-05-13,primary,Thayer,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Thayer,county,Total,Page 8 Total Voting,TRUE,1948
-2014-05-13,primary,Thomas,county,Polling Place,Total Voting By At Polls,TRUE,233
+2014-05-13,primary,Thomas,county,Polling Place,At Polls,TRUE,233
 2014-05-13,primary,Thomas,county,Early/Absentee,Early Voting,TRUE,95
 2014-05-13,primary,Thomas,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Thomas,county,Provisional,Provisional,TRUE,0
 2014-05-13,primary,Thomas,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-05-13,primary,Thomas,county,Total,Page 8 Total Voting,TRUE,329
-2014-05-13,primary,Thurston,county,Polling Place,Total Voting By At Polls,TRUE,1106
+2014-05-13,primary,Thurston,county,Polling Place,At Polls,TRUE,1106
 2014-05-13,primary,Thurston,county,Early/Absentee,Early Voting,TRUE,48
 2014-05-13,primary,Thurston,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Thurston,county,Provisional,Provisional,TRUE,12
 2014-05-13,primary,Thurston,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Thurston,county,Total,Page 8 Total Voting,TRUE,1166
-2014-05-13,primary,Valley,county,Polling Place,Total Voting By At Polls,TRUE,971
+2014-05-13,primary,Valley,county,Polling Place,At Polls,TRUE,971
 2014-05-13,primary,Valley,county,Early/Absentee,Early Voting,TRUE,71
 2014-05-13,primary,Valley,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Valley,county,Provisional,Provisional,TRUE,7
 2014-05-13,primary,Valley,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Valley,county,Total,Page 8 Total Voting,TRUE,1049
-2014-05-13,primary,Washington,county,Polling Place,Total Voting By At Polls,TRUE,3898
+2014-05-13,primary,Washington,county,Polling Place,At Polls,TRUE,3898
 2014-05-13,primary,Washington,county,Early/Absentee,Early Voting,TRUE,608
 2014-05-13,primary,Washington,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Washington,county,Provisional,Provisional,TRUE,10
 2014-05-13,primary,Washington,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Washington,county,Total,Page 8 Total Voting,TRUE,4516
-2014-05-13,primary,Wayne,county,Polling Place,Total Voting By At Polls,TRUE,1478
+2014-05-13,primary,Wayne,county,Polling Place,At Polls,TRUE,1478
 2014-05-13,primary,Wayne,county,Early/Absentee,Early Voting,TRUE,293
 2014-05-13,primary,Wayne,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Wayne,county,Provisional,Provisional,TRUE,6
 2014-05-13,primary,Wayne,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Wayne,county,Total,Page 8 Total Voting,TRUE,1777
-2014-05-13,primary,Webster,county,Polling Place,Total Voting By At Polls,TRUE,811
+2014-05-13,primary,Webster,county,Polling Place,At Polls,TRUE,811
 2014-05-13,primary,Webster,county,Early/Absentee,Early Voting,TRUE,99
 2014-05-13,primary,Webster,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Webster,county,Provisional,Provisional,TRUE,3
 2014-05-13,primary,Webster,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Webster,county,Total,Page 8 Total Voting,TRUE,913
-2014-05-13,primary,Wheeler,county,Polling Place,Total Voting By At Polls,TRUE,257
+2014-05-13,primary,Wheeler,county,Polling Place,At Polls,TRUE,257
 2014-05-13,primary,Wheeler,county,Early/Absentee,Early Voting,TRUE,51
 2014-05-13,primary,Wheeler,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,Wheeler,county,Provisional,Provisional,TRUE,2
 2014-05-13,primary,Wheeler,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,Wheeler,county,Total,Page 8 Total Voting,TRUE,310
-2014-05-13,primary,York,county,Polling Place,Total Voting By At Polls,TRUE,2553
+2014-05-13,primary,York,county,Polling Place,At Polls,TRUE,2553
 2014-05-13,primary,York,county,Early/Absentee,Early Voting,TRUE,368
 2014-05-13,primary,York,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-05-13,primary,York,county,Provisional,Provisional,TRUE,14
 2014-05-13,primary,York,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-05-13,primary,York,county,Total,Page 8 Total Voting,TRUE,2935
-2014-11-04,general,Statewide,state,Polling Place,Total Voting By At Polls,TRUE,420493
+2014-11-04,general,Statewide,state,Polling Place,At Polls,TRUE,420493
 2014-11-04,general,Statewide,state,Early/Absentee,Early Voting,TRUE,117710
 2014-11-04,general,Statewide,state,All Mail Precincts,Mail Precincts,TRUE,7516
 2014-11-04,general,Statewide,state,Provisional,Provisional,TRUE,6283
 2014-11-04,general,Statewide,state,Military & Overseas,Military/Overseas,TRUE,113
 2014-11-04,general,Statewide,state,Total,Page 7 Total Voting,TRUE,552115
-2014-11-04,general,Adams,county,Polling Place,Total Voting By At Polls,TRUE,7286
+2014-11-04,general,Adams,county,Polling Place,At Polls,TRUE,7286
 2014-11-04,general,Adams,county,Early/Absentee,Early Voting,TRUE,1302
 2014-11-04,general,Adams,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Adams,county,Provisional,Provisional,TRUE,71
 2014-11-04,general,Adams,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Adams,county,Total,Page 7 Total Voting,TRUE,8659
-2014-11-04,general,Antelope,county,Polling Place,Total Voting By At Polls,TRUE,2251
+2014-11-04,general,Antelope,county,Polling Place,At Polls,TRUE,2251
 2014-11-04,general,Antelope,county,Early/Absentee,Early Voting,TRUE,349
 2014-11-04,general,Antelope,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Antelope,county,Provisional,Provisional,TRUE,14
 2014-11-04,general,Antelope,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Antelope,county,Total,Page 7 Total Voting,TRUE,2615
-2014-11-04,general,Arthur,county,Polling Place,Total Voting By At Polls,TRUE,172
+2014-11-04,general,Arthur,county,Polling Place,At Polls,TRUE,172
 2014-11-04,general,Arthur,county,Early/Absentee,Early Voting,TRUE,12
 2014-11-04,general,Arthur,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Arthur,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Arthur,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Arthur,county,Total,Page 7 Total Voting,TRUE,184
-2014-11-04,general,Banner,county,Polling Place,Total Voting By At Polls,TRUE,242
+2014-11-04,general,Banner,county,Polling Place,At Polls,TRUE,242
 2014-11-04,general,Banner,county,Early/Absentee,Early Voting,TRUE,57
 2014-11-04,general,Banner,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Banner,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Banner,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Banner,county,Total,Page 7 Total Voting,TRUE,299
-2014-11-04,general,Blaine,county,Polling Place,Total Voting By At Polls,TRUE,146
+2014-11-04,general,Blaine,county,Polling Place,At Polls,TRUE,146
 2014-11-04,general,Blaine,county,Early/Absentee,Early Voting,TRUE,59
 2014-11-04,general,Blaine,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Blaine,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Blaine,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Blaine,county,Total,Page 7 Total Voting,TRUE,205
-2014-11-04,general,Boone,county,Polling Place,Total Voting By At Polls,TRUE,1672
+2014-11-04,general,Boone,county,Polling Place,At Polls,TRUE,1672
 2014-11-04,general,Boone,county,Early/Absentee,Early Voting,TRUE,280
 2014-11-04,general,Boone,county,All Mail Precincts,Mail Precincts,TRUE,331
 2014-11-04,general,Boone,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Boone,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Boone,county,Total,Page 7 Total Voting,TRUE,2284
-2014-11-04,general,Box Butte,county,Polling Place,Total Voting By At Polls,TRUE,2514
+2014-11-04,general,Box Butte,county,Polling Place,At Polls,TRUE,2514
 2014-11-04,general,Box Butte,county,Early/Absentee,Early Voting,TRUE,548
 2014-11-04,general,Box Butte,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Box Butte,county,Provisional,Provisional,TRUE,31
 2014-11-04,general,Box Butte,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Box Butte,county,Total,Page 7 Total Voting,TRUE,3093
-2014-11-04,general,Boyd,county,Polling Place,Total Voting By At Polls,TRUE,789
+2014-11-04,general,Boyd,county,Polling Place,At Polls,TRUE,789
 2014-11-04,general,Boyd,county,Early/Absentee,Early Voting,TRUE,230
 2014-11-04,general,Boyd,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Boyd,county,Provisional,Provisional,TRUE,1
 2014-11-04,general,Boyd,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Boyd,county,Total,Page 7 Total Voting,TRUE,1020
-2014-11-04,general,Brown,county,Polling Place,Total Voting By At Polls,TRUE,925
+2014-11-04,general,Brown,county,Polling Place,At Polls,TRUE,925
 2014-11-04,general,Brown,county,Early/Absentee,Early Voting,TRUE,225
 2014-11-04,general,Brown,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Brown,county,Provisional,Provisional,TRUE,3
 2014-11-04,general,Brown,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Brown,county,Total,Page 7 Total Voting,TRUE,1153
-2014-11-04,general,Buffalo,county,Polling Place,Total Voting By At Polls,TRUE,11919
+2014-11-04,general,Buffalo,county,Polling Place,At Polls,TRUE,11919
 2014-11-04,general,Buffalo,county,Early/Absentee,Early Voting,TRUE,1539
 2014-11-04,general,Buffalo,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Buffalo,county,Provisional,Provisional,TRUE,132
 2014-11-04,general,Buffalo,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-11-04,general,Buffalo,county,Total,Page 7 Total Voting,TRUE,13592
-2014-11-04,general,Burt,county,Polling Place,Total Voting By At Polls,TRUE,2541
+2014-11-04,general,Burt,county,Polling Place,At Polls,TRUE,2541
 2014-11-04,general,Burt,county,Early/Absentee,Early Voting,TRUE,405
 2014-11-04,general,Burt,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Burt,county,Provisional,Provisional,TRUE,10
 2014-11-04,general,Burt,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Burt,county,Total,Page 7 Total Voting,TRUE,2956
-2014-11-04,general,Butler,county,Polling Place,Total Voting By At Polls,TRUE,2883
+2014-11-04,general,Butler,county,Polling Place,At Polls,TRUE,2883
 2014-11-04,general,Butler,county,Early/Absentee,Early Voting,TRUE,329
 2014-11-04,general,Butler,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Butler,county,Provisional,Provisional,TRUE,10
 2014-11-04,general,Butler,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Butler,county,Total,Page 7 Total Voting,TRUE,3222
-2014-11-04,general,Cass,county,Polling Place,Total Voting By At Polls,TRUE,7134
+2014-11-04,general,Cass,county,Polling Place,At Polls,TRUE,7134
 2014-11-04,general,Cass,county,Early/Absentee,Early Voting,TRUE,1594
 2014-11-04,general,Cass,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Cass,county,Provisional,Provisional,TRUE,87
 2014-11-04,general,Cass,county,Military & Overseas,Military/Overseas,TRUE,6
 2014-11-04,general,Cass,county,Total,Page 7 Total Voting,TRUE,8821
-2014-11-04,general,Cedar,county,Polling Place,Total Voting By At Polls,TRUE,1659
+2014-11-04,general,Cedar,county,Polling Place,At Polls,TRUE,1659
 2014-11-04,general,Cedar,county,Early/Absentee,Early Voting,TRUE,299
 2014-11-04,general,Cedar,county,All Mail Precincts,Mail Precincts,TRUE,1172
 2014-11-04,general,Cedar,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Cedar,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Cedar,county,Total,Page 7 Total Voting,TRUE,3130
-2014-11-04,general,Chase,county,Polling Place,Total Voting By At Polls,TRUE,1236
+2014-11-04,general,Chase,county,Polling Place,At Polls,TRUE,1236
 2014-11-04,general,Chase,county,Early/Absentee,Early Voting,TRUE,192
 2014-11-04,general,Chase,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Chase,county,Provisional,Provisional,TRUE,7
 2014-11-04,general,Chase,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Chase,county,Total,Page 7 Total Voting,TRUE,1435
-2014-11-04,general,Cherry,county,Polling Place,Total Voting By At Polls,TRUE,965
+2014-11-04,general,Cherry,county,Polling Place,At Polls,TRUE,965
 2014-11-04,general,Cherry,county,Early/Absentee,Early Voting,TRUE,331
 2014-11-04,general,Cherry,county,All Mail Precincts,Mail Precincts,TRUE,1018
 2014-11-04,general,Cherry,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Cherry,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Cherry,county,Total,Page 7 Total Voting,TRUE,2314
-2014-11-04,general,Cheyenne,county,Polling Place,Total Voting By At Polls,TRUE,2336
+2014-11-04,general,Cheyenne,county,Polling Place,At Polls,TRUE,2336
 2014-11-04,general,Cheyenne,county,Early/Absentee,Early Voting,TRUE,556
 2014-11-04,general,Cheyenne,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Cheyenne,county,Provisional,Provisional,TRUE,22
 2014-11-04,general,Cheyenne,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Cheyenne,county,Total,Page 7 Total Voting,TRUE,2914
-2014-11-04,general,Clay,county,Polling Place,Total Voting By At Polls,TRUE,1983
+2014-11-04,general,Clay,county,Polling Place,At Polls,TRUE,1983
 2014-11-04,general,Clay,county,Early/Absentee,Early Voting,TRUE,215
 2014-11-04,general,Clay,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Clay,county,Provisional,Provisional,TRUE,33
 2014-11-04,general,Clay,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Clay,county,Total,Page 7 Total Voting,TRUE,2231
-2014-11-04,general,Colfax,county,Polling Place,Total Voting By At Polls,TRUE,1722
+2014-11-04,general,Colfax,county,Polling Place,At Polls,TRUE,1722
 2014-11-04,general,Colfax,county,Early/Absentee,Early Voting,TRUE,301
 2014-11-04,general,Colfax,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Colfax,county,Provisional,Provisional,TRUE,6
 2014-11-04,general,Colfax,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Colfax,county,Total,Page 7 Total Voting,TRUE,2030
-2014-11-04,general,Cuming,county,Polling Place,Total Voting By At Polls,TRUE,2266
+2014-11-04,general,Cuming,county,Polling Place,At Polls,TRUE,2266
 2014-11-04,general,Cuming,county,Early/Absentee,Early Voting,TRUE,304
 2014-11-04,general,Cuming,county,All Mail Precincts,Mail Precincts,TRUE,380
 2014-11-04,general,Cuming,county,Provisional,Provisional,TRUE,33
 2014-11-04,general,Cuming,county,Military & Overseas,Military/Overseas,TRUE,4
 2014-11-04,general,Cuming,county,Total,Page 7 Total Voting,TRUE,2987
-2014-11-04,general,Custer,county,Polling Place,Total Voting By At Polls,TRUE,3793
+2014-11-04,general,Custer,county,Polling Place,At Polls,TRUE,3793
 2014-11-04,general,Custer,county,Early/Absentee,Early Voting,TRUE,544
 2014-11-04,general,Custer,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Custer,county,Provisional,Provisional,TRUE,34
 2014-11-04,general,Custer,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Custer,county,Total,Page 7 Total Voting,TRUE,4371
-2014-11-04,general,Dakota,county,Polling Place,Total Voting By At Polls,TRUE,3368
+2014-11-04,general,Dakota,county,Polling Place,At Polls,TRUE,3368
 2014-11-04,general,Dakota,county,Early/Absentee,Early Voting,TRUE,467
 2014-11-04,general,Dakota,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Dakota,county,Provisional,Provisional,TRUE,60
 2014-11-04,general,Dakota,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Dakota,county,Total,Page 7 Total Voting,TRUE,3895
-2014-11-04,general,Dawes,county,Polling Place,Total Voting By At Polls,TRUE,2138
+2014-11-04,general,Dawes,county,Polling Place,At Polls,TRUE,2138
 2014-11-04,general,Dawes,county,Early/Absentee,Early Voting,TRUE,422
 2014-11-04,general,Dawes,county,All Mail Precincts,Mail Precincts,TRUE,183
 2014-11-04,general,Dawes,county,Provisional,Provisional,TRUE,42
 2014-11-04,general,Dawes,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Dawes,county,Total,Page 7 Total Voting,TRUE,2786
-2014-11-04,general,Dawson,county,Polling Place,Total Voting By At Polls,TRUE,4964
+2014-11-04,general,Dawson,county,Polling Place,At Polls,TRUE,4964
 2014-11-04,general,Dawson,county,Early/Absentee,Early Voting,TRUE,727
 2014-11-04,general,Dawson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Dawson,county,Provisional,Provisional,TRUE,24
 2014-11-04,general,Dawson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Dawson,county,Total,Page 7 Total Voting,TRUE,5715
-2014-11-04,general,Deuel,county,Polling Place,Total Voting By At Polls,TRUE,642
+2014-11-04,general,Deuel,county,Polling Place,At Polls,TRUE,642
 2014-11-04,general,Deuel,county,Early/Absentee,Early Voting,TRUE,93
 2014-11-04,general,Deuel,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Deuel,county,Provisional,Provisional,TRUE,3
 2014-11-04,general,Deuel,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Deuel,county,Total,Page 7 Total Voting,TRUE,738
-2014-11-04,general,Dixon,county,Polling Place,Total Voting By At Polls,TRUE,1231
+2014-11-04,general,Dixon,county,Polling Place,At Polls,TRUE,1231
 2014-11-04,general,Dixon,county,Early/Absentee,Early Voting,TRUE,149
 2014-11-04,general,Dixon,county,All Mail Precincts,Mail Precincts,TRUE,617
 2014-11-04,general,Dixon,county,Provisional,Provisional,TRUE,8
 2014-11-04,general,Dixon,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Dixon,county,Total,Page 7 Total Voting,TRUE,2005
-2014-11-04,general,Dodge,county,Polling Place,Total Voting By At Polls,TRUE,9383
+2014-11-04,general,Dodge,county,Polling Place,At Polls,TRUE,9383
 2014-11-04,general,Dodge,county,Early/Absentee,Early Voting,TRUE,1187
 2014-11-04,general,Dodge,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Dodge,county,Provisional,Provisional,TRUE,69
 2014-11-04,general,Dodge,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Dodge,county,Total,Page 7 Total Voting,TRUE,10639
-2014-11-04,general,Douglas,county,Polling Place,Total Voting By At Polls,TRUE,103049
+2014-11-04,general,Douglas,county,Polling Place,At Polls,TRUE,103049
 2014-11-04,general,Douglas,county,Early/Absentee,Early Voting,TRUE,41565
 2014-11-04,general,Douglas,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Douglas,county,Provisional,Provisional,TRUE,2444
 2014-11-04,general,Douglas,county,Military & Overseas,Military/Overseas,TRUE,21
 2014-11-04,general,Douglas,county,Total,Page 7 Total Voting,TRUE,147079
-2014-11-04,general,Dundy,county,Polling Place,Total Voting By At Polls,TRUE,626
+2014-11-04,general,Dundy,county,Polling Place,At Polls,TRUE,626
 2014-11-04,general,Dundy,county,Early/Absentee,Early Voting,TRUE,112
 2014-11-04,general,Dundy,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Dundy,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Dundy,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Dundy,county,Total,Page 7 Total Voting,TRUE,738
-2014-11-04,general,Fillmore,county,Polling Place,Total Voting By At Polls,TRUE,1985
+2014-11-04,general,Fillmore,county,Polling Place,At Polls,TRUE,1985
 2014-11-04,general,Fillmore,county,Early/Absentee,Early Voting,TRUE,389
 2014-11-04,general,Fillmore,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Fillmore,county,Provisional,Provisional,TRUE,10
 2014-11-04,general,Fillmore,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Fillmore,county,Total,Page 7 Total Voting,TRUE,2384
-2014-11-04,general,Franklin,county,Polling Place,Total Voting By At Polls,TRUE,1083
+2014-11-04,general,Franklin,county,Polling Place,At Polls,TRUE,1083
 2014-11-04,general,Franklin,county,Early/Absentee,Early Voting,TRUE,307
 2014-11-04,general,Franklin,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Franklin,county,Provisional,Provisional,TRUE,8
 2014-11-04,general,Franklin,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Franklin,county,Total,Page 7 Total Voting,TRUE,1398
-2014-11-04,general,Frontier,county,Polling Place,Total Voting By At Polls,TRUE,868
+2014-11-04,general,Frontier,county,Polling Place,At Polls,TRUE,868
 2014-11-04,general,Frontier,county,Early/Absentee,Early Voting,TRUE,115
 2014-11-04,general,Frontier,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Frontier,county,Provisional,Provisional,TRUE,3
 2014-11-04,general,Frontier,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Frontier,county,Total,Page 7 Total Voting,TRUE,986
-2014-11-04,general,Furnas,county,Polling Place,Total Voting By At Polls,TRUE,1578
+2014-11-04,general,Furnas,county,Polling Place,At Polls,TRUE,1578
 2014-11-04,general,Furnas,county,Early/Absentee,Early Voting,TRUE,151
 2014-11-04,general,Furnas,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Furnas,county,Provisional,Provisional,TRUE,6
 2014-11-04,general,Furnas,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Furnas,county,Total,Page 7 Total Voting,TRUE,1735
-2014-11-04,general,Gage,county,Polling Place,Total Voting By At Polls,TRUE,4468
+2014-11-04,general,Gage,county,Polling Place,At Polls,TRUE,4468
 2014-11-04,general,Gage,county,Early/Absentee,Early Voting,TRUE,3035
 2014-11-04,general,Gage,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Gage,county,Provisional,Provisional,TRUE,36
 2014-11-04,general,Gage,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Gage,county,Total,Page 7 Total Voting,TRUE,7539
-2014-11-04,general,Garden,county,Polling Place,Total Voting By At Polls,TRUE,560
+2014-11-04,general,Garden,county,Polling Place,At Polls,TRUE,560
 2014-11-04,general,Garden,county,Early/Absentee,Early Voting,TRUE,84
 2014-11-04,general,Garden,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Garden,county,Provisional,Provisional,TRUE,1
 2014-11-04,general,Garden,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Garden,county,Total,Page 7 Total Voting,TRUE,645
-2014-11-04,general,Garfield,county,Polling Place,Total Voting By At Polls,TRUE,662
+2014-11-04,general,Garfield,county,Polling Place,At Polls,TRUE,662
 2014-11-04,general,Garfield,county,Early/Absentee,Early Voting,TRUE,83
 2014-11-04,general,Garfield,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Garfield,county,Provisional,Provisional,TRUE,3
 2014-11-04,general,Garfield,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Garfield,county,Total,Page 7 Total Voting,TRUE,748
-2014-11-04,general,Gosper,county,Polling Place,Total Voting By At Polls,TRUE,670
+2014-11-04,general,Gosper,county,Polling Place,At Polls,TRUE,670
 2014-11-04,general,Gosper,county,Early/Absentee,Early Voting,TRUE,86
 2014-11-04,general,Gosper,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Gosper,county,Provisional,Provisional,TRUE,2
 2014-11-04,general,Gosper,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Gosper,county,Total,Page 7 Total Voting,TRUE,758
-2014-11-04,general,Grant,county,Polling Place,Total Voting By At Polls,TRUE,237
+2014-11-04,general,Grant,county,Polling Place,At Polls,TRUE,237
 2014-11-04,general,Grant,county,Early/Absentee,Early Voting,TRUE,42
 2014-11-04,general,Grant,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Grant,county,Provisional,Provisional,TRUE,1
 2014-11-04,general,Grant,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Grant,county,Total,Page 7 Total Voting,TRUE,280
-2014-11-04,general,Greeley,county,Polling Place,Total Voting By At Polls,TRUE,778
+2014-11-04,general,Greeley,county,Polling Place,At Polls,TRUE,778
 2014-11-04,general,Greeley,county,Early/Absentee,Early Voting,TRUE,72
 2014-11-04,general,Greeley,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Greeley,county,Provisional,Provisional,TRUE,1
 2014-11-04,general,Greeley,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Greeley,county,Total,Page 7 Total Voting,TRUE,851
-2014-11-04,general,Hall,county,Polling Place,Total Voting By At Polls,TRUE,11631
+2014-11-04,general,Hall,county,Polling Place,At Polls,TRUE,11631
 2014-11-04,general,Hall,county,Early/Absentee,Early Voting,TRUE,2597
 2014-11-04,general,Hall,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Hall,county,Provisional,Provisional,TRUE,134
 2014-11-04,general,Hall,county,Military & Overseas,Military/Overseas,TRUE,4
 2014-11-04,general,Hall,county,Total,Page 7 Total Voting,TRUE,14366
-2014-11-04,general,Hamilton,county,Polling Place,Total Voting By At Polls,TRUE,1709
+2014-11-04,general,Hamilton,county,Polling Place,At Polls,TRUE,1709
 2014-11-04,general,Hamilton,county,Early/Absentee,Early Voting,TRUE,342
 2014-11-04,general,Hamilton,county,All Mail Precincts,Mail Precincts,TRUE,1705
 2014-11-04,general,Hamilton,county,Provisional,Provisional,TRUE,13
 2014-11-04,general,Hamilton,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Hamilton,county,Total,Page 7 Total Voting,TRUE,3769
-2014-11-04,general,Harlan,county,Polling Place,Total Voting By At Polls,TRUE,1356
+2014-11-04,general,Harlan,county,Polling Place,At Polls,TRUE,1356
 2014-11-04,general,Harlan,county,Early/Absentee,Early Voting,TRUE,151
 2014-11-04,general,Harlan,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Harlan,county,Provisional,Provisional,TRUE,6
 2014-11-04,general,Harlan,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Harlan,county,Total,Page 7 Total Voting,TRUE,1513
-2014-11-04,general,Hayes,county,Polling Place,Total Voting By At Polls,TRUE,339
+2014-11-04,general,Hayes,county,Polling Place,At Polls,TRUE,339
 2014-11-04,general,Hayes,county,Early/Absentee,Early Voting,TRUE,136
 2014-11-04,general,Hayes,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Hayes,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Hayes,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Hayes,county,Total,Page 7 Total Voting,TRUE,476
-2014-11-04,general,Hitchcock,county,Polling Place,Total Voting By At Polls,TRUE,1062
+2014-11-04,general,Hitchcock,county,Polling Place,At Polls,TRUE,1062
 2014-11-04,general,Hitchcock,county,Early/Absentee,Early Voting,TRUE,125
 2014-11-04,general,Hitchcock,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Hitchcock,county,Provisional,Provisional,TRUE,8
 2014-11-04,general,Hitchcock,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Hitchcock,county,Total,Page 7 Total Voting,TRUE,1195
-2014-11-04,general,Holt,county,Polling Place,Total Voting By At Polls,TRUE,3134
+2014-11-04,general,Holt,county,Polling Place,At Polls,TRUE,3134
 2014-11-04,general,Holt,county,Early/Absentee,Early Voting,TRUE,620
 2014-11-04,general,Holt,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Holt,county,Provisional,Provisional,TRUE,22
 2014-11-04,general,Holt,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Holt,county,Total,Page 7 Total Voting,TRUE,3776
-2014-11-04,general,Hooker,county,Polling Place,Total Voting By At Polls,TRUE,265
+2014-11-04,general,Hooker,county,Polling Place,At Polls,TRUE,265
 2014-11-04,general,Hooker,county,Early/Absentee,Early Voting,TRUE,39
 2014-11-04,general,Hooker,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Hooker,county,Provisional,Provisional,TRUE,1
 2014-11-04,general,Hooker,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Hooker,county,Total,Page 7 Total Voting,TRUE,305
-2014-11-04,general,Howard,county,Polling Place,Total Voting By At Polls,TRUE,1823
+2014-11-04,general,Howard,county,Polling Place,At Polls,TRUE,1823
 2014-11-04,general,Howard,county,Early/Absentee,Early Voting,TRUE,316
 2014-11-04,general,Howard,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Howard,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Howard,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-11-04,general,Howard,county,Total,Page 7 Total Voting,TRUE,2141
-2014-11-04,general,Jefferson,county,Polling Place,Total Voting By At Polls,TRUE,2287
+2014-11-04,general,Jefferson,county,Polling Place,At Polls,TRUE,2287
 2014-11-04,general,Jefferson,county,Early/Absentee,Early Voting,TRUE,329
 2014-11-04,general,Jefferson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Jefferson,county,Provisional,Provisional,TRUE,14
 2014-11-04,general,Jefferson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Jefferson,county,Total,Page 7 Total Voting,TRUE,2630
-2014-11-04,general,Johnson,county,Polling Place,Total Voting By At Polls,TRUE,1509
+2014-11-04,general,Johnson,county,Polling Place,At Polls,TRUE,1509
 2014-11-04,general,Johnson,county,Early/Absentee,Early Voting,TRUE,216
 2014-11-04,general,Johnson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Johnson,county,Provisional,Provisional,TRUE,5
 2014-11-04,general,Johnson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Johnson,county,Total,Page 7 Total Voting,TRUE,1730
-2014-11-04,general,Kearney,county,Polling Place,Total Voting By At Polls,TRUE,2352
+2014-11-04,general,Kearney,county,Polling Place,At Polls,TRUE,2352
 2014-11-04,general,Kearney,county,Early/Absentee,Early Voting,TRUE,276
 2014-11-04,general,Kearney,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Kearney,county,Provisional,Provisional,TRUE,14
 2014-11-04,general,Kearney,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Kearney,county,Total,Page 7 Total Voting,TRUE,2642
-2014-11-04,general,Keith,county,Polling Place,Total Voting By At Polls,TRUE,2310
+2014-11-04,general,Keith,county,Polling Place,At Polls,TRUE,2310
 2014-11-04,general,Keith,county,Early/Absentee,Early Voting,TRUE,338
 2014-11-04,general,Keith,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Keith,county,Provisional,Provisional,TRUE,14
 2014-11-04,general,Keith,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Keith,county,Total,Page 7 Total Voting,TRUE,2663
-2014-11-04,general,Keya Paha,county,Polling Place,Total Voting By At Polls,TRUE,301
+2014-11-04,general,Keya Paha,county,Polling Place,At Polls,TRUE,301
 2014-11-04,general,Keya Paha,county,Early/Absentee,Early Voting,TRUE,105
 2014-11-04,general,Keya Paha,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Keya Paha,county,Provisional,Provisional,TRUE,3
 2014-11-04,general,Keya Paha,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Keya Paha,county,Total,Page 7 Total Voting,TRUE,409
-2014-11-04,general,Kimball,county,Polling Place,Total Voting By At Polls,TRUE,1033
+2014-11-04,general,Kimball,county,Polling Place,At Polls,TRUE,1033
 2014-11-04,general,Kimball,county,Early/Absentee,Early Voting,TRUE,205
 2014-11-04,general,Kimball,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Kimball,county,Provisional,Provisional,TRUE,12
 2014-11-04,general,Kimball,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Kimball,county,Total,Page 7 Total Voting,TRUE,1251
-2014-11-04,general,Knox,county,Polling Place,Total Voting By At Polls,TRUE,2831
+2014-11-04,general,Knox,county,Polling Place,At Polls,TRUE,2831
 2014-11-04,general,Knox,county,Early/Absentee,Early Voting,TRUE,495
 2014-11-04,general,Knox,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Knox,county,Provisional,Provisional,TRUE,10
 2014-11-04,general,Knox,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Knox,county,Total,Page 7 Total Voting,TRUE,3336
-2014-11-04,general,Lancaster,county,Polling Place,Total Voting By At Polls,TRUE,63037
+2014-11-04,general,Lancaster,county,Polling Place,At Polls,TRUE,63037
 2014-11-04,general,Lancaster,county,Early/Absentee,Early Voting,TRUE,22700
 2014-11-04,general,Lancaster,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Lancaster,county,Provisional,Provisional,TRUE,1430
 2014-11-04,general,Lancaster,county,Military & Overseas,Military/Overseas,TRUE,29
 2014-11-04,general,Lancaster,county,Total,Page 7 Total Voting,TRUE,87196
-2014-11-04,general,Lincoln,county,Polling Place,Total Voting By At Polls,TRUE,8528
+2014-11-04,general,Lincoln,county,Polling Place,At Polls,TRUE,8528
 2014-11-04,general,Lincoln,county,Early/Absentee,Early Voting,TRUE,2228
 2014-11-04,general,Lincoln,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Lincoln,county,Provisional,Provisional,TRUE,92
 2014-11-04,general,Lincoln,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-11-04,general,Lincoln,county,Total,Page 7 Total Voting,TRUE,10850
-2014-11-04,general,Logan,county,Polling Place,Total Voting By At Polls,TRUE,322
+2014-11-04,general,Logan,county,Polling Place,At Polls,TRUE,322
 2014-11-04,general,Logan,county,Early/Absentee,Early Voting,TRUE,38
 2014-11-04,general,Logan,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Logan,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Logan,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Logan,county,Total,Page 7 Total Voting,TRUE,360
-2014-11-04,general,Loup,county,Polling Place,Total Voting By At Polls,TRUE,253
+2014-11-04,general,Loup,county,Polling Place,At Polls,TRUE,253
 2014-11-04,general,Loup,county,Early/Absentee,Early Voting,TRUE,78
 2014-11-04,general,Loup,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Loup,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Loup,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Loup,county,Total,Page 7 Total Voting,TRUE,331
-2014-11-04,general,Madison,county,Polling Place,Total Voting By At Polls,TRUE,8369
+2014-11-04,general,Madison,county,Polling Place,At Polls,TRUE,8369
 2014-11-04,general,Madison,county,Early/Absentee,Early Voting,TRUE,1093
 2014-11-04,general,Madison,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Madison,county,Provisional,Provisional,TRUE,70
 2014-11-04,general,Madison,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-11-04,general,Madison,county,Total,Page 7 Total Voting,TRUE,9534
-2014-11-04,general,McPherson,county,Polling Place,Total Voting By At Polls,TRUE,186
+2014-11-04,general,McPherson,county,Polling Place,At Polls,TRUE,186
 2014-11-04,general,McPherson,county,Early/Absentee,Early Voting,TRUE,73
 2014-11-04,general,McPherson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,McPherson,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,McPherson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,McPherson,county,Total,Page 7 Total Voting,TRUE,259
-2014-11-04,general,Merrick,county,Polling Place,Total Voting By At Polls,TRUE,1420
+2014-11-04,general,Merrick,county,Polling Place,At Polls,TRUE,1420
 2014-11-04,general,Merrick,county,Early/Absentee,Early Voting,TRUE,229
 2014-11-04,general,Merrick,county,All Mail Precincts,Mail Precincts,TRUE,1338
 2014-11-04,general,Merrick,county,Provisional,Provisional,TRUE,35
 2014-11-04,general,Merrick,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Merrick,county,Total,Page 7 Total Voting,TRUE,3022
-2014-11-04,general,Morrill,county,Polling Place,Total Voting By At Polls,TRUE,1171
+2014-11-04,general,Morrill,county,Polling Place,At Polls,TRUE,1171
 2014-11-04,general,Morrill,county,Early/Absentee,Early Voting,TRUE,147
 2014-11-04,general,Morrill,county,All Mail Precincts,Mail Precincts,TRUE,254
 2014-11-04,general,Morrill,county,Provisional,Provisional,TRUE,17
 2014-11-04,general,Morrill,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Morrill,county,Total,Page 7 Total Voting,TRUE,1590
-2014-11-04,general,Nance,county,Polling Place,Total Voting By At Polls,TRUE,1030
+2014-11-04,general,Nance,county,Polling Place,At Polls,TRUE,1030
 2014-11-04,general,Nance,county,Early/Absentee,Early Voting,TRUE,203
 2014-11-04,general,Nance,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Nance,county,Provisional,Provisional,TRUE,6
 2014-11-04,general,Nance,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Nance,county,Total,Page 7 Total Voting,TRUE,1239
-2014-11-04,general,Nemaha,county,Polling Place,Total Voting By At Polls,TRUE,2084
+2014-11-04,general,Nemaha,county,Polling Place,At Polls,TRUE,2084
 2014-11-04,general,Nemaha,county,Early/Absentee,Early Voting,TRUE,376
 2014-11-04,general,Nemaha,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Nemaha,county,Provisional,Provisional,TRUE,29
 2014-11-04,general,Nemaha,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-11-04,general,Nemaha,county,Total,Page 7 Total Voting,TRUE,2491
-2014-11-04,general,Nuckolls,county,Polling Place,Total Voting By At Polls,TRUE,1454
+2014-11-04,general,Nuckolls,county,Polling Place,At Polls,TRUE,1454
 2014-11-04,general,Nuckolls,county,Early/Absentee,Early Voting,TRUE,119
 2014-11-04,general,Nuckolls,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Nuckolls,county,Provisional,Provisional,TRUE,11
 2014-11-04,general,Nuckolls,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Nuckolls,county,Total,Page 7 Total Voting,TRUE,1584
-2014-11-04,general,Otoe,county,Polling Place,Total Voting By At Polls,TRUE,4503
+2014-11-04,general,Otoe,county,Polling Place,At Polls,TRUE,4503
 2014-11-04,general,Otoe,county,Early/Absentee,Early Voting,TRUE,1024
 2014-11-04,general,Otoe,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Otoe,county,Provisional,Provisional,TRUE,36
 2014-11-04,general,Otoe,county,Military & Overseas,Military/Overseas,TRUE,3
 2014-11-04,general,Otoe,county,Total,Page 7 Total Voting,TRUE,5566
-2014-11-04,general,Pawnee,county,Polling Place,Total Voting By At Polls,TRUE,939
+2014-11-04,general,Pawnee,county,Polling Place,At Polls,TRUE,939
 2014-11-04,general,Pawnee,county,Early/Absentee,Early Voting,TRUE,174
 2014-11-04,general,Pawnee,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Pawnee,county,Provisional,Provisional,TRUE,5
 2014-11-04,general,Pawnee,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Pawnee,county,Total,Page 7 Total Voting,TRUE,1118
-2014-11-04,general,Perkins,county,Polling Place,Total Voting By At Polls,TRUE,691
+2014-11-04,general,Perkins,county,Polling Place,At Polls,TRUE,691
 2014-11-04,general,Perkins,county,Early/Absentee,Early Voting,TRUE,374
 2014-11-04,general,Perkins,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Perkins,county,Provisional,Provisional,TRUE,4
 2014-11-04,general,Perkins,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Perkins,county,Total,Page 7 Total Voting,TRUE,1070
-2014-11-04,general,Phelps,county,Polling Place,Total Voting By At Polls,TRUE,2702
+2014-11-04,general,Phelps,county,Polling Place,At Polls,TRUE,2702
 2014-11-04,general,Phelps,county,Early/Absentee,Early Voting,TRUE,509
 2014-11-04,general,Phelps,county,All Mail Precincts,Mail Precincts,TRUE,209
 2014-11-04,general,Phelps,county,Provisional,Provisional,TRUE,13
 2014-11-04,general,Phelps,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Phelps,county,Total,Page 7 Total Voting,TRUE,3434
-2014-11-04,general,Pierce,county,Polling Place,Total Voting By At Polls,TRUE,2103
+2014-11-04,general,Pierce,county,Polling Place,At Polls,TRUE,2103
 2014-11-04,general,Pierce,county,Early/Absentee,Early Voting,TRUE,306
 2014-11-04,general,Pierce,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Pierce,county,Provisional,Provisional,TRUE,2
 2014-11-04,general,Pierce,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Pierce,county,Total,Page 7 Total Voting,TRUE,2411
-2014-11-04,general,Platte,county,Polling Place,Total Voting By At Polls,TRUE,7894
+2014-11-04,general,Platte,county,Polling Place,At Polls,TRUE,7894
 2014-11-04,general,Platte,county,Early/Absentee,Early Voting,TRUE,1503
 2014-11-04,general,Platte,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Platte,county,Provisional,Provisional,TRUE,55
 2014-11-04,general,Platte,county,Military & Overseas,Military/Overseas,TRUE,4
 2014-11-04,general,Platte,county,Total,Page 7 Total Voting,TRUE,9456
-2014-11-04,general,Polk,county,Polling Place,Total Voting By At Polls,TRUE,1417
+2014-11-04,general,Polk,county,Polling Place,At Polls,TRUE,1417
 2014-11-04,general,Polk,county,Early/Absentee,Early Voting,TRUE,392
 2014-11-04,general,Polk,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Polk,county,Provisional,Provisional,TRUE,3
 2014-11-04,general,Polk,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Polk,county,Total,Page 7 Total Voting,TRUE,1812
-2014-11-04,general,Red Willow,county,Polling Place,Total Voting By At Polls,TRUE,3087
+2014-11-04,general,Red Willow,county,Polling Place,At Polls,TRUE,3087
 2014-11-04,general,Red Willow,county,Early/Absentee,Early Voting,TRUE,494
 2014-11-04,general,Red Willow,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Red Willow,county,Provisional,Provisional,TRUE,20
 2014-11-04,general,Red Willow,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Red Willow,county,Total,Page 7 Total Voting,TRUE,3602
-2014-11-04,general,Richardson,county,Polling Place,Total Voting By At Polls,TRUE,2302
+2014-11-04,general,Richardson,county,Polling Place,At Polls,TRUE,2302
 2014-11-04,general,Richardson,county,Early/Absentee,Early Voting,TRUE,354
 2014-11-04,general,Richardson,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Richardson,county,Provisional,Provisional,TRUE,18
 2014-11-04,general,Richardson,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Richardson,county,Total,Page 7 Total Voting,TRUE,2674
-2014-11-04,general,Rock,county,Polling Place,Total Voting By At Polls,TRUE,479
+2014-11-04,general,Rock,county,Polling Place,At Polls,TRUE,479
 2014-11-04,general,Rock,county,Early/Absentee,Early Voting,TRUE,165
 2014-11-04,general,Rock,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Rock,county,Provisional,Provisional,TRUE,3
 2014-11-04,general,Rock,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Rock,county,Total,Page 7 Total Voting,TRUE,647
-2014-11-04,general,Saline,county,Polling Place,Total Voting By At Polls,TRUE,3282
+2014-11-04,general,Saline,county,Polling Place,At Polls,TRUE,3282
 2014-11-04,general,Saline,county,Early/Absentee,Early Voting,TRUE,473
 2014-11-04,general,Saline,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Saline,county,Provisional,Provisional,TRUE,27
 2014-11-04,general,Saline,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Saline,county,Total,Page 7 Total Voting,TRUE,3782
-2014-11-04,general,Sarpy,county,Polling Place,Total Voting By At Polls,TRUE,32466
+2014-11-04,general,Sarpy,county,Polling Place,At Polls,TRUE,32466
 2014-11-04,general,Sarpy,county,Early/Absentee,Early Voting,TRUE,12340
 2014-11-04,general,Sarpy,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Sarpy,county,Provisional,Provisional,TRUE,568
 2014-11-04,general,Sarpy,county,Military & Overseas,Military/Overseas,TRUE,13
 2014-11-04,general,Sarpy,county,Total,Page 7 Total Voting,TRUE,45387
-2014-11-04,general,Saunders,county,Polling Place,Total Voting By At Polls,TRUE,6450
+2014-11-04,general,Saunders,county,Polling Place,At Polls,TRUE,6450
 2014-11-04,general,Saunders,county,Early/Absentee,Early Voting,TRUE,926
 2014-11-04,general,Saunders,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Saunders,county,Provisional,Provisional,TRUE,55
 2014-11-04,general,Saunders,county,Military & Overseas,Military/Overseas,TRUE,5
 2014-11-04,general,Saunders,county,Total,Page 7 Total Voting,TRUE,7436
-2014-11-04,general,Scotts Bluff,county,Polling Place,Total Voting By At Polls,TRUE,7717
+2014-11-04,general,Scotts Bluff,county,Polling Place,At Polls,TRUE,7717
 2014-11-04,general,Scotts Bluff,county,Early/Absentee,Early Voting,TRUE,2133
 2014-11-04,general,Scotts Bluff,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Scotts Bluff,county,Provisional,Provisional,TRUE,100
 2014-11-04,general,Scotts Bluff,county,Military & Overseas,Military/Overseas,TRUE,2
 2014-11-04,general,Scotts Bluff,county,Total,Page 7 Total Voting,TRUE,9952
-2014-11-04,general,Seward,county,Polling Place,Total Voting By At Polls,TRUE,4883
+2014-11-04,general,Seward,county,Polling Place,At Polls,TRUE,4883
 2014-11-04,general,Seward,county,Early/Absentee,Early Voting,TRUE,631
 2014-11-04,general,Seward,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Seward,county,Provisional,Provisional,TRUE,70
 2014-11-04,general,Seward,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Seward,county,Total,Page 7 Total Voting,TRUE,5584
-2014-11-04,general,Sheridan,county,Polling Place,Total Voting By At Polls,TRUE,1550
+2014-11-04,general,Sheridan,county,Polling Place,At Polls,TRUE,1550
 2014-11-04,general,Sheridan,county,Early/Absentee,Early Voting,TRUE,209
 2014-11-04,general,Sheridan,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Sheridan,county,Provisional,Provisional,TRUE,1
 2014-11-04,general,Sheridan,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Sheridan,county,Total,Page 7 Total Voting,TRUE,1760
-2014-11-04,general,Sherman,county,Polling Place,Total Voting By At Polls,TRUE,1210
+2014-11-04,general,Sherman,county,Polling Place,At Polls,TRUE,1210
 2014-11-04,general,Sherman,county,Early/Absentee,Early Voting,TRUE,166
 2014-11-04,general,Sherman,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Sherman,county,Provisional,Provisional,TRUE,11
 2014-11-04,general,Sherman,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Sherman,county,Total,Page 7 Total Voting,TRUE,1387
-2014-11-04,general,Sioux,county,Polling Place,Total Voting By At Polls,TRUE,445
+2014-11-04,general,Sioux,county,Polling Place,At Polls,TRUE,445
 2014-11-04,general,Sioux,county,Early/Absentee,Early Voting,TRUE,104
 2014-11-04,general,Sioux,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Sioux,county,Provisional,Provisional,TRUE,6
 2014-11-04,general,Sioux,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Sioux,county,Total,Page 7 Total Voting,TRUE,555
-2014-11-04,general,Stanton,county,Polling Place,Total Voting By At Polls,TRUE,1290
+2014-11-04,general,Stanton,county,Polling Place,At Polls,TRUE,1290
 2014-11-04,general,Stanton,county,Early/Absentee,Early Voting,TRUE,168
 2014-11-04,general,Stanton,county,All Mail Precincts,Mail Precincts,TRUE,309
 2014-11-04,general,Stanton,county,Provisional,Provisional,TRUE,12
 2014-11-04,general,Stanton,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Stanton,county,Total,Page 7 Total Voting,TRUE,1779
-2014-11-04,general,Thayer,county,Polling Place,Total Voting By At Polls,TRUE,1777
+2014-11-04,general,Thayer,county,Polling Place,At Polls,TRUE,1777
 2014-11-04,general,Thayer,county,Early/Absentee,Early Voting,TRUE,254
 2014-11-04,general,Thayer,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Thayer,county,Provisional,Provisional,TRUE,6
 2014-11-04,general,Thayer,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Thayer,county,Total,Page 7 Total Voting,TRUE,2037
-2014-11-04,general,Thomas,county,Polling Place,Total Voting By At Polls,TRUE,232
+2014-11-04,general,Thomas,county,Polling Place,At Polls,TRUE,232
 2014-11-04,general,Thomas,county,Early/Absentee,Early Voting,TRUE,87
 2014-11-04,general,Thomas,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Thomas,county,Provisional,Provisional,TRUE,0
 2014-11-04,general,Thomas,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Thomas,county,Total,Page 7 Total Voting,TRUE,319
-2014-11-04,general,Thurston,county,Polling Place,Total Voting By At Polls,TRUE,1395
+2014-11-04,general,Thurston,county,Polling Place,At Polls,TRUE,1395
 2014-11-04,general,Thurston,county,Early/Absentee,Early Voting,TRUE,90
 2014-11-04,general,Thurston,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Thurston,county,Provisional,Provisional,TRUE,11
 2014-11-04,general,Thurston,county,Military & Overseas,Military/Overseas,TRUE,1
 2014-11-04,general,Thurston,county,Total,Page 7 Total Voting,TRUE,1497
-2014-11-04,general,Valley,county,Polling Place,Total Voting By At Polls,TRUE,1515
+2014-11-04,general,Valley,county,Polling Place,At Polls,TRUE,1515
 2014-11-04,general,Valley,county,Early/Absentee,Early Voting,TRUE,150
 2014-11-04,general,Valley,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Valley,county,Provisional,Provisional,TRUE,10
 2014-11-04,general,Valley,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Valley,county,Total,Page 7 Total Voting,TRUE,1675
-2014-11-04,general,Washington,county,Polling Place,Total Voting By At Polls,TRUE,5912
+2014-11-04,general,Washington,county,Polling Place,At Polls,TRUE,5912
 2014-11-04,general,Washington,county,Early/Absentee,Early Voting,TRUE,1070
 2014-11-04,general,Washington,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Washington,county,Provisional,Provisional,TRUE,22
 2014-11-04,general,Washington,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Washington,county,Total,Page 7 Total Voting,TRUE,7004
-2014-11-04,general,Wayne,county,Polling Place,Total Voting By At Polls,TRUE,2314
+2014-11-04,general,Wayne,county,Polling Place,At Polls,TRUE,2314
 2014-11-04,general,Wayne,county,Early/Absentee,Early Voting,TRUE,394
 2014-11-04,general,Wayne,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Wayne,county,Provisional,Provisional,TRUE,17
 2014-11-04,general,Wayne,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Wayne,county,Total,Page 7 Total Voting,TRUE,2725
-2014-11-04,general,Webster,county,Polling Place,Total Voting By At Polls,TRUE,1175
+2014-11-04,general,Webster,county,Polling Place,At Polls,TRUE,1175
 2014-11-04,general,Webster,county,Early/Absentee,Early Voting,TRUE,142
 2014-11-04,general,Webster,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Webster,county,Provisional,Provisional,TRUE,1
 2014-11-04,general,Webster,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Webster,county,Total,Page 7 Total Voting,TRUE,1318
-2014-11-04,general,Wheeler,county,Polling Place,Total Voting By At Polls,TRUE,329
+2014-11-04,general,Wheeler,county,Polling Place,At Polls,TRUE,329
 2014-11-04,general,Wheeler,county,Early/Absentee,Early Voting,TRUE,93
 2014-11-04,general,Wheeler,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,Wheeler,county,Provisional,Provisional,TRUE,2
 2014-11-04,general,Wheeler,county,Military & Overseas,Military/Overseas,TRUE,0
 2014-11-04,general,Wheeler,county,Total,Page 7 Total Voting,TRUE,424
-2014-11-04,general,York,county,Polling Place,Total Voting By At Polls,TRUE,3914
+2014-11-04,general,York,county,Polling Place,At Polls,TRUE,3914
 2014-11-04,general,York,county,Early/Absentee,Early Voting,TRUE,654
 2014-11-04,general,York,county,All Mail Precincts,Mail Precincts,TRUE,0
 2014-11-04,general,York,county,Provisional,Provisional,TRUE,44
@@ -12783,3 +12783,567 @@ election_date,election_type,jurisdiction,jurisdiction_type,method,method_as_prin
 2024-11-05,general,York,county,Military & Overseas,Military & Overseas,TRUE,21
 2024-11-05,general,York,county,New/Former Resident,New/Former Resident,TRUE,1
 2024-11-05,general,York,county,Total,Total Voting,TRUE,7154
+2026-11-03,general,Statewide,state,Polling Place,Polling Place,TRUE,487743
+2026-11-03,general,Statewide,state,Early/Absentee,Early Voting,TRUE,244731
+2026-11-03,general,Statewide,state,All Mail Precincts,All Mail Precincts,TRUE,38529
+2026-11-03,general,Statewide,state,Provisional,Provisional Ballot,TRUE,7608
+2026-11-03,general,Statewide,state,Military & Overseas,Military & Overseas,TRUE,1176
+2026-11-03,general,Statewide,state,Total,Total Voting,TRUE,779787
+2026-11-03,general,Adams,county,Polling Place,Polling Place,TRUE,7909
+2026-11-03,general,Adams,county,Early/Absentee,Early Voting,TRUE,3296
+2026-11-03,general,Adams,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Adams,county,Provisional,Provisional Ballot,TRUE,51
+2026-11-03,general,Adams,county,Military & Overseas,Military & Overseas,TRUE,6
+2026-11-03,general,Adams,county,Total,Total Voting,TRUE,11262
+2026-11-03,general,Antelope,county,Polling Place,Polling Place,TRUE,2429
+2026-11-03,general,Antelope,county,Early/Absentee,Early Voting,TRUE,352
+2026-11-03,general,Antelope,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Antelope,county,Provisional,Provisional Ballot,TRUE,3
+2026-11-03,general,Antelope,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Antelope,county,Total,Total Voting,TRUE,2786
+2026-11-03,general,Arthur,county,Polling Place,Polling Place,TRUE,189
+2026-11-03,general,Arthur,county,Early/Absentee,Early Voting,TRUE,43
+2026-11-03,general,Arthur,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Arthur,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Arthur,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Arthur,county,Total,Total Voting,TRUE,232
+2026-11-03,general,Banner,county,Polling Place,Polling Place,TRUE,247
+2026-11-03,general,Banner,county,Early/Absentee,Early Voting,TRUE,80
+2026-11-03,general,Banner,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Banner,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Banner,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Banner,county,Total,Total Voting,TRUE,327
+2026-11-03,general,Blaine,county,Polling Place,Polling Place,TRUE,179
+2026-11-03,general,Blaine,county,Early/Absentee,Early Voting,TRUE,60
+2026-11-03,general,Blaine,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Blaine,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Blaine,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Blaine,county,Total,Total Voting,TRUE,239
+2026-11-03,general,Boone,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Boone,county,Early/Absentee,Early Voting,TRUE,0
+2026-11-03,general,Boone,county,All Mail Precincts,All Mail Precincts,TRUE,2552
+2026-11-03,general,Boone,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Boone,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Boone,county,Total,Total Voting,TRUE,2552
+2026-11-03,general,Box Butte,county,Polling Place,Polling Place,TRUE,2549
+2026-11-03,general,Box Butte,county,Early/Absentee,Early Voting,TRUE,1109
+2026-11-03,general,Box Butte,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Box Butte,county,Provisional,Provisional Ballot,TRUE,34
+2026-11-03,general,Box Butte,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Box Butte,county,Total,Total Voting,TRUE,3694
+2026-11-03,general,Boyd,county,Polling Place,Polling Place,TRUE,794
+2026-11-03,general,Boyd,county,Early/Absentee,Early Voting,TRUE,114
+2026-11-03,general,Boyd,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Boyd,county,Provisional,Provisional Ballot,TRUE,6
+2026-11-03,general,Boyd,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Boyd,county,Total,Total Voting,TRUE,914
+2026-11-03,general,Brown,county,Polling Place,Polling Place,TRUE,1106
+2026-11-03,general,Brown,county,Early/Absentee,Early Voting,TRUE,187
+2026-11-03,general,Brown,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Brown,county,Provisional,Provisional Ballot,TRUE,5
+2026-11-03,general,Brown,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Brown,county,Total,Total Voting,TRUE,1298
+2026-11-03,general,Buffalo,county,Polling Place,Polling Place,TRUE,14307
+2026-11-03,general,Buffalo,county,Early/Absentee,Early Voting,TRUE,4661
+2026-11-03,general,Buffalo,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Buffalo,county,Provisional,Provisional Ballot,TRUE,163
+2026-11-03,general,Buffalo,county,Military & Overseas,Military & Overseas,TRUE,29
+2026-11-03,general,Buffalo,county,Total,Total Voting,TRUE,19160
+2026-11-03,general,Burt,county,Polling Place,Polling Place,TRUE,2585
+2026-11-03,general,Burt,county,Early/Absentee,Early Voting,TRUE,492
+2026-11-03,general,Burt,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Burt,county,Provisional,Provisional Ballot,TRUE,14
+2026-11-03,general,Burt,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-11-03,general,Burt,county,Total,Total Voting,TRUE,3094
+2026-11-03,general,Butler,county,Polling Place,Polling Place,TRUE,3143
+2026-11-03,general,Butler,county,Early/Absentee,Early Voting,TRUE,525
+2026-11-03,general,Butler,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Butler,county,Provisional,Provisional Ballot,TRUE,12
+2026-11-03,general,Butler,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Butler,county,Total,Total Voting,TRUE,3681
+2026-11-03,general,Cass,county,Polling Place,Polling Place,TRUE,9272
+2026-11-03,general,Cass,county,Early/Absentee,Early Voting,TRUE,3442
+2026-11-03,general,Cass,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Cass,county,Provisional,Provisional Ballot,TRUE,43
+2026-11-03,general,Cass,county,Military & Overseas,Military & Overseas,TRUE,25
+2026-11-03,general,Cass,county,Total,Total Voting,TRUE,12782
+2026-11-03,general,Cedar,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Cedar,county,Early/Absentee,Early Voting,TRUE,0
+2026-11-03,general,Cedar,county,All Mail Precincts,All Mail Precincts,TRUE,4049
+2026-11-03,general,Cedar,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Cedar,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Cedar,county,Total,Total Voting,TRUE,4050
+2026-11-03,general,Chase,county,Polling Place,Polling Place,TRUE,1304
+2026-11-03,general,Chase,county,Early/Absentee,Early Voting,TRUE,263
+2026-11-03,general,Chase,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Chase,county,Provisional,Provisional Ballot,TRUE,2
+2026-11-03,general,Chase,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Chase,county,Total,Total Voting,TRUE,1571
+2026-11-03,general,Cherry,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Cherry,county,Early/Absentee,Early Voting,TRUE,0
+2026-11-03,general,Cherry,county,All Mail Precincts,All Mail Precincts,TRUE,2547
+2026-11-03,general,Cherry,county,Provisional,Provisional Ballot,TRUE,3
+2026-11-03,general,Cherry,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-11-03,general,Cherry,county,Total,Total Voting,TRUE,2553
+2026-11-03,general,Cheyenne,county,Polling Place,Polling Place,TRUE,2475
+2026-11-03,general,Cheyenne,county,Early/Absentee,Early Voting,TRUE,996
+2026-11-03,general,Cheyenne,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Cheyenne,county,Provisional,Provisional Ballot,TRUE,33
+2026-11-03,general,Cheyenne,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Cheyenne,county,Total,Total Voting,TRUE,3505
+2026-11-03,general,Clay,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Clay,county,Early/Absentee,Early Voting,TRUE,0
+2026-11-03,general,Clay,county,All Mail Precincts,All Mail Precincts,TRUE,2960
+2026-11-03,general,Clay,county,Provisional,Provisional Ballot,TRUE,2
+2026-11-03,general,Clay,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-11-03,general,Clay,county,Total,Total Voting,TRUE,2965
+2026-11-03,general,Colfax,county,Polling Place,Polling Place,TRUE,2471
+2026-11-03,general,Colfax,county,Early/Absentee,Early Voting,TRUE,514
+2026-11-03,general,Colfax,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Colfax,county,Provisional,Provisional Ballot,TRUE,2
+2026-11-03,general,Colfax,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Colfax,county,Total,Total Voting,TRUE,2987
+2026-11-03,general,Cuming,county,Polling Place,Polling Place,TRUE,2305
+2026-11-03,general,Cuming,county,Early/Absentee,Early Voting,TRUE,718
+2026-11-03,general,Cuming,county,All Mail Precincts,All Mail Precincts,TRUE,363
+2026-11-03,general,Cuming,county,Provisional,Provisional Ballot,TRUE,31
+2026-11-03,general,Cuming,county,Military & Overseas,Military & Overseas,TRUE,4
+2026-11-03,general,Cuming,county,Total,Total Voting,TRUE,3421
+2026-11-03,general,Custer,county,Polling Place,Polling Place,TRUE,3991
+2026-11-03,general,Custer,county,Early/Absentee,Early Voting,TRUE,723
+2026-11-03,general,Custer,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Custer,county,Provisional,Provisional Ballot,TRUE,28
+2026-11-03,general,Custer,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Custer,county,Total,Total Voting,TRUE,4744
+2026-11-03,general,Dakota,county,Polling Place,Polling Place,TRUE,4087
+2026-11-03,general,Dakota,county,Early/Absentee,Early Voting,TRUE,1117
+2026-11-03,general,Dakota,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Dakota,county,Provisional,Provisional Ballot,TRUE,33
+2026-11-03,general,Dakota,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Dakota,county,Total,Total Voting,TRUE,5238
+2026-11-03,general,Dawes,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Dawes,county,Early/Absentee,Early Voting,TRUE,1
+2026-11-03,general,Dawes,county,All Mail Precincts,All Mail Precincts,TRUE,3204
+2026-11-03,general,Dawes,county,Provisional,Provisional Ballot,TRUE,23
+2026-11-03,general,Dawes,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-11-03,general,Dawes,county,Total,Total Voting,TRUE,3231
+2026-11-03,general,Dawson,county,Polling Place,Polling Place,TRUE,5987
+2026-11-03,general,Dawson,county,Early/Absentee,Early Voting,TRUE,1124
+2026-11-03,general,Dawson,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Dawson,county,Provisional,Provisional Ballot,TRUE,10
+2026-11-03,general,Dawson,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-11-03,general,Dawson,county,Total,Total Voting,TRUE,7124
+2026-11-03,general,Deuel,county,Polling Place,Polling Place,TRUE,638
+2026-11-03,general,Deuel,county,Early/Absentee,Early Voting,TRUE,152
+2026-11-03,general,Deuel,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Deuel,county,Provisional,Provisional Ballot,TRUE,1
+2026-11-03,general,Deuel,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Deuel,county,Total,Total Voting,TRUE,793
+2026-11-03,general,Dixon,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Dixon,county,Early/Absentee,Early Voting,TRUE,0
+2026-11-03,general,Dixon,county,All Mail Precincts,All Mail Precincts,TRUE,2354
+2026-11-03,general,Dixon,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Dixon,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Dixon,county,Total,Total Voting,TRUE,2355
+2026-11-03,general,Dodge,county,Polling Place,Polling Place,TRUE,9634
+2026-11-03,general,Dodge,county,Early/Absentee,Early Voting,TRUE,3514
+2026-11-03,general,Dodge,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Dodge,county,Provisional,Provisional Ballot,TRUE,64
+2026-11-03,general,Dodge,county,Military & Overseas,Military & Overseas,TRUE,14
+2026-11-03,general,Dodge,county,Total,Total Voting,TRUE,13226
+2026-11-03,general,Douglas,county,Polling Place,Polling Place,TRUE,123905
+2026-11-03,general,Douglas,county,Early/Absentee,Early Voting,TRUE,100399
+2026-11-03,general,Douglas,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Douglas,county,Provisional,Provisional Ballot,TRUE,3198
+2026-11-03,general,Douglas,county,Military & Overseas,Military & Overseas,TRUE,451
+2026-11-03,general,Douglas,county,Total,Total Voting,TRUE,227953
+2026-11-03,general,Dundy,county,Polling Place,Polling Place,TRUE,590
+2026-11-03,general,Dundy,county,Early/Absentee,Early Voting,TRUE,106
+2026-11-03,general,Dundy,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Dundy,county,Provisional,Provisional Ballot,TRUE,4
+2026-11-03,general,Dundy,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Dundy,county,Total,Total Voting,TRUE,700
+2026-11-03,general,Fillmore,county,Polling Place,Polling Place,TRUE,1983
+2026-11-03,general,Fillmore,county,Early/Absentee,Early Voting,TRUE,451
+2026-11-03,general,Fillmore,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Fillmore,county,Provisional,Provisional Ballot,TRUE,16
+2026-11-03,general,Fillmore,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Fillmore,county,Total,Total Voting,TRUE,2451
+2026-11-03,general,Franklin,county,Polling Place,Polling Place,TRUE,995
+2026-11-03,general,Franklin,county,Early/Absentee,Early Voting,TRUE,257
+2026-11-03,general,Franklin,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Franklin,county,Provisional,Provisional Ballot,TRUE,2
+2026-11-03,general,Franklin,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Franklin,county,Total,Total Voting,TRUE,1256
+2026-11-03,general,Frontier,county,Polling Place,Polling Place,TRUE,998
+2026-11-03,general,Frontier,county,Early/Absentee,Early Voting,TRUE,144
+2026-11-03,general,Frontier,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Frontier,county,Provisional,Provisional Ballot,TRUE,1
+2026-11-03,general,Frontier,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Frontier,county,Total,Total Voting,TRUE,1144
+2026-11-03,general,Furnas,county,Polling Place,Polling Place,TRUE,1843
+2026-11-03,general,Furnas,county,Early/Absentee,Early Voting,TRUE,188
+2026-11-03,general,Furnas,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Furnas,county,Provisional,Provisional Ballot,TRUE,2
+2026-11-03,general,Furnas,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Furnas,county,Total,Total Voting,TRUE,2034
+2026-11-03,general,Gage,county,Polling Place,Polling Place,TRUE,4683
+2026-11-03,general,Gage,county,Early/Absentee,Early Voting,TRUE,4108
+2026-11-03,general,Gage,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Gage,county,Provisional,Provisional Ballot,TRUE,25
+2026-11-03,general,Gage,county,Military & Overseas,Military & Overseas,TRUE,6
+2026-11-03,general,Gage,county,Total,Total Voting,TRUE,8822
+2026-11-03,general,Garden,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Garden,county,Early/Absentee,Early Voting,TRUE,0
+2026-11-03,general,Garden,county,All Mail Precincts,All Mail Precincts,TRUE,917
+2026-11-03,general,Garden,county,Provisional,Provisional Ballot,TRUE,4
+2026-11-03,general,Garden,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Garden,county,Total,Total Voting,TRUE,921
+2026-11-03,general,Garfield,county,Polling Place,Polling Place,TRUE,718
+2026-11-03,general,Garfield,county,Early/Absentee,Early Voting,TRUE,116
+2026-11-03,general,Garfield,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Garfield,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Garfield,county,Military & Overseas,Military & Overseas,TRUE,4
+2026-11-03,general,Garfield,county,Total,Total Voting,TRUE,838
+2026-11-03,general,Gosper,county,Polling Place,Polling Place,TRUE,644
+2026-11-03,general,Gosper,county,Early/Absentee,Early Voting,TRUE,274
+2026-11-03,general,Gosper,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Gosper,county,Provisional,Provisional Ballot,TRUE,3
+2026-11-03,general,Gosper,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Gosper,county,Total,Total Voting,TRUE,922
+2026-11-03,general,Grant,county,Polling Place,Polling Place,TRUE,251
+2026-11-03,general,Grant,county,Early/Absentee,Early Voting,TRUE,44
+2026-11-03,general,Grant,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Grant,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Grant,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Grant,county,Total,Total Voting,TRUE,295
+2026-11-03,general,Greeley,county,Polling Place,Polling Place,TRUE,947
+2026-11-03,general,Greeley,county,Early/Absentee,Early Voting,TRUE,84
+2026-11-03,general,Greeley,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Greeley,county,Provisional,Provisional Ballot,TRUE,2
+2026-11-03,general,Greeley,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Greeley,county,Total,Total Voting,TRUE,1033
+2026-11-03,general,Hall,county,Polling Place,Polling Place,TRUE,13210
+2026-11-03,general,Hall,county,Early/Absentee,Early Voting,TRUE,5173
+2026-11-03,general,Hall,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Hall,county,Provisional,Provisional Ballot,TRUE,179
+2026-11-03,general,Hall,county,Military & Overseas,Military & Overseas,TRUE,27
+2026-11-03,general,Hall,county,Total,Total Voting,TRUE,18589
+2026-11-03,general,Hamilton,county,Polling Place,Polling Place,TRUE,1908
+2026-11-03,general,Hamilton,county,Early/Absentee,Early Voting,TRUE,664
+2026-11-03,general,Hamilton,county,All Mail Precincts,All Mail Precincts,TRUE,1890
+2026-11-03,general,Hamilton,county,Provisional,Provisional Ballot,TRUE,13
+2026-11-03,general,Hamilton,county,Military & Overseas,Military & Overseas,TRUE,6
+2026-11-03,general,Hamilton,county,Total,Total Voting,TRUE,4481
+2026-11-03,general,Harlan,county,Polling Place,Polling Place,TRUE,426
+2026-11-03,general,Harlan,county,Early/Absentee,Early Voting,TRUE,109
+2026-11-03,general,Harlan,county,All Mail Precincts,All Mail Precincts,TRUE,909
+2026-11-03,general,Harlan,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Harlan,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Harlan,county,Total,Total Voting,TRUE,1444
+2026-11-03,general,Hayes,county,Polling Place,Polling Place,TRUE,302
+2026-11-03,general,Hayes,county,Early/Absentee,Early Voting,TRUE,87
+2026-11-03,general,Hayes,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Hayes,county,Provisional,Provisional Ballot,TRUE,2
+2026-11-03,general,Hayes,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Hayes,county,Total,Total Voting,TRUE,391
+2026-11-03,general,Hitchcock,county,Polling Place,Polling Place,TRUE,887
+2026-11-03,general,Hitchcock,county,Early/Absentee,Early Voting,TRUE,206
+2026-11-03,general,Hitchcock,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Hitchcock,county,Provisional,Provisional Ballot,TRUE,3
+2026-11-03,general,Hitchcock,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Hitchcock,county,Total,Total Voting,TRUE,1097
+2026-11-03,general,Holt,county,Polling Place,Polling Place,TRUE,3546
+2026-11-03,general,Holt,county,Early/Absentee,Early Voting,TRUE,746
+2026-11-03,general,Holt,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Holt,county,Provisional,Provisional Ballot,TRUE,21
+2026-11-03,general,Holt,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Holt,county,Total,Total Voting,TRUE,4315
+2026-11-03,general,Hooker,county,Polling Place,Polling Place,TRUE,293
+2026-11-03,general,Hooker,county,Early/Absentee,Early Voting,TRUE,50
+2026-11-03,general,Hooker,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Hooker,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Hooker,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Hooker,county,Total,Total Voting,TRUE,343
+2026-11-03,general,Howard,county,Polling Place,Polling Place,TRUE,2235
+2026-11-03,general,Howard,county,Early/Absentee,Early Voting,TRUE,555
+2026-11-03,general,Howard,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Howard,county,Provisional,Provisional Ballot,TRUE,7
+2026-11-03,general,Howard,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Howard,county,Total,Total Voting,TRUE,2798
+2026-11-03,general,Jefferson,county,Polling Place,Polling Place,TRUE,2319
+2026-11-03,general,Jefferson,county,Early/Absentee,Early Voting,TRUE,492
+2026-11-03,general,Jefferson,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Jefferson,county,Provisional,Provisional Ballot,TRUE,7
+2026-11-03,general,Jefferson,county,Military & Overseas,Military & Overseas,TRUE,10
+2026-11-03,general,Jefferson,county,Total,Total Voting,TRUE,2828
+2026-11-03,general,Johnson,county,Polling Place,Polling Place,TRUE,1602
+2026-11-03,general,Johnson,county,Early/Absentee,Early Voting,TRUE,274
+2026-11-03,general,Johnson,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Johnson,county,Provisional,Provisional Ballot,TRUE,4
+2026-11-03,general,Johnson,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-11-03,general,Johnson,county,Total,Total Voting,TRUE,1883
+2026-11-03,general,Kearney,county,Polling Place,Polling Place,TRUE,2548
+2026-11-03,general,Kearney,county,Early/Absentee,Early Voting,TRUE,408
+2026-11-03,general,Kearney,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Kearney,county,Provisional,Provisional Ballot,TRUE,7
+2026-11-03,general,Kearney,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Kearney,county,Total,Total Voting,TRUE,2963
+2026-11-03,general,Keith,county,Polling Place,Polling Place,TRUE,2684
+2026-11-03,general,Keith,county,Early/Absentee,Early Voting,TRUE,748
+2026-11-03,general,Keith,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Keith,county,Provisional,Provisional Ballot,TRUE,16
+2026-11-03,general,Keith,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Keith,county,Total,Total Voting,TRUE,3450
+2026-11-03,general,Keya Paha,county,Polling Place,Polling Place,TRUE,336
+2026-11-03,general,Keya Paha,county,Early/Absentee,Early Voting,TRUE,93
+2026-11-03,general,Keya Paha,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Keya Paha,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Keya Paha,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Keya Paha,county,Total,Total Voting,TRUE,431
+2026-11-03,general,Kimball,county,Polling Place,Polling Place,TRUE,945
+2026-11-03,general,Kimball,county,Early/Absentee,Early Voting,TRUE,369
+2026-11-03,general,Kimball,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Kimball,county,Provisional,Provisional Ballot,TRUE,7
+2026-11-03,general,Kimball,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Kimball,county,Total,Total Voting,TRUE,1322
+2026-11-03,general,Knox,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Knox,county,Early/Absentee,Early Voting,TRUE,14
+2026-11-03,general,Knox,county,All Mail Precincts,All Mail Precincts,TRUE,3852
+2026-11-03,general,Knox,county,Provisional,Provisional Ballot,TRUE,3
+2026-11-03,general,Knox,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Knox,county,Total,Total Voting,TRUE,3870
+2026-11-03,general,Lancaster,county,Polling Place,Polling Place,TRUE,83367
+2026-11-03,general,Lancaster,county,Early/Absentee,Early Voting,TRUE,47619
+2026-11-03,general,Lancaster,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Lancaster,county,Provisional,Provisional Ballot,TRUE,2269
+2026-11-03,general,Lancaster,county,Military & Overseas,Military & Overseas,TRUE,267
+2026-11-03,general,Lancaster,county,Total,Total Voting,TRUE,133522
+2026-11-03,general,Lincoln,county,Polling Place,Polling Place,TRUE,9148
+2026-11-03,general,Lincoln,county,Early/Absentee,Early Voting,TRUE,3900
+2026-11-03,general,Lincoln,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Lincoln,county,Provisional,Provisional Ballot,TRUE,134
+2026-11-03,general,Lincoln,county,Military & Overseas,Military & Overseas,TRUE,14
+2026-11-03,general,Lincoln,county,Total,Total Voting,TRUE,13196
+2026-11-03,general,Logan,county,Polling Place,Polling Place,TRUE,295
+2026-11-03,general,Logan,county,Early/Absentee,Early Voting,TRUE,36
+2026-11-03,general,Logan,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Logan,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Logan,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Logan,county,Total,Total Voting,TRUE,331
+2026-11-03,general,Loup,county,Polling Place,Polling Place,TRUE,273
+2026-11-03,general,Loup,county,Early/Absentee,Early Voting,TRUE,70
+2026-11-03,general,Loup,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Loup,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Loup,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Loup,county,Total,Total Voting,TRUE,343
+2026-11-03,general,Madison,county,Polling Place,Polling Place,TRUE,9472
+2026-11-03,general,Madison,county,Early/Absentee,Early Voting,TRUE,2855
+2026-11-03,general,Madison,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Madison,county,Provisional,Provisional Ballot,TRUE,78
+2026-11-03,general,Madison,county,Military & Overseas,Military & Overseas,TRUE,6
+2026-11-03,general,Madison,county,Total,Total Voting,TRUE,12411
+2026-11-03,general,McPherson,county,Polling Place,Polling Place,TRUE,185
+2026-11-03,general,McPherson,county,Early/Absentee,Early Voting,TRUE,52
+2026-11-03,general,McPherson,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,McPherson,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,McPherson,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,McPherson,county,Total,Total Voting,TRUE,237
+2026-11-03,general,Merrick,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Merrick,county,Early/Absentee,Early Voting,TRUE,0
+2026-11-03,general,Merrick,county,All Mail Precincts,All Mail Precincts,TRUE,3641
+2026-11-03,general,Merrick,county,Provisional,Provisional Ballot,TRUE,7
+2026-11-03,general,Merrick,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Merrick,county,Total,Total Voting,TRUE,3649
+2026-11-03,general,Morrill,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Morrill,county,Early/Absentee,Early Voting,TRUE,0
+2026-11-03,general,Morrill,county,All Mail Precincts,All Mail Precincts,TRUE,2116
+2026-11-03,general,Morrill,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Morrill,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Morrill,county,Total,Total Voting,TRUE,2118
+2026-11-03,general,Nance,county,Polling Place,Polling Place,TRUE,927
+2026-11-03,general,Nance,county,Early/Absentee,Early Voting,TRUE,278
+2026-11-03,general,Nance,county,All Mail Precincts,All Mail Precincts,TRUE,164
+2026-11-03,general,Nance,county,Provisional,Provisional Ballot,TRUE,9
+2026-11-03,general,Nance,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Nance,county,Total,Total Voting,TRUE,1378
+2026-11-03,general,Nemaha,county,Polling Place,Polling Place,TRUE,2214
+2026-11-03,general,Nemaha,county,Early/Absentee,Early Voting,TRUE,612
+2026-11-03,general,Nemaha,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Nemaha,county,Provisional,Provisional Ballot,TRUE,16
+2026-11-03,general,Nemaha,county,Military & Overseas,Military & Overseas,TRUE,5
+2026-11-03,general,Nemaha,county,Total,Total Voting,TRUE,2847
+2026-11-03,general,Nuckolls,county,Polling Place,Polling Place,TRUE,1503
+2026-11-03,general,Nuckolls,county,Early/Absentee,Early Voting,TRUE,242
+2026-11-03,general,Nuckolls,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Nuckolls,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Nuckolls,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Nuckolls,county,Total,Total Voting,TRUE,1745
+2026-11-03,general,Otoe,county,Polling Place,Polling Place,TRUE,5106
+2026-11-03,general,Otoe,county,Early/Absentee,Early Voting,TRUE,1457
+2026-11-03,general,Otoe,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Otoe,county,Provisional,Provisional Ballot,TRUE,31
+2026-11-03,general,Otoe,county,Military & Overseas,Military & Overseas,TRUE,7
+2026-11-03,general,Otoe,county,Total,Total Voting,TRUE,6601
+2026-11-03,general,Pawnee,county,Polling Place,Polling Place,TRUE,986
+2026-11-03,general,Pawnee,county,Early/Absentee,Early Voting,TRUE,203
+2026-11-03,general,Pawnee,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Pawnee,county,Provisional,Provisional Ballot,TRUE,3
+2026-11-03,general,Pawnee,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Pawnee,county,Total,Total Voting,TRUE,1192
+2026-11-03,general,Perkins,county,Polling Place,Polling Place,TRUE,798
+2026-11-03,general,Perkins,county,Early/Absentee,Early Voting,TRUE,406
+2026-11-03,general,Perkins,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Perkins,county,Provisional,Provisional Ballot,TRUE,8
+2026-11-03,general,Perkins,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Perkins,county,Total,Total Voting,TRUE,1212
+2026-11-03,general,Phelps,county,Polling Place,Polling Place,TRUE,2226
+2026-11-03,general,Phelps,county,Early/Absentee,Early Voting,TRUE,699
+2026-11-03,general,Phelps,county,All Mail Precincts,All Mail Precincts,TRUE,964
+2026-11-03,general,Phelps,county,Provisional,Provisional Ballot,TRUE,9
+2026-11-03,general,Phelps,county,Military & Overseas,Military & Overseas,TRUE,4
+2026-11-03,general,Phelps,county,Total,Total Voting,TRUE,3902
+2026-11-03,general,Pierce,county,Polling Place,Polling Place,TRUE,2705
+2026-11-03,general,Pierce,county,Early/Absentee,Early Voting,TRUE,437
+2026-11-03,general,Pierce,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Pierce,county,Provisional,Provisional Ballot,TRUE,2
+2026-11-03,general,Pierce,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Pierce,county,Total,Total Voting,TRUE,3144
+2026-11-03,general,Platte,county,Polling Place,Polling Place,TRUE,9073
+2026-11-03,general,Platte,county,Early/Absentee,Early Voting,TRUE,3483
+2026-11-03,general,Platte,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Platte,county,Provisional,Provisional Ballot,TRUE,65
+2026-11-03,general,Platte,county,Military & Overseas,Military & Overseas,TRUE,20
+2026-11-03,general,Platte,county,Total,Total Voting,TRUE,12641
+2026-11-03,general,Polk,county,Polling Place,Polling Place,TRUE,1666
+2026-11-03,general,Polk,county,Early/Absentee,Early Voting,TRUE,511
+2026-11-03,general,Polk,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Polk,county,Provisional,Provisional Ballot,TRUE,9
+2026-11-03,general,Polk,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Polk,county,Total,Total Voting,TRUE,2188
+2026-11-03,general,Red Willow,county,Polling Place,Polling Place,TRUE,3176
+2026-11-03,general,Red Willow,county,Early/Absentee,Early Voting,TRUE,1152
+2026-11-03,general,Red Willow,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Red Willow,county,Provisional,Provisional Ballot,TRUE,13
+2026-11-03,general,Red Willow,county,Military & Overseas,Military & Overseas,TRUE,7
+2026-11-03,general,Red Willow,county,Total,Total Voting,TRUE,4348
+2026-11-03,general,Richardson,county,Polling Place,Polling Place,TRUE,2110
+2026-11-03,general,Richardson,county,Early/Absentee,Early Voting,TRUE,512
+2026-11-03,general,Richardson,county,All Mail Precincts,All Mail Precincts,TRUE,491
+2026-11-03,general,Richardson,county,Provisional,Provisional Ballot,TRUE,13
+2026-11-03,general,Richardson,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-11-03,general,Richardson,county,Total,Total Voting,TRUE,3129
+2026-11-03,general,Rock,county,Polling Place,Polling Place,TRUE,580
+2026-11-03,general,Rock,county,Early/Absentee,Early Voting,TRUE,154
+2026-11-03,general,Rock,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Rock,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Rock,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Rock,county,Total,Total Voting,TRUE,734
+2026-11-03,general,Saline,county,Polling Place,Polling Place,TRUE,3921
+2026-11-03,general,Saline,county,Early/Absentee,Early Voting,TRUE,702
+2026-11-03,general,Saline,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Saline,county,Provisional,Provisional Ballot,TRUE,14
+2026-11-03,general,Saline,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-11-03,general,Saline,county,Total,Total Voting,TRUE,4640
+2026-11-03,general,Sarpy,county,Polling Place,Polling Place,TRUE,54036
+2026-11-03,general,Sarpy,county,Early/Absentee,Early Voting,TRUE,26908
+2026-11-03,general,Sarpy,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Sarpy,county,Provisional,Provisional Ballot,TRUE,555
+2026-11-03,general,Sarpy,county,Military & Overseas,Military & Overseas,TRUE,134
+2026-11-03,general,Sarpy,county,Total,Total Voting,TRUE,81633
+2026-11-03,general,Saunders,county,Polling Place,Polling Place,TRUE,9085
+2026-11-03,general,Saunders,county,Early/Absentee,Early Voting,TRUE,1867
+2026-11-03,general,Saunders,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Saunders,county,Provisional,Provisional Ballot,TRUE,25
+2026-11-03,general,Saunders,county,Military & Overseas,Military & Overseas,TRUE,11
+2026-11-03,general,Saunders,county,Total,Total Voting,TRUE,10988
+2026-11-03,general,Scotts Bluff,county,Polling Place,Polling Place,TRUE,8409
+2026-11-03,general,Scotts Bluff,county,Early/Absentee,Early Voting,TRUE,3599
+2026-11-03,general,Scotts Bluff,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Scotts Bluff,county,Provisional,Provisional Ballot,TRUE,94
+2026-11-03,general,Scotts Bluff,county,Military & Overseas,Military & Overseas,TRUE,12
+2026-11-03,general,Scotts Bluff,county,Total,Total Voting,TRUE,12114
+2026-11-03,general,Seward,county,Polling Place,Polling Place,TRUE,6367
+2026-11-03,general,Seward,county,Early/Absentee,Early Voting,TRUE,1297
+2026-11-03,general,Seward,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Seward,county,Provisional,Provisional Ballot,TRUE,55
+2026-11-03,general,Seward,county,Military & Overseas,Military & Overseas,TRUE,12
+2026-11-03,general,Seward,county,Total,Total Voting,TRUE,7731
+2026-11-03,general,Sheridan,county,Polling Place,Polling Place,TRUE,1727
+2026-11-03,general,Sheridan,county,Early/Absentee,Early Voting,TRUE,327
+2026-11-03,general,Sheridan,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Sheridan,county,Provisional,Provisional Ballot,TRUE,6
+2026-11-03,general,Sheridan,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-11-03,general,Sheridan,county,Total,Total Voting,TRUE,2063
+2026-11-03,general,Sherman,county,Polling Place,Polling Place,TRUE,1131
+2026-11-03,general,Sherman,county,Early/Absentee,Early Voting,TRUE,205
+2026-11-03,general,Sherman,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Sherman,county,Provisional,Provisional Ballot,TRUE,8
+2026-11-03,general,Sherman,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Sherman,county,Total,Total Voting,TRUE,1345
+2026-11-03,general,Sioux,county,Polling Place,Polling Place,TRUE,451
+2026-11-03,general,Sioux,county,Early/Absentee,Early Voting,TRUE,61
+2026-11-03,general,Sioux,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Sioux,county,Provisional,Provisional Ballot,TRUE,1
+2026-11-03,general,Sioux,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Sioux,county,Total,Total Voting,TRUE,513
+2026-11-03,general,Stanton,county,Polling Place,Polling Place,TRUE,0
+2026-11-03,general,Stanton,county,Early/Absentee,Early Voting,TRUE,0
+2026-11-03,general,Stanton,county,All Mail Precincts,All Mail Precincts,TRUE,2743
+2026-11-03,general,Stanton,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Stanton,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Stanton,county,Total,Total Voting,TRUE,2743
+2026-11-03,general,Thayer,county,Polling Place,Polling Place,TRUE,1001
+2026-11-03,general,Thayer,county,Early/Absentee,Early Voting,TRUE,226
+2026-11-03,general,Thayer,county,All Mail Precincts,All Mail Precincts,TRUE,1104
+2026-11-03,general,Thayer,county,Provisional,Provisional Ballot,TRUE,8
+2026-11-03,general,Thayer,county,Military & Overseas,Military & Overseas,TRUE,5
+2026-11-03,general,Thayer,county,Total,Total Voting,TRUE,2344
+2026-11-03,general,Thomas,county,Polling Place,Polling Place,TRUE,241
+2026-11-03,general,Thomas,county,Early/Absentee,Early Voting,TRUE,82
+2026-11-03,general,Thomas,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Thomas,county,Provisional,Provisional Ballot,TRUE,1
+2026-11-03,general,Thomas,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Thomas,county,Total,Total Voting,TRUE,324
+2026-11-03,general,Thurston,county,Polling Place,Polling Place,TRUE,1435
+2026-11-03,general,Thurston,county,Early/Absentee,Early Voting,TRUE,168
+2026-11-03,general,Thurston,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Thurston,county,Provisional,Provisional Ballot,TRUE,3
+2026-11-03,general,Thurston,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Thurston,county,Total,Total Voting,TRUE,1606
+2026-11-03,general,Valley,county,Polling Place,Polling Place,TRUE,1565
+2026-11-03,general,Valley,county,Early/Absentee,Early Voting,TRUE,268
+2026-11-03,general,Valley,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Valley,county,Provisional,Provisional Ballot,TRUE,11
+2026-11-03,general,Valley,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Valley,county,Total,Total Voting,TRUE,1844
+2026-11-03,general,Washington,county,Polling Place,Polling Place,TRUE,7377
+2026-11-03,general,Washington,county,Early/Absentee,Early Voting,TRUE,2534
+2026-11-03,general,Washington,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Washington,county,Provisional,Provisional Ballot,TRUE,34
+2026-11-03,general,Washington,county,Military & Overseas,Military & Overseas,TRUE,15
+2026-11-03,general,Washington,county,Total,Total Voting,TRUE,9960
+2026-11-03,general,Wayne,county,Polling Place,Polling Place,TRUE,1149
+2026-11-03,general,Wayne,county,Early/Absentee,Early Voting,TRUE,524
+2026-11-03,general,Wayne,county,All Mail Precincts,All Mail Precincts,TRUE,1709
+2026-11-03,general,Wayne,county,Provisional,Provisional Ballot,TRUE,15
+2026-11-03,general,Wayne,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-11-03,general,Wayne,county,Total,Total Voting,TRUE,3399
+2026-11-03,general,Webster,county,Polling Place,Polling Place,TRUE,1177
+2026-11-03,general,Webster,county,Early/Absentee,Early Voting,TRUE,203
+2026-11-03,general,Webster,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Webster,county,Provisional,Provisional Ballot,TRUE,1
+2026-11-03,general,Webster,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-11-03,general,Webster,county,Total,Total Voting,TRUE,1382
+2026-11-03,general,Wheeler,county,Polling Place,Polling Place,TRUE,309
+2026-11-03,general,Wheeler,county,Early/Absentee,Early Voting,TRUE,87
+2026-11-03,general,Wheeler,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,Wheeler,county,Provisional,Provisional Ballot,TRUE,0
+2026-11-03,general,Wheeler,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-11-03,general,Wheeler,county,Total,Total Voting,TRUE,396
+2026-11-03,general,York,county,Polling Place,Polling Place,TRUE,4153
+2026-11-03,general,York,county,Early/Absentee,Early Voting,TRUE,1353
+2026-11-03,general,York,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-11-03,general,York,county,Provisional,Provisional Ballot,TRUE,22
+2026-11-03,general,York,county,Military & Overseas,Military & Overseas,TRUE,8
+2026-11-03,general,York,county,Total,Total Voting,TRUE,5536

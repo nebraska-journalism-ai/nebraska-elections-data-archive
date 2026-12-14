@@ -14470,3 +14470,755 @@ election_date,election_type,jurisdiction,jurisdiction_type,precincts,party,count
 2024-11-05,general,York,county,12,No Labels Nebraska,8
 2024-11-05,general,York,county,12,Nonpartisan,1547
 2024-11-05,general,York,county,12,Total,9425
+2026-11-03,general,Statewide,state,1322,Republican,619586
+2026-11-03,general,Statewide,state,1322,Democratic,331466
+2026-11-03,general,Statewide,state,1322,Libertarian,17401
+2026-11-03,general,Statewide,state,1322,Legal Marijuana NOW,10823
+2026-11-03,general,Statewide,state,1322,Nebraska Working People,239
+2026-11-03,general,Statewide,state,1322,America First,277
+2026-11-03,general,Statewide,state,1322,Nonpartisan,284654
+2026-11-03,general,Statewide,state,1322,Total,1264446
+2026-11-03,general,Adams,county,22,Republican,11575
+2026-11-03,general,Adams,county,22,Democratic,3606
+2026-11-03,general,Adams,county,22,Libertarian,233
+2026-11-03,general,Adams,county,22,Legal Marijuana NOW,147
+2026-11-03,general,Adams,county,22,Nebraska Working People,1
+2026-11-03,general,Adams,county,22,America First,8
+2026-11-03,general,Adams,county,22,Nonpartisan,3703
+2026-11-03,general,Adams,county,22,Total,19273
+2026-11-03,general,Antelope,county,8,Republican,3334
+2026-11-03,general,Antelope,county,8,Democratic,449
+2026-11-03,general,Antelope,county,8,Libertarian,30
+2026-11-03,general,Antelope,county,8,Legal Marijuana NOW,17
+2026-11-03,general,Antelope,county,8,Nebraska Working People,0
+2026-11-03,general,Antelope,county,8,America First,0
+2026-11-03,general,Antelope,county,8,Nonpartisan,510
+2026-11-03,general,Antelope,county,8,Total,4340
+2026-11-03,general,Arthur,county,1,Republican,292
+2026-11-03,general,Arthur,county,1,Democratic,16
+2026-11-03,general,Arthur,county,1,Libertarian,1
+2026-11-03,general,Arthur,county,1,Legal Marijuana NOW,0
+2026-11-03,general,Arthur,county,1,Nebraska Working People,0
+2026-11-03,general,Arthur,county,1,America First,0
+2026-11-03,general,Arthur,county,1,Nonpartisan,19
+2026-11-03,general,Arthur,county,1,Total,328
+2026-11-03,general,Banner,county,1,Republican,432
+2026-11-03,general,Banner,county,1,Democratic,20
+2026-11-03,general,Banner,county,1,Libertarian,7
+2026-11-03,general,Banner,county,1,Legal Marijuana NOW,1
+2026-11-03,general,Banner,county,1,Nebraska Working People,0
+2026-11-03,general,Banner,county,1,America First,0
+2026-11-03,general,Banner,county,1,Nonpartisan,64
+2026-11-03,general,Banner,county,1,Total,524
+2026-11-03,general,Blaine,county,1,Republican,297
+2026-11-03,general,Blaine,county,1,Democratic,23
+2026-11-03,general,Blaine,county,1,Libertarian,3
+2026-11-03,general,Blaine,county,1,Legal Marijuana NOW,0
+2026-11-03,general,Blaine,county,1,Nebraska Working People,0
+2026-11-03,general,Blaine,county,1,America First,0
+2026-11-03,general,Blaine,county,1,Nonpartisan,28
+2026-11-03,general,Blaine,county,1,Total,351
+2026-11-03,general,Boone,county,9,Republican,2702
+2026-11-03,general,Boone,county,9,Democratic,473
+2026-11-03,general,Boone,county,9,Libertarian,28
+2026-11-03,general,Boone,county,9,Legal Marijuana NOW,6
+2026-11-03,general,Boone,county,9,Nebraska Working People,0
+2026-11-03,general,Boone,county,9,America First,0
+2026-11-03,general,Boone,county,9,Nonpartisan,383
+2026-11-03,general,Boone,county,9,Total,3592
+2026-11-03,general,Box Butte,county,8,Republican,4339
+2026-11-03,general,Box Butte,county,8,Democratic,1017
+2026-11-03,general,Box Butte,county,8,Libertarian,80
+2026-11-03,general,Box Butte,county,8,Legal Marijuana NOW,46
+2026-11-03,general,Box Butte,county,8,Nebraska Working People,2
+2026-11-03,general,Box Butte,county,8,America First,0
+2026-11-03,general,Box Butte,county,8,Nonpartisan,1319
+2026-11-03,general,Box Butte,county,8,Total,6803
+2026-11-03,general,Boyd,county,3,Republican,979
+2026-11-03,general,Boyd,county,3,Democratic,126
+2026-11-03,general,Boyd,county,3,Libertarian,6
+2026-11-03,general,Boyd,county,3,Legal Marijuana NOW,3
+2026-11-03,general,Boyd,county,3,Nebraska Working People,0
+2026-11-03,general,Boyd,county,3,America First,0
+2026-11-03,general,Boyd,county,3,Nonpartisan,129
+2026-11-03,general,Boyd,county,3,Total,1243
+2026-11-03,general,Brown,county,3,Republican,1733
+2026-11-03,general,Brown,county,3,Democratic,125
+2026-11-03,general,Brown,county,3,Libertarian,10
+2026-11-03,general,Brown,county,3,Legal Marijuana NOW,11
+2026-11-03,general,Brown,county,3,Nebraska Working People,1
+2026-11-03,general,Brown,county,3,America First,0
+2026-11-03,general,Brown,county,3,Nonpartisan,177
+2026-11-03,general,Brown,county,3,Total,2057
+2026-11-03,general,Buffalo,county,28,Republican,19320
+2026-11-03,general,Buffalo,county,28,Democratic,5259
+2026-11-03,general,Buffalo,county,28,Libertarian,471
+2026-11-03,general,Buffalo,county,28,Legal Marijuana NOW,205
+2026-11-03,general,Buffalo,county,28,Nebraska Working People,2
+2026-11-03,general,Buffalo,county,28,America First,3
+2026-11-03,general,Buffalo,county,28,Nonpartisan,5924
+2026-11-03,general,Buffalo,county,28,Total,31184
+2026-11-03,general,Burt,county,11,Republican,2897
+2026-11-03,general,Burt,county,11,Democratic,950
+2026-11-03,general,Burt,county,11,Libertarian,56
+2026-11-03,general,Burt,county,11,Legal Marijuana NOW,31
+2026-11-03,general,Burt,county,11,Nebraska Working People,0
+2026-11-03,general,Burt,county,11,America First,1
+2026-11-03,general,Burt,county,11,Nonpartisan,924
+2026-11-03,general,Burt,county,11,Total,4859
+2026-11-03,general,Butler,county,11,Republican,3960
+2026-11-03,general,Butler,county,11,Democratic,885
+2026-11-03,general,Butler,county,11,Libertarian,41
+2026-11-03,general,Butler,county,11,Legal Marijuana NOW,18
+2026-11-03,general,Butler,county,11,Nebraska Working People,0
+2026-11-03,general,Butler,county,11,America First,1
+2026-11-03,general,Butler,county,11,Nonpartisan,879
+2026-11-03,general,Butler,county,11,Total,5784
+2026-11-03,general,Cass,county,24,Republican,10679
+2026-11-03,general,Cass,county,24,Democratic,3706
+2026-11-03,general,Cass,county,24,Libertarian,332
+2026-11-03,general,Cass,county,24,Legal Marijuana NOW,129
+2026-11-03,general,Cass,county,24,Nebraska Working People,3
+2026-11-03,general,Cass,county,24,America First,2
+2026-11-03,general,Cass,county,24,Nonpartisan,4820
+2026-11-03,general,Cass,county,24,Total,19671
+2026-11-03,general,Cedar,county,13,Republican,4103
+2026-11-03,general,Cedar,county,13,Democratic,826
+2026-11-03,general,Cedar,county,13,Libertarian,44
+2026-11-03,general,Cedar,county,13,Legal Marijuana NOW,22
+2026-11-03,general,Cedar,county,13,Nebraska Working People,0
+2026-11-03,general,Cedar,county,13,America First,0
+2026-11-03,general,Cedar,county,13,Nonpartisan,780
+2026-11-03,general,Cedar,county,13,Total,5775
+2026-11-03,general,Chase,county,5,Republican,1877
+2026-11-03,general,Chase,county,5,Democratic,199
+2026-11-03,general,Chase,county,5,Libertarian,19
+2026-11-03,general,Chase,county,5,Legal Marijuana NOW,8
+2026-11-03,general,Chase,county,5,Nebraska Working People,0
+2026-11-03,general,Chase,county,5,America First,0
+2026-11-03,general,Chase,county,5,Nonpartisan,279
+2026-11-03,general,Chase,county,5,Total,2382
+2026-11-03,general,Cherry,county,10,Republican,2948
+2026-11-03,general,Cherry,county,10,Democratic,291
+2026-11-03,general,Cherry,county,10,Libertarian,28
+2026-11-03,general,Cherry,county,10,Legal Marijuana NOW,14
+2026-11-03,general,Cherry,county,10,Nebraska Working People,0
+2026-11-03,general,Cherry,county,10,America First,0
+2026-11-03,general,Cherry,county,10,Nonpartisan,362
+2026-11-03,general,Cherry,county,10,Total,3643
+2026-11-03,general,Cheyenne,county,9,Republican,4213
+2026-11-03,general,Cheyenne,county,9,Democratic,701
+2026-11-03,general,Cheyenne,county,9,Libertarian,90
+2026-11-03,general,Cheyenne,county,9,Legal Marijuana NOW,41
+2026-11-03,general,Cheyenne,county,9,Nebraska Working People,1
+2026-11-03,general,Cheyenne,county,9,America First,0
+2026-11-03,general,Cheyenne,county,9,Nonpartisan,1217
+2026-11-03,general,Cheyenne,county,9,Total,6263
+2026-11-03,general,Clay,county,11,Republican,2996
+2026-11-03,general,Clay,county,11,Democratic,530
+2026-11-03,general,Clay,county,11,Libertarian,41
+2026-11-03,general,Clay,county,11,Legal Marijuana NOW,16
+2026-11-03,general,Clay,county,11,Nebraska Working People,2
+2026-11-03,general,Clay,county,11,America First,2
+2026-11-03,general,Clay,county,11,Nonpartisan,562
+2026-11-03,general,Clay,county,11,Total,4149
+2026-11-03,general,Colfax,county,5,Republican,2844
+2026-11-03,general,Colfax,county,5,Democratic,1426
+2026-11-03,general,Colfax,county,5,Libertarian,53
+2026-11-03,general,Colfax,county,5,Legal Marijuana NOW,27
+2026-11-03,general,Colfax,county,5,Nebraska Working People,1
+2026-11-03,general,Colfax,county,5,America First,2
+2026-11-03,general,Colfax,county,5,Nonpartisan,782
+2026-11-03,general,Colfax,county,5,Total,5135
+2026-11-03,general,Cuming,county,6,Republican,3942
+2026-11-03,general,Cuming,county,6,Democratic,816
+2026-11-03,general,Cuming,county,6,Libertarian,39
+2026-11-03,general,Cuming,county,6,Legal Marijuana NOW,22
+2026-11-03,general,Cuming,county,6,Nebraska Working People,1
+2026-11-03,general,Cuming,county,6,America First,0
+2026-11-03,general,Cuming,county,6,Nonpartisan,940
+2026-11-03,general,Cuming,county,6,Total,5760
+2026-11-03,general,Custer,county,18,Republican,5831
+2026-11-03,general,Custer,county,18,Democratic,725
+2026-11-03,general,Custer,county,18,Libertarian,73
+2026-11-03,general,Custer,county,18,Legal Marijuana NOW,29
+2026-11-03,general,Custer,county,18,Nebraska Working People,1
+2026-11-03,general,Custer,county,18,America First,0
+2026-11-03,general,Custer,county,18,Nonpartisan,1034
+2026-11-03,general,Custer,county,18,Total,7693
+2026-11-03,general,Dakota,county,12,Republican,4074
+2026-11-03,general,Dakota,county,12,Democratic,3633
+2026-11-03,general,Dakota,county,12,Libertarian,141
+2026-11-03,general,Dakota,county,12,Legal Marijuana NOW,71
+2026-11-03,general,Dakota,county,12,Nebraska Working People,4
+2026-11-03,general,Dakota,county,12,America First,0
+2026-11-03,general,Dakota,county,12,Nonpartisan,2690
+2026-11-03,general,Dakota,county,12,Total,10613
+2026-11-03,general,Dawes,county,11,Republican,3135
+2026-11-03,general,Dawes,county,11,Democratic,798
+2026-11-03,general,Dawes,county,11,Libertarian,72
+2026-11-03,general,Dawes,county,11,Legal Marijuana NOW,27
+2026-11-03,general,Dawes,county,11,Nebraska Working People,1
+2026-11-03,general,Dawes,county,11,America First,0
+2026-11-03,general,Dawes,county,11,Nonpartisan,964
+2026-11-03,general,Dawes,county,11,Total,4997
+2026-11-03,general,Dawson,county,20,Republican,7567
+2026-11-03,general,Dawson,county,20,Democratic,2757
+2026-11-03,general,Dawson,county,20,Libertarian,138
+2026-11-03,general,Dawson,county,20,Legal Marijuana NOW,91
+2026-11-03,general,Dawson,county,20,Nebraska Working People,1
+2026-11-03,general,Dawson,county,20,America First,0
+2026-11-03,general,Dawson,county,20,Nonpartisan,2250
+2026-11-03,general,Dawson,county,20,Total,12804
+2026-11-03,general,Deuel,county,3,Republican,1017
+2026-11-03,general,Deuel,county,3,Democratic,116
+2026-11-03,general,Deuel,county,3,Libertarian,12
+2026-11-03,general,Deuel,county,3,Legal Marijuana NOW,4
+2026-11-03,general,Deuel,county,3,Nebraska Working People,0
+2026-11-03,general,Deuel,county,3,America First,0
+2026-11-03,general,Deuel,county,3,Nonpartisan,225
+2026-11-03,general,Deuel,county,3,Total,1374
+2026-11-03,general,Dixon,county,10,Republican,2338
+2026-11-03,general,Dixon,county,10,Democratic,591
+2026-11-03,general,Dixon,county,10,Libertarian,34
+2026-11-03,general,Dixon,county,10,Legal Marijuana NOW,12
+2026-11-03,general,Dixon,county,10,Nebraska Working People,0
+2026-11-03,general,Dixon,county,10,America First,0
+2026-11-03,general,Dixon,county,10,Nonpartisan,534
+2026-11-03,general,Dixon,county,10,Total,3509
+2026-11-03,general,Dodge,county,32,Republican,11857
+2026-11-03,general,Dodge,county,32,Democratic,5016
+2026-11-03,general,Dodge,county,32,Libertarian,344
+2026-11-03,general,Dodge,county,32,Legal Marijuana NOW,224
+2026-11-03,general,Dodge,county,32,Nebraska Working People,3
+2026-11-03,general,Dodge,county,32,America First,6
+2026-11-03,general,Dodge,county,32,Nonpartisan,4857
+2026-11-03,general,Dodge,county,32,Total,22307
+2026-11-03,general,Douglas,county,234,Republican,128433
+2026-11-03,general,Douglas,county,234,Democratic,135109
+2026-11-03,general,Douglas,county,234,Libertarian,5483
+2026-11-03,general,Douglas,county,234,Legal Marijuana NOW,4493
+2026-11-03,general,Douglas,county,234,Nebraska Working People,104
+2026-11-03,general,Douglas,county,234,America First,100
+2026-11-03,general,Douglas,county,234,Nonpartisan,97336
+2026-11-03,general,Douglas,county,234,Total,371058
+2026-11-03,general,Dundy,county,4,Republican,924
+2026-11-03,general,Dundy,county,4,Democratic,85
+2026-11-03,general,Dundy,county,4,Libertarian,11
+2026-11-03,general,Dundy,county,4,Legal Marijuana NOW,4
+2026-11-03,general,Dundy,county,4,Nebraska Working People,0
+2026-11-03,general,Dundy,county,4,America First,0
+2026-11-03,general,Dundy,county,4,Nonpartisan,154
+2026-11-03,general,Dundy,county,4,Total,1178
+2026-11-03,general,Fillmore,county,7,Republican,2703
+2026-11-03,general,Fillmore,county,7,Democratic,587
+2026-11-03,general,Fillmore,county,7,Libertarian,48
+2026-11-03,general,Fillmore,county,7,Legal Marijuana NOW,14
+2026-11-03,general,Fillmore,county,7,Nebraska Working People,0
+2026-11-03,general,Fillmore,county,7,America First,0
+2026-11-03,general,Fillmore,county,7,Nonpartisan,598
+2026-11-03,general,Fillmore,county,7,Total,3950
+2026-11-03,general,Franklin,county,4,Republican,1517
+2026-11-03,general,Franklin,county,4,Democratic,224
+2026-11-03,general,Franklin,county,4,Libertarian,24
+2026-11-03,general,Franklin,county,4,Legal Marijuana NOW,7
+2026-11-03,general,Franklin,county,4,Nebraska Working People,0
+2026-11-03,general,Franklin,county,4,America First,0
+2026-11-03,general,Franklin,county,4,Nonpartisan,304
+2026-11-03,general,Franklin,county,4,Total,2076
+2026-11-03,general,Frontier,county,5,Republican,1382
+2026-11-03,general,Frontier,county,5,Democratic,155
+2026-11-03,general,Frontier,county,5,Libertarian,13
+2026-11-03,general,Frontier,county,5,Legal Marijuana NOW,7
+2026-11-03,general,Frontier,county,5,Nebraska Working People,0
+2026-11-03,general,Frontier,county,5,America First,0
+2026-11-03,general,Frontier,county,5,Nonpartisan,215
+2026-11-03,general,Frontier,county,5,Total,1772
+2026-11-03,general,Furnas,county,8,Republican,2394
+2026-11-03,general,Furnas,county,8,Democratic,348
+2026-11-03,general,Furnas,county,8,Libertarian,38
+2026-11-03,general,Furnas,county,8,Legal Marijuana NOW,14
+2026-11-03,general,Furnas,county,8,Nebraska Working People,0
+2026-11-03,general,Furnas,county,8,America First,0
+2026-11-03,general,Furnas,county,8,Nonpartisan,519
+2026-11-03,general,Furnas,county,8,Total,3313
+2026-11-03,general,Gage,county,10,Republican,8387
+2026-11-03,general,Gage,county,10,Democratic,2767
+2026-11-03,general,Gage,county,10,Libertarian,166
+2026-11-03,general,Gage,county,10,Legal Marijuana NOW,123
+2026-11-03,general,Gage,county,10,Nebraska Working People,0
+2026-11-03,general,Gage,county,10,America First,1
+2026-11-03,general,Gage,county,10,Nonpartisan,3096
+2026-11-03,general,Gage,county,10,Total,14540
+2026-11-03,general,Garden,county,4,Republican,1012
+2026-11-03,general,Garden,county,4,Democratic,108
+2026-11-03,general,Garden,county,4,Libertarian,14
+2026-11-03,general,Garden,county,4,Legal Marijuana NOW,4
+2026-11-03,general,Garden,county,4,Nebraska Working People,0
+2026-11-03,general,Garden,county,4,America First,0
+2026-11-03,general,Garden,county,4,Nonpartisan,157
+2026-11-03,general,Garden,county,4,Total,1295
+2026-11-03,general,Garfield,county,2,Republican,1057
+2026-11-03,general,Garfield,county,2,Democratic,93
+2026-11-03,general,Garfield,county,2,Libertarian,10
+2026-11-03,general,Garfield,county,2,Legal Marijuana NOW,4
+2026-11-03,general,Garfield,county,2,Nebraska Working People,0
+2026-11-03,general,Garfield,county,2,America First,0
+2026-11-03,general,Garfield,county,2,Nonpartisan,105
+2026-11-03,general,Garfield,county,2,Total,1269
+2026-11-03,general,Gosper,county,3,Republican,1076
+2026-11-03,general,Gosper,county,3,Democratic,114
+2026-11-03,general,Gosper,county,3,Libertarian,10
+2026-11-03,general,Gosper,county,3,Legal Marijuana NOW,4
+2026-11-03,general,Gosper,county,3,Nebraska Working People,0
+2026-11-03,general,Gosper,county,3,America First,0
+2026-11-03,general,Gosper,county,3,Nonpartisan,191
+2026-11-03,general,Gosper,county,3,Total,1395
+2026-11-03,general,Grant,county,1,Republican,379
+2026-11-03,general,Grant,county,1,Democratic,17
+2026-11-03,general,Grant,county,1,Libertarian,3
+2026-11-03,general,Grant,county,1,Legal Marijuana NOW,0
+2026-11-03,general,Grant,county,1,Nebraska Working People,0
+2026-11-03,general,Grant,county,1,America First,0
+2026-11-03,general,Grant,county,1,Nonpartisan,27
+2026-11-03,general,Grant,county,1,Total,426
+2026-11-03,general,Greeley,county,4,Republican,1079
+2026-11-03,general,Greeley,county,4,Democratic,302
+2026-11-03,general,Greeley,county,4,Libertarian,8
+2026-11-03,general,Greeley,county,4,Legal Marijuana NOW,4
+2026-11-03,general,Greeley,county,4,Nebraska Working People,0
+2026-11-03,general,Greeley,county,4,America First,0
+2026-11-03,general,Greeley,county,4,Nonpartisan,153
+2026-11-03,general,Greeley,county,4,Total,1546
+2026-11-03,general,Hall,county,24,Republican,17616
+2026-11-03,general,Hall,county,24,Democratic,7353
+2026-11-03,general,Hall,county,24,Libertarian,429
+2026-11-03,general,Hall,county,24,Legal Marijuana NOW,253
+2026-11-03,general,Hall,county,24,Nebraska Working People,8
+2026-11-03,general,Hall,county,24,America First,7
+2026-11-03,general,Hall,county,24,Nonpartisan,7246
+2026-11-03,general,Hall,county,24,Total,32912
+2026-11-03,general,Hamilton,county,11,Republican,4905
+2026-11-03,general,Hamilton,county,11,Democratic,840
+2026-11-03,general,Hamilton,county,11,Libertarian,66
+2026-11-03,general,Hamilton,county,11,Legal Marijuana NOW,28
+2026-11-03,general,Hamilton,county,11,Nebraska Working People,1
+2026-11-03,general,Hamilton,county,11,America First,1
+2026-11-03,general,Hamilton,county,11,Nonpartisan,1050
+2026-11-03,general,Hamilton,county,11,Total,6891
+2026-11-03,general,Harlan,county,2,Republican,1673
+2026-11-03,general,Harlan,county,2,Democratic,274
+2026-11-03,general,Harlan,county,2,Libertarian,11
+2026-11-03,general,Harlan,county,2,Legal Marijuana NOW,8
+2026-11-03,general,Harlan,county,2,Nebraska Working People,0
+2026-11-03,general,Harlan,county,2,America First,0
+2026-11-03,general,Harlan,county,2,Nonpartisan,325
+2026-11-03,general,Harlan,county,2,Total,2291
+2026-11-03,general,Hayes,county,3,Republican,520
+2026-11-03,general,Hayes,county,3,Democratic,21
+2026-11-03,general,Hayes,county,3,Libertarian,6
+2026-11-03,general,Hayes,county,3,Legal Marijuana NOW,2
+2026-11-03,general,Hayes,county,3,Nebraska Working People,0
+2026-11-03,general,Hayes,county,3,America First,0
+2026-11-03,general,Hayes,county,3,Nonpartisan,60
+2026-11-03,general,Hayes,county,3,Total,609
+2026-11-03,general,Hitchcock,county,4,Republican,1377
+2026-11-03,general,Hitchcock,county,4,Democratic,161
+2026-11-03,general,Hitchcock,county,4,Libertarian,20
+2026-11-03,general,Hitchcock,county,4,Legal Marijuana NOW,2
+2026-11-03,general,Hitchcock,county,4,Nebraska Working People,0
+2026-11-03,general,Hitchcock,county,4,America First,0
+2026-11-03,general,Hitchcock,county,4,Nonpartisan,275
+2026-11-03,general,Hitchcock,county,4,Total,1835
+2026-11-03,general,Holt,county,13,Republican,5522
+2026-11-03,general,Holt,county,13,Democratic,687
+2026-11-03,general,Holt,county,13,Libertarian,39
+2026-11-03,general,Holt,county,13,Legal Marijuana NOW,24
+2026-11-03,general,Holt,county,13,Nebraska Working People,0
+2026-11-03,general,Holt,county,13,America First,0
+2026-11-03,general,Holt,county,13,Nonpartisan,716
+2026-11-03,general,Holt,county,13,Total,6988
+2026-11-03,general,Hooker,county,1,Republican,422
+2026-11-03,general,Hooker,county,1,Democratic,50
+2026-11-03,general,Hooker,county,1,Libertarian,2
+2026-11-03,general,Hooker,county,1,Legal Marijuana NOW,1
+2026-11-03,general,Hooker,county,1,Nebraska Working People,0
+2026-11-03,general,Hooker,county,1,America First,0
+2026-11-03,general,Hooker,county,1,Nonpartisan,54
+2026-11-03,general,Hooker,county,1,Total,529
+2026-11-03,general,Howard,county,8,Republican,3267
+2026-11-03,general,Howard,county,8,Democratic,724
+2026-11-03,general,Howard,county,8,Libertarian,57
+2026-11-03,general,Howard,county,8,Legal Marijuana NOW,12
+2026-11-03,general,Howard,county,8,Nebraska Working People,0
+2026-11-03,general,Howard,county,8,America First,1
+2026-11-03,general,Howard,county,8,Nonpartisan,613
+2026-11-03,general,Howard,county,8,Total,4674
+2026-11-03,general,Jefferson,county,10,Republican,2951
+2026-11-03,general,Jefferson,county,10,Democratic,792
+2026-11-03,general,Jefferson,county,10,Libertarian,58
+2026-11-03,general,Jefferson,county,10,Legal Marijuana NOW,43
+2026-11-03,general,Jefferson,county,10,Nebraska Working People,0
+2026-11-03,general,Jefferson,county,10,America First,0
+2026-11-03,general,Jefferson,county,10,Nonpartisan,836
+2026-11-03,general,Jefferson,county,10,Total,4680
+2026-11-03,general,Johnson,county,6,Republican,1680
+2026-11-03,general,Johnson,county,6,Democratic,554
+2026-11-03,general,Johnson,county,6,Libertarian,37
+2026-11-03,general,Johnson,county,6,Legal Marijuana NOW,12
+2026-11-03,general,Johnson,county,6,Nebraska Working People,0
+2026-11-03,general,Johnson,county,6,America First,1
+2026-11-03,general,Johnson,county,6,Nonpartisan,478
+2026-11-03,general,Johnson,county,6,Total,2762
+2026-11-03,general,Kearney,county,9,Republican,3309
+2026-11-03,general,Kearney,county,9,Democratic,604
+2026-11-03,general,Kearney,county,9,Libertarian,63
+2026-11-03,general,Kearney,county,9,Legal Marijuana NOW,22
+2026-11-03,general,Kearney,county,9,Nebraska Working People,0
+2026-11-03,general,Kearney,county,9,America First,0
+2026-11-03,general,Kearney,county,9,Nonpartisan,659
+2026-11-03,general,Kearney,county,9,Total,4657
+2026-11-03,general,Keith,county,9,Republican,3944
+2026-11-03,general,Keith,county,9,Democratic,655
+2026-11-03,general,Keith,county,9,Libertarian,59
+2026-11-03,general,Keith,county,9,Legal Marijuana NOW,23
+2026-11-03,general,Keith,county,9,Nebraska Working People,2
+2026-11-03,general,Keith,county,9,America First,1
+2026-11-03,general,Keith,county,9,Nonpartisan,1043
+2026-11-03,general,Keith,county,9,Total,5727
+2026-11-03,general,Keya Paha,county,3,Republican,557
+2026-11-03,general,Keya Paha,county,3,Democratic,36
+2026-11-03,general,Keya Paha,county,3,Libertarian,2
+2026-11-03,general,Keya Paha,county,3,Legal Marijuana NOW,0
+2026-11-03,general,Keya Paha,county,3,Nebraska Working People,0
+2026-11-03,general,Keya Paha,county,3,America First,0
+2026-11-03,general,Keya Paha,county,3,Nonpartisan,28
+2026-11-03,general,Keya Paha,county,3,Total,623
+2026-11-03,general,Kimball,county,5,Republican,1833
+2026-11-03,general,Kimball,county,5,Democratic,282
+2026-11-03,general,Kimball,county,5,Libertarian,30
+2026-11-03,general,Kimball,county,5,Legal Marijuana NOW,9
+2026-11-03,general,Kimball,county,5,Nebraska Working People,2
+2026-11-03,general,Kimball,county,5,America First,0
+2026-11-03,general,Kimball,county,5,Nonpartisan,404
+2026-11-03,general,Kimball,county,5,Total,2560
+2026-11-03,general,Knox,county,7,Republican,3792
+2026-11-03,general,Knox,county,7,Democratic,910
+2026-11-03,general,Knox,county,7,Libertarian,41
+2026-11-03,general,Knox,county,7,Legal Marijuana NOW,29
+2026-11-03,general,Knox,county,7,Nebraska Working People,0
+2026-11-03,general,Knox,county,7,America First,0
+2026-11-03,general,Knox,county,7,Nonpartisan,708
+2026-11-03,general,Knox,county,7,Total,5480
+2026-11-03,general,Lancaster,county,199,Republican,82888
+2026-11-03,general,Lancaster,county,199,Democratic,68861
+2026-11-03,general,Lancaster,county,199,Libertarian,3176
+2026-11-03,general,Lancaster,county,199,Legal Marijuana NOW,1933
+2026-11-03,general,Lancaster,county,199,Nebraska Working People,19
+2026-11-03,general,Lancaster,county,199,America First,66
+2026-11-03,general,Lancaster,county,199,Nonpartisan,51751
+2026-11-03,general,Lancaster,county,199,Total,208694
+2026-11-03,general,Lincoln,county,24,Republican,14570
+2026-11-03,general,Lincoln,county,24,Democratic,3762
+2026-11-03,general,Lincoln,county,24,Libertarian,327
+2026-11-03,general,Lincoln,county,24,Legal Marijuana NOW,192
+2026-11-03,general,Lincoln,county,24,Nebraska Working People,26
+2026-11-03,general,Lincoln,county,24,America First,1
+2026-11-03,general,Lincoln,county,24,Nonpartisan,4330
+2026-11-03,general,Lincoln,county,24,Total,23208
+2026-11-03,general,Logan,county,1,Republican,434
+2026-11-03,general,Logan,county,1,Democratic,34
+2026-11-03,general,Logan,county,1,Libertarian,7
+2026-11-03,general,Logan,county,1,Legal Marijuana NOW,0
+2026-11-03,general,Logan,county,1,Nebraska Working People,0
+2026-11-03,general,Logan,county,1,America First,0
+2026-11-03,general,Logan,county,1,Nonpartisan,59
+2026-11-03,general,Logan,county,1,Total,534
+2026-11-03,general,Loup,county,1,Republican,405
+2026-11-03,general,Loup,county,1,Democratic,59
+2026-11-03,general,Loup,county,1,Libertarian,3
+2026-11-03,general,Loup,county,1,Legal Marijuana NOW,1
+2026-11-03,general,Loup,county,1,Nebraska Working People,0
+2026-11-03,general,Loup,county,1,America First,0
+2026-11-03,general,Loup,county,1,Nonpartisan,30
+2026-11-03,general,Loup,county,1,Total,498
+2026-11-03,general,Madison,county,19,Republican,13528
+2026-11-03,general,Madison,county,19,Democratic,3351
+2026-11-03,general,Madison,county,19,Libertarian,243
+2026-11-03,general,Madison,county,19,Legal Marijuana NOW,162
+2026-11-03,general,Madison,county,19,Nebraska Working People,3
+2026-11-03,general,Madison,county,19,America First,8
+2026-11-03,general,Madison,county,19,Nonpartisan,3929
+2026-11-03,general,Madison,county,19,Total,21224
+2026-11-03,general,McPherson,county,1,Republican,297
+2026-11-03,general,McPherson,county,1,Democratic,20
+2026-11-03,general,McPherson,county,1,Libertarian,5
+2026-11-03,general,McPherson,county,1,Legal Marijuana NOW,0
+2026-11-03,general,McPherson,county,1,Nebraska Working People,0
+2026-11-03,general,McPherson,county,1,America First,0
+2026-11-03,general,McPherson,county,1,Nonpartisan,17
+2026-11-03,general,McPherson,county,1,Total,339
+2026-11-03,general,Merrick,county,15,Republican,3925
+2026-11-03,general,Merrick,county,15,Democratic,627
+2026-11-03,general,Merrick,county,15,Libertarian,48
+2026-11-03,general,Merrick,county,15,Legal Marijuana NOW,23
+2026-11-03,general,Merrick,county,15,Nebraska Working People,2
+2026-11-03,general,Merrick,county,15,America First,1
+2026-11-03,general,Merrick,county,15,Nonpartisan,749
+2026-11-03,general,Merrick,county,15,Total,5375
+2026-11-03,general,Morrill,county,9,Republican,2265
+2026-11-03,general,Morrill,county,9,Democratic,302
+2026-11-03,general,Morrill,county,9,Libertarian,28
+2026-11-03,general,Morrill,county,9,Legal Marijuana NOW,11
+2026-11-03,general,Morrill,county,9,Nebraska Working People,0
+2026-11-03,general,Morrill,county,9,America First,0
+2026-11-03,general,Morrill,county,9,Nonpartisan,395
+2026-11-03,general,Morrill,county,9,Total,3001
+2026-11-03,general,Nance,county,5,Republican,1639
+2026-11-03,general,Nance,county,5,Democratic,424
+2026-11-03,general,Nance,county,5,Libertarian,23
+2026-11-03,general,Nance,county,5,Legal Marijuana NOW,13
+2026-11-03,general,Nance,county,5,Nebraska Working People,0
+2026-11-03,general,Nance,county,5,America First,0
+2026-11-03,general,Nance,county,5,Nonpartisan,297
+2026-11-03,general,Nance,county,5,Total,2396
+2026-11-03,general,Nemaha,county,9,Republican,2710
+2026-11-03,general,Nemaha,county,9,Democratic,788
+2026-11-03,general,Nemaha,county,9,Libertarian,70
+2026-11-03,general,Nemaha,county,9,Legal Marijuana NOW,23
+2026-11-03,general,Nemaha,county,9,Nebraska Working People,0
+2026-11-03,general,Nemaha,county,9,America First,1
+2026-11-03,general,Nemaha,county,9,Nonpartisan,890
+2026-11-03,general,Nemaha,county,9,Total,4482
+2026-11-03,general,Nuckolls,county,4,Republican,2094
+2026-11-03,general,Nuckolls,county,4,Democratic,445
+2026-11-03,general,Nuckolls,county,4,Libertarian,22
+2026-11-03,general,Nuckolls,county,4,Legal Marijuana NOW,19
+2026-11-03,general,Nuckolls,county,4,Nebraska Working People,0
+2026-11-03,general,Nuckolls,county,4,America First,0
+2026-11-03,general,Nuckolls,county,4,Nonpartisan,441
+2026-11-03,general,Nuckolls,county,4,Total,3021
+2026-11-03,general,Otoe,county,10,Republican,6262
+2026-11-03,general,Otoe,county,10,Democratic,2013
+2026-11-03,general,Otoe,county,10,Libertarian,139
+2026-11-03,general,Otoe,county,10,Legal Marijuana NOW,65
+2026-11-03,general,Otoe,county,10,Nebraska Working People,3
+2026-11-03,general,Otoe,county,10,America First,5
+2026-11-03,general,Otoe,county,10,Nonpartisan,2314
+2026-11-03,general,Otoe,county,10,Total,10801
+2026-11-03,general,Pawnee,county,5,Republican,1180
+2026-11-03,general,Pawnee,county,5,Democratic,294
+2026-11-03,general,Pawnee,county,5,Libertarian,22
+2026-11-03,general,Pawnee,county,5,Legal Marijuana NOW,9
+2026-11-03,general,Pawnee,county,5,Nebraska Working People,0
+2026-11-03,general,Pawnee,county,5,America First,0
+2026-11-03,general,Pawnee,county,5,Nonpartisan,267
+2026-11-03,general,Pawnee,county,5,Total,1772
+2026-11-03,general,Perkins,county,2,Republican,1406
+2026-11-03,general,Perkins,county,2,Democratic,182
+2026-11-03,general,Perkins,county,2,Libertarian,17
+2026-11-03,general,Perkins,county,2,Legal Marijuana NOW,4
+2026-11-03,general,Perkins,county,2,Nebraska Working People,0
+2026-11-03,general,Perkins,county,2,America First,0
+2026-11-03,general,Perkins,county,2,Nonpartisan,235
+2026-11-03,general,Perkins,county,2,Total,1844
+2026-11-03,general,Phelps,county,12,Republican,4596
+2026-11-03,general,Phelps,county,12,Democratic,654
+2026-11-03,general,Phelps,county,12,Libertarian,76
+2026-11-03,general,Phelps,county,12,Legal Marijuana NOW,24
+2026-11-03,general,Phelps,county,12,Nebraska Working People,1
+2026-11-03,general,Phelps,county,12,America First,0
+2026-11-03,general,Phelps,county,12,Nonpartisan,806
+2026-11-03,general,Phelps,county,12,Total,6157
+2026-11-03,general,Pierce,county,5,Republican,3822
+2026-11-03,general,Pierce,county,5,Democratic,411
+2026-11-03,general,Pierce,county,5,Libertarian,46
+2026-11-03,general,Pierce,county,5,Legal Marijuana NOW,22
+2026-11-03,general,Pierce,county,5,Nebraska Working People,0
+2026-11-03,general,Pierce,county,5,America First,0
+2026-11-03,general,Pierce,county,5,Nonpartisan,682
+2026-11-03,general,Pierce,county,5,Total,4983
+2026-11-03,general,Platte,county,27,Republican,13433
+2026-11-03,general,Platte,county,27,Democratic,3417
+2026-11-03,general,Platte,county,27,Libertarian,215
+2026-11-03,general,Platte,county,27,Legal Marijuana NOW,126
+2026-11-03,general,Platte,county,27,Nebraska Working People,7
+2026-11-03,general,Platte,county,27,America First,7
+2026-11-03,general,Platte,county,27,Nonpartisan,3332
+2026-11-03,general,Platte,county,27,Total,20537
+2026-11-03,general,Polk,county,8,Republican,2613
+2026-11-03,general,Polk,county,8,Democratic,460
+2026-11-03,general,Polk,county,8,Libertarian,36
+2026-11-03,general,Polk,county,8,Legal Marijuana NOW,17
+2026-11-03,general,Polk,county,8,Nebraska Working People,0
+2026-11-03,general,Polk,county,8,America First,0
+2026-11-03,general,Polk,county,8,Nonpartisan,492
+2026-11-03,general,Polk,county,8,Total,3618
+2026-11-03,general,Red Willow,county,13,Republican,4990
+2026-11-03,general,Red Willow,county,13,Democratic,765
+2026-11-03,general,Red Willow,county,13,Libertarian,80
+2026-11-03,general,Red Willow,county,13,Legal Marijuana NOW,35
+2026-11-03,general,Red Willow,county,13,Nebraska Working People,1
+2026-11-03,general,Red Willow,county,13,America First,1
+2026-11-03,general,Red Willow,county,13,Nonpartisan,1162
+2026-11-03,general,Red Willow,county,13,Total,7034
+2026-11-03,general,Richardson,county,15,Republican,3243
+2026-11-03,general,Richardson,county,15,Democratic,989
+2026-11-03,general,Richardson,county,15,Libertarian,38
+2026-11-03,general,Richardson,county,15,Legal Marijuana NOW,37
+2026-11-03,general,Richardson,county,15,Nebraska Working People,0
+2026-11-03,general,Richardson,county,15,America First,0
+2026-11-03,general,Richardson,county,15,Nonpartisan,849
+2026-11-03,general,Richardson,county,15,Total,5156
+2026-11-03,general,Rock,county,1,Republican,912
+2026-11-03,general,Rock,county,1,Democratic,64
+2026-11-03,general,Rock,county,1,Libertarian,6
+2026-11-03,general,Rock,county,1,Legal Marijuana NOW,1
+2026-11-03,general,Rock,county,1,Nebraska Working People,0
+2026-11-03,general,Rock,county,1,America First,0
+2026-11-03,general,Rock,county,1,Nonpartisan,64
+2026-11-03,general,Rock,county,1,Total,1047
+2026-11-03,general,Saline,county,9,Republican,3849
+2026-11-03,general,Saline,county,9,Democratic,2186
+2026-11-03,general,Saline,county,9,Libertarian,108
+2026-11-03,general,Saline,county,9,Legal Marijuana NOW,39
+2026-11-03,general,Saline,county,9,Nebraska Working People,1
+2026-11-03,general,Saline,county,9,America First,3
+2026-11-03,general,Saline,county,9,Nonpartisan,1531
+2026-11-03,general,Saline,county,9,Total,7717
+2026-11-03,general,Sarpy,county,81,Republican,57867
+2026-11-03,general,Sarpy,county,81,Democratic,34519
+2026-11-03,general,Sarpy,county,81,Libertarian,2245
+2026-11-03,general,Sarpy,county,81,Legal Marijuana NOW,1091
+2026-11-03,general,Sarpy,county,81,Nebraska Working People,22
+2026-11-03,general,Sarpy,county,81,America First,27
+2026-11-03,general,Sarpy,county,81,Nonpartisan,37216
+2026-11-03,general,Sarpy,county,81,Total,132987
+2026-11-03,general,Saunders,county,19,Republican,10676
+2026-11-03,general,Saunders,county,19,Democratic,2821
+2026-11-03,general,Saunders,county,19,Libertarian,204
+2026-11-03,general,Saunders,county,19,Legal Marijuana NOW,84
+2026-11-03,general,Saunders,county,19,Nebraska Working People,1
+2026-11-03,general,Saunders,county,19,America First,4
+2026-11-03,general,Saunders,county,19,Nonpartisan,3100
+2026-11-03,general,Saunders,county,19,Total,16890
+2026-11-03,general,Scotts Bluff,county,29,Republican,12880
+2026-11-03,general,Scotts Bluff,county,29,Democratic,4230
+2026-11-03,general,Scotts Bluff,county,29,Libertarian,290
+2026-11-03,general,Scotts Bluff,county,29,Legal Marijuana NOW,188
+2026-11-03,general,Scotts Bluff,county,29,Nebraska Working People,4
+2026-11-03,general,Scotts Bluff,county,29,America First,7
+2026-11-03,general,Scotts Bluff,county,29,Nonpartisan,4871
+2026-11-03,general,Scotts Bluff,county,29,Total,22470
+2026-11-03,general,Seward,county,16,Republican,7243
+2026-11-03,general,Seward,county,16,Democratic,1921
+2026-11-03,general,Seward,county,16,Libertarian,147
+2026-11-03,general,Seward,county,16,Legal Marijuana NOW,42
+2026-11-03,general,Seward,county,16,Nebraska Working People,1
+2026-11-03,general,Seward,county,16,America First,4
+2026-11-03,general,Seward,county,16,Nonpartisan,2242
+2026-11-03,general,Seward,county,16,Total,11600
+2026-11-03,general,Sheridan,county,8,Republican,2466
+2026-11-03,general,Sheridan,county,8,Democratic,338
+2026-11-03,general,Sheridan,county,8,Libertarian,25
+2026-11-03,general,Sheridan,county,8,Legal Marijuana NOW,18
+2026-11-03,general,Sheridan,county,8,Nebraska Working People,0
+2026-11-03,general,Sheridan,county,8,America First,0
+2026-11-03,general,Sheridan,county,8,Nonpartisan,450
+2026-11-03,general,Sheridan,county,8,Total,3297
+2026-11-03,general,Sherman,county,6,Republican,1390
+2026-11-03,general,Sherman,county,6,Democratic,432
+2026-11-03,general,Sherman,county,6,Libertarian,18
+2026-11-03,general,Sherman,county,6,Legal Marijuana NOW,6
+2026-11-03,general,Sherman,county,6,Nebraska Working People,0
+2026-11-03,general,Sherman,county,6,America First,0
+2026-11-03,general,Sherman,county,6,Nonpartisan,217
+2026-11-03,general,Sherman,county,6,Total,2063
+2026-11-03,general,Sioux,county,2,Republican,681
+2026-11-03,general,Sioux,county,2,Democratic,60
+2026-11-03,general,Sioux,county,2,Libertarian,7
+2026-11-03,general,Sioux,county,2,Legal Marijuana NOW,3
+2026-11-03,general,Sioux,county,2,Nebraska Working People,0
+2026-11-03,general,Sioux,county,2,America First,0
+2026-11-03,general,Sioux,county,2,Nonpartisan,84
+2026-11-03,general,Sioux,county,2,Total,835
+2026-11-03,general,Stanton,county,10,Republican,2876
+2026-11-03,general,Stanton,county,10,Democratic,435
+2026-11-03,general,Stanton,county,10,Libertarian,35
+2026-11-03,general,Stanton,county,10,Legal Marijuana NOW,16
+2026-11-03,general,Stanton,county,10,Nebraska Working People,1
+2026-11-03,general,Stanton,county,10,America First,0
+2026-11-03,general,Stanton,county,10,Nonpartisan,451
+2026-11-03,general,Stanton,county,10,Total,3814
+2026-11-03,general,Thayer,county,4,Republican,2485
+2026-11-03,general,Thayer,county,4,Democratic,500
+2026-11-03,general,Thayer,county,4,Libertarian,34
+2026-11-03,general,Thayer,county,4,Legal Marijuana NOW,15
+2026-11-03,general,Thayer,county,4,Nebraska Working People,0
+2026-11-03,general,Thayer,county,4,America First,0
+2026-11-03,general,Thayer,county,4,Nonpartisan,502
+2026-11-03,general,Thayer,county,4,Total,3536
+2026-11-03,general,Thomas,county,1,Republican,391
+2026-11-03,general,Thomas,county,1,Democratic,28
+2026-11-03,general,Thomas,county,1,Libertarian,0
+2026-11-03,general,Thomas,county,1,Legal Marijuana NOW,5
+2026-11-03,general,Thomas,county,1,Nebraska Working People,0
+2026-11-03,general,Thomas,county,1,America First,0
+2026-11-03,general,Thomas,county,1,Nonpartisan,56
+2026-11-03,general,Thomas,county,1,Total,480
+2026-11-03,general,Thurston,county,6,Republican,1329
+2026-11-03,general,Thurston,county,6,Democratic,1726
+2026-11-03,general,Thurston,county,6,Libertarian,30
+2026-11-03,general,Thurston,county,6,Legal Marijuana NOW,59
+2026-11-03,general,Thurston,county,6,Nebraska Working People,1
+2026-11-03,general,Thurston,county,6,America First,0
+2026-11-03,general,Thurston,county,6,Nonpartisan,671
+2026-11-03,general,Thurston,county,6,Total,3816
+2026-11-03,general,Valley,county,7,Republican,2198
+2026-11-03,general,Valley,county,7,Democratic,387
+2026-11-03,general,Valley,county,7,Libertarian,20
+2026-11-03,general,Valley,county,7,Legal Marijuana NOW,8
+2026-11-03,general,Valley,county,7,Nebraska Working People,0
+2026-11-03,general,Valley,county,7,America First,0
+2026-11-03,general,Valley,county,7,Nonpartisan,341
+2026-11-03,general,Valley,county,7,Total,2954
+2026-11-03,general,Washington,county,15,Republican,9352
+2026-11-03,general,Washington,county,15,Democratic,2590
+2026-11-03,general,Washington,county,15,Libertarian,221
+2026-11-03,general,Washington,county,15,Legal Marijuana NOW,85
+2026-11-03,general,Washington,county,15,Nebraska Working People,2
+2026-11-03,general,Washington,county,15,America First,2
+2026-11-03,general,Washington,county,15,Nonpartisan,3263
+2026-11-03,general,Washington,county,15,Total,15515
+2026-11-03,general,Wayne,county,10,Republican,3406
+2026-11-03,general,Wayne,county,10,Democratic,842
+2026-11-03,general,Wayne,county,10,Libertarian,82
+2026-11-03,general,Wayne,county,10,Legal Marijuana NOW,21
+2026-11-03,general,Wayne,county,10,Nebraska Working People,1
+2026-11-03,general,Wayne,county,10,America First,2
+2026-11-03,general,Wayne,county,10,Nonpartisan,884
+2026-11-03,general,Wayne,county,10,Total,5238
+2026-11-03,general,Webster,county,5,Republican,1623
+2026-11-03,general,Webster,county,5,Democratic,276
+2026-11-03,general,Webster,county,5,Libertarian,31
+2026-11-03,general,Webster,county,5,Legal Marijuana NOW,6
+2026-11-03,general,Webster,county,5,Nebraska Working People,0
+2026-11-03,general,Webster,county,5,America First,1
+2026-11-03,general,Webster,county,5,Nonpartisan,338
+2026-11-03,general,Webster,county,5,Total,2275
+2026-11-03,general,Wheeler,county,1,Republican,469
+2026-11-03,general,Wheeler,county,1,Democratic,61
+2026-11-03,general,Wheeler,county,1,Libertarian,5
+2026-11-03,general,Wheeler,county,1,Legal Marijuana NOW,0
+2026-11-03,general,Wheeler,county,1,Nebraska Working People,0
+2026-11-03,general,Wheeler,county,1,America First,0
+2026-11-03,general,Wheeler,county,1,Nonpartisan,39
+2026-11-03,general,Wheeler,county,1,Total,574
+2026-11-03,general,York,county,12,Republican,6201
+2026-11-03,general,York,county,12,Democratic,1260
+2026-11-03,general,York,county,12,Libertarian,98
+2026-11-03,general,York,county,12,Legal Marijuana NOW,52
+2026-11-03,general,York,county,12,Nebraska Working People,2
+2026-11-03,general,York,county,12,America First,0
+2026-11-03,general,York,county,12,Nonpartisan,1602
+2026-11-03,general,York,county,12,Total,9215
