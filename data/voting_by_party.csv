@@ -7425,3 +7425,943 @@ election_date,election_type,jurisdiction,jurisdiction_type,party,party_as_printe
 2024-05-14,primary,York,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,3
 2024-05-14,primary,York,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,3
 2024-05-14,primary,York,county,Total,Total,2532
+2026-05-12,primary,Statewide,state,Republican,Republican,199062
+2026-05-12,primary,Statewide,state,Democratic,Democratic,116407
+2026-05-12,primary,Statewide,state,Libertarian,Libertarian,1684
+2026-05-12,primary,Statewide,state,Legal Marijuana NOW,Legal Marijuana NOW,703
+2026-05-12,primary,Statewide,state,Nonpartisan,Nonpartisan (no party ballot),15704
+2026-05-12,primary,Statewide,state,Nonpartisan (Republican ballot),Nonpartisan Republican*,7392
+2026-05-12,primary,Statewide,state,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,16392
+2026-05-12,primary,Statewide,state,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,414
+2026-05-12,primary,Statewide,state,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,780
+2026-05-12,primary,Statewide,state,Total,Total,358538
+2026-05-12,primary,Adams,county,Republican,Republican,4123
+2026-05-12,primary,Adams,county,Democratic,Democratic,1362
+2026-05-12,primary,Adams,county,Libertarian,Libertarian,29
+2026-05-12,primary,Adams,county,Legal Marijuana NOW,Legal Marijuana NOW,7
+2026-05-12,primary,Adams,county,Nonpartisan,Nonpartisan (no party ballot),360
+2026-05-12,primary,Adams,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,110
+2026-05-12,primary,Adams,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,116
+2026-05-12,primary,Adams,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,11
+2026-05-12,primary,Adams,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,10
+2026-05-12,primary,Adams,county,Total,Total,6128
+2026-05-12,primary,Antelope,county,Republican,Republican,1514
+2026-05-12,primary,Antelope,county,Democratic,Democratic,167
+2026-05-12,primary,Antelope,county,Libertarian,Libertarian,4
+2026-05-12,primary,Antelope,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Antelope,county,Nonpartisan,Nonpartisan (no party ballot),109
+2026-05-12,primary,Antelope,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,10
+2026-05-12,primary,Antelope,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,7
+2026-05-12,primary,Antelope,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Antelope,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Antelope,county,Total,Total,1812
+2026-05-12,primary,Arthur,county,Republican,Republican,149
+2026-05-12,primary,Arthur,county,Democratic,Democratic,8
+2026-05-12,primary,Arthur,county,Libertarian,Libertarian,0
+2026-05-12,primary,Arthur,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Arthur,county,Nonpartisan,Nonpartisan (no party ballot),0
+2026-05-12,primary,Arthur,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,4
+2026-05-12,primary,Arthur,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Arthur,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Arthur,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Arthur,county,Total,Total,162
+2026-05-12,primary,Banner,county,Republican,Republican,165
+2026-05-12,primary,Banner,county,Democratic,Democratic,4
+2026-05-12,primary,Banner,county,Libertarian,Libertarian,0
+2026-05-12,primary,Banner,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Banner,county,Nonpartisan,Nonpartisan (no party ballot),0
+2026-05-12,primary,Banner,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,1
+2026-05-12,primary,Banner,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Banner,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Banner,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Banner,county,Total,Total,171
+2026-05-12,primary,Blaine,county,Republican,Republican,113
+2026-05-12,primary,Blaine,county,Democratic,Democratic,10
+2026-05-12,primary,Blaine,county,Libertarian,Libertarian,0
+2026-05-12,primary,Blaine,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Blaine,county,Nonpartisan,Nonpartisan (no party ballot),1
+2026-05-12,primary,Blaine,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,3
+2026-05-12,primary,Blaine,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,2
+2026-05-12,primary,Blaine,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Blaine,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Blaine,county,Total,Total,129
+2026-05-12,primary,Boone,county,Republican,Republican,1785
+2026-05-12,primary,Boone,county,Democratic,Democratic,197
+2026-05-12,primary,Boone,county,Libertarian,Libertarian,4
+2026-05-12,primary,Boone,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Boone,county,Nonpartisan,Nonpartisan (no party ballot),53
+2026-05-12,primary,Boone,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,4
+2026-05-12,primary,Boone,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,2
+2026-05-12,primary,Boone,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Boone,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Boone,county,Total,Total,2046
+2026-05-12,primary,Box Butte,county,Republican,Republican,975
+2026-05-12,primary,Box Butte,county,Democratic,Democratic,226
+2026-05-12,primary,Box Butte,county,Libertarian,Libertarian,5
+2026-05-12,primary,Box Butte,county,Legal Marijuana NOW,Legal Marijuana NOW,2
+2026-05-12,primary,Box Butte,county,Nonpartisan,Nonpartisan (no party ballot),54
+2026-05-12,primary,Box Butte,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,7
+2026-05-12,primary,Box Butte,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,13
+2026-05-12,primary,Box Butte,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,2
+2026-05-12,primary,Box Butte,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,3
+2026-05-12,primary,Box Butte,county,Total,Total,1287
+2026-05-12,primary,Boyd,county,Republican,Republican,407
+2026-05-12,primary,Boyd,county,Democratic,Democratic,52
+2026-05-12,primary,Boyd,county,Libertarian,Libertarian,3
+2026-05-12,primary,Boyd,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Boyd,county,Nonpartisan,Nonpartisan (no party ballot),13
+2026-05-12,primary,Boyd,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,3
+2026-05-12,primary,Boyd,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,3
+2026-05-12,primary,Boyd,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Boyd,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Boyd,county,Total,Total,482
+2026-05-12,primary,Brown,county,Republican,Republican,1049
+2026-05-12,primary,Brown,county,Democratic,Democratic,46
+2026-05-12,primary,Brown,county,Libertarian,Libertarian,0
+2026-05-12,primary,Brown,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Brown,county,Nonpartisan,Nonpartisan (no party ballot),25
+2026-05-12,primary,Brown,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,7
+2026-05-12,primary,Brown,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,2
+2026-05-12,primary,Brown,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Brown,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Brown,county,Total,Total,1130
+2026-05-12,primary,Buffalo,county,Republican,Republican,5139
+2026-05-12,primary,Buffalo,county,Democratic,Democratic,1527
+2026-05-12,primary,Buffalo,county,Libertarian,Libertarian,32
+2026-05-12,primary,Buffalo,county,Legal Marijuana NOW,Legal Marijuana NOW,16
+2026-05-12,primary,Buffalo,county,Nonpartisan,Nonpartisan (no party ballot),369
+2026-05-12,primary,Buffalo,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,94
+2026-05-12,primary,Buffalo,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,135
+2026-05-12,primary,Buffalo,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,3
+2026-05-12,primary,Buffalo,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,7
+2026-05-12,primary,Buffalo,county,Total,Total,7322
+2026-05-12,primary,Burt,county,Republican,Republican,1174
+2026-05-12,primary,Burt,county,Democratic,Democratic,393
+2026-05-12,primary,Burt,county,Libertarian,Libertarian,11
+2026-05-12,primary,Burt,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Burt,county,Nonpartisan,Nonpartisan (no party ballot),109
+2026-05-12,primary,Burt,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,12
+2026-05-12,primary,Burt,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,18
+2026-05-12,primary,Burt,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,1
+2026-05-12,primary,Burt,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,2
+2026-05-12,primary,Burt,county,Total,Total,1721
+2026-05-12,primary,Butler,county,Republican,Republican,1742
+2026-05-12,primary,Butler,county,Democratic,Democratic,320
+2026-05-12,primary,Butler,county,Libertarian,Libertarian,4
+2026-05-12,primary,Butler,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Butler,county,Nonpartisan,Nonpartisan (no party ballot),118
+2026-05-12,primary,Butler,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,7
+2026-05-12,primary,Butler,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,7
+2026-05-12,primary,Butler,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,2
+2026-05-12,primary,Butler,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Butler,county,Total,Total,2200
+2026-05-12,primary,Cass,county,Republican,Republican,3488
+2026-05-12,primary,Cass,county,Democratic,Democratic,1571
+2026-05-12,primary,Cass,county,Libertarian,Libertarian,34
+2026-05-12,primary,Cass,county,Legal Marijuana NOW,Legal Marijuana NOW,6
+2026-05-12,primary,Cass,county,Nonpartisan,Nonpartisan (no party ballot),212
+2026-05-12,primary,Cass,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,226
+2026-05-12,primary,Cass,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,319
+2026-05-12,primary,Cass,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,17
+2026-05-12,primary,Cass,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,28
+2026-05-12,primary,Cass,county,Total,Total,5901
+2026-05-12,primary,Cedar,county,Republican,Republican,1914
+2026-05-12,primary,Cedar,county,Democratic,Democratic,330
+2026-05-12,primary,Cedar,county,Libertarian,Libertarian,2
+2026-05-12,primary,Cedar,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Cedar,county,Nonpartisan,Nonpartisan (no party ballot),165
+2026-05-12,primary,Cedar,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Cedar,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Cedar,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Cedar,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Cedar,county,Total,Total,2412
+2026-05-12,primary,Chase,county,Republican,Republican,846
+2026-05-12,primary,Chase,county,Democratic,Democratic,64
+2026-05-12,primary,Chase,county,Libertarian,Libertarian,4
+2026-05-12,primary,Chase,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Chase,county,Nonpartisan,Nonpartisan (no party ballot),30
+2026-05-12,primary,Chase,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,4
+2026-05-12,primary,Chase,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,3
+2026-05-12,primary,Chase,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,1
+2026-05-12,primary,Chase,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Chase,county,Total,Total,952
+2026-05-12,primary,Cherry,county,Republican,Republican,1804
+2026-05-12,primary,Cherry,county,Democratic,Democratic,107
+2026-05-12,primary,Cherry,county,Libertarian,Libertarian,2
+2026-05-12,primary,Cherry,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Cherry,county,Nonpartisan,Nonpartisan (no party ballot),57
+2026-05-12,primary,Cherry,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,15
+2026-05-12,primary,Cherry,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,4
+2026-05-12,primary,Cherry,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Cherry,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Cherry,county,Total,Total,1990
+2026-05-12,primary,Cheyenne,county,Republican,Republican,1251
+2026-05-12,primary,Cheyenne,county,Democratic,Democratic,184
+2026-05-12,primary,Cheyenne,county,Libertarian,Libertarian,6
+2026-05-12,primary,Cheyenne,county,Legal Marijuana NOW,Legal Marijuana NOW,3
+2026-05-12,primary,Cheyenne,county,Nonpartisan,Nonpartisan (no party ballot),50
+2026-05-12,primary,Cheyenne,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,17
+2026-05-12,primary,Cheyenne,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,10
+2026-05-12,primary,Cheyenne,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Cheyenne,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,2
+2026-05-12,primary,Cheyenne,county,Total,Total,1523
+2026-05-12,primary,Clay,county,Republican,Republican,1793
+2026-05-12,primary,Clay,county,Democratic,Democratic,259
+2026-05-12,primary,Clay,county,Libertarian,Libertarian,6
+2026-05-12,primary,Clay,county,Legal Marijuana NOW,Legal Marijuana NOW,3
+2026-05-12,primary,Clay,county,Nonpartisan,Nonpartisan (no party ballot),125
+2026-05-12,primary,Clay,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Clay,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Clay,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Clay,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Clay,county,Total,Total,2186
+2026-05-12,primary,Colfax,county,Republican,Republican,888
+2026-05-12,primary,Colfax,county,Democratic,Democratic,247
+2026-05-12,primary,Colfax,county,Libertarian,Libertarian,3
+2026-05-12,primary,Colfax,county,Legal Marijuana NOW,Legal Marijuana NOW,2
+2026-05-12,primary,Colfax,county,Nonpartisan,Nonpartisan (no party ballot),33
+2026-05-12,primary,Colfax,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,11
+2026-05-12,primary,Colfax,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,8
+2026-05-12,primary,Colfax,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Colfax,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Colfax,county,Total,Total,1192
+2026-05-12,primary,Cuming,county,Republican,Republican,1206
+2026-05-12,primary,Cuming,county,Democratic,Democratic,231
+2026-05-12,primary,Cuming,county,Libertarian,Libertarian,5
+2026-05-12,primary,Cuming,county,Legal Marijuana NOW,Legal Marijuana NOW,2
+2026-05-12,primary,Cuming,county,Nonpartisan,Nonpartisan (no party ballot),59
+2026-05-12,primary,Cuming,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,2
+2026-05-12,primary,Cuming,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,23
+2026-05-12,primary,Cuming,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,1
+2026-05-12,primary,Cuming,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Cuming,county,Total,Total,1529
+2026-05-12,primary,Custer,county,Republican,Republican,1422
+2026-05-12,primary,Custer,county,Democratic,Democratic,183
+2026-05-12,primary,Custer,county,Libertarian,Libertarian,4
+2026-05-12,primary,Custer,county,Legal Marijuana NOW,Legal Marijuana NOW,3
+2026-05-12,primary,Custer,county,Nonpartisan,Nonpartisan (no party ballot),39
+2026-05-12,primary,Custer,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,10
+2026-05-12,primary,Custer,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,10
+2026-05-12,primary,Custer,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Custer,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Custer,county,Total,Total,1671
+2026-05-12,primary,Dakota,county,Republican,Republican,1010
+2026-05-12,primary,Dakota,county,Democratic,Democratic,439
+2026-05-12,primary,Dakota,county,Libertarian,Libertarian,7
+2026-05-12,primary,Dakota,county,Legal Marijuana NOW,Legal Marijuana NOW,3
+2026-05-12,primary,Dakota,county,Nonpartisan,Nonpartisan (no party ballot),52
+2026-05-12,primary,Dakota,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,53
+2026-05-12,primary,Dakota,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,26
+2026-05-12,primary,Dakota,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Dakota,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,3
+2026-05-12,primary,Dakota,county,Total,Total,1593
+2026-05-12,primary,Dawes,county,Republican,Republican,1306
+2026-05-12,primary,Dawes,county,Democratic,Democratic,361
+2026-05-12,primary,Dawes,county,Libertarian,Libertarian,9
+2026-05-12,primary,Dawes,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Dawes,county,Nonpartisan,Nonpartisan (no party ballot),114
+2026-05-12,primary,Dawes,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Dawes,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,13
+2026-05-12,primary,Dawes,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Dawes,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Dawes,county,Total,Total,1803
+2026-05-12,primary,Dawson,county,Republican,Republican,1844
+2026-05-12,primary,Dawson,county,Democratic,Democratic,378
+2026-05-12,primary,Dawson,county,Libertarian,Libertarian,6
+2026-05-12,primary,Dawson,county,Legal Marijuana NOW,Legal Marijuana NOW,6
+2026-05-12,primary,Dawson,county,Nonpartisan,Nonpartisan (no party ballot),100
+2026-05-12,primary,Dawson,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,31
+2026-05-12,primary,Dawson,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,24
+2026-05-12,primary,Dawson,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Dawson,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Dawson,county,Total,Total,2389
+2026-05-12,primary,Deuel,county,Republican,Republican,319
+2026-05-12,primary,Deuel,county,Democratic,Democratic,27
+2026-05-12,primary,Deuel,county,Libertarian,Libertarian,2
+2026-05-12,primary,Deuel,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Deuel,county,Nonpartisan,Nonpartisan (no party ballot),15
+2026-05-12,primary,Deuel,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,2
+2026-05-12,primary,Deuel,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Deuel,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Deuel,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Deuel,county,Total,Total,366
+2026-05-12,primary,Dixon,county,Republican,Republican,1045
+2026-05-12,primary,Dixon,county,Democratic,Democratic,229
+2026-05-12,primary,Dixon,county,Libertarian,Libertarian,9
+2026-05-12,primary,Dixon,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Dixon,county,Nonpartisan,Nonpartisan (no party ballot),116
+2026-05-12,primary,Dixon,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Dixon,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,3
+2026-05-12,primary,Dixon,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Dixon,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Dixon,county,Total,Total,1403
+2026-05-12,primary,Dodge,county,Republican,Republican,3174
+2026-05-12,primary,Dodge,county,Democratic,Democratic,1632
+2026-05-12,primary,Dodge,county,Libertarian,Libertarian,24
+2026-05-12,primary,Dodge,county,Legal Marijuana NOW,Legal Marijuana NOW,10
+2026-05-12,primary,Dodge,county,Nonpartisan,Nonpartisan (no party ballot),107
+2026-05-12,primary,Dodge,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,93
+2026-05-12,primary,Dodge,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,200
+2026-05-12,primary,Dodge,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,22
+2026-05-12,primary,Dodge,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,14
+2026-05-12,primary,Dodge,county,Total,Total,5276
+2026-05-12,primary,Douglas,county,Republican,Republican,38607
+2026-05-12,primary,Douglas,county,Democratic,Democratic,50753
+2026-05-12,primary,Douglas,county,Libertarian,Libertarian,565
+2026-05-12,primary,Douglas,county,Legal Marijuana NOW,Legal Marijuana NOW,290
+2026-05-12,primary,Douglas,county,Nonpartisan,Nonpartisan (no party ballot),5811
+2026-05-12,primary,Douglas,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,2595
+2026-05-12,primary,Douglas,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,7400
+2026-05-12,primary,Douglas,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,155
+2026-05-12,primary,Douglas,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,307
+2026-05-12,primary,Douglas,county,Total,Total,106483
+2026-05-12,primary,Dundy,county,Republican,Republican,281
+2026-05-12,primary,Dundy,county,Democratic,Democratic,26
+2026-05-12,primary,Dundy,county,Libertarian,Libertarian,1
+2026-05-12,primary,Dundy,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Dundy,county,Nonpartisan,Nonpartisan (no party ballot),14
+2026-05-12,primary,Dundy,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,5
+2026-05-12,primary,Dundy,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Dundy,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Dundy,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Dundy,county,Total,Total,327
+2026-05-12,primary,Fillmore,county,Republican,Republican,760
+2026-05-12,primary,Fillmore,county,Democratic,Democratic,206
+2026-05-12,primary,Fillmore,county,Libertarian,Libertarian,6
+2026-05-12,primary,Fillmore,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Fillmore,county,Nonpartisan,Nonpartisan (no party ballot),51
+2026-05-12,primary,Fillmore,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,4
+2026-05-12,primary,Fillmore,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,13
+2026-05-12,primary,Fillmore,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Fillmore,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Fillmore,county,Total,Total,1041
+2026-05-12,primary,Franklin,county,Republican,Republican,346
+2026-05-12,primary,Franklin,county,Democratic,Democratic,65
+2026-05-12,primary,Franklin,county,Libertarian,Libertarian,2
+2026-05-12,primary,Franklin,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Franklin,county,Nonpartisan,Nonpartisan (no party ballot),15
+2026-05-12,primary,Franklin,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,8
+2026-05-12,primary,Franklin,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Franklin,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Franklin,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Franklin,county,Total,Total,437
+2026-05-12,primary,Frontier,county,Republican,Republican,633
+2026-05-12,primary,Frontier,county,Democratic,Democratic,45
+2026-05-12,primary,Frontier,county,Libertarian,Libertarian,0
+2026-05-12,primary,Frontier,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Frontier,county,Nonpartisan,Nonpartisan (no party ballot),19
+2026-05-12,primary,Frontier,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,6
+2026-05-12,primary,Frontier,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Frontier,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Frontier,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,2
+2026-05-12,primary,Frontier,county,Total,Total,706
+2026-05-12,primary,Furnas,county,Republican,Republican,741
+2026-05-12,primary,Furnas,county,Democratic,Democratic,86
+2026-05-12,primary,Furnas,county,Libertarian,Libertarian,6
+2026-05-12,primary,Furnas,county,Legal Marijuana NOW,Legal Marijuana NOW,4
+2026-05-12,primary,Furnas,county,Nonpartisan,Nonpartisan (no party ballot),50
+2026-05-12,primary,Furnas,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,16
+2026-05-12,primary,Furnas,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,3
+2026-05-12,primary,Furnas,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Furnas,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Furnas,county,Total,Total,906
+2026-05-12,primary,Gage,county,Republican,Republican,3581
+2026-05-12,primary,Gage,county,Democratic,Democratic,1319
+2026-05-12,primary,Gage,county,Libertarian,Libertarian,21
+2026-05-12,primary,Gage,county,Legal Marijuana NOW,Legal Marijuana NOW,6
+2026-05-12,primary,Gage,county,Nonpartisan,Nonpartisan (no party ballot),385
+2026-05-12,primary,Gage,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,124
+2026-05-12,primary,Gage,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,143
+2026-05-12,primary,Gage,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,4
+2026-05-12,primary,Gage,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,14
+2026-05-12,primary,Gage,county,Total,Total,5597
+2026-05-12,primary,Garden,county,Republican,Republican,521
+2026-05-12,primary,Garden,county,Democratic,Democratic,50
+2026-05-12,primary,Garden,county,Libertarian,Libertarian,1
+2026-05-12,primary,Garden,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Garden,county,Nonpartisan,Nonpartisan (no party ballot),38
+2026-05-12,primary,Garden,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Garden,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Garden,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Garden,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Garden,county,Total,Total,612
+2026-05-12,primary,Garfield,county,Republican,Republican,571
+2026-05-12,primary,Garfield,county,Democratic,Democratic,38
+2026-05-12,primary,Garfield,county,Libertarian,Libertarian,0
+2026-05-12,primary,Garfield,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Garfield,county,Nonpartisan,Nonpartisan (no party ballot),16
+2026-05-12,primary,Garfield,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Garfield,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Garfield,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Garfield,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Garfield,county,Total,Total,626
+2026-05-12,primary,Gosper,county,Republican,Republican,521
+2026-05-12,primary,Gosper,county,Democratic,Democratic,59
+2026-05-12,primary,Gosper,county,Libertarian,Libertarian,2
+2026-05-12,primary,Gosper,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Gosper,county,Nonpartisan,Nonpartisan (no party ballot),16
+2026-05-12,primary,Gosper,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,11
+2026-05-12,primary,Gosper,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,3
+2026-05-12,primary,Gosper,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Gosper,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Gosper,county,Total,Total,612
+2026-05-12,primary,Grant,county,Republican,Republican,138
+2026-05-12,primary,Grant,county,Democratic,Democratic,5
+2026-05-12,primary,Grant,county,Libertarian,Libertarian,0
+2026-05-12,primary,Grant,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Grant,county,Nonpartisan,Nonpartisan (no party ballot),0
+2026-05-12,primary,Grant,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Grant,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Grant,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Grant,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Grant,county,Total,Total,144
+2026-05-12,primary,Greeley,county,Republican,Republican,457
+2026-05-12,primary,Greeley,county,Democratic,Democratic,116
+2026-05-12,primary,Greeley,county,Libertarian,Libertarian,1
+2026-05-12,primary,Greeley,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Greeley,county,Nonpartisan,Nonpartisan (no party ballot),14
+2026-05-12,primary,Greeley,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,7
+2026-05-12,primary,Greeley,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,2
+2026-05-12,primary,Greeley,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Greeley,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,1
+2026-05-12,primary,Greeley,county,Total,Total,599
+2026-05-12,primary,Hall,county,Republican,Republican,5025
+2026-05-12,primary,Hall,county,Democratic,Democratic,1806
+2026-05-12,primary,Hall,county,Libertarian,Libertarian,32
+2026-05-12,primary,Hall,county,Legal Marijuana NOW,Legal Marijuana NOW,16
+2026-05-12,primary,Hall,county,Nonpartisan,Nonpartisan (no party ballot),384
+2026-05-12,primary,Hall,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,125
+2026-05-12,primary,Hall,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,158
+2026-05-12,primary,Hall,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,9
+2026-05-12,primary,Hall,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,9
+2026-05-12,primary,Hall,county,Total,Total,7564
+2026-05-12,primary,Hamilton,county,Republican,Republican,1774
+2026-05-12,primary,Hamilton,county,Democratic,Democratic,296
+2026-05-12,primary,Hamilton,county,Libertarian,Libertarian,8
+2026-05-12,primary,Hamilton,county,Legal Marijuana NOW,Legal Marijuana NOW,2
+2026-05-12,primary,Hamilton,county,Nonpartisan,Nonpartisan (no party ballot),91
+2026-05-12,primary,Hamilton,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,15
+2026-05-12,primary,Hamilton,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,27
+2026-05-12,primary,Hamilton,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Hamilton,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,1
+2026-05-12,primary,Hamilton,county,Total,Total,2214
+2026-05-12,primary,Harlan,county,Republican,Republican,736
+2026-05-12,primary,Harlan,county,Democratic,Democratic,80
+2026-05-12,primary,Harlan,county,Libertarian,Libertarian,1
+2026-05-12,primary,Harlan,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Harlan,county,Nonpartisan,Nonpartisan (no party ballot),59
+2026-05-12,primary,Harlan,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,2
+2026-05-12,primary,Harlan,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Harlan,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Harlan,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Harlan,county,Total,Total,879
+2026-05-12,primary,Hayes,county,Republican,Republican,243
+2026-05-12,primary,Hayes,county,Democratic,Democratic,4
+2026-05-12,primary,Hayes,county,Libertarian,Libertarian,0
+2026-05-12,primary,Hayes,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Hayes,county,Nonpartisan,Nonpartisan (no party ballot),6
+2026-05-12,primary,Hayes,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,2
+2026-05-12,primary,Hayes,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Hayes,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Hayes,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Hayes,county,Total,Total,256
+2026-05-12,primary,Hitchcock,county,Republican,Republican,564
+2026-05-12,primary,Hitchcock,county,Democratic,Democratic,48
+2026-05-12,primary,Hitchcock,county,Libertarian,Libertarian,0
+2026-05-12,primary,Hitchcock,county,Legal Marijuana NOW,Legal Marijuana NOW,2
+2026-05-12,primary,Hitchcock,county,Nonpartisan,Nonpartisan (no party ballot),26
+2026-05-12,primary,Hitchcock,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,6
+2026-05-12,primary,Hitchcock,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,2
+2026-05-12,primary,Hitchcock,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Hitchcock,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,1
+2026-05-12,primary,Hitchcock,county,Total,Total,649
+2026-05-12,primary,Holt,county,Republican,Republican,2106
+2026-05-12,primary,Holt,county,Democratic,Democratic,228
+2026-05-12,primary,Holt,county,Libertarian,Libertarian,9
+2026-05-12,primary,Holt,county,Legal Marijuana NOW,Legal Marijuana NOW,2
+2026-05-12,primary,Holt,county,Nonpartisan,Nonpartisan (no party ballot),75
+2026-05-12,primary,Holt,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,16
+2026-05-12,primary,Holt,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,8
+2026-05-12,primary,Holt,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Holt,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Holt,county,Total,Total,2444
+2026-05-12,primary,Hooker,county,Republican,Republican,105
+2026-05-12,primary,Hooker,county,Democratic,Democratic,21
+2026-05-12,primary,Hooker,county,Libertarian,Libertarian,0
+2026-05-12,primary,Hooker,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Hooker,county,Nonpartisan,Nonpartisan (no party ballot),0
+2026-05-12,primary,Hooker,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,1
+2026-05-12,primary,Hooker,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Hooker,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Hooker,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Hooker,county,Total,Total,127
+2026-05-12,primary,Howard,county,Republican,Republican,1583
+2026-05-12,primary,Howard,county,Democratic,Democratic,294
+2026-05-12,primary,Howard,county,Libertarian,Libertarian,9
+2026-05-12,primary,Howard,county,Legal Marijuana NOW,Legal Marijuana NOW,2
+2026-05-12,primary,Howard,county,Nonpartisan,Nonpartisan (no party ballot),110
+2026-05-12,primary,Howard,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,11
+2026-05-12,primary,Howard,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,7
+2026-05-12,primary,Howard,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Howard,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Howard,county,Total,Total,2016
+2026-05-12,primary,Jefferson,county,Republican,Republican,1094
+2026-05-12,primary,Jefferson,county,Democratic,Democratic,282
+2026-05-12,primary,Jefferson,county,Libertarian,Libertarian,6
+2026-05-12,primary,Jefferson,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Jefferson,county,Nonpartisan,Nonpartisan (no party ballot),76
+2026-05-12,primary,Jefferson,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,14
+2026-05-12,primary,Jefferson,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,11
+2026-05-12,primary,Jefferson,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Jefferson,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,2
+2026-05-12,primary,Jefferson,county,Total,Total,1486
+2026-05-12,primary,Johnson,county,Republican,Republican,603
+2026-05-12,primary,Johnson,county,Democratic,Democratic,172
+2026-05-12,primary,Johnson,county,Libertarian,Libertarian,0
+2026-05-12,primary,Johnson,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Johnson,county,Nonpartisan,Nonpartisan (no party ballot),14
+2026-05-12,primary,Johnson,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,15
+2026-05-12,primary,Johnson,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,14
+2026-05-12,primary,Johnson,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Johnson,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Johnson,county,Total,Total,819
+2026-05-12,primary,Kearney,county,Republican,Republican,944
+2026-05-12,primary,Kearney,county,Democratic,Democratic,196
+2026-05-12,primary,Kearney,county,Libertarian,Libertarian,1
+2026-05-12,primary,Kearney,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Kearney,county,Nonpartisan,Nonpartisan (no party ballot),37
+2026-05-12,primary,Kearney,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,5
+2026-05-12,primary,Kearney,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,9
+2026-05-12,primary,Kearney,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Kearney,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Kearney,county,Total,Total,1192
+2026-05-12,primary,Keith,county,Republican,Republican,1678
+2026-05-12,primary,Keith,county,Democratic,Democratic,189
+2026-05-12,primary,Keith,county,Libertarian,Libertarian,3
+2026-05-12,primary,Keith,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Keith,county,Nonpartisan,Nonpartisan (no party ballot),57
+2026-05-12,primary,Keith,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,23
+2026-05-12,primary,Keith,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,18
+2026-05-12,primary,Keith,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Keith,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,2
+2026-05-12,primary,Keith,county,Total,Total,1971
+2026-05-12,primary,Keya Paha,county,Republican,Republican,290
+2026-05-12,primary,Keya Paha,county,Democratic,Democratic,13
+2026-05-12,primary,Keya Paha,county,Libertarian,Libertarian,0
+2026-05-12,primary,Keya Paha,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Keya Paha,county,Nonpartisan,Nonpartisan (no party ballot),1
+2026-05-12,primary,Keya Paha,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Keya Paha,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Keya Paha,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Keya Paha,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Keya Paha,county,Total,Total,304
+2026-05-12,primary,Kimball,county,Republican,Republican,760
+2026-05-12,primary,Kimball,county,Democratic,Democratic,56
+2026-05-12,primary,Kimball,county,Libertarian,Libertarian,4
+2026-05-12,primary,Kimball,county,Legal Marijuana NOW,Legal Marijuana NOW,2
+2026-05-12,primary,Kimball,county,Nonpartisan,Nonpartisan (no party ballot),34
+2026-05-12,primary,Kimball,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,1
+2026-05-12,primary,Kimball,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,5
+2026-05-12,primary,Kimball,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Kimball,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Kimball,county,Total,Total,862
+2026-05-12,primary,Knox,county,Republican,Republican,2490
+2026-05-12,primary,Knox,county,Democratic,Democratic,418
+2026-05-12,primary,Knox,county,Libertarian,Libertarian,9
+2026-05-12,primary,Knox,county,Legal Marijuana NOW,Legal Marijuana NOW,3
+2026-05-12,primary,Knox,county,Nonpartisan,Nonpartisan (no party ballot),183
+2026-05-12,primary,Knox,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,24
+2026-05-12,primary,Knox,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,18
+2026-05-12,primary,Knox,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,3
+2026-05-12,primary,Knox,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,2
+2026-05-12,primary,Knox,county,Total,Total,3150
+2026-05-12,primary,Lancaster,county,Republican,Republican,25578
+2026-05-12,primary,Lancaster,county,Democratic,Democratic,27501
+2026-05-12,primary,Lancaster,county,Libertarian,Libertarian,337
+2026-05-12,primary,Lancaster,county,Legal Marijuana NOW,Legal Marijuana NOW,142
+2026-05-12,primary,Lancaster,county,Nonpartisan,Nonpartisan (no party ballot),1810
+2026-05-12,primary,Lancaster,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,2152
+2026-05-12,primary,Lancaster,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,4965
+2026-05-12,primary,Lancaster,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,114
+2026-05-12,primary,Lancaster,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,245
+2026-05-12,primary,Lancaster,county,Total,Total,62844
+2026-05-12,primary,Lincoln,county,Republican,Republican,4260
+2026-05-12,primary,Lincoln,county,Democratic,Democratic,1180
+2026-05-12,primary,Lincoln,county,Libertarian,Libertarian,30
+2026-05-12,primary,Lincoln,county,Legal Marijuana NOW,Legal Marijuana NOW,10
+2026-05-12,primary,Lincoln,county,Nonpartisan,Nonpartisan (no party ballot),310
+2026-05-12,primary,Lincoln,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,78
+2026-05-12,primary,Lincoln,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,52
+2026-05-12,primary,Lincoln,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,4
+2026-05-12,primary,Lincoln,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,14
+2026-05-12,primary,Lincoln,county,Total,Total,5938
+2026-05-12,primary,Logan,county,Republican,Republican,143
+2026-05-12,primary,Logan,county,Democratic,Democratic,4
+2026-05-12,primary,Logan,county,Libertarian,Libertarian,0
+2026-05-12,primary,Logan,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Logan,county,Nonpartisan,Nonpartisan (no party ballot),3
+2026-05-12,primary,Logan,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Logan,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Logan,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Logan,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Logan,county,Total,Total,150
+2026-05-12,primary,Loup,county,Republican,Republican,272
+2026-05-12,primary,Loup,county,Democratic,Democratic,33
+2026-05-12,primary,Loup,county,Libertarian,Libertarian,1
+2026-05-12,primary,Loup,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Loup,county,Nonpartisan,Nonpartisan (no party ballot),0
+2026-05-12,primary,Loup,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,4
+2026-05-12,primary,Loup,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,2
+2026-05-12,primary,Loup,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Loup,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Loup,county,Total,Total,312
+2026-05-12,primary,Madison,county,Republican,Republican,4393
+2026-05-12,primary,Madison,county,Democratic,Democratic,946
+2026-05-12,primary,Madison,county,Libertarian,Libertarian,34
+2026-05-12,primary,Madison,county,Legal Marijuana NOW,Legal Marijuana NOW,9
+2026-05-12,primary,Madison,county,Nonpartisan,Nonpartisan (no party ballot),19
+2026-05-12,primary,Madison,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,238
+2026-05-12,primary,Madison,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,179
+2026-05-12,primary,Madison,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,7
+2026-05-12,primary,Madison,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,21
+2026-05-12,primary,Madison,county,Total,Total,5846
+2026-05-12,primary,McPherson,county,Republican,Republican,143
+2026-05-12,primary,McPherson,county,Democratic,Democratic,11
+2026-05-12,primary,McPherson,county,Libertarian,Libertarian,1
+2026-05-12,primary,McPherson,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,McPherson,county,Nonpartisan,Nonpartisan (no party ballot),2
+2026-05-12,primary,McPherson,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,McPherson,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,McPherson,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,McPherson,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,McPherson,county,Total,Total,157
+2026-05-12,primary,Merrick,county,Republican,Republican,2317
+2026-05-12,primary,Merrick,county,Democratic,Democratic,263
+2026-05-12,primary,Merrick,county,Libertarian,Libertarian,7
+2026-05-12,primary,Merrick,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Merrick,county,Nonpartisan,Nonpartisan (no party ballot),158
+2026-05-12,primary,Merrick,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Merrick,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Merrick,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Merrick,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Merrick,county,Total,Total,2747
+2026-05-12,primary,Morrill,county,Republican,Republican,1594
+2026-05-12,primary,Morrill,county,Democratic,Democratic,136
+2026-05-12,primary,Morrill,county,Libertarian,Libertarian,3
+2026-05-12,primary,Morrill,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Morrill,county,Nonpartisan,Nonpartisan (no party ballot),68
+2026-05-12,primary,Morrill,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Morrill,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Morrill,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Morrill,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Morrill,county,Total,Total,1802
+2026-05-12,primary,Nance,county,Republican,Republican,470
+2026-05-12,primary,Nance,county,Democratic,Democratic,109
+2026-05-12,primary,Nance,county,Libertarian,Libertarian,2
+2026-05-12,primary,Nance,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Nance,county,Nonpartisan,Nonpartisan (no party ballot),5
+2026-05-12,primary,Nance,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,4
+2026-05-12,primary,Nance,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,5
+2026-05-12,primary,Nance,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Nance,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Nance,county,Total,Total,595
+2026-05-12,primary,Nemaha,county,Republican,Republican,1158
+2026-05-12,primary,Nemaha,county,Democratic,Democratic,306
+2026-05-12,primary,Nemaha,county,Libertarian,Libertarian,15
+2026-05-12,primary,Nemaha,county,Legal Marijuana NOW,Legal Marijuana NOW,4
+2026-05-12,primary,Nemaha,county,Nonpartisan,Nonpartisan (no party ballot),103
+2026-05-12,primary,Nemaha,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,31
+2026-05-12,primary,Nemaha,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,15
+2026-05-12,primary,Nemaha,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,1
+2026-05-12,primary,Nemaha,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Nemaha,county,Total,Total,1633
+2026-05-12,primary,Nuckolls,county,Republican,Republican,466
+2026-05-12,primary,Nuckolls,county,Democratic,Democratic,110
+2026-05-12,primary,Nuckolls,county,Libertarian,Libertarian,4
+2026-05-12,primary,Nuckolls,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Nuckolls,county,Nonpartisan,Nonpartisan (no party ballot),20
+2026-05-12,primary,Nuckolls,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,2
+2026-05-12,primary,Nuckolls,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,3
+2026-05-12,primary,Nuckolls,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Nuckolls,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Nuckolls,county,Total,Total,605
+2026-05-12,primary,Otoe,county,Republican,Republican,1743
+2026-05-12,primary,Otoe,county,Democratic,Democratic,656
+2026-05-12,primary,Otoe,county,Libertarian,Libertarian,12
+2026-05-12,primary,Otoe,county,Legal Marijuana NOW,Legal Marijuana NOW,6
+2026-05-12,primary,Otoe,county,Nonpartisan,Nonpartisan (no party ballot),94
+2026-05-12,primary,Otoe,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,49
+2026-05-12,primary,Otoe,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,58
+2026-05-12,primary,Otoe,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,3
+2026-05-12,primary,Otoe,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,2
+2026-05-12,primary,Otoe,county,Total,Total,2623
+2026-05-12,primary,Pawnee,county,Republican,Republican,422
+2026-05-12,primary,Pawnee,county,Democratic,Democratic,109
+2026-05-12,primary,Pawnee,county,Libertarian,Libertarian,0
+2026-05-12,primary,Pawnee,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Pawnee,county,Nonpartisan,Nonpartisan (no party ballot),31
+2026-05-12,primary,Pawnee,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,10
+2026-05-12,primary,Pawnee,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Pawnee,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Pawnee,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Pawnee,county,Total,Total,573
+2026-05-12,primary,Perkins,county,Republican,Republican,496
+2026-05-12,primary,Perkins,county,Democratic,Democratic,54
+2026-05-12,primary,Perkins,county,Libertarian,Libertarian,0
+2026-05-12,primary,Perkins,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Perkins,county,Nonpartisan,Nonpartisan (no party ballot),24
+2026-05-12,primary,Perkins,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,9
+2026-05-12,primary,Perkins,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,2
+2026-05-12,primary,Perkins,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,1
+2026-05-12,primary,Perkins,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Perkins,county,Total,Total,586
+2026-05-12,primary,Phelps,county,Republican,Republican,1927
+2026-05-12,primary,Phelps,county,Democratic,Democratic,247
+2026-05-12,primary,Phelps,county,Libertarian,Libertarian,11
+2026-05-12,primary,Phelps,county,Legal Marijuana NOW,Legal Marijuana NOW,3
+2026-05-12,primary,Phelps,county,Nonpartisan,Nonpartisan (no party ballot),74
+2026-05-12,primary,Phelps,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,15
+2026-05-12,primary,Phelps,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,11
+2026-05-12,primary,Phelps,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Phelps,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Phelps,county,Total,Total,2288
+2026-05-12,primary,Pierce,county,Republican,Republican,2095
+2026-05-12,primary,Pierce,county,Democratic,Democratic,175
+2026-05-12,primary,Pierce,county,Libertarian,Libertarian,9
+2026-05-12,primary,Pierce,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Pierce,county,Nonpartisan,Nonpartisan (no party ballot),184
+2026-05-12,primary,Pierce,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,7
+2026-05-12,primary,Pierce,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,4
+2026-05-12,primary,Pierce,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Pierce,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Pierce,county,Total,Total,2474
+2026-05-12,primary,Platte,county,Republican,Republican,3772
+2026-05-12,primary,Platte,county,Democratic,Democratic,866
+2026-05-12,primary,Platte,county,Libertarian,Libertarian,21
+2026-05-12,primary,Platte,county,Legal Marijuana NOW,Legal Marijuana NOW,8
+2026-05-12,primary,Platte,county,Nonpartisan,Nonpartisan (no party ballot),162
+2026-05-12,primary,Platte,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,47
+2026-05-12,primary,Platte,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,34
+2026-05-12,primary,Platte,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,4
+2026-05-12,primary,Platte,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,4
+2026-05-12,primary,Platte,county,Total,Total,4918
+2026-05-12,primary,Polk,county,Republican,Republican,1291
+2026-05-12,primary,Polk,county,Democratic,Democratic,175
+2026-05-12,primary,Polk,county,Libertarian,Libertarian,8
+2026-05-12,primary,Polk,county,Legal Marijuana NOW,Legal Marijuana NOW,3
+2026-05-12,primary,Polk,county,Nonpartisan,Nonpartisan (no party ballot),83
+2026-05-12,primary,Polk,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,12
+2026-05-12,primary,Polk,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,5
+2026-05-12,primary,Polk,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Polk,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Polk,county,Total,Total,1577
+2026-05-12,primary,Red Willow,county,Republican,Republican,2191
+2026-05-12,primary,Red Willow,county,Democratic,Democratic,317
+2026-05-12,primary,Red Willow,county,Libertarian,Libertarian,19
+2026-05-12,primary,Red Willow,county,Legal Marijuana NOW,Legal Marijuana NOW,10
+2026-05-12,primary,Red Willow,county,Nonpartisan,Nonpartisan (no party ballot),166
+2026-05-12,primary,Red Willow,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,45
+2026-05-12,primary,Red Willow,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Red Willow,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Red Willow,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Red Willow,county,Total,Total,2748
+2026-05-12,primary,Richardson,county,Republican,Republican,1399
+2026-05-12,primary,Richardson,county,Democratic,Democratic,377
+2026-05-12,primary,Richardson,county,Libertarian,Libertarian,8
+2026-05-12,primary,Richardson,county,Legal Marijuana NOW,Legal Marijuana NOW,3
+2026-05-12,primary,Richardson,county,Nonpartisan,Nonpartisan (no party ballot),127
+2026-05-12,primary,Richardson,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,13
+2026-05-12,primary,Richardson,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,11
+2026-05-12,primary,Richardson,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Richardson,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,1
+2026-05-12,primary,Richardson,county,Total,Total,1939
+2026-05-12,primary,Rock,county,Republican,Republican,477
+2026-05-12,primary,Rock,county,Democratic,Democratic,25
+2026-05-12,primary,Rock,county,Libertarian,Libertarian,0
+2026-05-12,primary,Rock,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Rock,county,Nonpartisan,Nonpartisan (no party ballot),9
+2026-05-12,primary,Rock,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,1
+2026-05-12,primary,Rock,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Rock,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Rock,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Rock,county,Total,Total,513
+2026-05-12,primary,Saline,county,Republican,Republican,1128
+2026-05-12,primary,Saline,county,Democratic,Democratic,633
+2026-05-12,primary,Saline,county,Libertarian,Libertarian,13
+2026-05-12,primary,Saline,county,Legal Marijuana NOW,Legal Marijuana NOW,6
+2026-05-12,primary,Saline,county,Nonpartisan,Nonpartisan (no party ballot),111
+2026-05-12,primary,Saline,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,14
+2026-05-12,primary,Saline,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,30
+2026-05-12,primary,Saline,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,1
+2026-05-12,primary,Saline,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Saline,county,Total,Total,1936
+2026-05-12,primary,Sarpy,county,Republican,Republican,12042
+2026-05-12,primary,Sarpy,county,Democratic,Democratic,9713
+2026-05-12,primary,Sarpy,county,Libertarian,Libertarian,148
+2026-05-12,primary,Sarpy,county,Legal Marijuana NOW,Legal Marijuana NOW,64
+2026-05-12,primary,Sarpy,county,Nonpartisan,Nonpartisan (no party ballot),825
+2026-05-12,primary,Sarpy,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,641
+2026-05-12,primary,Sarpy,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1872
+2026-05-12,primary,Sarpy,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,45
+2026-05-12,primary,Sarpy,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,75
+2026-05-12,primary,Sarpy,county,Total,Total,25425
+2026-05-12,primary,Saunders,county,Republican,Republican,2296
+2026-05-12,primary,Saunders,county,Democratic,Democratic,885
+2026-05-12,primary,Saunders,county,Libertarian,Libertarian,12
+2026-05-12,primary,Saunders,county,Legal Marijuana NOW,Legal Marijuana NOW,3
+2026-05-12,primary,Saunders,county,Nonpartisan,Nonpartisan (no party ballot),120
+2026-05-12,primary,Saunders,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,21
+2026-05-12,primary,Saunders,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,99
+2026-05-12,primary,Saunders,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Saunders,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Saunders,county,Total,Total,3436
+2026-05-12,primary,Scotts Bluff,county,Republican,Republican,2778
+2026-05-12,primary,Scotts Bluff,county,Democratic,Democratic,872
+2026-05-12,primary,Scotts Bluff,county,Libertarian,Libertarian,11
+2026-05-12,primary,Scotts Bluff,county,Legal Marijuana NOW,Legal Marijuana NOW,8
+2026-05-12,primary,Scotts Bluff,county,Nonpartisan,Nonpartisan (no party ballot),204
+2026-05-12,primary,Scotts Bluff,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,38
+2026-05-12,primary,Scotts Bluff,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,57
+2026-05-12,primary,Scotts Bluff,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,3
+2026-05-12,primary,Scotts Bluff,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,4
+2026-05-12,primary,Scotts Bluff,county,Total,Total,3975
+2026-05-12,primary,Seward,county,Republican,Republican,2205
+2026-05-12,primary,Seward,county,Democratic,Democratic,642
+2026-05-12,primary,Seward,county,Libertarian,Libertarian,21
+2026-05-12,primary,Seward,county,Legal Marijuana NOW,Legal Marijuana NOW,4
+2026-05-12,primary,Seward,county,Nonpartisan,Nonpartisan (no party ballot),135
+2026-05-12,primary,Seward,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,65
+2026-05-12,primary,Seward,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,52
+2026-05-12,primary,Seward,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Seward,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Seward,county,Total,Total,3124
+2026-05-12,primary,Sheridan,county,Republican,Republican,651
+2026-05-12,primary,Sheridan,county,Democratic,Democratic,66
+2026-05-12,primary,Sheridan,county,Libertarian,Libertarian,0
+2026-05-12,primary,Sheridan,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Sheridan,county,Nonpartisan,Nonpartisan (no party ballot),26
+2026-05-12,primary,Sheridan,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,5
+2026-05-12,primary,Sheridan,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,2
+2026-05-12,primary,Sheridan,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Sheridan,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Sheridan,county,Total,Total,751
+2026-05-12,primary,Sherman,county,Republican,Republican,488
+2026-05-12,primary,Sherman,county,Democratic,Democratic,165
+2026-05-12,primary,Sherman,county,Libertarian,Libertarian,1
+2026-05-12,primary,Sherman,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Sherman,county,Nonpartisan,Nonpartisan (no party ballot),11
+2026-05-12,primary,Sherman,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,10
+2026-05-12,primary,Sherman,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,6
+2026-05-12,primary,Sherman,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Sherman,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,2
+2026-05-12,primary,Sherman,county,Total,Total,683
+2026-05-12,primary,Sioux,county,Republican,Republican,191
+2026-05-12,primary,Sioux,county,Democratic,Democratic,20
+2026-05-12,primary,Sioux,county,Libertarian,Libertarian,0
+2026-05-12,primary,Sioux,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Sioux,county,Nonpartisan,Nonpartisan (no party ballot),0
+2026-05-12,primary,Sioux,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Sioux,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,4
+2026-05-12,primary,Sioux,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Sioux,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Sioux,county,Total,Total,215
+2026-05-12,primary,Stanton,county,Republican,Republican,2072
+2026-05-12,primary,Stanton,county,Democratic,Democratic,195
+2026-05-12,primary,Stanton,county,Libertarian,Libertarian,3
+2026-05-12,primary,Stanton,county,Legal Marijuana NOW,Legal Marijuana NOW,2
+2026-05-12,primary,Stanton,county,Nonpartisan,Nonpartisan (no party ballot),85
+2026-05-12,primary,Stanton,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,4
+2026-05-12,primary,Stanton,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,1
+2026-05-12,primary,Stanton,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Stanton,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Stanton,county,Total,Total,2362
+2026-05-12,primary,Thayer,county,Republican,Republican,1086
+2026-05-12,primary,Thayer,county,Democratic,Democratic,208
+2026-05-12,primary,Thayer,county,Libertarian,Libertarian,3
+2026-05-12,primary,Thayer,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Thayer,county,Nonpartisan,Nonpartisan (no party ballot),65
+2026-05-12,primary,Thayer,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,2
+2026-05-12,primary,Thayer,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,4
+2026-05-12,primary,Thayer,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Thayer,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Thayer,county,Total,Total,1368
+2026-05-12,primary,Thomas,county,Republican,Republican,194
+2026-05-12,primary,Thomas,county,Democratic,Democratic,5
+2026-05-12,primary,Thomas,county,Libertarian,Libertarian,0
+2026-05-12,primary,Thomas,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Thomas,county,Nonpartisan,Nonpartisan (no party ballot),7
+2026-05-12,primary,Thomas,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,4
+2026-05-12,primary,Thomas,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Thomas,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Thomas,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Thomas,county,Total,Total,211
+2026-05-12,primary,Thurston,county,Republican,Republican,352
+2026-05-12,primary,Thurston,county,Democratic,Democratic,201
+2026-05-12,primary,Thurston,county,Libertarian,Libertarian,4
+2026-05-12,primary,Thurston,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Thurston,county,Nonpartisan,Nonpartisan (no party ballot),21
+2026-05-12,primary,Thurston,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Thurston,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,10
+2026-05-12,primary,Thurston,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Thurston,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Thurston,county,Total,Total,589
+2026-05-12,primary,Valley,county,Republican,Republican,911
+2026-05-12,primary,Valley,county,Democratic,Democratic,141
+2026-05-12,primary,Valley,county,Libertarian,Libertarian,0
+2026-05-12,primary,Valley,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Valley,county,Nonpartisan,Nonpartisan (no party ballot),34
+2026-05-12,primary,Valley,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,10
+2026-05-12,primary,Valley,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,4
+2026-05-12,primary,Valley,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Valley,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Valley,county,Total,Total,1101
+2026-05-12,primary,Washington,county,Republican,Republican,3399
+2026-05-12,primary,Washington,county,Democratic,Democratic,889
+2026-05-12,primary,Washington,county,Libertarian,Libertarian,24
+2026-05-12,primary,Washington,county,Legal Marijuana NOW,Legal Marijuana NOW,4
+2026-05-12,primary,Washington,county,Nonpartisan,Nonpartisan (no party ballot),321
+2026-05-12,primary,Washington,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,46
+2026-05-12,primary,Washington,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,47
+2026-05-12,primary,Washington,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Washington,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,1
+2026-05-12,primary,Washington,county,Total,Total,4731
+2026-05-12,primary,Wayne,county,Republican,Republican,1133
+2026-05-12,primary,Wayne,county,Democratic,Democratic,294
+2026-05-12,primary,Wayne,county,Libertarian,Libertarian,5
+2026-05-12,primary,Wayne,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,Wayne,county,Nonpartisan,Nonpartisan (no party ballot),64
+2026-05-12,primary,Wayne,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,18
+2026-05-12,primary,Wayne,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,20
+2026-05-12,primary,Wayne,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Wayne,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,1
+2026-05-12,primary,Wayne,county,Total,Total,1536
+2026-05-12,primary,Webster,county,Republican,Republican,605
+2026-05-12,primary,Webster,county,Democratic,Democratic,98
+2026-05-12,primary,Webster,county,Libertarian,Libertarian,6
+2026-05-12,primary,Webster,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Webster,county,Nonpartisan,Nonpartisan (no party ballot),39
+2026-05-12,primary,Webster,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,8
+2026-05-12,primary,Webster,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,4
+2026-05-12,primary,Webster,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Webster,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Webster,county,Total,Total,760
+2026-05-12,primary,Wheeler,county,Republican,Republican,286
+2026-05-12,primary,Wheeler,county,Democratic,Democratic,23
+2026-05-12,primary,Wheeler,county,Libertarian,Libertarian,1
+2026-05-12,primary,Wheeler,county,Legal Marijuana NOW,Legal Marijuana NOW,0
+2026-05-12,primary,Wheeler,county,Nonpartisan,Nonpartisan (no party ballot),8
+2026-05-12,primary,Wheeler,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,0
+2026-05-12,primary,Wheeler,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,0
+2026-05-12,primary,Wheeler,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,Wheeler,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,Wheeler,county,Total,Total,318
+2026-05-12,primary,York,county,Republican,Republican,1841
+2026-05-12,primary,York,county,Democratic,Democratic,332
+2026-05-12,primary,York,county,Libertarian,Libertarian,8
+2026-05-12,primary,York,county,Legal Marijuana NOW,Legal Marijuana NOW,1
+2026-05-12,primary,York,county,Nonpartisan,Nonpartisan (no party ballot),109
+2026-05-12,primary,York,county,Nonpartisan (Republican ballot),Nonpartisan Republican*,27
+2026-05-12,primary,York,county,Nonpartisan (Democratic ballot),Nonpartisan Democratic*,32
+2026-05-12,primary,York,county,Nonpartisan (Libertarian ballot),Nonpartisan Libertarian*,0
+2026-05-12,primary,York,county,Nonpartisan (Legal Marijuana NOW ballot),Nonpartisan Legal Marijuana NOW*,0
+2026-05-12,primary,York,county,Total,Total,2350

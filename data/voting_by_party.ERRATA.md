@@ -5,9 +5,9 @@ the extraction. Companion datasets: `voter_registration.csv`, `voting_by_method.
 
 ## What the dataset is
 
-Ballots cast in each **primary election, 2000–2024** (13 elections), by county and by the party category
+Ballots cast in each **primary election, 2000–2026** (14 elections), by county and by the party category
 the voter appears under, from the "Total Voting by Party" table of each Secretary of State canvass book
-(archived in `pdfs/`). One row per election × jurisdiction × party. 7,426 rows.
+(archived in `pdfs/`). One row per election × jurisdiction × party. 8,366 rows.
 
 **Primary elections only.** General-election books have no by-party table (general ballots are not party
 ballots), so there are no general-election rows.
@@ -43,13 +43,16 @@ excluding `Statewide`.**
   **To compare Republican turnout across years, decide whether to include the 2024
   "Nonpartisan (Republican ballot)" voters** (who could vote only in two federal races); the 2024
   `Republican` column alone is the closest like-for-like with earlier years.
+* **2026 uses the same ten columns as 2024**, with one difference in the footnote: the Democratic and Libertarian
+  parties opened their 2026 primaries to nonpartisans, while for the Republican **and Legal Marijuana NOW** parties
+  nonpartisans could vote only for U.S. Senate and U.S. House. The same like-for-like caution applies.
 * **The set of parties differs by election** (e.g. Green and Nebraska parties in 2002–2008; Americans Elect
   in 2012; Natural Law in 2000; Legal Marijuana NOW from 2022). A party a book doesn't print has no rows.
 * Party names are standardized: "Democrat" → `Democratic`; the older "Nebraska" party is `Nebraska Party`.
 
 ## How it was built
 
-* **2002 through 2024 primaries (11 elections):** text-layer PDFs; `extract_voting_by_party.py` locates
+* **2002 through 2026 primaries (12 elections):** text-layer PDFs; `extract_voting_by_party.py` locates
   columns by header position. The 2024 table's header is wrapped across many lines, so its ten column
   positions are fixed in the script from the page.
 * **2000 and 2006 primaries (2 elections):** scanned images. OCR candidates (`ocr_voting_by_party.py`; the
@@ -62,7 +65,7 @@ excluding `Statewide`.**
 
 Per election: 93 counties; each row's parties sum to its `Total`; county rows sum to `Statewide` for
 every party; no two counties with identical numbers (this caught OCR attaching Sarpy's numbers to Saunders
-in the 2006 primary, fixed by hand). All 13 elections pass, except the source inconsistency below.
+in the 2006 primary, fixed by hand). All 14 elections pass, except the source inconsistency below.
 
 ## Source inconsistencies and special cases
 

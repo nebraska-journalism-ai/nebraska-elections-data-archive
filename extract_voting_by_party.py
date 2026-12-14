@@ -88,7 +88,7 @@ def extract(stem):
         if unresolved:
             raise RuntimeError(f"{stem}: unresolved counties {unresolved}")
         return rows, cols, printed
-    fixed = COLS_2024 if stem == "2024_primary" else None
+    fixed = COLS_2024 if stem in ("2024_primary", "2026_primary") else None  # same ten columns
     cols, printed, rows, seen = None, {}, [], set()
     anchors = None
     for pno, lines in find_pages(PDF_DIR / f"{stem}.pdf"):

@@ -5,10 +5,10 @@ the extraction, so a later researcher doesn't have to rediscover them.
 
 ## What the dataset is
 
-Registered voters by county and party for every Nebraska **primary and general election, 2000–2024, plus the 2026 general**
-(27 elections; the 2026 primary is not in the archive yet), taken from the "Number of Registered Voters" table in each Nebraska Secretary of State
+Registered voters by county and party for every Nebraska **primary and general election, 2000–2026**
+(28 elections), taken from the "Number of Registered Voters" table in each Nebraska Secretary of State
 canvass book (the "Official Results" PDFs at <https://sos.nebraska.gov/previous-elections>, archived in
-`pdfs/`). One row per election × jurisdiction × party. 15,223 rows.
+`pdfs/`). One row per election × jurisdiction × party. 15,787 rows.
 
 | column | meaning |
 |---|---|
@@ -29,7 +29,7 @@ state used for that election, not a single date-stamped statewide file.
 
 ## How it was built
 
-* **2002 primary through 2026 general (22 elections):** the PDFs have a text layer.
+* **2002 primary through 2026 general (23 elections):** the PDFs have a text layer.
   `extract_voter_registration.py` locates each table's columns by the x-position of the header words and
   assigns each number to a column. The 2026 general sets its headings vertically, so its nine columns are listed
   in the script in print order (checked against the page image).
@@ -42,7 +42,7 @@ state used for that election, not a single date-stamped statewide file.
 ## Validation performed
 
 For every election: exactly 93 counties; each row's party counts sum to its `Total`; the county rows sum to
-the `Statewide` row for every party column and for `Total`. All 27 elections pass, except the items listed
+the `Statewide` row for every party column and for `Total`. All 28 elections pass, except the items listed
 below under "Source inconsistencies". Precinct counts are checked the same way (county sum vs. statewide)
 and reported as warnings.
 

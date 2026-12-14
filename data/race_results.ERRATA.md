@@ -1,15 +1,15 @@
 # ERRATA: `race_results.csv`
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
-and every known limitation. **This dataset is partial: 22 of 27 elections, and only statewide, federal and
+and every known limitation. **This dataset is partial: 23 of 28 elections, and only statewide, federal and
 legislative offices.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 52,878 rows,
-1,019 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 56,341 rows,
+1,075 races.
 
 | column | meaning |
 |---|---|
@@ -31,7 +31,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `party` | the candidate's party as printed (`Republican`, `Democratic`, `Libertarian`, `By Petition`, ...); empty for nonpartisan offices (Legislature, Regents, State Board of Education) and write-ins. **In primaries, where the book prints no per-candidate party, it is set to the `primary_ballot`** |
 | `candidate_as_printed` | the heading text for that column, kept so you can re-derive the above |
 | `is_write_in` | `True` for "Write-In Scatterings" rows. These are the sum of all write-in votes, not a person |
-| `winner` | `True`/`False` only in the 2024 and 2026 generals, the books that mark winners (a check mark). **Empty in every other election; empty means unknown, not "lost"** |
+| `winner` | `True`/`False` only in the 2024 general and the 2026 primary and general, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"** |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
 | `total_derived` | `True` for 57 rows where the book prints no Total row (see below) |
@@ -56,7 +56,7 @@ boards, and ballot measures. Special elections are not in the archive at all.
 Included (every check passes, apart from the five source issues listed below):
 
 2002 primary; 2004 primary and general; 2006 general; 2008 general; 2010 primary and general; 2012 primary and general; 2014
-primary and general; 2016, 2018, 2020, 2022 and 2024 primaries and generals; 2026 general.
+primary and general; 2016, 2018, 2020, 2022, 2024 and 2026 primaries and generals.
 
 **Not yet included**, and why:
 
@@ -92,7 +92,7 @@ Nothing from those books is in the CSV. Their absence says nothing about the res
 
 ## Corrections to earlier releases
 
-Three defects in the first published versions of this file were found and fixed:
+Four defects in the first published versions of this file were found and fixed:
 
 * **2010 general:** a ballot measure (For / Against) was filed under `State Treasurer`; those 188 rows are removed.
 * **Voter groups:** a label fragment such as "Democratic Party" in 2014-2024 primaries was mistaken for a voter-group
@@ -122,15 +122,21 @@ Residual risk: a mis-read digit that the sum check cannot see (two offsetting er
 and candidate names read by OCR on the non-transcribed pages (statewide races, Senate, House Districts 1 and 2,
 Governor) were checked by eye against the images but not exhaustively.
 
-## 2026 general
+## 2026
 
-* The 2026 primary is **not** in the archive yet, so 2026 has no primary rows in any dataset.
-* The book prints no write-in columns for these races, so there are no `is_write_in` rows for 2026. Candidate
-  vote shares computed from this file therefore exclude any write-ins.
+* **Write-ins.** The general book prints no write-in columns, so there are no `is_write_in` rows for the 2026
+  general and vote shares exclude any write-ins. The primary prints them only where they were counted (Legislative
+  District 12).
+* **University Regents District 4** is headed "Six Year Term" in the primary book and "Four Year Term" in the general
+  book. Both are kept as printed, so the two `race_id` values differ in the term.
 * Judicial retention, local contests and the ballot measures (Amendment 1, Initiatives 440-442) are not extracted.
-* New party labels: `Nebraska Working People` and `America First`.
-* The book's "Reported Problems" page notes that some ballot styles omitted two local contests (ESU 7 District 7 in
-  Butler County, Upper Republican NRD At Large in Dundy County); neither is in scope here.
+* New party labels in the general: `Nebraska Working People` and `America First`.
+* Each book's "Reported Problems" page describes ballot-style errors in local contests (general: ESU 7 District 7 in
+  Butler County and the Upper Republican NRD At Large seat in Dundy County; primary: Learning Community Subcouncil 1
+  in Washington County). None is in scope here.
+
+* **Legal Marijuana NOW primaries:** that party's nomination heading was not recognized, so its 2022 and 2024 primary
+  races had an empty `primary_ballot` and `party`. Both are now filled, which changes those rows' `race_id`.
 
 ## Judgment calls
 

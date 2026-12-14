@@ -19,7 +19,7 @@ ROOT = Path(__file__).parent
 PDF_DIR = ROOT / "pdfs"
 
 ELECTIONS = {  # pdf stem -> election date
-    "2026_general": "2026-11-03",
+    "2026_primary": "2026-05-12", "2026_general": "2026-11-03",
     "2024_primary": "2024-05-14", "2024_general": "2024-11-05",
     "2022_primary": "2022-05-10", "2022_general": "2022-11-08",
     "2020_primary": "2020-05-12", "2020_general": "2020-11-03",

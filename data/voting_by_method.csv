@@ -12783,6 +12783,570 @@ election_date,election_type,jurisdiction,jurisdiction_type,method,method_as_prin
 2024-11-05,general,York,county,Military & Overseas,Military & Overseas,TRUE,21
 2024-11-05,general,York,county,New/Former Resident,New/Former Resident,TRUE,1
 2024-11-05,general,York,county,Total,Total Voting,TRUE,7154
+2026-05-12,primary,Statewide,state,Polling Place,Polling Place,TRUE,194011
+2026-05-12,primary,Statewide,state,Early/Absentee,Early Voting,TRUE,135374
+2026-05-12,primary,Statewide,state,All Mail Precincts,All Mail Precincts,TRUE,27375
+2026-05-12,primary,Statewide,state,Provisional,Provisional Ballot,TRUE,1530
+2026-05-12,primary,Statewide,state,Military & Overseas,Military & Overseas,TRUE,248
+2026-05-12,primary,Statewide,state,Total,Total Voting,TRUE,358538
+2026-05-12,primary,Adams,county,Polling Place,Polling Place,TRUE,4011
+2026-05-12,primary,Adams,county,Early/Absentee,Early Voting,TRUE,2102
+2026-05-12,primary,Adams,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Adams,county,Provisional,Provisional Ballot,TRUE,14
+2026-05-12,primary,Adams,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Adams,county,Total,Total Voting,TRUE,6128
+2026-05-12,primary,Antelope,county,Polling Place,Polling Place,TRUE,1693
+2026-05-12,primary,Antelope,county,Early/Absentee,Early Voting,TRUE,115
+2026-05-12,primary,Antelope,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Antelope,county,Provisional,Provisional Ballot,TRUE,4
+2026-05-12,primary,Antelope,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Antelope,county,Total,Total Voting,TRUE,1812
+2026-05-12,primary,Arthur,county,Polling Place,Polling Place,TRUE,149
+2026-05-12,primary,Arthur,county,Early/Absentee,Early Voting,TRUE,13
+2026-05-12,primary,Arthur,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Arthur,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Arthur,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Arthur,county,Total,Total Voting,TRUE,162
+2026-05-12,primary,Banner,county,Polling Place,Polling Place,TRUE,160
+2026-05-12,primary,Banner,county,Early/Absentee,Early Voting,TRUE,11
+2026-05-12,primary,Banner,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Banner,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Banner,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Banner,county,Total,Total Voting,TRUE,171
+2026-05-12,primary,Blaine,county,Polling Place,Polling Place,TRUE,111
+2026-05-12,primary,Blaine,county,Early/Absentee,Early Voting,TRUE,16
+2026-05-12,primary,Blaine,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Blaine,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Blaine,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Blaine,county,Total,Total Voting,TRUE,129
+2026-05-12,primary,Boone,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Boone,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Boone,county,All Mail Precincts,All Mail Precincts,TRUE,2046
+2026-05-12,primary,Boone,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Boone,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Boone,county,Total,Total Voting,TRUE,2046
+2026-05-12,primary,Box Butte,county,Polling Place,Polling Place,TRUE,1073
+2026-05-12,primary,Box Butte,county,Early/Absentee,Early Voting,TRUE,207
+2026-05-12,primary,Box Butte,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Box Butte,county,Provisional,Provisional Ballot,TRUE,7
+2026-05-12,primary,Box Butte,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Box Butte,county,Total,Total Voting,TRUE,1287
+2026-05-12,primary,Boyd,county,Polling Place,Polling Place,TRUE,433
+2026-05-12,primary,Boyd,county,Early/Absentee,Early Voting,TRUE,49
+2026-05-12,primary,Boyd,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Boyd,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Boyd,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Boyd,county,Total,Total Voting,TRUE,482
+2026-05-12,primary,Brown,county,Polling Place,Polling Place,TRUE,1000
+2026-05-12,primary,Brown,county,Early/Absentee,Early Voting,TRUE,126
+2026-05-12,primary,Brown,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Brown,county,Provisional,Provisional Ballot,TRUE,3
+2026-05-12,primary,Brown,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Brown,county,Total,Total Voting,TRUE,1130
+2026-05-12,primary,Buffalo,county,Polling Place,Polling Place,TRUE,6024
+2026-05-12,primary,Buffalo,county,Early/Absentee,Early Voting,TRUE,1271
+2026-05-12,primary,Buffalo,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Buffalo,county,Provisional,Provisional Ballot,TRUE,25
+2026-05-12,primary,Buffalo,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-05-12,primary,Buffalo,county,Total,Total Voting,TRUE,7322
+2026-05-12,primary,Burt,county,Polling Place,Polling Place,TRUE,1548
+2026-05-12,primary,Burt,county,Early/Absentee,Early Voting,TRUE,170
+2026-05-12,primary,Burt,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Burt,county,Provisional,Provisional Ballot,TRUE,3
+2026-05-12,primary,Burt,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Burt,county,Total,Total Voting,TRUE,1721
+2026-05-12,primary,Butler,county,Polling Place,Polling Place,TRUE,1985
+2026-05-12,primary,Butler,county,Early/Absentee,Early Voting,TRUE,211
+2026-05-12,primary,Butler,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Butler,county,Provisional,Provisional Ballot,TRUE,4
+2026-05-12,primary,Butler,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Butler,county,Total,Total Voting,TRUE,2200
+2026-05-12,primary,Cass,county,Polling Place,Polling Place,TRUE,3739
+2026-05-12,primary,Cass,county,Early/Absentee,Early Voting,TRUE,2148
+2026-05-12,primary,Cass,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Cass,county,Provisional,Provisional Ballot,TRUE,9
+2026-05-12,primary,Cass,county,Military & Overseas,Military & Overseas,TRUE,5
+2026-05-12,primary,Cass,county,Total,Total Voting,TRUE,5901
+2026-05-12,primary,Cedar,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Cedar,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Cedar,county,All Mail Precincts,All Mail Precincts,TRUE,2412
+2026-05-12,primary,Cedar,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Cedar,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Cedar,county,Total,Total Voting,TRUE,2412
+2026-05-12,primary,Chase,county,Polling Place,Polling Place,TRUE,834
+2026-05-12,primary,Chase,county,Early/Absentee,Early Voting,TRUE,117
+2026-05-12,primary,Chase,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Chase,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Chase,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Chase,county,Total,Total Voting,TRUE,952
+2026-05-12,primary,Cherry,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Cherry,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Cherry,county,All Mail Precincts,All Mail Precincts,TRUE,1990
+2026-05-12,primary,Cherry,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Cherry,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Cherry,county,Total,Total Voting,TRUE,1990
+2026-05-12,primary,Cheyenne,county,Polling Place,Polling Place,TRUE,1268
+2026-05-12,primary,Cheyenne,county,Early/Absentee,Early Voting,TRUE,247
+2026-05-12,primary,Cheyenne,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Cheyenne,county,Provisional,Provisional Ballot,TRUE,8
+2026-05-12,primary,Cheyenne,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Cheyenne,county,Total,Total Voting,TRUE,1523
+2026-05-12,primary,Clay,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Clay,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Clay,county,All Mail Precincts,All Mail Precincts,TRUE,2185
+2026-05-12,primary,Clay,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Clay,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Clay,county,Total,Total Voting,TRUE,2186
+2026-05-12,primary,Colfax,county,Polling Place,Polling Place,TRUE,1075
+2026-05-12,primary,Colfax,county,Early/Absentee,Early Voting,TRUE,117
+2026-05-12,primary,Colfax,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Colfax,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Colfax,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Colfax,county,Total,Total Voting,TRUE,1192
+2026-05-12,primary,Cuming,county,Polling Place,Polling Place,TRUE,885
+2026-05-12,primary,Cuming,county,Early/Absentee,Early Voting,TRUE,390
+2026-05-12,primary,Cuming,county,All Mail Precincts,All Mail Precincts,TRUE,252
+2026-05-12,primary,Cuming,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Cuming,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Cuming,county,Total,Total Voting,TRUE,1529
+2026-05-12,primary,Custer,county,Polling Place,Polling Place,TRUE,1514
+2026-05-12,primary,Custer,county,Early/Absentee,Early Voting,TRUE,151
+2026-05-12,primary,Custer,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Custer,county,Provisional,Provisional Ballot,TRUE,6
+2026-05-12,primary,Custer,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Custer,county,Total,Total Voting,TRUE,1671
+2026-05-12,primary,Dakota,county,Polling Place,Polling Place,TRUE,1462
+2026-05-12,primary,Dakota,county,Early/Absentee,Early Voting,TRUE,127
+2026-05-12,primary,Dakota,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Dakota,county,Provisional,Provisional Ballot,TRUE,4
+2026-05-12,primary,Dakota,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Dakota,county,Total,Total Voting,TRUE,1593
+2026-05-12,primary,Dawes,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Dawes,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Dawes,county,All Mail Precincts,All Mail Precincts,TRUE,1802
+2026-05-12,primary,Dawes,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Dawes,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Dawes,county,Total,Total Voting,TRUE,1803
+2026-05-12,primary,Dawson,county,Polling Place,Polling Place,TRUE,2166
+2026-05-12,primary,Dawson,county,Early/Absentee,Early Voting,TRUE,223
+2026-05-12,primary,Dawson,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Dawson,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Dawson,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Dawson,county,Total,Total Voting,TRUE,2389
+2026-05-12,primary,Deuel,county,Polling Place,Polling Place,TRUE,331
+2026-05-12,primary,Deuel,county,Early/Absentee,Early Voting,TRUE,34
+2026-05-12,primary,Deuel,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Deuel,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Deuel,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Deuel,county,Total,Total Voting,TRUE,366
+2026-05-12,primary,Dixon,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Dixon,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Dixon,county,All Mail Precincts,All Mail Precincts,TRUE,1403
+2026-05-12,primary,Dixon,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Dixon,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Dixon,county,Total,Total Voting,TRUE,1403
+2026-05-12,primary,Dodge,county,Polling Place,Polling Place,TRUE,3153
+2026-05-12,primary,Dodge,county,Early/Absentee,Early Voting,TRUE,2115
+2026-05-12,primary,Dodge,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Dodge,county,Provisional,Provisional Ballot,TRUE,7
+2026-05-12,primary,Dodge,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Dodge,county,Total,Total Voting,TRUE,5276
+2026-05-12,primary,Douglas,county,Polling Place,Polling Place,TRUE,40019
+2026-05-12,primary,Douglas,county,Early/Absentee,Early Voting,TRUE,65736
+2026-05-12,primary,Douglas,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Douglas,county,Provisional,Provisional Ballot,TRUE,649
+2026-05-12,primary,Douglas,county,Military & Overseas,Military & Overseas,TRUE,79
+2026-05-12,primary,Douglas,county,Total,Total Voting,TRUE,106483
+2026-05-12,primary,Dundy,county,Polling Place,Polling Place,TRUE,295
+2026-05-12,primary,Dundy,county,Early/Absentee,Early Voting,TRUE,31
+2026-05-12,primary,Dundy,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Dundy,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Dundy,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Dundy,county,Total,Total Voting,TRUE,327
+2026-05-12,primary,Fillmore,county,Polling Place,Polling Place,TRUE,866
+2026-05-12,primary,Fillmore,county,Early/Absentee,Early Voting,TRUE,164
+2026-05-12,primary,Fillmore,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Fillmore,county,Provisional,Provisional Ballot,TRUE,11
+2026-05-12,primary,Fillmore,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Fillmore,county,Total,Total Voting,TRUE,1041
+2026-05-12,primary,Franklin,county,Polling Place,Polling Place,TRUE,346
+2026-05-12,primary,Franklin,county,Early/Absentee,Early Voting,TRUE,89
+2026-05-12,primary,Franklin,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Franklin,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Franklin,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-05-12,primary,Franklin,county,Total,Total Voting,TRUE,437
+2026-05-12,primary,Frontier,county,Polling Place,Polling Place,TRUE,650
+2026-05-12,primary,Frontier,county,Early/Absentee,Early Voting,TRUE,55
+2026-05-12,primary,Frontier,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Frontier,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Frontier,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Frontier,county,Total,Total Voting,TRUE,706
+2026-05-12,primary,Furnas,county,Polling Place,Polling Place,TRUE,864
+2026-05-12,primary,Furnas,county,Early/Absentee,Early Voting,TRUE,41
+2026-05-12,primary,Furnas,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Furnas,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Furnas,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Furnas,county,Total,Total Voting,TRUE,906
+2026-05-12,primary,Gage,county,Polling Place,Polling Place,TRUE,2331
+2026-05-12,primary,Gage,county,Early/Absentee,Early Voting,TRUE,3255
+2026-05-12,primary,Gage,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Gage,county,Provisional,Provisional Ballot,TRUE,10
+2026-05-12,primary,Gage,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Gage,county,Total,Total Voting,TRUE,5597
+2026-05-12,primary,Garden,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Garden,county,Early/Absentee,Early Voting,TRUE,4
+2026-05-12,primary,Garden,county,All Mail Precincts,All Mail Precincts,TRUE,608
+2026-05-12,primary,Garden,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Garden,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Garden,county,Total,Total Voting,TRUE,612
+2026-05-12,primary,Garfield,county,Polling Place,Polling Place,TRUE,584
+2026-05-12,primary,Garfield,county,Early/Absentee,Early Voting,TRUE,42
+2026-05-12,primary,Garfield,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Garfield,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Garfield,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Garfield,county,Total,Total Voting,TRUE,626
+2026-05-12,primary,Gosper,county,Polling Place,Polling Place,TRUE,413
+2026-05-12,primary,Gosper,county,Early/Absentee,Early Voting,TRUE,198
+2026-05-12,primary,Gosper,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Gosper,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Gosper,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Gosper,county,Total,Total Voting,TRUE,612
+2026-05-12,primary,Grant,county,Polling Place,Polling Place,TRUE,128
+2026-05-12,primary,Grant,county,Early/Absentee,Early Voting,TRUE,16
+2026-05-12,primary,Grant,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Grant,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Grant,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Grant,county,Total,Total Voting,TRUE,144
+2026-05-12,primary,Greeley,county,Polling Place,Polling Place,TRUE,561
+2026-05-12,primary,Greeley,county,Early/Absentee,Early Voting,TRUE,38
+2026-05-12,primary,Greeley,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Greeley,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Greeley,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Greeley,county,Total,Total Voting,TRUE,599
+2026-05-12,primary,Hall,county,Polling Place,Polling Place,TRUE,5220
+2026-05-12,primary,Hall,county,Early/Absentee,Early Voting,TRUE,2297
+2026-05-12,primary,Hall,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Hall,county,Provisional,Provisional Ballot,TRUE,45
+2026-05-12,primary,Hall,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-05-12,primary,Hall,county,Total,Total Voting,TRUE,7564
+2026-05-12,primary,Hamilton,county,Polling Place,Polling Place,TRUE,914
+2026-05-12,primary,Hamilton,county,Early/Absentee,Early Voting,TRUE,170
+2026-05-12,primary,Hamilton,county,All Mail Precincts,All Mail Precincts,TRUE,1125
+2026-05-12,primary,Hamilton,county,Provisional,Provisional Ballot,TRUE,4
+2026-05-12,primary,Hamilton,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Hamilton,county,Total,Total Voting,TRUE,2214
+2026-05-12,primary,Harlan,county,Polling Place,Polling Place,TRUE,248
+2026-05-12,primary,Harlan,county,Early/Absentee,Early Voting,TRUE,24
+2026-05-12,primary,Harlan,county,All Mail Precincts,All Mail Precincts,TRUE,606
+2026-05-12,primary,Harlan,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Harlan,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Harlan,county,Total,Total Voting,TRUE,879
+2026-05-12,primary,Hayes,county,Polling Place,Polling Place,TRUE,201
+2026-05-12,primary,Hayes,county,Early/Absentee,Early Voting,TRUE,53
+2026-05-12,primary,Hayes,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Hayes,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Hayes,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Hayes,county,Total,Total Voting,TRUE,256
+2026-05-12,primary,Hitchcock,county,Polling Place,Polling Place,TRUE,585
+2026-05-12,primary,Hitchcock,county,Early/Absentee,Early Voting,TRUE,63
+2026-05-12,primary,Hitchcock,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Hitchcock,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Hitchcock,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Hitchcock,county,Total,Total Voting,TRUE,649
+2026-05-12,primary,Holt,county,Polling Place,Polling Place,TRUE,2091
+2026-05-12,primary,Holt,county,Early/Absentee,Early Voting,TRUE,344
+2026-05-12,primary,Holt,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Holt,county,Provisional,Provisional Ballot,TRUE,8
+2026-05-12,primary,Holt,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Holt,county,Total,Total Voting,TRUE,2444
+2026-05-12,primary,Hooker,county,Polling Place,Polling Place,TRUE,107
+2026-05-12,primary,Hooker,county,Early/Absentee,Early Voting,TRUE,19
+2026-05-12,primary,Hooker,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Hooker,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Hooker,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Hooker,county,Total,Total Voting,TRUE,127
+2026-05-12,primary,Howard,county,Polling Place,Polling Place,TRUE,1748
+2026-05-12,primary,Howard,county,Early/Absentee,Early Voting,TRUE,266
+2026-05-12,primary,Howard,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Howard,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Howard,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Howard,county,Total,Total Voting,TRUE,2016
+2026-05-12,primary,Jefferson,county,Polling Place,Polling Place,TRUE,1272
+2026-05-12,primary,Jefferson,county,Early/Absentee,Early Voting,TRUE,205
+2026-05-12,primary,Jefferson,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Jefferson,county,Provisional,Provisional Ballot,TRUE,3
+2026-05-12,primary,Jefferson,county,Military & Overseas,Military & Overseas,TRUE,6
+2026-05-12,primary,Jefferson,county,Total,Total Voting,TRUE,1486
+2026-05-12,primary,Johnson,county,Polling Place,Polling Place,TRUE,734
+2026-05-12,primary,Johnson,county,Early/Absentee,Early Voting,TRUE,82
+2026-05-12,primary,Johnson,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Johnson,county,Provisional,Provisional Ballot,TRUE,3
+2026-05-12,primary,Johnson,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Johnson,county,Total,Total Voting,TRUE,819
+2026-05-12,primary,Kearney,county,Polling Place,Polling Place,TRUE,1075
+2026-05-12,primary,Kearney,county,Early/Absentee,Early Voting,TRUE,115
+2026-05-12,primary,Kearney,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Kearney,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Kearney,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Kearney,county,Total,Total Voting,TRUE,1192
+2026-05-12,primary,Keith,county,Polling Place,Polling Place,TRUE,1741
+2026-05-12,primary,Keith,county,Early/Absentee,Early Voting,TRUE,227
+2026-05-12,primary,Keith,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Keith,county,Provisional,Provisional Ballot,TRUE,3
+2026-05-12,primary,Keith,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Keith,county,Total,Total Voting,TRUE,1971
+2026-05-12,primary,Keya Paha,county,Polling Place,Polling Place,TRUE,242
+2026-05-12,primary,Keya Paha,county,Early/Absentee,Early Voting,TRUE,62
+2026-05-12,primary,Keya Paha,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Keya Paha,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Keya Paha,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Keya Paha,county,Total,Total Voting,TRUE,304
+2026-05-12,primary,Kimball,county,Polling Place,Polling Place,TRUE,663
+2026-05-12,primary,Kimball,county,Early/Absentee,Early Voting,TRUE,195
+2026-05-12,primary,Kimball,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Kimball,county,Provisional,Provisional Ballot,TRUE,4
+2026-05-12,primary,Kimball,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Kimball,county,Total,Total Voting,TRUE,862
+2026-05-12,primary,Knox,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Knox,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Knox,county,All Mail Precincts,All Mail Precincts,TRUE,3150
+2026-05-12,primary,Knox,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Knox,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Knox,county,Total,Total Voting,TRUE,3150
+2026-05-12,primary,Lancaster,county,Polling Place,Polling Place,TRUE,30727
+2026-05-12,primary,Lancaster,county,Early/Absentee,Early Voting,TRUE,31602
+2026-05-12,primary,Lancaster,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Lancaster,county,Provisional,Provisional Ballot,TRUE,433
+2026-05-12,primary,Lancaster,county,Military & Overseas,Military & Overseas,TRUE,82
+2026-05-12,primary,Lancaster,county,Total,Total Voting,TRUE,62844
+2026-05-12,primary,Lincoln,county,Polling Place,Polling Place,TRUE,3748
+2026-05-12,primary,Lincoln,county,Early/Absentee,Early Voting,TRUE,2166
+2026-05-12,primary,Lincoln,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Lincoln,county,Provisional,Provisional Ballot,TRUE,22
+2026-05-12,primary,Lincoln,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-05-12,primary,Lincoln,county,Total,Total Voting,TRUE,5938
+2026-05-12,primary,Logan,county,Polling Place,Polling Place,TRUE,142
+2026-05-12,primary,Logan,county,Early/Absentee,Early Voting,TRUE,8
+2026-05-12,primary,Logan,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Logan,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Logan,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Logan,county,Total,Total Voting,TRUE,150
+2026-05-12,primary,Loup,county,Polling Place,Polling Place,TRUE,274
+2026-05-12,primary,Loup,county,Early/Absentee,Early Voting,TRUE,38
+2026-05-12,primary,Loup,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Loup,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Loup,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Loup,county,Total,Total Voting,TRUE,312
+2026-05-12,primary,Madison,county,Polling Place,Polling Place,TRUE,3923
+2026-05-12,primary,Madison,county,Early/Absentee,Early Voting,TRUE,1902
+2026-05-12,primary,Madison,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Madison,county,Provisional,Provisional Ballot,TRUE,19
+2026-05-12,primary,Madison,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-05-12,primary,Madison,county,Total,Total Voting,TRUE,5846
+2026-05-12,primary,McPherson,county,Polling Place,Polling Place,TRUE,131
+2026-05-12,primary,McPherson,county,Early/Absentee,Early Voting,TRUE,26
+2026-05-12,primary,McPherson,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,McPherson,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,McPherson,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,McPherson,county,Total,Total Voting,TRUE,157
+2026-05-12,primary,Merrick,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Merrick,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Merrick,county,All Mail Precincts,All Mail Precincts,TRUE,2746
+2026-05-12,primary,Merrick,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Merrick,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Merrick,county,Total,Total Voting,TRUE,2747
+2026-05-12,primary,Morrill,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Morrill,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Morrill,county,All Mail Precincts,All Mail Precincts,TRUE,1801
+2026-05-12,primary,Morrill,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Morrill,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Morrill,county,Total,Total Voting,TRUE,1802
+2026-05-12,primary,Nance,county,Polling Place,Polling Place,TRUE,411
+2026-05-12,primary,Nance,county,Early/Absentee,Early Voting,TRUE,96
+2026-05-12,primary,Nance,county,All Mail Precincts,All Mail Precincts,TRUE,88
+2026-05-12,primary,Nance,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Nance,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Nance,county,Total,Total Voting,TRUE,595
+2026-05-12,primary,Nemaha,county,Polling Place,Polling Place,TRUE,1415
+2026-05-12,primary,Nemaha,county,Early/Absentee,Early Voting,TRUE,216
+2026-05-12,primary,Nemaha,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Nemaha,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Nemaha,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Nemaha,county,Total,Total Voting,TRUE,1633
+2026-05-12,primary,Nuckolls,county,Polling Place,Polling Place,TRUE,538
+2026-05-12,primary,Nuckolls,county,Early/Absentee,Early Voting,TRUE,67
+2026-05-12,primary,Nuckolls,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Nuckolls,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Nuckolls,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Nuckolls,county,Total,Total Voting,TRUE,605
+2026-05-12,primary,Otoe,county,Polling Place,Polling Place,TRUE,2091
+2026-05-12,primary,Otoe,county,Early/Absentee,Early Voting,TRUE,525
+2026-05-12,primary,Otoe,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Otoe,county,Provisional,Provisional Ballot,TRUE,4
+2026-05-12,primary,Otoe,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-05-12,primary,Otoe,county,Total,Total Voting,TRUE,2623
+2026-05-12,primary,Pawnee,county,Polling Place,Polling Place,TRUE,493
+2026-05-12,primary,Pawnee,county,Early/Absentee,Early Voting,TRUE,77
+2026-05-12,primary,Pawnee,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Pawnee,county,Provisional,Provisional Ballot,TRUE,3
+2026-05-12,primary,Pawnee,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Pawnee,county,Total,Total Voting,TRUE,573
+2026-05-12,primary,Perkins,county,Polling Place,Polling Place,TRUE,426
+2026-05-12,primary,Perkins,county,Early/Absentee,Early Voting,TRUE,160
+2026-05-12,primary,Perkins,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Perkins,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Perkins,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Perkins,county,Total,Total Voting,TRUE,586
+2026-05-12,primary,Phelps,county,Polling Place,Polling Place,TRUE,1327
+2026-05-12,primary,Phelps,county,Early/Absentee,Early Voting,TRUE,263
+2026-05-12,primary,Phelps,county,All Mail Precincts,All Mail Precincts,TRUE,685
+2026-05-12,primary,Phelps,county,Provisional,Provisional Ballot,TRUE,12
+2026-05-12,primary,Phelps,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Phelps,county,Total,Total Voting,TRUE,2288
+2026-05-12,primary,Pierce,county,Polling Place,Polling Place,TRUE,2146
+2026-05-12,primary,Pierce,county,Early/Absentee,Early Voting,TRUE,326
+2026-05-12,primary,Pierce,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Pierce,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Pierce,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Pierce,county,Total,Total Voting,TRUE,2474
+2026-05-12,primary,Platte,county,Polling Place,Polling Place,TRUE,3240
+2026-05-12,primary,Platte,county,Early/Absentee,Early Voting,TRUE,1656
+2026-05-12,primary,Platte,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Platte,county,Provisional,Provisional Ballot,TRUE,18
+2026-05-12,primary,Platte,county,Military & Overseas,Military & Overseas,TRUE,4
+2026-05-12,primary,Platte,county,Total,Total Voting,TRUE,4918
+2026-05-12,primary,Polk,county,Polling Place,Polling Place,TRUE,1228
+2026-05-12,primary,Polk,county,Early/Absentee,Early Voting,TRUE,345
+2026-05-12,primary,Polk,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Polk,county,Provisional,Provisional Ballot,TRUE,3
+2026-05-12,primary,Polk,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Polk,county,Total,Total Voting,TRUE,1577
+2026-05-12,primary,Red Willow,county,Polling Place,Polling Place,TRUE,2166
+2026-05-12,primary,Red Willow,county,Early/Absentee,Early Voting,TRUE,575
+2026-05-12,primary,Red Willow,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Red Willow,county,Provisional,Provisional Ballot,TRUE,4
+2026-05-12,primary,Red Willow,county,Military & Overseas,Military & Overseas,TRUE,3
+2026-05-12,primary,Red Willow,county,Total,Total Voting,TRUE,2748
+2026-05-12,primary,Richardson,county,Polling Place,Polling Place,TRUE,1349
+2026-05-12,primary,Richardson,county,Early/Absentee,Early Voting,TRUE,230
+2026-05-12,primary,Richardson,county,All Mail Precincts,All Mail Precincts,TRUE,351
+2026-05-12,primary,Richardson,county,Provisional,Provisional Ballot,TRUE,7
+2026-05-12,primary,Richardson,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-05-12,primary,Richardson,county,Total,Total Voting,TRUE,1939
+2026-05-12,primary,Rock,county,Polling Place,Polling Place,TRUE,421
+2026-05-12,primary,Rock,county,Early/Absentee,Early Voting,TRUE,91
+2026-05-12,primary,Rock,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Rock,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Rock,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Rock,county,Total,Total Voting,TRUE,513
+2026-05-12,primary,Saline,county,Polling Place,Polling Place,TRUE,1671
+2026-05-12,primary,Saline,county,Early/Absentee,Early Voting,TRUE,263
+2026-05-12,primary,Saline,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Saline,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Saline,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Saline,county,Total,Total Voting,TRUE,1936
+2026-05-12,primary,Sarpy,county,Polling Place,Polling Place,TRUE,18186
+2026-05-12,primary,Sarpy,county,Early/Absentee,Early Voting,TRUE,7132
+2026-05-12,primary,Sarpy,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Sarpy,county,Provisional,Provisional Ballot,TRUE,82
+2026-05-12,primary,Sarpy,county,Military & Overseas,Military & Overseas,TRUE,25
+2026-05-12,primary,Sarpy,county,Total,Total Voting,TRUE,25425
+2026-05-12,primary,Saunders,county,Polling Place,Polling Place,TRUE,2949
+2026-05-12,primary,Saunders,county,Early/Absentee,Early Voting,TRUE,477
+2026-05-12,primary,Saunders,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Saunders,county,Provisional,Provisional Ballot,TRUE,6
+2026-05-12,primary,Saunders,county,Military & Overseas,Military & Overseas,TRUE,4
+2026-05-12,primary,Saunders,county,Total,Total Voting,TRUE,3436
+2026-05-12,primary,Scotts Bluff,county,Polling Place,Polling Place,TRUE,2952
+2026-05-12,primary,Scotts Bluff,county,Early/Absentee,Early Voting,TRUE,1018
+2026-05-12,primary,Scotts Bluff,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Scotts Bluff,county,Provisional,Provisional Ballot,TRUE,4
+2026-05-12,primary,Scotts Bluff,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,Scotts Bluff,county,Total,Total Voting,TRUE,3975
+2026-05-12,primary,Seward,county,Polling Place,Polling Place,TRUE,2789
+2026-05-12,primary,Seward,county,Early/Absentee,Early Voting,TRUE,325
+2026-05-12,primary,Seward,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Seward,county,Provisional,Provisional Ballot,TRUE,8
+2026-05-12,primary,Seward,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-05-12,primary,Seward,county,Total,Total Voting,TRUE,3124
+2026-05-12,primary,Sheridan,county,Polling Place,Polling Place,TRUE,660
+2026-05-12,primary,Sheridan,county,Early/Absentee,Early Voting,TRUE,86
+2026-05-12,primary,Sheridan,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Sheridan,county,Provisional,Provisional Ballot,TRUE,5
+2026-05-12,primary,Sheridan,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Sheridan,county,Total,Total Voting,TRUE,751
+2026-05-12,primary,Sherman,county,Polling Place,Polling Place,TRUE,623
+2026-05-12,primary,Sherman,county,Early/Absentee,Early Voting,TRUE,58
+2026-05-12,primary,Sherman,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Sherman,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Sherman,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Sherman,county,Total,Total Voting,TRUE,683
+2026-05-12,primary,Sioux,county,Polling Place,Polling Place,TRUE,197
+2026-05-12,primary,Sioux,county,Early/Absentee,Early Voting,TRUE,18
+2026-05-12,primary,Sioux,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Sioux,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Sioux,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Sioux,county,Total,Total Voting,TRUE,215
+2026-05-12,primary,Stanton,county,Polling Place,Polling Place,TRUE,0
+2026-05-12,primary,Stanton,county,Early/Absentee,Early Voting,TRUE,0
+2026-05-12,primary,Stanton,county,All Mail Precincts,All Mail Precincts,TRUE,2360
+2026-05-12,primary,Stanton,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Stanton,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Stanton,county,Total,Total Voting,TRUE,2362
+2026-05-12,primary,Thayer,county,Polling Place,Polling Place,TRUE,517
+2026-05-12,primary,Thayer,county,Early/Absentee,Early Voting,TRUE,88
+2026-05-12,primary,Thayer,county,All Mail Precincts,All Mail Precincts,TRUE,755
+2026-05-12,primary,Thayer,county,Provisional,Provisional Ballot,TRUE,6
+2026-05-12,primary,Thayer,county,Military & Overseas,Military & Overseas,TRUE,2
+2026-05-12,primary,Thayer,county,Total,Total Voting,TRUE,1368
+2026-05-12,primary,Thomas,county,Polling Place,Polling Place,TRUE,159
+2026-05-12,primary,Thomas,county,Early/Absentee,Early Voting,TRUE,52
+2026-05-12,primary,Thomas,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Thomas,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Thomas,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Thomas,county,Total,Total Voting,TRUE,211
+2026-05-12,primary,Thurston,county,Polling Place,Polling Place,TRUE,537
+2026-05-12,primary,Thurston,county,Early/Absentee,Early Voting,TRUE,52
+2026-05-12,primary,Thurston,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Thurston,county,Provisional,Provisional Ballot,TRUE,0
+2026-05-12,primary,Thurston,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Thurston,county,Total,Total Voting,TRUE,589
+2026-05-12,primary,Valley,county,Polling Place,Polling Place,TRUE,984
+2026-05-12,primary,Valley,county,Early/Absentee,Early Voting,TRUE,107
+2026-05-12,primary,Valley,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Valley,county,Provisional,Provisional Ballot,TRUE,10
+2026-05-12,primary,Valley,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Valley,county,Total,Total Voting,TRUE,1101
+2026-05-12,primary,Washington,county,Polling Place,Polling Place,TRUE,3822
+2026-05-12,primary,Washington,county,Early/Absentee,Early Voting,TRUE,892
+2026-05-12,primary,Washington,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Washington,county,Provisional,Provisional Ballot,TRUE,10
+2026-05-12,primary,Washington,county,Military & Overseas,Military & Overseas,TRUE,7
+2026-05-12,primary,Washington,county,Total,Total Voting,TRUE,4731
+2026-05-12,primary,Wayne,county,Polling Place,Polling Place,TRUE,353
+2026-05-12,primary,Wayne,county,Early/Absentee,Early Voting,TRUE,172
+2026-05-12,primary,Wayne,county,All Mail Precincts,All Mail Precincts,TRUE,1010
+2026-05-12,primary,Wayne,county,Provisional,Provisional Ballot,TRUE,1
+2026-05-12,primary,Wayne,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Wayne,county,Total,Total Voting,TRUE,1536
+2026-05-12,primary,Webster,county,Polling Place,Polling Place,TRUE,669
+2026-05-12,primary,Webster,county,Early/Absentee,Early Voting,TRUE,89
+2026-05-12,primary,Webster,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Webster,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Webster,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Webster,county,Total,Total Voting,TRUE,760
+2026-05-12,primary,Wheeler,county,Polling Place,Polling Place,TRUE,254
+2026-05-12,primary,Wheeler,county,Early/Absentee,Early Voting,TRUE,62
+2026-05-12,primary,Wheeler,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,Wheeler,county,Provisional,Provisional Ballot,TRUE,2
+2026-05-12,primary,Wheeler,county,Military & Overseas,Military & Overseas,TRUE,0
+2026-05-12,primary,Wheeler,county,Total,Total Voting,TRUE,318
+2026-05-12,primary,York,county,Polling Place,Polling Place,TRUE,1981
+2026-05-12,primary,York,county,Early/Absentee,Early Voting,TRUE,363
+2026-05-12,primary,York,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2026-05-12,primary,York,county,Provisional,Provisional Ballot,TRUE,5
+2026-05-12,primary,York,county,Military & Overseas,Military & Overseas,TRUE,1
+2026-05-12,primary,York,county,Total,Total Voting,TRUE,2350
 2026-11-03,general,Statewide,state,Polling Place,Polling Place,TRUE,487743
 2026-11-03,general,Statewide,state,Early/Absentee,Early Voting,TRUE,244731
 2026-11-03,general,Statewide,state,All Mail Precincts,All Mail Precincts,TRUE,38529

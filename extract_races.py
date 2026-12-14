@@ -50,7 +50,7 @@ OUT_OF_SCOPE = re.compile(
 DISTRICT_RE = re.compile(r"((?:Legislative |Congressional )?District\s+(?:\d+|[A-Za-z]+(?:-[A-Za-z]+)?))", re.I)
 TERM_RE = re.compile(r"(unexpired[^–\-]*|(?:two|four|six|2|4|6)[ -]year term|\d+ year term)", re.I)
 PARTY_RE = re.compile(r"\(([^()]*)\)\s*$")
-BALLOT_RE = re.compile(r"(republican|democratic|democrat|libertarian|green|nonpartisan|nebraska)\s+(party\s+)?"
+BALLOT_RE = re.compile(r"(republican|democratic|democrat|libertarian|legal marijuana now|green|nonpartisan|nebraska)\s+(party\s+)?"
                        r"(nomination|primary|ballot|candidates)", re.I)
 VG_RE = re.compile(r"(nonpartisan\s+)?(republican|democratic|democrat|libertarian|green|nebraska)(?:\s+party)?\s+voters", re.I)
 VG2_RE = re.compile(r"^(nonpartisan\s+)?(republican|democratic|democrat|libertarian)\s+party$", re.I)  # 2002 primary
@@ -123,7 +123,9 @@ def phrase_district(t):
     for px, py, text, a, b in t.get("page_phrases", []):
         if py >= top - 1 or NOT_A_LABEL.search(text):
             continue
-        if b < x0 - 10 or a > x1 + 10:  # the phrase must sit over this table
+        # the phrase must sit over this table, unless it is a heading centred on the page: one table printed as
+        # two side-by-side halves ("District 7" above both)
+        if (b < x0 - 10 or a > x1 + 10) and abs(px - 306) > 40:
             continue
         m = DISTRICT_RE.search(text)
         if m:
@@ -857,7 +859,7 @@ KNOWN_SOURCE_ISSUES = {
         "county rows sum to 35,549 but the printed Total is 33,549",
 }
 # Elections included in the published CSV (all checks pass apart from KNOWN_SOURCE_ISSUES).
-PUBLISH = ["2026_general", "2024_general", "2024_primary", "2022_general", "2022_primary", "2020_general", "2020_primary",
+PUBLISH = ["2026_general", "2026_primary", "2024_general", "2024_primary", "2022_general", "2022_primary", "2020_general", "2020_primary",
            "2018_general", "2018_primary", "2016_general", "2016_primary", "2014_general", "2014_primary", "2012_general", "2012_primary",
            "2010_general", "2010_primary", "2008_general", "2006_general", "2004_general", "2004_primary", "2002_primary"]
 COLUMNS = ["election_date", "election_type", "race_id", "office", "office_level", "office_as_printed", "district",
