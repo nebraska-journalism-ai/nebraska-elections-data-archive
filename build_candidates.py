@@ -1,0 +1,136 @@
+"""Draft data/candidates.csv: one row per candidate name in race_results.csv, with a person_id that groups
+spellings of the same person across elections ("Dave Copple" and "David Copple").
+
+    python3 build_candidates.py
+
+This is a DRAFT for a person to review. Grouping rules, most certain first:
+  1. Same name after dropping punctuation, middle initials and suffixes (Jr., Sr., II, III).
+  2. Same last name, first names that are the same or a common nickname pair (Dave/David, Bob/Robert),
+     and at least one office in common.
+  3. Presidential and governor tickets ("A & B", "A and B") are grouped by the first person on the ticket.
+Groups made by rule 2, groups where only some spellings carry a suffix, and groups whose spellings share no
+office get needs_review = yes. Write-in rows are not people and are left out.
+"""
+import csv
+import re
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+NICK = [("dave", "david"), ("bob", "robert"), ("rob", "robert"), ("bill", "william"), ("will", "william"),
+        ("jim", "james"), ("jimmy", "james"), ("mike", "michael"), ("tom", "thomas"), ("tim", "timothy"),
+        ("ray", "raymond"), ("dan", "daniel"), ("danny", "daniel"), ("chuck", "charles"), ("charlie", "charles"),
+        ("joe", "joseph"), ("ed", "edward"), ("rick", "richard"), ("dick", "richard"), ("rich", "richard"),
+        ("steve", "steven"), ("steve", "stephen"), ("ron", "ronald"), ("don", "donald"), ("doug", "douglas"),
+        ("greg", "gregory"), ("jerry", "gerald"), ("jeff", "jeffrey"), ("ken", "kenneth"), ("kathy", "kathleen"),
+        ("pat", "patrick"), ("pat", "patricia"), ("sue", "susan"), ("deb", "deborah"), ("debbie", "deborah"),
+        ("jon", "jonathan"), ("matt", "matthew"), ("andy", "andrew"), ("tony", "anthony"), ("larry", "lawrence"),
+        ("al", "albert"), ("al", "alan"), ("ben", "benjamin"), ("sam", "samuel"), ("fred", "frederick"),
+        ("ted", "theodore"), ("terry", "terrence"), ("vince", "vincent"), ("liz", "elizabeth"), ("beth", "elizabeth"),
+        ("chris", "christopher"), ("nick", "nicholas"), ("jack", "john"), ("jake", "jacob"), ("pete", "peter"),
+        ("phil", "phillip"), ("phil", "philip"), ("gene", "eugene"), ("les", "lester"), ("lou", "louis")]
+CANON = {}
+for a, b in NICK:
+    CANON.setdefault(a, b)
+SUFFIX = re.compile(r",?\s+(jr|sr|ii|iii|iv)\.?$", re.I)
+
+
+def tokens(name):
+    n = SUFFIX.sub("", name.strip())
+    n = re.sub(r"\"[^\"]*\"|\([^)]*\)", " ", n)  # nicknames in quotes or parentheses
+    parts = [p for p in re.split(r"[\s.]+", n.lower().replace(",", " ")) if p]
+    return [p for p in parts if len(p) > 1]  # drops middle initials
+
+
+def strict_key(name):
+    t = tokens(name)
+    return " ".join(t) if t else name.lower()
+
+
+def loose_key(name):
+    t = tokens(name)
+    if len(t) < 2:
+        return None
+    return (CANON.get(t[0], t[0]), t[-1])
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def main():
+    seen = defaultdict(lambda: {"offices": set(), "years": set(), "parties": set(), "races": set()})
+    with open(ROOT / "data" / "race_results.csv", newline="") as f:
+        for r in csv.DictReader(f):
+            if r["is_write_in"] == "True" or r["jurisdiction_type"] != "race_total":
+                continue
+            d = seen[r["candidate"]]
+            d["offices"].add(r["office"])
+            d["years"].add(r["election_date"][:4])
+            if r["party"]:
+                d["parties"].add(r["party"])
+            d["races"].add(r["race_id"])
+    ticket = re.compile(r"\s+(?:&|and)\s+")
+    lead = {c: (ticket.split(c)[0].strip() if seen[c]["offices"] & {"President", "Governor"} else c) for c in seen}
+    # rule 1 and 3
+    groups = defaultdict(set)
+    for c in seen:
+        groups[strict_key(lead[c])].add(c)
+    # rule 2: merge strict groups with the same loose key and a shared office
+    by_loose = defaultdict(list)
+    for k, cs in groups.items():
+        lk = loose_key(lead[next(iter(cs))])
+        if lk:
+            by_loose[lk].append(k)
+    parent = {k: k for k in groups}
+    review = set()
+
+    def find(k):
+        while parent[k] != k:
+            k = parent[k]
+        return k
+    for lk, ks in by_loose.items():
+        for i in range(1, len(ks)):
+            a, b = ks[0], ks[i]
+            oa = set().union(*(seen[c]["offices"] for c in groups[a]))
+            ob = set().union(*(seen[c]["offices"] for c in groups[b]))
+            if oa & ob:
+                parent[find(b)] = find(a)
+                review.add(find(a))
+    merged = defaultdict(set)
+    for k, cs in groups.items():
+        merged[find(k)] |= cs
+    for root, cs in merged.items():
+        sufs = {(SUFFIX.search(lead[c]) or [None, ""])[1].lower() for c in cs}
+        offs = [set().union(seen[c]["offices"]) for c in cs]
+        if len(cs) > 1 and (len(sufs) > 1 or not set.intersection(*offs)):
+            review.add(root)  # "Jr." on one spelling only, or no office in common: may be two people
+    rows = []
+    for root, cs in merged.items():
+        # display name: the spelling used most recently, then the longest
+        display = lead[max(cs, key=lambda c: (max(seen[c]["years"]), c == lead[c], len(c)))]
+        pid = slug(display)
+        for c in sorted(cs):
+            d = seen[c]
+            rows.append({"candidate": c, "person_id": pid, "display_name": display,
+                         "offices": "; ".join(sorted(d["offices"])), "parties": "; ".join(sorted(d["parties"])),
+                         "first_year": min(d["years"]), "last_year": max(d["years"]), "races": len(d["races"]),
+                         "spellings": len(cs), "needs_review": "yes" if root in review and len(cs) > 1 else ""})
+    ids = defaultdict(set)
+    for r in rows:
+        ids[r["person_id"]].add(r["display_name"])
+    for r in rows:  # two different people with one slug
+        if len(ids[r["person_id"]]) > 1:
+            r["person_id"] += "-" + slug(r["display_name"])[:12]
+    rows.sort(key=lambda r: (r["person_id"], r["candidate"]))
+    with open(ROOT / "data" / "candidates.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
+    print("wrote data/candidates.csv:", len(rows), "names,", len({r["person_id"] for r in rows}), "people,",
+          sum(1 for r in rows if r["spellings"] > 1), "names in multi-spelling groups,",
+          sum(1 for r in rows if r["needs_review"]), "to review")
+
+
+if __name__ == "__main__":
+    main()

@@ -18,6 +18,13 @@ races.
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 14 (primaries only) | 8,366 |
 | [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | **23 of 28** (2002 primary; 2004 primary and general; 2006 general; 2008 general; 2010-2026 primary and general) | 56,449 |
 
+Two lookup files sit beside them:
+
+| file | what it holds |
+|---|---|
+| [`data/elections.csv`](data/elections.csv) | One row per canvass book: date, type, the PDF, its page count and how many pages have a text layer, how many rows each dataset holds for it, and the source URL and checksum. Built by `build_elections.py` |
+| [`data/candidates.csv`](data/candidates.csv) | **Draft, under review.** One row per candidate name in `race_results.csv`, with a `person_id` that groups spellings of the same person ("Dave Copple", "David Copple"). Rows marked `needs_review` are guesses. Built by `build_candidates.py` |
+
 Each dataset has an **ERRATA file next to it** (`data/<name>.ERRATA.md`). Read it before you analyze the
 data. It records the schema, the method, every judgment call, every inconsistency in the source, and every
 hand correction.
