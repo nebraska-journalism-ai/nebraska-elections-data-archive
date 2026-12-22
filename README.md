@@ -31,8 +31,8 @@ hand correction.
 
 **Race results are partial.** Judicial retention, local contests and ballot measures are not included, and
 one election is not in the file yet (the 2000 general). In the 2000 primary, Dixon County's votes
-appear to be doubled in the state's book. The ERRATA lists each
-one and why. A missing election means "not done", not "no data".
+appear to be doubled in the state's book. The ERRATA explains
+both. A missing election means "not done", not "no data".
 
 ### Shape of the data
 
