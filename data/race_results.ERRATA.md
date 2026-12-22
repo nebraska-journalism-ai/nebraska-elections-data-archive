@@ -53,7 +53,7 @@ boards, and ballot measures. Special elections are not in the archive at all.
 
 ## Coverage
 
-Included (every check passes, apart from the eleven source issues listed below):
+Included (every check passes, apart from the twelve source issues listed below):
 
 2000 primary; 2002 primary and general; 2004 primary and general; 2006 primary and general; 2008 primary and general; 2010 primary and general; 2012 primary and general; 2014
 primary and general; 2016, 2018, 2020, 2022, 2024 and 2026 primaries and generals.
@@ -149,9 +149,13 @@ OpenElections does not have this election.
 **Dixon County's votes are almost certainly doubled in the book. They are kept as printed.** All 44 of Dixon's non-zero
 numbers in this file are even; no other county has only even numbers. Its Republican presidential vote (1,746) is 195%
 of its Republican ballots (895 in `voting_by_party.csv`); every other county is between 88% and 99%. Halved, every Dixon
-race fits its ballots. The printed Totals include the doubled votes.
+race fits its ballots. Two pages of the book that are not in this file show the same thing: Dixon's 15 votes for First
+District Republican convention delegates are all even, and it has 2,820 votes (418 and 2,402) on Amendment 1 against
+1,529 ballots. The printed Totals include the doubled votes, with one exception below.
 
-* To correct for it, divide Dixon's votes by two and take the same amount off the race Total. Across all races in this
+* To correct for it, divide Dixon's votes by two and take the same amount off the race Total. The exception is the
+  Democratic presidential write-ins, whose printed Total (557) never included Dixon: start from the county sum (1,431)
+  and take off 6. Across all races in this
   file that removes 9,017 votes. It does not change the order of the candidates in any race.
 * Races affected: President, U.S. Senate, U.S. House District 1, Public Service Commissioner District 3, State Board of
   Education District 3, University Regents District 3, and Legislative Districts 17 and 18.
@@ -173,7 +177,8 @@ Checks:
    voters, in Saline; U.S. House District 3, Republican voters, in Thomas; U.S. Senate, Democratic voters, in Dodge and
    Thomas; six Libertarian races (Dodge, Douglas, Gage, Sheridan, and Scotts Bluff twice); and President, Natural Law,
    in Lancaster.
-4. Candidate names were compared with the OCR text and with other years.
+4. Candidate names were compared with the OCR text and with other years. OCR did not confirm Dan Lynch, Phil Odom or the
+   first name DiAnna (Schimek); those were read from enlarged images.
 
 There is no independent source for this election; OpenElections does not have it.
 
