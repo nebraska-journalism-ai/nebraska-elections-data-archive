@@ -7,3 +7,5 @@ data/ocr_raw*/_png/
 data/ocr_races/*@*
 !data/ocr_races/2006_general@*
 data/ocr_races/_png/
+# downloaded by check_openelections.py
+.openelections/

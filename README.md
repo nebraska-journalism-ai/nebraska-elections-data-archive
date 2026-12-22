@@ -97,6 +97,12 @@ A row was accepted from OCR only if its columns summed to the printed total and 
 consistent reading. Every other row was **transcribed by hand from the page image** (the files in
 [`corrections/`](corrections/) always override OCR).
 
+Race results are also compared with [OpenElections](https://github.com/openelections/openelections-data-ne), which
+collected Nebraska results separately from precinct and county data files. For the general elections from 2006 to 2020 and
+the 2016 primary, 10,936 county votes agree. Sixteen don't, and in each the canvass book has our number. Run
+`python3 check_openelections.py` after any change to the race results; it fails if anything new disagrees. The other
+elections have no independent source to check against yet.
+
 Where the state's own tables disagree with themselves, the value is **kept as printed** and the
 discrepancy is documented. There is one deliberate exception: a printed −258 early-voting count in Kimball
 County (2006 general), stored as 258 because the printed total and the statewide column both require it.
@@ -114,6 +120,7 @@ data/                      the tidy CSVs and their ERRATA files
 corrections/               hand transcriptions that override OCR
 download_pdfs.py           fetches the PDFs from sos.nebraska.gov
 extract_*.py               one extractor per topic; each rebuilds its CSV and prints validation
+check_openelections.py     compares race_results.csv with OpenElections' Nebraska files
 race_blocks.py, race_text_tables.py   table finders used by extract_races.py (grid lines; text positions)
 ocr_*.py, build_scanned_* OCR passes and assembly for the scanned books
 docs/METHODOLOGY.md        how extraction and validation work
@@ -128,6 +135,7 @@ python3 extract_voter_registration.py
 python3 extract_voting_by_method.py
 python3 extract_voting_by_party.py
 python3 extract_races.py --write
+python3 check_openelections.py          # compare race results with an independent source
 ```
 
 Each extractor prints the validation results and rewrites its CSV. Re-running the OCR scripts also needs

@@ -194,9 +194,9 @@ Governor) were checked by eye against the images but not exhaustively.
   never read. Two later checks narrow this. The build now fails if a text-layer book prints a number on a county row
   that lands in no table, or if a county name is not one of the 93. And in December 2026 the county votes were compared
   with OpenElections' separately collected Nebraska files (the 2006-2020 general elections and the 2016 primary, for the
-  offices those files carry), matched on surname, office and district: 10,834 county counts agree and 15 do not. All 15
-  were looked up in the canvass books, and this file matches the book each time. Elections outside that list have not
-  had an independent check. Before that, I checked names on the
+  offices those files carry), matched on surname, office and district: 10,936 county votes agree and 16 do not. All 16
+  were looked up in the canvass books, and this file matches the book each time. `check_openelections.py` repeats the
+  comparison and lists the 16. Elections outside that list have not had an independent check. Before that, I checked names on the
   2024 general (where the winner mark must be on the top vote-getter: all 44 races) and the 2026 general (all 42) and spot-checked other
   years against the PDFs, but I did not hand-verify every name.
 * **Completeness is checked by census, not proof.** I tabulated races per office per election and looked for
