@@ -16,7 +16,7 @@ races.
 | [`data/voter_registration.csv`](data/voter_registration.csv) | Registered voters by county and party, plus number of precincts | 28 (14 primary, 14 general) | 15,787 |
 | [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 28 | 13,912 |
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 14 (primaries only) | 8,366 |
-| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | **23 of 28** (2002 primary; 2004 primary and general; 2006 general; 2008 general; 2010-2026 primary and general) | 56,449 |
+| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | **23 of 28** (2002 primary; 2004 primary and general; 2006 general; 2008 general; 2010-2026 primary and general) | 56,505 |
 
 Two lookup files sit beside them:
 

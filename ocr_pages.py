@@ -36,7 +36,16 @@ def fix_number(t):
     return t
 
 
+# County names OCR garbled too badly for the fuzzy match below (their votes match these counties in the
+# OpenElections 2006 file).
+OCR_COUNTIES = {"Fumas": "Furnas", "TFumas": "Furnas", "Momnill": "Morrill", "Devel": "Deuel"}
+
+
 def snap_county(t):
+    if t.rstrip(".") in COUNTY_TOKENS:
+        return t.rstrip(".")
+    if t in OCR_COUNTIES:
+        return OCR_COUNTIES[t]
     if t != "County" and t.isalpha() and 3 <= len(t) <= 7 and t not in COUNTY_TOKENS and \
             difflib.SequenceMatcher(None, t.lower(), "county").ratio() >= 0.7:
         return "County"  # "Coun", "Counly", "Cou nty": the table header word

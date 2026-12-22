@@ -8,8 +8,8 @@ legislative offices.** The coverage section says exactly which, and why.
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 56,449 rows,
-1,077 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 56,505 rows,
+1,078 races.
 
 | column | meaning |
 |---|---|
@@ -114,6 +114,13 @@ Defects in the first published versions of this file were found and fixed:
 * **2004 primary Regents District 7 (Dec 2026):** only Don Blank's column was kept, under the name "Don Blank Frank B.
   Svoboda". The race is now transcribed from the PDF's text layer with all four candidates (Frank B. Svoboda, Clark
   Anderson and C. David Hergert added); every column adds up to its printed Total.
+* **Two lost Public Service Commission columns (Dec 2026):** where a page mixes one wide table with pairs of narrow ones,
+  the reader cut the page down the middle and dropped the wide table's right-hand columns. The 2008 general District 2
+  race was missing Doug Paterson (Green, 6,367 votes), and the 2004 primary District 4 Republican race (Mary Delka 7,852,
+  Rod Johnson 17,374) was missing entirely. Both are added.
+* **Misspelled counties (Dec 2026):** 24 rows had a garbled county name: 20 in the 2006 general ("Fumas" and "TFumas" for
+  Furnas, "Momnill" for Morrill, "Devel" for Deuel, "Garden." for Garden) and 4 in the 2012 general President District 1
+  table ("Dixon /" for Dixon). The votes were right; the names are corrected.
 * **District labels:** side-by-side tables share one line of labels ("District Fifteen   District Seventeen"), and some
   were given their neighbour's district (2016 and 2010 legislative and Regents races, 2024 House primaries). Labels
   are now matched to tables by position, and I checked that no two different races share a `race_id`.
@@ -182,8 +189,14 @@ Governor) were checked by eye against the images but not exhaustively.
 
 ## Limits
 
-* **Column assignment of names is not independently checked.** The sum checks catch a wrong number, a missing
-  row and a wrong table. They cannot catch two adjacent candidates' names being swapped. I checked this on the
+* **Column assignment of names is only partly checked independently.** The sum checks catch a wrong number, a missing
+  row and a wrong table. They cannot catch two adjacent candidates' names being swapped, or a candidate column that was
+  never read. Two later checks narrow this. The build now fails if a text-layer book prints a number on a county row
+  that lands in no table, or if a county name is not one of the 93. And in December 2026 the county votes were compared
+  with OpenElections' separately collected Nebraska files (the 2006-2020 general elections and the 2016 primary, for the
+  offices those files carry), matched on surname, office and district: 10,834 county counts agree and 15 do not. All 15
+  were looked up in the canvass books, and this file matches the book each time. Elections outside that list have not
+  had an independent check. Before that, I checked names on the
   2024 general (where the winner mark must be on the top vote-getter: all 44 races) and the 2026 general (all 42) and spot-checked other
   years against the PDFs, but I did not hand-verify every name.
 * **Completeness is checked by census, not proof.** I tabulated races per office per election and looked for

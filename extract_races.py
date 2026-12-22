@@ -14,9 +14,11 @@ same candidates and no new district label), names the office/district/term from 
 validates that county rows add up to the race Total.
 """
 import csv
+import os
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
+from multiprocessing import Pool
 
 import pdfplumber
 
@@ -680,8 +682,40 @@ def repair_from_variants(rows, variant_rows, cell_reader=None):
     return fixed
 
 
+def uncaptured_numbers(stem, tables):
+    """Numbers printed on a county or TOTAL row of an in-scope page that ended up in no table: a lost column. The sum
+    checks cannot see one, because the columns that are left still add up. Text-layer books only."""
+    issues = []
+    pages = sorted({t["page"] for t in tables if t["office"] not in (None, "OUT")} -
+                   {t["page"] for t in tables if t.get("hand_entered")})
+    names = {c.split()[0] for c in COUNTIES} | {"TOTAL", "Total"}
+    with pdfplumber.open(PDF_DIR / f"{stem}.pdf") as pdf:
+        for pno in pages:
+            have = Counter(v for t in tables if t["page"] == pno for r in t["rows"] for vs in r[2].values() for v in vs)
+            want = Counter()
+            for ln in cluster_lines(pdf.pages[pno - 1].extract_words()):
+                toks = [w["text"] for w in ln]
+                if not names & set(toks):
+                    continue
+                for i, x in enumerate(toks):
+                    if not re.fullmatch(r"\d[\d,]*", x):
+                        continue
+                    if i and re.fullmatch(r"(sub)?district", toks[i - 1], re.I):
+                        continue  # "District 19" beside a county row
+                    if i + 1 < len(toks) and re.match(r"prec|yr|year", toks[i + 1], re.I):
+                        continue  # "31 precincts", "2 yr term"
+                    want[int(x.replace(",", ""))] += 1
+            lost = list((want - have).elements())
+            if lost:
+                issues.append(f"{stem} p{pno}: numbers on county rows that are in no table: {lost[:8]}")
+    return issues
+
+
 def validate(stem, races, rows):
     problems = []
+    for r in rows:
+        if r["jurisdiction_type"] == "county" and r["jurisdiction"] not in COUNTIES:
+            problems.append((candidate_key(r), f"{r['jurisdiction']!r} is not a Nebraska county"))
     by = defaultdict(list)
     for r in rows:
         by[(r["office"], r["district"], r["term"], r["primary_ballot"], r["voter_group"], r["is_recount"], r["candidate_as_printed"])].append(r)
@@ -851,6 +885,8 @@ def process_book(stem):
         rows += r
         issues += i
         keep.append(race)
+    if stem.split("@")[0] not in SCANNED:
+        issues += uncaptured_numbers(stem, tables)
     return resolve_unknowns(rows), issues, keep, skipped
 
 
@@ -882,20 +918,25 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def run_book(stem):
+    rows, issues, races, skipped = (process_scanned(stem) if stem in SCANNED else process_book(stem))
+    return rows, issues, len(races), skipped, validate(stem, races, rows)
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("-")]
     write = "--write" in sys.argv
     stems = args or (PUBLISH if write else [s for s in ELECTIONS if s not in SCANNED])
     verbose = "-v" in sys.argv
     allrows, ok = [], True
-    for stem in stems:
-        rows, issues, races, skipped = (process_scanned(stem) if stem in SCANNED else process_book(stem))
-        problems = validate(stem, races, rows)
+    with Pool(min(len(stems), max(1, (os.cpu_count() or 2) // 2))) as pool:  # one book per process
+        results = pool.map(run_book, stems, chunksize=1)
+    for stem, (rows, issues, nraces, skipped, problems) in zip(stems, results):
         known, real = [], []
         for k, msg in problems:
             why = KNOWN_SOURCE_ISSUES.get((stem, k[0], k[1], k[6]))
             (known if why else real).append((k, msg))
-        print(f"{stem}: {len(races)} races, {len(rows)} rows, {len(real)} problems, {len(known)} known source "
+        print(f"{stem}: {nraces} races, {len(rows)} rows, {len(real)} problems, {len(known)} known source "
               f"issues, {len(issues)} issues, unknown-title tables on pages {sorted(set(skipped))[:8]}")
         for k, msg in real[: (40 if verbose else 6)]:
             print("   PROBLEM", k[:6], k[6][:40], msg)

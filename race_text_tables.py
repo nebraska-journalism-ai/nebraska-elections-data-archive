@@ -77,6 +77,37 @@ def slot_starts(words):
     return out
 
 
+def wide_bands(words, bound):
+    """Word lists of tables that run past `bound`, on a page whose other tables sit side by side.
+
+    2008 general p. 18 prints one three-candidate table above pairs of narrow ones. Cutting the whole page down the
+    middle dropped the third candidate, and with a single county there was no Total to give it away. A wide table has
+    one "County" in its header line, and its rows read as one county followed only by numbers, some past the cut."""
+    lines = cluster_lines(words)
+    bands = []
+    for i, ln in enumerate(lines):
+        county = [w for w in ln if w["text"] == "County"]
+        if len(county) != 1 or county[0]["x0"] >= bound:
+            continue
+
+        def row_here(ln, x=county[0]["x0"]):  # a row whose county name lines up under this "County"
+            return parse_row(ln) and abs(ln[0]["x0"] - x) <= 12
+        k = i + 1
+        while k < len(lines) and k <= i + 4 and not parse_row(lines[k]) and not any(w["text"] == "County" for w in lines[k]):
+            k += 1  # party line, second line of the names
+        end = k
+        while end < len(lines) and (row_here(lines[end]) or
+                                    PRECINCT_LINE.match(" ".join(w["text"] for w in lines[end]))):
+            end += 1
+        if not any(w["x0"] >= bound and NUM.match(w["text"]) for row in lines[k:end] for w in row):
+            continue
+        start = i  # the titles above it, back to the previous table's last row
+        while start > 0 and not any(parse_row(sg) for sg in split_segments(lines[start - 1])):
+            start -= 1
+        bands.append([w for row in lines[start:end] for w in row])
+    return bands
+
+
 def text_tables(page, grid_tables, all_words):
     def inside(w):
         return any(t["bbox"][0] - 1 <= center_x(w) <= t["bbox"][2] + 1 and
@@ -87,13 +118,17 @@ def text_tables(page, grid_tables, all_words):
     mid = page.width / 2
     if any(s < mid - 60 for s in starts) and any(s > mid - 60 for s in starts):
         right = min(s for s in starts if s > mid - 60)
-        starts, bounds = [0, right], [0, min(mid, right - 3), page.width + 1]  # two tables side by side
+        bound = min(mid, right - 3)  # two tables side by side
+        bands = wide_bands(words, bound)
+        used = {id(w) for band in bands for w in band}
+        rest = [w for w in words if id(w) not in used]
+        areas = [(0, page.width + 1, band) for band in bands]
+        areas += [(lo, hi, [w for w in rest if lo <= w["x0"] < hi])
+                  for lo, hi in ((0, bound), (bound, page.width + 1))]
     else:
-        starts, bounds = [0], [0, page.width + 1]  # one (possibly wide) table per band
+        areas = [(0, page.width + 1, words)]  # one (possibly wide) table per band
     out = []
-    for bi in range(len(starts)):
-        lo, hi = bounds[bi], bounds[bi + 1]
-        seg = [w for w in words if lo <= w["x0"] < hi]
+    for lo, hi, seg in areas:
         pre, rows, run = [], [], None
         lines = merge_precinct_lines(cluster_lines(seg))
         seq = lines + [None]
@@ -130,7 +165,7 @@ def text_tables(page, grid_tables, all_words):
                 run["rows"][-1] = (run["rows"][-1][0] + " (" + txt + ")", run["rows"][-1][1])
                 continue
             if run is not None:
-                t = build(page, run, starts[bi], lo, hi)
+                t = build(page, run, lo, lo, hi)
                 if t:
                     out.append(t)
                 run, pre = None, []

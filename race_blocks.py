@@ -18,7 +18,7 @@ DIGITS = re.compile(r"^[\d,]+$")
 def to_int(text):
     return None if text == "?" else int(text.replace(",", ""))
 TOTAL_RE = re.compile(r"^(total|totals|statewide|statewide total)$", re.I)
-PREC_RE = re.compile(r"\s*[(/]\s*(\d+)\s*prec(?:incts?)?\.?\)?", re.I)
+PREC_RE = re.compile(r"\s*/?\s*[(/]\s*(\d+)\s*prec(?:incts?)?\.?\)?", re.I)
 
 
 def center_y(w):
