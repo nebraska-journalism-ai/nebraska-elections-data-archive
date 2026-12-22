@@ -5,9 +5,8 @@ display-formatted tables, some of them scans of paper. This project archives tho
 tables into **tidy, analysis-ready long CSVs**, one file per topic, with every election from 2000 to 2026
 combined into each file.
 
-The archive covers who was registered, how people voted, which party's primary they voted in, and, for 27 of
-the 28 elections so far, who got how many votes in each county for statewide, federal and legislative
-races.
+The archive covers who was registered, how people voted, which party's primary they voted in, and who
+got how many votes in each county for statewide, federal and legislative races.
 
 ## The datasets
 
@@ -16,7 +15,7 @@ races.
 | [`data/voter_registration.csv`](data/voter_registration.csv) | Registered voters by county and party, plus number of precincts | 28 (14 primary, 14 general) | 15,787 |
 | [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 28 | 13,912 |
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 14 (primaries only) | 8,366 |
-| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | **27 of 28** (2000 primary; 2002 primary and general; 2004 primary and general; 2006 primary and general; 2008 primary and general; 2010-2026 primary and general) | 71,036 |
+| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | 28 | 73,606 |
 
 Two lookup files sit beside them:
 
@@ -29,10 +28,9 @@ Each dataset has an **ERRATA file next to it** (`data/<name>.ERRATA.md`). Read i
 data. It records the schema, the method, every judgment call, every inconsistency in the source, and every
 hand correction.
 
-**Race results are partial.** Judicial retention, local contests and ballot measures are not included, and
-one election is not in the file yet (the 2000 general). In the 2000 primary, Dixon County's votes
-appear to be doubled in the state's book. The ERRATA explains
-both. A missing election means "not done", not "no data".
+**Race results leave out some contests.** Judicial retention, local contests and ballot measures are not
+included. In the 2000 primary, Dixon County's votes appear to be doubled in the state's book; the ERRATA
+explains how to correct for it.
 
 ### Shape of the data
 
@@ -153,8 +151,6 @@ only restructures them. If you find an error, please open an issue with the elec
 
 ## Roadmap
 
-* Race results for the last election, the 2000 general: a scan that needs transcription (the 2000 primary and 2002
-  general are done and show the method).
 * Ballot measures, judicial retention and local contests.
 * Special elections, which this project does not yet cover.
 

@@ -1,0 +1,1344 @@
+# 2000 general: every in-scope race, transcribed from the page images (Dec 2026). Page numbers are PDF pages.
+# The PDF holds the same 113-page book three times (pages 1-113, 114-226, 227-339), so only the first copy is
+# entered. In the presidential tables by congressional district, county rows other than Cass were filled in from the
+# statewide table and then checked against the district pages. The empty @page lines discard the OCR of everything else. Tables that run over two pages are entered whole
+# under the first. Totals are as printed. Two do not match their counties, both U.S. Senate: Don Stenberg (337977,
+# counties 337967) and Ben Nelson (353093, counties 353097).
+
+@page 1
+
+@page 2
+
+@page 3
+
+@page 4
+
+@page 5
+
+@page 6
+
+@page 7
+@race President | | | |
+@cols George W. Bush (Republican) | Al Gore (Democratic) | Harry Browne (Libertarian) | John Hagelin (Natural Law) | Ralph Nader (Green) | Pat Buchanan (By Petition) | Howard Phillips (By Petition)
+TOTAL 433862 231780 2245 478 24540 3646 468
+Adams 8162 3686 31 8 472 64 15
+Antelope 2562 678 7 5 84 31 1
+Arthur 235 26 1 0 6 4 0
+Banner 390 65 1 0 2 4 0
+Blaine 299 43 1 0 5 1 0
+Boone 2196 575 4 0 65 22 0
+Box Butte 3208 1614 12 5 203 40 7
+Boyd 931 265 3 5 25 10 3
+Brown 1375 250 4 4 36 14 1
+Buffalo 11931 3927 42 12 483 65 1
+Burt 2056 1223 12 1 73 22 5
+Butler 2638 1028 11 4 108 34 5
+Cass 6144 3656 41 9 369 55 6
+Cedar 2989 1062 10 1 140 62 5
+Chase 1505 306 8 1 38 15 2
+Cherry 2322 446 4 1 50 20 4
+Cheyenne 3207 844 16 3 76 36 4
+Clay 2326 774 3 1 86 17 8
+Colfax 2338 863 6 3 72 29 4
+Cuming 3232 857 4 2 91 24 5
+Custer 4245 976 11 2 140 32 8
+Dakota 3119 2695 9 0 141 87 10
+Dawes 2549 823 12 3 212 22 0
+Dawson 5511 1740 22 4 143 84 3
+Deuel 783 213 4 0 27 6 0
+Dixon 1834 820 9 0 60 65 4
+Dodge 8871 5021 63 6 443 58 10
+Douglas 101025 73347 749 110 7109 690 126
+Dundy 801 179 3 1 19 6 2
+Fillmore 2024 848 8 0 103 14 1
+Franklin 1196 420 2 5 36 9 0
+Frontier 1102 244 6 2 27 10 2
+Furnas 1849 534 6 1 29 12 0
+Gage 5538 3516 33 3 355 57 4
+Garden 963 203 4 2 38 8 1
+Garfield 718 202 0 0 33 9 1
+Gosper 757 228 0 1 19 9 0
+Grant 324 49 0 0 10 2 0
+Greeley 839 416 4 0 37 13 1
+Hall 11803 5952 52 16 595 116 12
+Hamilton 3251 1066 10 0 141 21 2
+Harlan 1358 438 7 0 37 11 1
+Hayes 486 66 3 0 8 8 0
+Hitchcock 1126 312 3 1 21 14 3
+Holt 3954 846 5 4 93 48 9
+Hooker 317 74 1 0 13 4 0
+Howard 1760 955 13 5 71 21 2
+Jefferson 2351 1361 16 0 102 15 2
+Johnson 1210 794 11 7 74 11 5
+Kearney 2333 680 12 3 75 17 2
+Keith 2953 778 11 2 75 30 0
+Keya Paha 422 78 1 0 6 6 0
+Kimball 1379 379 5 2 41 11 3
+Knox 2784 1037 5 3 110 36 3
+Lancaster 55514 44650 360 80 6182 297 49
+Lincoln 9220 5205 41 8 502 126 12
+Logan 336 60 0 0 11 4 1
+Loup 284 84 0 0 7 3 0
+Madison 9636 2772 28 11 290 108 8
+McPherson 244 48 4 0 1 4 0
+Merrick 2380 848 3 1 84 22 2
+Morrill 1597 460 6 0 46 26 3
+Nance 1105 497 3 2 46 11 1
+Nemaha 2177 1063 10 4 94 18 3
+Nuckolls 1701 644 8 1 66 21 2
+Otoe 4178 2208 13 7 218 35 3
+Pawnee 937 522 8 0 38 11 3
+Perkins 1170 243 4 0 31 4 0
+Phelps 3575 934 15 2 86 14 1
+Pierce 2534 570 4 3 52 43 2
+Platte 9861 2612 38 7 266 66 9
+Polk 1925 610 8 2 52 15 1
+Red Willow 3680 1188 15 4 103 33 2
+Richardson 2623 1382 16 7 83 33 6
+Rock 725 141 1 1 17 9 0
+Saline 2581 2321 15 4 187 35 2
+Sarpy 28979 14637 165 30 1308 140 19
+Saunders 5688 2852 24 5 277 68 5
+Scotts Bluff 9397 3937 29 6 400 62 8
+Seward 4457 2250 14 8 245 36 6
+Sheridan 2105 392 5 1 54 18 1
+Sherman 1072 564 7 5 48 9 0
+Sioux 629 98 0 2 18 4 1
+Stanton 1895 500 8 6 53 21 3
+Thayer 2096 821 5 4 65 13 2
+Thomas 329 55 0 0 9 2 0
+Thurston 1040 924 5 3 56 51 3
+Valley 1610 583 4 1 45 18 2
+Washington 5758 2550 41 8 234 30 5
+Wayne 2774 1001 6 4 119 33 3
+Webster 1302 584 1 0 48 9 1
+Wheeler 351 85 2 0 11 4 0
+York 4816 1407 8 3 161 59 6
+
+@page 8
+
+@page 9
+@race President | District 1 | | |
+@cols George W. Bush (Republican) | Al Gore (Democratic) | Harry Browne (Libertarian) | John Hagelin (Natural Law) | Ralph Nader (Green) | Pat Buchanan (By Petition) | Howard Phillips (By Petition)
+TOTAL 142562 86946 754 185 10085 1324 167
+Burt 2056 1223 12 1 73 22 5
+Butler 2638 1028 11 4 108 34 5
+Cass 4663 2665 30 8 291 40 5
+Cedar 2989 1062 10 1 140 62 5
+Colfax 2338 863 6 3 72 29 4
+Cuming 3232 857 4 2 91 24 5
+Dakota 3119 2695 9 0 141 87 10
+Dixon 1834 820 9 0 60 65 4
+Dodge 8871 5021 63 6 443 58 10
+Gage 5538 3516 33 3 355 57 4
+Johnson 1210 794 11 7 74 11 5
+Lancaster 55514 44650 360 80 6182 297 49
+Madison 9636 2772 28 11 290 108 8
+Nemaha 2177 1063 10 4 94 18 3
+Otoe 4178 2208 13 7 218 35 3
+Pawnee 937 522 8 0 38 11 3
+Richardson 2623 1382 16 7 83 33 6
+Saline 2581 2321 15 4 187 35 2
+Saunders 5688 2852 24 5 277 68 5
+Seward 4457 2250 14 8 245 36 6
+Stanton 1895 500 8 6 53 21 3
+Thurston 1040 924 5 3 56 51 3
+Washington 5758 2550 41 8 234 30 5
+Wayne 2774 1001 6 4 119 33 3
+York 4816 1407 8 3 161 59 6
+@race President | District 2 | | |
+@cols George W. Bush (Republican) | Al Gore (Democratic) | Harry Browne (Libertarian) | John Hagelin (Natural Law) | Ralph Nader (Green) | Pat Buchanan (By Petition) | Howard Phillips (By Petition)
+TOTAL 131485 88975 925 141 8495 845 146
+Douglas 101025 73347 749 110 7109 690 126
+Sarpy 28979 14637 165 30 1308 140 19
+Cass 1481 991 11 1 78 15 1
+
+@page 10
+@race President | District 3 | | |
+@cols George W. Bush (Republican) | Al Gore (Democratic) | Harry Browne (Libertarian) | John Hagelin (Natural Law) | Ralph Nader (Green) | Pat Buchanan (By Petition) | Howard Phillips (By Petition)
+TOTAL 159815 55859 566 152 5960 1477 155
+Adams 8162 3686 31 8 472 64 15
+Antelope 2562 678 7 5 84 31 1
+Arthur 235 26 1 0 6 4 0
+Banner 390 65 1 0 2 4 0
+Blaine 299 43 1 0 5 1 0
+Boone 2196 575 4 0 65 22 0
+Box Butte 3208 1614 12 5 203 40 7
+Boyd 931 265 3 5 25 10 3
+Brown 1375 250 4 4 36 14 1
+Buffalo 11931 3927 42 12 483 65 1
+Chase 1505 306 8 1 38 15 2
+Cherry 2322 446 4 1 50 20 4
+Cheyenne 3207 844 16 3 76 36 4
+Clay 2326 774 3 1 86 17 8
+Custer 4245 976 11 2 140 32 8
+Dawes 2549 823 12 3 212 22 0
+Dawson 5511 1740 22 4 143 84 3
+Deuel 783 213 4 0 27 6 0
+Dundy 801 179 3 1 19 6 2
+Fillmore 2024 848 8 0 103 14 1
+Franklin 1196 420 2 5 36 9 0
+Frontier 1102 244 6 2 27 10 2
+Furnas 1849 534 6 1 29 12 0
+Garden 963 203 4 2 38 8 1
+Garfield 718 202 0 0 33 9 1
+Gosper 757 228 0 1 19 9 0
+Grant 324 49 0 0 10 2 0
+Greeley 839 416 4 0 37 13 1
+Hall 11803 5952 52 16 595 116 12
+Hamilton 3251 1066 10 0 141 21 2
+Harlan 1358 438 7 0 37 11 1
+Hayes 486 66 3 0 8 8 0
+Hitchcock 1126 312 3 1 21 14 3
+Holt 3954 846 5 4 93 48 9
+Hooker 317 74 1 0 13 4 0
+Howard 1760 955 13 5 71 21 2
+Jefferson 2351 1361 16 0 102 15 2
+Kearney 2333 680 12 3 75 17 2
+Keith 2953 778 11 2 75 30 0
+Keya Paha 422 78 1 0 6 6 0
+Kimball 1379 379 5 2 41 11 3
+Knox 2784 1037 5 3 110 36 3
+Lincoln 9220 5205 41 8 502 126 12
+Logan 336 60 0 0 11 4 1
+Loup 284 84 0 0 7 3 0
+McPherson 244 48 4 0 1 4 0
+Merrick 2380 848 3 1 84 22 2
+Morrill 1597 460 6 0 46 26 3
+Nance 1105 497 3 2 46 11 1
+Nuckolls 1701 644 8 1 66 21 2
+Perkins 1170 243 4 0 31 4 0
+Phelps 3575 934 15 2 86 14 1
+Pierce 2534 570 4 3 52 43 2
+Platte 9861 2612 38 7 266 66 9
+Polk 1925 610 8 2 52 15 1
+Red Willow 3680 1188 15 4 103 33 2
+Rock 725 141 1 1 17 9 0
+Scotts Bluff 9397 3937 29 6 400 62 8
+Sheridan 2105 392 5 1 54 18 1
+Sherman 1072 564 7 5 48 9 0
+Sioux 629 98 0 2 18 4 1
+Thayer 2096 821 5 4 65 13 2
+Thomas 329 55 0 0 9 2 0
+Valley 1610 583 4 1 45 18 2
+Webster 1302 584 1 0 48 9 1
+Wheeler 351 85 2 0 11 4 0
+
+@page 11
+
+@page 12
+
+@page 13
+@race U.S. Senate | | | |
+@cols Don Stenberg (Republican) | Ben Nelson (Democratic) | Write In
+TOTAL 337977 353093 1280
+Adams 6166 6301 19
+Antelope 2016 1297 0
+Arthur 212 56 0
+Banner 315 139 0
+Blaine 251 99 0
+Boone 1685 1185 0
+Box Butte 2721 2340 0
+Boyd 667 557 0
+Brown 1137 535 0
+Buffalo 8650 7612 16
+Burt 1793 1624 3
+Butler 1949 1851 0
+Cass 4893 5345 16
+Cedar 1935 2326 4
+Chase 1123 663 1
+Cherry 1899 890 0
+Cheyenne 2810 1350 0
+Clay 1819 1377 4
+Colfax 1811 1538 2
+Cuming 2566 1680 4
+Custer 3378 2027 0
+Dakota 2106 3930 3
+Dawes 2222 1368 0
+Dawson 4229 3261 0
+Deuel 689 333 0
+Dixon 1250 1570 1
+Dodge 6882 7460 0
+Douglas 80957 100146 565
+Dundy 623 387 0
+Fillmore 1394 1606 4
+Franklin 884 790 0
+Frontier 834 536 0
+Furnas 1274 1186 0
+Gage 4070 5428 17
+Garden 791 341 0
+Garfield 607 360 0
+Gosper 576 441 0
+Grant 296 86 0
+Greeley 624 664 0
+Hall 8701 9818 31
+Hamilton 2535 1923 0
+Harlan 940 892 0
+Hayes 376 186 0
+Hitchcock 813 640 0
+Holt 3332 1600 0
+Hooker 279 145 0
+Howard 1277 1524 0
+Jefferson 1785 2038 1
+Johnson 935 1145 1
+Kearney 1734 1355 0
+Keith 2512 1311 0
+Keya Paha 360 144 0
+Kimball 1206 609 1
+Knox 2157 1821 8
+Lancaster 41701 64102 370
+Lincoln 7501 7568 20
+Logan 282 121 0
+Loup 226 146 0
+Madison 7705 5166 11
+McPherson 210 85 0
+Merrick 1854 1469 4
+Morrill 1332 802 0
+Nance 831 819 0
+Nemaha 1877 1523 3
+Nuckolls 1172 1242 2
+Otoe 3321 3345 7
+Pawnee 732 767 0
+Perkins 885 519 0
+Phelps 2588 2050 4
+Pierce 1926 1275 0
+Platte 7694 4998 17
+Polk 1468 1115 0
+Red Willow 2330 2683 0
+Richardson 2087 1994 1
+Rock 604 269 0
+Saline 1843 3291 0
+Sarpy 22862 21946 89
+Saunders 4432 4448 13
+Scotts Bluff 7969 5814 11
+Seward 3291 3708 9
+Sheridan 1876 665 0
+Sherman 801 881 0
+Sioux 542 201 0
+Stanton 1538 920 4
+Thayer 1530 1426 0
+Thomas 282 108 0
+Thurston 733 1349 2
+Valley 1219 917 1
+Washington 4707 3843 0
+Wayne 2037 1880 4
+Webster 909 1005 0
+Wheeler 268 183 0
+York 3756 2618 7
+
+@page 14
+
+@page 15
+@race U.S. House | District 1 | | |
+@cols Doug Bereuter (Republican) | Alan Jacobsen (Democratic) | David Oenbring (Libertarian) | Write In
+TOTAL 155485 72859 6147 207
+Burt 2230 971 73 5
+Butler 2294 1327 80 0
+Cass 4435 2124 245 7
+Cedar 3097 1012 67 1
+Colfax 2447 740 47 1
+Cuming 3341 706 35 1
+Dakota 3596 2200 130 5
+Dixon 2079 655 38 1
+Dodge 10226 3588 341 0
+Gage 5961 3090 229 7
+Johnson 1333 653 66 0
+Lancaster 64079 36311 3195 148
+Madison 9735 2654 198 8
+Nemaha 2449 783 87 1
+Otoe 4534 1826 148 5
+Pawnee 955 437 74 0
+Richardson 2902 997 97 0
+Saline 2746 2228 80 0
+Saunders 5655 2784 311 3
+Seward 4545 2219 128 2
+Stanton 1926 431 43 6
+Thurston 1275 706 39 0
+Washington 5932 2086 224 0
+Wayne 2973 792 77 4
+York 4740 1539 95 2
+@race U.S. House | District 2 | | |
+@cols Lee Terry (Republican) | Shelley Kiel (Democratic) | John J. Graziano (Libertarian) | Write In
+TOTAL 148911 70268 6856 245
+Cass 2146 899 91 2
+Douglas 115027 58167 5688 212
+Sarpy 31738 11202 1077 31
+
+@page 16
+@race U.S. House | District 3 | | |
+@cols Tom Osborne (Republican) | Roland E. Reynolds (Democratic) | Jerry Hickman (Libertarian) | Write In
+TOTAL 182117 34944 4909 123
+Adams 10194 2051 219 5
+Antelope 2850 362 70 0
+Arthur 241 16 8 0
+Banner 389 55 10 0
+Blaine 294 40 11 0
+Boone 2432 401 54 0
+Box Butte 4138 788 125 0
+Boyd 930 223 40 0
+Brown 1406 214 44 0
+Buffalo 13558 2414 349 8
+Chase 1587 211 42 1
+Cherry 2418 321 56 17
+Cheyenne 3566 475 113 0
+Clay 2674 489 55 3
+Custer 4344 893 137 0
+Dawes 2942 526 109 0
+Dawson 6128 1228 138 0
+Deuel 867 125 29 0
+Dundy 837 128 27 0
+Fillmore 2454 480 52 1
+Franklin 1325 307 28 0
+Frontier 1143 213 29 0
+Furnas 2076 330 43 0
+Garden 1053 122 25 0
+Garfield 749 160 50 0
+Gosper 836 152 18 0
+Grant 348 26 7 0
+Greeley 953 309 24 0
+Hall 14294 3856 425 19
+Hamilton 3696 683 81 0
+Harlan 1499 294 38 0
+Hayes 479 72 13 0
+Hitchcock 1168 225 44 0
+Holt 4247 573 112 0
+Hooker 291 65 7 0
+Howard 1872 863 86 0
+Jefferson 3003 724 86 1
+Kearney 2565 464 58 1
+Keith 3358 406 65 0
+Keya Paha 434 52 14 1
+Kimball 1525 219 48 0
+Knox 3391 519 56 0
+Lincoln 11370 3237 372 49
+Logan 343 57 5 0
+Loup 297 64 11 0
+McPherson 238 41 10 0
+Merrick 2605 662 57 1
+Morrill 1821 234 60 0
+Nance 1255 337 21 0
+Nuckolls 1971 416 46 2
+Perkins 1234 183 26 0
+Phelps 3904 653 74 1
+Pierce 2856 272 42 0
+Platte 10906 1495 223 7
+Polk 2083 412 42 0
+Red Willow 4222 658 117 0
+Rock 736 120 17 0
+Scotts Bluff 11470 1935 260 6
+Sheridan 2180 247 81 0
+Sherman 1144 420 117 0
+Sioux 626 81 25 0
+Thayer 2469 447 66 0
+Thomas 335 46 9 0
+Valley 1662 386 127 0
+Webster 1462 415 43 0
+Wheeler 374 52 13 0
+
+@page 17
+
+@page 18
+@race Public Service Commissioner | District 1 | | |
+@cols Frank Landis (Republican) | Write In
+TOTAL 109360 1794
+Cass 6990 85
+Lancaster 73580 1408
+Otoe 4950 29
+Sarpy 23840 272
+@race Public Service Commissioner | District 3 | | |
+@cols Lowell C. Johnson (Republican) | Rich Hurley (Democratic) | Write In
+TOTAL 88493 47723 221
+Antelope 1864 802 0
+Burt 1721 1141 2
+Cedar 2389 1129 1
+Cuming 2455 906 4
+Dakota 2645 2872 7
+Dixon 1682 804 1
+Dodge 9141 4230 0
+Douglas 45255 26879 175
+Knox 1354 628 1
+Madison 8076 2963 22
+Pierce 1982 612 0
+Stanton 1585 519 2
+Thurston 865 867 1
+Washington 4852 2523 0
+Wayne 2627 848 5
+
+@page 19
+
+@page 20
+
+@page 21
+
+@page 22
+
+@page 23
+
+@page 24
+
+@page 25
+
+@page 26
+
+@page 27
+
+@page 28
+
+@page 29
+
+@page 30
+@race Legislature | District 1 |  | |
+@cols Floyd P. Vrtiska | Lavern Bartels | Write In
+TOTAL 10718 2900 6
+Gage 1144 325 1
+Johnson 1281 801 3
+Nemaha 2821 449 1
+Otoe 942 388 1
+Pawnee 1156 354 0
+Richardson 3374 583 0
+@race Legislature | District 3 |  | |
+@cols Jon Bruning | Write In
+Sarpy 11863 86
+@race Legislature | District 5 |  | |
+@cols Don Preister | Tim Krajicek | Write In
+TOTAL 5876 3875 28
+Douglas 5369 3455 25
+Sarpy 507 420 3
+@race Legislature | District 7 |  | |
+@cols John Hilgert | Write In
+Douglas 6085 161
+@race Legislature | District 9 |  | |
+@cols Chip Maxwell | Scott Knudsen | Write In
+Douglas 4663 3751 90
+@race Legislature | District 11 |  | |
+@cols Ernie Chambers | Write In
+Douglas 5830 263
+
+@page 31
+@race Legislature | District 13 |  | |
+@cols Dan Lynch | Lowen Kruse | Write In
+Douglas 4496 4999 67
+@race Legislature | District 15 |  | |
+@cols Ray Janssen | Write In
+Dodge 11497 0
+@race Legislature | District 17 |  | |
+@cols L. Patrick Engel | Write In
+TOTAL 9960 103
+Burt 6 0
+Cuming 387 3
+Dakota 5253 51
+Dixon 625 2
+Thurston 1599 10
+Wayne 2090 37
+@race Legislature | District 18 | Two Year Term | |
+@cols Bob Dickey | Douglas D. Cunningham | Write In
+TOTAL 5882 7655 6
+Cedar 1866 2393 2
+Dixon 892 1146 0
+Knox 28 397 0
+Pierce 1418 1707 0
+Stanton 1124 1263 3
+Wayne 554 749 1
+@race Legislature | District 19 |  | |
+@cols Gene Tyson | Write In
+Madison 10104 161
+
+@page 32
+@race Legislature | District 21 |  | |
+@cols Carol L. Hudkins | Write In
+TOTAL 12176 176
+Douglas 2570 23
+Lancaster 4749 86
+Saunders 4857 67
+@race Legislature | District 23 |  | |
+@cols Curt Bromm | Write In
+TOTAL 10528 53
+Butler 2866 0
+Colfax 2641 11
+Cuming 149 0
+Dodge 518 0
+Platte 735 12
+Polk 1192 0
+Saunders 2427 30
+@race Legislature | District 25 |  | |
+@cols Ron Raikes | Write In
+Lancaster 16396 211
+@race Legislature | District 27 |  | |
+@cols DiAnna R. Schimek | Paul Edwards | Write In
+Lancaster 7094 5343 28
+@race Legislature | District 29 |  | |
+@cols James W. Hewitt | Mike Foley | Write In
+Lancaster 6962 8867 46
+
+@page 33
+@race Legislature | District 31 |  | |
+@cols Mark Quandahl | Write In
+Douglas 12724 162
+@race Legislature | District 33 |  | |
+@cols Carroll Burling | Phil Odom | Write In
+TOTAL 8509 4897 15
+Adams 7781 4465 15
+Hall 728 432 0
+@race Legislature | District 35 |  | |
+@cols Lonnie L. Logan | Ray Aguilar | Write In
+Hall 2946 8090 31
+@race Legislature | District 37 |  | |
+@cols Doug Kristensen | Write In
+TOTAL 11574 13
+Buffalo 8971 0
+Kearney 2603 13
+@race Legislature | District 39 |  | |
+@cols Dwite A. Pedersen | L. Todd Petersen | Write In
+TOTAL 13184 7266 109
+Douglas 12181 6614 105
+Sarpy 1003 652 4
+@race Legislature | District 41 |  | |
+@cols Errol Wells | Richard N. McDonald | Write In
+TOTAL 6848 6931 6
+Boone 1181 1174 0
+Custer 36 31 0
+Garfield 563 331 0
+Greeley 642 611 1
+Hall 1044 1572 2
+Howard 1330 1413 0
+Sherman 501 776 0
+Valley 1361 822 3
+Wheeler 190 201 0
+
+@page 34
+@race Legislature | District 43 |  | |
+@cols James E. Jones | Cleve Trimble | Write In
+TOTAL 7339 6734 0
+Blaine 226 113 0
+Brown 592 1073 0
+Cherry 1310 1433 0
+Custer 3090 2009 0
+Grant 160 184 0
+Hooker 185 188 0
+Keya Paha 237 265 0
+Logan 256 118 0
+Loup 166 168 0
+McPherson 158 102 0
+Rock 349 521 0
+Sheridan 382 428 0
+Thomas 228 132 0
+@race Legislature | District 45 |  | |
+@cols Doug Patton | D. Paul Hartnett | Write In
+Sarpy 4375 5772 50
+@race Legislature | District 47 |  | |
+@cols Gerald E. Matzke | Philip Erdman | Write In
+TOTAL 6524 7700 3
+Arthur 104 158 0
+Cheyenne 2311 1855 0
+Deuel 400 600 0
+Garden 429 766 0
+Keith 1678 2071 0
+Kimball 959 806 1
+Morrill 643 1444 2
+@race Legislature | District 49 |  | |
+@cols Dana F. Cooley | Bob Wickersham | Write In
+TOTAL 2398 9854 3
+Banner 80 327 1
+Box Butte 703 4153 0
+Dawes 821 2613 0
+Scotts Bluff 238 1077 2
+Sheridan 376 1164 0
+Sioux 180 520 0
+
+@page 35
+@race State Board of Education | District 1 | | |
+@cols Kim Peterson | Marilyn Meerkatz | Write In
+Lancaster 44325 18105 473
+@race State Board of Education | District 2 | | |
+@cols Ann Mactier | John W. Bauer | Write In
+Douglas 43776 30017 493
+@race State Board of Education | District 3 | | |
+@cols Beverly Peterson | Write In
+TOTAL 58211 289
+Burt 2431 52
+Cedar 2995 0
+Colfax 2171 15
+Cuming 2821 16
+Dakota 4882 26
+Dixon 2103 6
+Dodge 10903 0
+Madison 9532 56
+Platte 8422 83
+Stanton 1815 11
+Thurston 1429 0
+Washington 5764 0
+Wayne 2943 24
+@race State Board of Education | District 4 | | |
+@cols Rachel Bone | John T. Davis | Write In
+TOTAL 35361 30990 272
+Cass 3789 3260 37
+Douglas 2425 2191 45
+Johnson 768 694 0
+Lancaster 3374 3458 38
+Nemaha 1213 1394 11
+Otoe 2523 2613 9
+Pawnee 486 504 0
+Richardson 1372 1471 6
+Sarpy 19411 15405 126
+
+@page 36
+@race University Regents | District 3 | | |
+@cols Jeff Johnson | Chuck Hassebrook | Write In
+TOTAL 24188 45843 77
+Burt 889 2089 3
+Cedar 1037 2491 6
+Colfax 918 1971 2
+Cuming 1021 2682 2
+Dakota 1892 3322 10
+Dixon 890 1489 1
+Dodge 3663 8620 0
+Madison 4008 7386 22
+Platte 4131 6953 25
+Stanton 701 1506 1
+Thurston 382 1434 3
+Washington 3478 3642 0
+Wayne 1178 2258 2
+@race University Regents | District 4 | | |
+@cols Drew Miller | John Breslow | Write In
+TOTAL 39674 38317 200
+Cass 4620 4062 29
+Douglas 2120 2853 31
+Johnson 1000 862 2
+Lancaster 4580 4895 22
+Nemaha 1996 1095 4
+Otoe 3199 2651 10
+Pawnee 905 466 0
+Richardson 2421 1175 8
+Sarpy 18833 20258 94
+
+@page 37
+@race University Regents | District 5 | | |
+@cols Jay Matzke | Robert J. Prokop | Write In
+TOTAL 41912 30025 135
+Adams 6102 3904 24
+Butler 1512 1422 0
+Clay 1501 1107 2
+Fillmore 1334 1106 5
+Franklin 818 587 0
+Gage 4694 3123 18
+Gosper 444 311 0
+Harlan 744 685 0
+Jefferson 1691 1484 1
+Kearney 1578 998 1
+Lancaster 1588 1045 21
+Nuckolls 1222 694 4
+Phelps 2044 1679 7
+Polk 1255 925 0
+Saline 2475 2156 0
+Saunders 3335 3291 24
+Seward 4170 2115 8
+Thayer 1218 931 0
+Webster 883 647 0
+York 3304 1815 20
+@race University Regents | District 8 | | |
+@cols Randy Ferlic | Rosemary M Skrupa | Write In
+Douglas 40745 30447 395
+
+@page 38
+
+@page 39
+
+@page 40
+
+@page 41
+
+@page 42
+
+@page 43
+
+@page 44
+
+@page 45
+
+@page 46
+
+@page 47
+
+@page 48
+
+@page 49
+
+@page 50
+
+@page 51
+
+@page 52
+
+@page 53
+
+@page 54
+
+@page 55
+
+@page 56
+
+@page 57
+
+@page 58
+
+@page 59
+
+@page 60
+
+@page 61
+
+@page 62
+
+@page 63
+
+@page 64
+
+@page 65
+
+@page 66
+
+@page 67
+
+@page 68
+
+@page 69
+
+@page 70
+
+@page 71
+
+@page 72
+
+@page 73
+
+@page 74
+
+@page 75
+
+@page 76
+
+@page 77
+
+@page 78
+
+@page 79
+
+@page 80
+
+@page 81
+
+@page 82
+
+@page 83
+
+@page 84
+
+@page 85
+
+@page 86
+
+@page 87
+
+@page 88
+
+@page 89
+
+@page 90
+
+@page 91
+
+@page 92
+
+@page 93
+
+@page 94
+
+@page 95
+
+@page 96
+
+@page 97
+
+@page 98
+
+@page 99
+
+@page 100
+
+@page 101
+
+@page 102
+
+@page 103
+
+@page 104
+
+@page 105
+
+@page 106
+
+@page 107
+
+@page 108
+
+@page 109
+
+@page 110
+
+@page 111
+
+@page 112
+
+@page 113
+
+@page 114
+
+@page 115
+
+@page 116
+
+@page 117
+
+@page 118
+
+@page 119
+
+@page 120
+
+@page 121
+
+@page 122
+
+@page 123
+
+@page 124
+
+@page 125
+
+@page 126
+
+@page 127
+
+@page 128
+
+@page 129
+
+@page 130
+
+@page 131
+
+@page 132
+
+@page 133
+
+@page 134
+
+@page 135
+
+@page 136
+
+@page 137
+
+@page 138
+
+@page 139
+
+@page 140
+
+@page 141
+
+@page 142
+
+@page 143
+
+@page 144
+
+@page 145
+
+@page 146
+
+@page 147
+
+@page 148
+
+@page 149
+
+@page 150
+
+@page 151
+
+@page 152
+
+@page 153
+
+@page 154
+
+@page 155
+
+@page 156
+
+@page 157
+
+@page 158
+
+@page 159
+
+@page 160
+
+@page 161
+
+@page 162
+
+@page 163
+
+@page 164
+
+@page 165
+
+@page 166
+
+@page 167
+
+@page 168
+
+@page 169
+
+@page 170
+
+@page 171
+
+@page 172
+
+@page 173
+
+@page 174
+
+@page 175
+
+@page 176
+
+@page 177
+
+@page 178
+
+@page 179
+
+@page 180
+
+@page 181
+
+@page 182
+
+@page 183
+
+@page 184
+
+@page 185
+
+@page 186
+
+@page 187
+
+@page 188
+
+@page 189
+
+@page 190
+
+@page 191
+
+@page 192
+
+@page 193
+
+@page 194
+
+@page 195
+
+@page 196
+
+@page 197
+
+@page 198
+
+@page 199
+
+@page 200
+
+@page 201
+
+@page 202
+
+@page 203
+
+@page 204
+
+@page 205
+
+@page 206
+
+@page 207
+
+@page 208
+
+@page 209
+
+@page 210
+
+@page 211
+
+@page 212
+
+@page 213
+
+@page 214
+
+@page 215
+
+@page 216
+
+@page 217
+
+@page 218
+
+@page 219
+
+@page 220
+
+@page 221
+
+@page 222
+
+@page 223
+
+@page 224
+
+@page 225
+
+@page 226
+
+@page 227
+
+@page 228
+
+@page 229
+
+@page 230
+
+@page 231
+
+@page 232
+
+@page 233
+
+@page 234
+
+@page 235
+
+@page 236
+
+@page 237
+
+@page 238
+
+@page 239
+
+@page 240
+
+@page 241
+
+@page 242
+
+@page 243
+
+@page 244
+
+@page 245
+
+@page 246
+
+@page 247
+
+@page 248
+
+@page 249
+
+@page 250
+
+@page 251
+
+@page 252
+
+@page 253
+
+@page 254
+
+@page 255
+
+@page 256
+
+@page 257
+
+@page 258
+
+@page 259
+
+@page 260
+
+@page 261
+
+@page 262
+
+@page 263
+
+@page 264
+
+@page 265
+
+@page 266
+
+@page 267
+
+@page 268
+
+@page 269
+
+@page 270
+
+@page 271
+
+@page 272
+
+@page 273
+
+@page 274
+
+@page 275
+
+@page 276
+
+@page 277
+
+@page 278
+
+@page 279
+
+@page 280
+
+@page 281
+
+@page 282
+
+@page 283
+
+@page 284
+
+@page 285
+
+@page 286
+
+@page 287
+
+@page 288
+
+@page 289
+
+@page 290
+
+@page 291
+
+@page 292
+
+@page 293
+
+@page 294
+
+@page 295
+
+@page 296
+
+@page 297
+
+@page 298
+
+@page 299
+
+@page 300
+
+@page 301
+
+@page 302
+
+@page 303
+
+@page 304
+
+@page 305
+
+@page 306
+
+@page 307
+
+@page 308
+
+@page 309
+
+@page 310
+
+@page 311
+
+@page 312
+
+@page 313
+
+@page 314
+
+@page 315
+
+@page 316
+
+@page 317
+
+@page 318
+
+@page 319
+
+@page 320
+
+@page 321
+
+@page 322
+
+@page 323
+
+@page 324
+
+@page 325
+
+@page 326
+
+@page 327
+
+@page 328
+
+@page 329
+
+@page 330
+
+@page 331
+
+@page 332
+
+@page 333
+
+@page 334
+
+@page 335
+
+@page 336
+
+@page 337
+
+@page 338
+
+@page 339
