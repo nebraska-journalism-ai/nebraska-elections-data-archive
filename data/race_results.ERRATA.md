@@ -130,7 +130,8 @@ This book has a text layer, but its county lists fill the left half of a page an
 beside other tables. The reader now moves the continuation under the left half first. Page 33 (Public Service Commission
 and State Board of Education) is transcribed by hand in `corrections/races_2008_primary.txt`; three labels the reader got
 wrong are fixed in `corrections/races_2008_primary.json`. Checks beyond the column totals: every number was compared with
-a second text extractor, and the U.S. Senate and House totals with the book's own summary pages (27 and 32). All agree.
+a second text extractor. All but nine matched; it splits those nine from their county names, and they were confirmed on
+the page images. The U.S. Senate and House totals agree with the book's own summary pages (27 and 32).
 OpenElections does not have this election.
 
 * **Party voters and nonpartisans.** U.S. Senate and House are printed once for party voters and once for nonpartisans,
