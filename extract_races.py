@@ -913,6 +913,10 @@ KNOWN_SOURCE_ISSUES = {
         "Democratic ballot, nonpartisan voters: county rows sum to 562 but the printed Total is 561",
     ("2002_general", "State Board of Education", "District 7", "Kathy Wilmot"):
         "county rows sum to 28,486 but the printed Total is 28,485",
+    ("2000_general", "U.S. Senate", "", "Don Stenberg"):
+        "county rows sum to 337,967 but the printed Total is 337,977",
+    ("2000_general", "U.S. Senate", "", "Ben Nelson"):
+        "county rows sum to 353,097 but the printed Total is 353,093",
     ("2000_primary", "U.S. House", "District 3", "Tom Osborne"):
         "Republican ballot, nonpartisan voters: county rows sum to 594 but the printed Total is 320",
     ("2000_primary", "U.S. House", "District 3", "John A. Gale"):
@@ -928,7 +932,7 @@ KNOWN_SOURCE_ISSUES = {
 # Elections included in the published CSV (all checks pass apart from KNOWN_SOURCE_ISSUES).
 PUBLISH = ["2026_general", "2026_primary", "2024_general", "2024_primary", "2022_general", "2022_primary", "2020_general", "2020_primary",
            "2018_general", "2018_primary", "2016_general", "2016_primary", "2014_general", "2014_primary", "2012_general", "2012_primary",
-           "2010_general", "2010_primary", "2008_general", "2008_primary", "2006_general", "2006_primary", "2004_general", "2004_primary", "2002_general", "2002_primary", "2000_primary"]
+           "2010_general", "2010_primary", "2008_general", "2008_primary", "2006_general", "2006_primary", "2004_general", "2004_primary", "2002_general", "2002_primary", "2000_general", "2000_primary"]
 COLUMNS = ["election_date", "election_type", "race_id", "office", "office_level", "office_as_printed", "district",
            "district_inferred",
            "term", "primary_ballot", "voter_group", "is_recount", "jurisdiction", "jurisdiction_type", "partial_county_precincts",

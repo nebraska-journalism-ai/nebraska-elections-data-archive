@@ -1,15 +1,15 @@
 # ERRATA: `race_results.csv`
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
-and every known limitation. **This dataset is partial: 27 of 28 elections, and only statewide, federal and
-legislative offices.** The coverage section says exactly which, and why.
+and every known limitation. **All 28 elections from 2000 to 2026 are included, but only for statewide,
+federal and legislative offices.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 71,036 rows,
-1,313 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 73,606 rows,
+1,357 races.
 
 | column | meaning |
 |---|---|
@@ -34,7 +34,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `winner` | `True`/`False` only in the 2024 general and the 2026 primary and general, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"** |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
-| `total_derived` | `True` for 393 rows where the book prints no Total row (see below) |
+| `total_derived` | `True` for 434 rows where the book prints no Total row (see below) |
 
 **`Total` is a row, not a column.** To get a race result, filter `jurisdiction_type == "race_total"`. Never
 sum across `jurisdiction` without excluding `Total`, and never sum across `candidate` rows of different
@@ -53,18 +53,9 @@ boards, and ballot measures. Special elections are not in the archive at all.
 
 ## Coverage
 
-Included (every check passes, apart from the twelve source issues listed below):
+Included (every check passes, apart from the fourteen source issues listed below):
 
-2000 primary; 2002 primary and general; 2004 primary and general; 2006 primary and general; 2008 primary and general; 2010 primary and general; 2012 primary and general; 2014
-primary and general; 2016, 2018, 2020, 2022, 2024 and 2026 primaries and generals.
-
-**Not yet included**, and why:
-
-| election | reason |
-|---|---|
-| 2000 general | scanned images, not yet read, of 339 pages. The 2000 primary, 2002 general and two 2006 books show the method (below) |
-
-Nothing from that book is in the CSV. Its absence says nothing about the results.
+The primary and general election of every even year from 2000 to 2026: 28 elections.
 
 ## How it was built
 
@@ -147,7 +138,7 @@ OpenElections does not have this election.
 ## The 2000 primary
 
 **Dixon County's votes are almost certainly doubled in the book. They are kept as printed.** All 44 of Dixon's non-zero
-numbers in this file are even; no other county has only even numbers. Its Republican presidential vote (1,746) is 195%
+numbers in this file are even; no other county, in this or any other election in the file, has only even numbers. Its Republican presidential vote (1,746) is 195%
 of its Republican ballots (895 in `voting_by_party.csv`); every other county is between 88% and 99%. Halved, every Dixon
 race fits its ballots. Two pages of the book that are not in this file show the same thing: Dixon's 15 votes for First
 District Republican convention delegates are all even, and it has 2,820 votes (418 and 2,402) on Amendment 1 against
@@ -192,6 +183,30 @@ There is no independent source for this election; OpenElections does not have it
   races, and Public Service Commissioner District 1 (Democratic), have only a `Write In` row. Some are all zeros.
 * **Problems the state reported** (PDF page 4): in Lancaster County's Garfield 2 precinct, 15 voters got the ballot for
   Legislative District 21 instead of 27; in Douglas County's precinct 9-7, 78 voters were not given a nonpartisan ballot.
+
+## Scanned books (2000 general)
+
+The 2000 general is a scan, and the PDF holds the same 113-page book three times. All 44 in-scope races were
+**transcribed by hand from the page images** (`corrections/races_2000_general.txt`, 2,529 numbers) from the first copy.
+Checks:
+
+1. Every column with a printed Total adds up to it, except the two U.S. Senate candidates (listed under "Source
+   inconsistencies"). Don Stenberg's counties sum to 337,967 against a printed 337,977, and Ben Nelson's to 353,097
+   against 353,093. Both columns were read again on enlarged images and match the page.
+2. The rule lines were erased and the pages read by OCR in ten settings. 2,432 of the 2,529 numbers were found on the
+   right county's row in at least two settings. The other 97 were checked on enlarged images, and none needed correcting.
+3. The presidential vote by congressional district adds up to the statewide vote in every county.
+4. County votes were compared with ballots cast in `voting_by_method.csv`. 539 of 544 fit. In the other five the book
+   prints slightly more votes than ballots: President in Morrill (2,138 votes, 2,135 ballots) and Perkins (1,452 and
+   1,442), each counted twice because the district table repeats them, and U.S. House District 3 in Perkins (1,443).
+5. No county shows the doubling found in the 2000 primary.
+6. Candidate names were compared with the OCR text and with other years.
+
+There is no independent source for this election; OpenElections does not have it.
+
+* **Presidential tickets.** The book prints only the presidential candidate, so there is no running mate in `candidate`.
+* The book's "Reported Problems" page (PDF page 2) concerns only a public power district race in Deuel County, which is
+  not in this file.
 
 ## Scanned books (2002 general)
 
@@ -291,7 +306,7 @@ There is no independent source for this election; OpenElections does not have it
 ## Judgment calls
 
 * **Single-county races print no Total.** When a district lies within one county the book omits the Total
-  row. The county row is copied as the Total with `total_derived = True` (393 rows).
+  row. The county row is copied as the Total with `total_derived = True` (434 rows).
 * **`Total` for a district means the district.** A race that spans parts of several counties is the sum of
   those county parts (`partial_county_precincts` shows when a county is split; the books write it as "(31 precincts)" or "/31 prec").
 * **2012 and 2014 primaries** print each candidate with Rep/Dem/NP/Total sub-columns or by voter group. For
@@ -310,6 +325,8 @@ There is no independent source for this election; OpenElections does not have it
 |---|---|---|
 | 2016 general | President, District 1, Jill Stein & Ajamu Baraka | county rows sum to 3,375, printed Total is 3,374 |
 | 2016 primary | President, Libertarian, John McAfee | county rows sum to 124, printed Total is 123 |
+| 2000 general | U.S. Senate, Don Stenberg | county rows sum to 337,967, printed Total is 337,977 |
+| 2000 general | U.S. Senate, Ben Nelson | county rows sum to 353,097, printed Total is 353,093 |
 | 2000 primary | Dixon County, every race | votes appear to be doubled (see "The 2000 primary") |
 | 2000 primary | U.S. House District 3, Republican ballot, nonpartisan voters, Tom Osborne | county rows sum to 594, printed Total is 320 |
 | 2000 primary | U.S. House District 3, Republican ballot, nonpartisan voters, John A. Gale | county rows sum to 143, printed Total is 136 |

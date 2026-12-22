@@ -58,13 +58,13 @@ better evidence than column sums alone, which miss errors that cancel out.
 The 2002 general was done the same way. Its shaded rows defeat OCR, so the shading and rule lines were removed first, both
 for reading by eye and for the OCR comparison.
 
-The 2000 primary was done the same way. Comparing its votes with ballots cast showed that Dixon County is doubled in the
+The 2000 primary and general were done the same way. Comparing the primary's votes with ballots cast showed that Dixon County is doubled in the
 book, an error that column sums cannot show because the printed totals include it.
 
 **Independent check.** `check_openelections.py` compares the finished file with OpenElections' Nebraska results.
 
-Because some layouts need page-specific handling, the CSV includes only the elections that pass; the ERRATA
-lists the rest.
+Because some layouts need page-specific handling, the CSV is written only if every election passes. All 28
+do, apart from the source errors listed in the ERRATA.
 
 ## Scanned PDFs
 
