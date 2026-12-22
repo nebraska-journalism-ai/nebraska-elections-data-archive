@@ -5,7 +5,7 @@ display-formatted tables, some of them scans of paper. This project archives tho
 tables into **tidy, analysis-ready long CSVs**, one file per topic, with every election from 2000 to 2026
 combined into each file.
 
-The archive covers who was registered, how people voted, which party's primary they voted in, and, for 23 of
+The archive covers who was registered, how people voted, which party's primary they voted in, and, for 24 of
 the 28 elections so far, who got how many votes in each county for statewide, federal and legislative
 races.
 
@@ -16,7 +16,7 @@ races.
 | [`data/voter_registration.csv`](data/voter_registration.csv) | Registered voters by county and party, plus number of precincts | 28 (14 primary, 14 general) | 15,787 |
 | [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 28 | 13,912 |
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 14 (primaries only) | 8,366 |
-| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | **23 of 28** (2002 primary; 2004 primary and general; 2006 general; 2008 general; 2010-2026 primary and general) | 56,505 |
+| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | **24 of 28** (2002 primary; 2004 primary and general; 2006 primary and general; 2008 general; 2010-2026 primary and general) | 59,381 |
 
 Two lookup files sit beside them:
 
@@ -30,7 +30,7 @@ data. It records the schema, the method, every judgment call, every inconsistenc
 hand correction.
 
 **Race results are partial.** Judicial retention, local contests and ballot measures are not included, and
-5 elections are not in the file yet (2000 primary and general, 2002 general, 2006 primary, 2008 primary). The ERRATA lists each
+4 elections are not in the file yet (2000 primary and general, 2002 general, 2008 primary). The ERRATA lists each
 one and why. A missing election means "not done", not "no data".
 
 ### Shape of the data
@@ -104,9 +104,11 @@ the 2016 primary, 10,936 county votes agree. Sixteen don't, and in each the canv
 elections have no independent source to check against yet.
 
 Where the state's own tables disagree with themselves, the value is **kept as printed** and the
-discrepancy is documented. There is one deliberate exception: a printed −258 early-voting count in Kimball
-County (2006 general), stored as 258 because the printed total and the statewide column both require it.
-See [`data/voting_by_method.ERRATA.md`](data/voting_by_method.ERRATA.md).
+discrepancy is documented. There are two deliberate exceptions. A printed −258 early-voting count in Kimball
+County (2006 general) is stored as 258 because the printed total and the statewide column both require it (see
+[`data/voting_by_method.ERRATA.md`](data/voting_by_method.ERRATA.md)). A printed 39,978 for Jim Esch in Sarpy County
+(2006 primary, U.S. House) is stored as 2,726, the sum of the two parts printed beside it (see
+[`data/race_results.ERRATA.md`](data/race_results.ERRATA.md)).
 
 See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) for the full approach.
 
@@ -150,9 +152,8 @@ only restructures them. If you find an error, please open an issue with the elec
 
 ## Roadmap
 
-* Race results for the remaining 5 elections: the 2008 primary needs more parser work; the 2000 primary and general,
-  2002 general and 2006 primary are scans that need much more OCR repair and hand transcription (the 2006 general
-  is done and shows the method).
+* Race results for the remaining 4 elections: the 2008 primary needs more parser work; the 2000 primary and general and
+  the 2002 general are scans that need transcription (the 2006 primary is done and shows the method).
 * Ballot measures, judicial retention and local contests.
 * Special elections, which this project does not yet cover.
 

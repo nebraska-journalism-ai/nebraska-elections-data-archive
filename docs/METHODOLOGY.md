@@ -51,7 +51,11 @@ names wrapped over several lines above each. The extractor (`extract_races.py`) 
 `ocr_pages.py` cleans digits and county names and hands them to the same parser, further OCR readings of the same
 pages (`make_variants.sh`) and per-cell high-resolution re-reads (`cell_ocr.py`) repair cells until each column adds
 up to its printed Total, and pages the parser cannot structure are transcribed by hand
-(`corrections/races_<book>.txt`) and checked the same way. `review_races.py` lists what still fails.
+(`corrections/races_<book>.txt`) and checked the same way. `review_races.py` lists what still fails. The 2006 primary
+was transcribed whole, then every number was compared with eight OCR readings: two independent readings that agree are
+better evidence than column sums alone, which miss errors that cancel out.
+
+**Independent check.** `check_openelections.py` compares the finished file with OpenElections' Nebraska results.
 
 Because some layouts need page-specific handling, the CSV includes only the elections that pass; the ERRATA
 lists the rest.
