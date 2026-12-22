@@ -861,6 +861,8 @@ def process_scanned(stem, use_cells=True):
     """Scanned book: main OCR reading + hand corrections, repaired cell by cell from the other readings
     (data/ocr_races/<stem>@...) and from per-cell high-resolution re-reads, wherever the sums don't work."""
     rows, issues, races, skipped = process_book(stem)
+    if not any(r["_tkey"] for r in rows):
+        return rows, issues, races, skipped  # every page transcribed by hand: nothing for OCR to repair
     variants = sorted(p.name for p in (ROOT / "data" / "ocr_races").glob(f"{stem}@*"))
     vrows = [process_book(v)[0] for v in variants]
     reader = None
@@ -907,7 +909,7 @@ KNOWN_SOURCE_ISSUES = {
 # Elections included in the published CSV (all checks pass apart from KNOWN_SOURCE_ISSUES).
 PUBLISH = ["2026_general", "2026_primary", "2024_general", "2024_primary", "2022_general", "2022_primary", "2020_general", "2020_primary",
            "2018_general", "2018_primary", "2016_general", "2016_primary", "2014_general", "2014_primary", "2012_general", "2012_primary",
-           "2010_general", "2010_primary", "2008_general", "2006_general", "2004_general", "2004_primary", "2002_primary"]
+           "2010_general", "2010_primary", "2008_general", "2006_general", "2006_primary", "2004_general", "2004_primary", "2002_primary"]
 COLUMNS = ["election_date", "election_type", "race_id", "office", "office_level", "office_as_printed", "district",
            "district_inferred",
            "term", "primary_ballot", "voter_group", "is_recount", "jurisdiction", "jurisdiction_type", "partial_county_precincts",
