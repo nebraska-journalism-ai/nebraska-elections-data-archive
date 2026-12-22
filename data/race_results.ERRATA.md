@@ -159,10 +159,16 @@ The 2002 general is a scan with every other row shaded, and OCR of the raw pages
    prints more votes than ballots: Governor in Dodge County (9,770 votes, 9,671 ballots) and U.S. Senate in Deuel County
    (897 votes, 867 ballots). Both are as printed.
 
+4. Candidate names were compared with the 2002 primary, which has a text layer. All but eight match it exactly, and OCR
+   reads those eight as transcribed.
+
 There is no independent source for this election; OpenElections does not have it.
 
-* **A doubtful number, kept as printed.** Governor, Antelope County, Paul A. Rosberg: the book prints 1 vote, and the
+* **Doubtful numbers, kept as printed.** Governor, Antelope County, Paul A. Rosberg: the book prints 1 vote, and the
   statewide Total depends on it. The Nebraska Party candidates for Secretary of State and Auditor got 246 and 231 there.
+  Secretary of State, Hamilton County: the book prints 141 for Tudor Lewis (Libertarian) and 69 for Joseph A. Rosberg
+  (Nebraska Party). It is the only county where Lewis leads Rosberg, so the two may be swapped, but both columns add up
+  as printed.
 * **State Board of Education District 7** is headed "Recount conducted on 12/4/02". The book prints only the recounted
   votes, so they are the race's result and `is_recount` is `False`.
 * **Problems the state reported** (book page 14): Adams County's count was delayed to November 7 by equipment problems;
