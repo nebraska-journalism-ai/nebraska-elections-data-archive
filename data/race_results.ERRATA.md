@@ -188,14 +188,18 @@ There is no independent source for this election; OpenElections does not have it
 
 The 2000 general is a scan, and the PDF holds the same 113-page book three times. All 44 in-scope races were
 **transcribed by hand from the page images** (`corrections/races_2000_general.txt`, 2,529 numbers) from the first copy.
-Checks:
+One shortcut: the presidential tables by congressional district repeat the statewide table's county rows, so those rows
+(644 numbers) were filled in from the statewide transcription, not typed again. Only the district Totals and Cass
+County, which is split between Districts 1 and 2, were typed from the district pages. Checks:
 
 1. Every column with a printed Total adds up to it, except the two U.S. Senate candidates (listed under "Source
    inconsistencies"). Don Stenberg's counties sum to 337,967 against a printed 337,977, and Ben Nelson's to 353,097
    against 353,093. Both columns were read again on enlarged images and match the page.
 2. The rule lines were erased and the pages read by OCR in ten settings. 2,432 of the 2,529 numbers were found on the
    right county's row in at least two settings. The other 97 were checked on enlarged images, and none needed correcting.
-3. The presidential vote by congressional district adds up to the statewide vote in every county.
+3. The filled-in district rows went through the same OCR comparison against the district pages, and every column adds up
+   to its printed district Total. The three printed district Totals add up to the printed statewide Total for all seven
+   candidates, and Cass County's two parts add up to its statewide row.
 4. County votes were compared with ballots cast in `voting_by_method.csv`. 539 of 544 fit. In the other five the book
    prints slightly more votes than ballots: President in Morrill (2,138 votes, 2,135 ballots) and Perkins (1,452 and
    1,442), each counted twice because the district table repeats them, and U.S. House District 3 in Perkins (1,443).

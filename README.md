@@ -5,8 +5,8 @@ display-formatted tables, some of them scans of paper. This project archives tho
 tables into **tidy, analysis-ready long CSVs**, one file per topic, with every election from 2000 to 2026
 combined into each file.
 
-The archive covers who was registered, how people voted, which party's primary they voted in, and who got how many votes in each county for statewide, federal and legislative
-races.
+The archive covers who was registered, how people voted, which party's primary they voted in, and who
+got how many votes in each county for statewide, federal and legislative races.
 
 ## The datasets
 

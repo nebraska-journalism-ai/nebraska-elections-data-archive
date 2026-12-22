@@ -1,6 +1,7 @@
 # 2000 general: every in-scope race, transcribed from the page images (Dec 2026). Page numbers are PDF pages.
 # The PDF holds the same 113-page book three times (pages 1-113, 114-226, 227-339), so only the first copy is
-# entered; the empty @page lines discard the OCR of everything else. Tables that run over two pages are entered whole
+# entered. In the presidential tables by congressional district, county rows other than Cass were filled in from the
+# statewide table and then checked against the district pages. The empty @page lines discard the OCR of everything else. Tables that run over two pages are entered whole
 # under the first. Totals are as printed. Two do not match their counties, both U.S. Senate: Don Stenberg (337977,
 # counties 337967) and Ben Nelson (353093, counties 353097).
 
