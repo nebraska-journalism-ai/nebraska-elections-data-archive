@@ -55,6 +55,9 @@ up to its printed Total, and pages the parser cannot structure are transcribed b
 was transcribed whole, then every number was compared with eight OCR readings: two independent readings that agree are
 better evidence than column sums alone, which miss errors that cancel out.
 
+The 2002 general was done the same way. Its shaded rows defeat OCR, so the shading and rule lines were removed first, both
+for reading by eye and for the OCR comparison.
+
 **Independent check.** `check_openelections.py` compares the finished file with OpenElections' Nebraska results.
 
 Because some layouts need page-specific handling, the CSV includes only the elections that pass; the ERRATA
