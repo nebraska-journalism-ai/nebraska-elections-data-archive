@@ -1,15 +1,15 @@
 # ERRATA: `race_results.csv`
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
-and every known limitation. **This dataset is partial: 25 of 28 elections, and only statewide, federal and
+and every known limitation. **This dataset is partial: 26 of 28 elections, and only statewide, federal and
 legislative offices.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 63,030 rows,
-1,191 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 65,259 rows,
+1,235 races.
 
 | column | meaning |
 |---|---|
@@ -34,7 +34,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `winner` | `True`/`False` only in the 2024 general and the 2026 primary and general, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"** |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
-| `total_derived` | `True` for 317 rows where the book prints no Total row (see below) |
+| `total_derived` | `True` for 341 rows where the book prints no Total row (see below) |
 
 **`Total` is a row, not a column.** To get a race result, filter `jurisdiction_type == "race_total"`. Never
 sum across `jurisdiction` without excluding `Total`, and never sum across `candidate` rows of different
@@ -53,16 +53,16 @@ boards, and ballot measures. Special elections are not in the archive at all.
 
 ## Coverage
 
-Included (every check passes, apart from the six source issues listed below):
+Included (every check passes, apart from the seven source issues listed below):
 
-2002 primary; 2004 primary and general; 2006 primary and general; 2008 primary and general; 2010 primary and general; 2012 primary and general; 2014
+2002 primary and general; 2004 primary and general; 2006 primary and general; 2008 primary and general; 2010 primary and general; 2012 primary and general; 2014
 primary and general; 2016, 2018, 2020, 2022, 2024 and 2026 primaries and generals.
 
 **Not yet included**, and why:
 
 | election | reason |
 |---|---|
-| 2000 primary and general, 2002 general | scanned images, not yet read. The two 2006 books show the method (below); the 2002 general scan is shaded and OCR is poor; the 2000 books are 195 and 339 pages |
+| 2000 primary and general | scanned images, not yet read, of 195 and 339 pages. The 2002 general and the two 2006 books show the method (below) |
 
 Nothing from those books is in the CSV. Their absence says nothing about the results.
 
@@ -144,6 +144,38 @@ OpenElections does not have this election.
   County Democrats (38 ballots, 39 votes for U.S. Senate), and Dawson County's Nebraska Party and Green ballots (0
   ballots, 1 vote each for President and U.S. Senate). Both numbers are as printed.
 
+## Scanned books (2002 general)
+
+The 2002 general is a scan with every other row shaded, and OCR of the raw pages is unusable. All 44 in-scope races were
+**transcribed by hand from cleaned page images** (`corrections/races_2002_general.txt`, 2,205 numbers). Checks:
+
+1. Every column with a printed Total adds up to it, except one that the book itself has wrong by 1 (Kathy Wilmot, below).
+2. The pages were read again by OCR after the shading and rule lines were removed, in 16 readings (eight settings, with
+   two ways of removing the lines). Under at least two of the eight settings, 2,196 of the 2,205 numbers were read on
+   the right page, and 2,085 on the right county's row. The 29 numbers found under fewer than four settings were checked
+   on enlarged images, and none needed correcting. All single-county races, which have no Total, were read under at
+   least five settings.
+3. County votes were compared with ballots cast in `voting_by_method.csv`. 813 of 815 fit. In the other two the book
+   prints more votes than ballots: Governor in Dodge County (9,770 votes, 9,671 ballots) and U.S. Senate in Deuel County
+   (897 votes, 867 ballots). Both are as printed.
+
+4. Candidate names were compared with the 2002 primary, which has a text layer. All but eight match it exactly, and OCR
+   reads those eight as transcribed.
+
+There is no independent source for this election; OpenElections does not have it.
+
+* **Doubtful numbers, kept as printed.** Governor, Antelope County, Paul A. Rosberg: the book prints 1 vote, and the
+  statewide Total depends on it. The Nebraska Party candidates for Secretary of State and Auditor got 246 and 231 there.
+  Secretary of State, Hamilton County: the book prints 141 for Tudor Lewis (Libertarian) and 69 for Joseph A. Rosberg
+  (Nebraska Party). It is the only county where Lewis leads Rosberg, so the two may be swapped, but both columns add up
+  as printed.
+* **State Board of Education District 7** is headed "Recount conducted on 12/4/02". The book prints only the recounted
+  votes, so they are the race's result and `is_recount` is `False`.
+* **Problems the state reported** (book page 14): Adams County's count was delayed to November 7 by equipment problems;
+  in one Thurston County precinct about 142 voters were not given the ballot with judges and constitutional amendments
+  (not in this file); and Furnas County reported ballots taken home overnight by a precinct worker, missing provisional
+  voting materials, and a tally error of 18 votes in a local race.
+
 ## Scanned books (2006 general)
 
 The 2006 general book is a scan with no text layer. How it was read:
@@ -210,7 +242,7 @@ There is no independent source for this election; OpenElections does not have it
 ## Judgment calls
 
 * **Single-county races print no Total.** When a district lies within one county the book omits the Total
-  row. The county row is copied as the Total with `total_derived = True` (317 rows).
+  row. The county row is copied as the Total with `total_derived = True` (341 rows).
 * **`Total` for a district means the district.** A race that spans parts of several counties is the sum of
   those county parts (`partial_county_precincts` shows when a county is split; the books write it as "(31 precincts)" or "/31 prec").
 * **2012 and 2014 primaries** print each candidate with Rep/Dem/NP/Total sub-columns or by voter group. For
@@ -229,6 +261,7 @@ There is no independent source for this election; OpenElections does not have it
 |---|---|---|
 | 2016 general | President, District 1, Jill Stein & Ajamu Baraka | county rows sum to 3,375, printed Total is 3,374 |
 | 2016 primary | President, Libertarian, John McAfee | county rows sum to 124, printed Total is 123 |
+| 2002 general | State Board of Education District 7, Kathy Wilmot | county rows sum to 28,486, printed Total is 28,485 |
 | 2002 primary | U.S. Senate, Democratic ballot, nonpartisan voters, Charlie A. Matulka | county rows sum to 562, printed Total is 561 |
 | 2006 primary | U.S. House District 2, Democratic, Jim Esch, Sarpy County | printed 39,978; stored as 2,726 (the one value in this file not kept as printed; see "Scanned books (2006 primary)") |
 | 2014 primary | Auditor of Public Accounts, Republican, Charlie Janssen | county rows sum to 93,262, printed Total is 93,212 |
