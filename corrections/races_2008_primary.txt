@@ -1,0 +1,47 @@
+# 2008 primary, page 33: transcribed by hand (Dec 2026) because three offices share the page in a layout the parser misreads.
+# Every other page is read from the PDF text.
+
+@page 33
+@race Public Service Commissioner | District 2 | | Republican |
+@cols John S. McCollister
+Douglas 10514
+@race Public Service Commissioner | District 2 | | Democratic |
+@cols Anne Boyle
+Douglas 15836
+@race Public Service Commissioner | District 2 | | Green |
+@cols Doug Paterson (Write-In)
+Douglas 10
+@race State Board of Education | District 1 | | |
+@cols Bob Evnen
+Lancaster 26576
+@race State Board of Education | District 2 | | |
+@cols Kerry T. Winterer
+TOTAL 19853
+Cass 2164
+Douglas 8470
+Sarpy 5638
+Saunders 1541
+Washington 2040
+@race State Board of Education | District 3 | | |
+@cols Jim Scheer
+TOTAL 24871
+Burt 974
+Butler 897
+Cedar 662
+Colfax 933
+Cuming 1710
+Dakota 1717
+Dixon 784
+Dodge 4904
+Madison 5121
+Platte 3482
+Polk 712
+Saunders 611
+Stanton 554
+Thurston 506
+Wayne 1304
+@race State Board of Education | District 4 | | |
+@cols Rebecca A. Valdez | Tim A. Heller
+TOTAL 6442 7559
+Douglas 5126 5296
+Sarpy 1316 2263

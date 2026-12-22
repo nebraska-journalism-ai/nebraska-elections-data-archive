@@ -211,6 +211,9 @@ def page_phrase_rows(page):
     return out
 
 
+SNAKED = {"2008_primary"}  # county lists that continue at the top of the right half, beside other tables
+
+
 def collect(stem):
     """All tables of a book in reading order, annotated with office/district/term titles."""
     tables = []
@@ -228,6 +231,7 @@ def collect(stem):
                 for k, blk in enumerate(manual[pno]):
                     tables.append(synthetic_table(pno, k, blk))
                 continue
+            page.snaked = stem in SNAKED
             tabs, lines = page_tables(page)
             tabs = [t for t in tabs if any(r[0] in COUNTIES for r in t["rows"])]  # drops summary tables
             pphr = [(px, py, tx, a, b) for py, ph in page_phrase_rows(page) for px, tx, a, b in ph]
@@ -331,6 +335,11 @@ def build_races(stem, tables):
         bare_np = any(re.fullmatch(r"nonpartisan voters", s.strip(), re.I) for s in t["labels"])
         if not mv and not bare_np:
             mv = VG_RE.search(ballot_src)
+        if (not mv and not mb and cur is not None and cur["ballot"] and t["office"] in (None, cur["office"]) and
+                0 <= t["page"] - cur["page"] <= 1 and any(
+                re.fullmatch(r"nonpartisan voters", s.strip(), re.I) for s in t["labels"] + t["ctx"])):
+            ballot = cur["ballot"]  # 2008: a page headed only "Nonpartisan Voters" follows its party's page
+            bare_np = True
         if not mv and not bare_np and not mb:  # 2002-style bare "Republican Party" headings
             for cl in (t["labels"], t["ctx"]):
                 for i in range(len(cl) - 1, -1, -1):
@@ -353,10 +362,11 @@ def build_races(stem, tables):
                 # book also prints a "Nonpartisan / Republican Party" table for the race (U.S. Senate and House);
                 # the keyset pass below adds "Republican voters" there.
                 vgroup = ""
-        if not mv and not mb and cur is not None and cur["vgroup"] and t["page"] - cur["tables"][-1]["page"] <= 1 \
+        if not mv and not mb and not bare_np and cur is not None and cur["vgroup"] and t["page"] - cur["tables"][-1]["page"] <= 1 \
                 and district and district != cur["district"]:
             ballot, vgroup = cur["ballot"], cur["vgroup"]  # "District Two" under a "Nonpartisan ... Voters" heading
         recount = bool(re.search(r"recount", ballot_src, re.I))
+        recount = t.get("force", {}).get("recount", recount)
         prev = cur["tables"][-1] if cur else None
         own_labels = [s for s in t["labels"] if not re.match(r"^page\b", s, re.I)]
         if (cur is not None and prev["page"] == t["page"] and not own_labels and not t.get("text_only")
@@ -909,7 +919,7 @@ KNOWN_SOURCE_ISSUES = {
 # Elections included in the published CSV (all checks pass apart from KNOWN_SOURCE_ISSUES).
 PUBLISH = ["2026_general", "2026_primary", "2024_general", "2024_primary", "2022_general", "2022_primary", "2020_general", "2020_primary",
            "2018_general", "2018_primary", "2016_general", "2016_primary", "2014_general", "2014_primary", "2012_general", "2012_primary",
-           "2010_general", "2010_primary", "2008_general", "2006_general", "2006_primary", "2004_general", "2004_primary", "2002_primary"]
+           "2010_general", "2010_primary", "2008_general", "2008_primary", "2006_general", "2006_primary", "2004_general", "2004_primary", "2002_primary"]
 COLUMNS = ["election_date", "election_type", "race_id", "office", "office_level", "office_as_printed", "district",
            "district_inferred",
            "term", "primary_ballot", "voter_group", "is_recount", "jurisdiction", "jurisdiction_type", "partial_county_precincts",

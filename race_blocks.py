@@ -270,7 +270,9 @@ def page_tables(page):
         pt = parse_table(page, t, words, tables[:i])
         if pt:
             out.append(pt)
-    from race_text_tables import text_tables
+    from race_text_tables import text_tables, unsnake
+    if getattr(page, "snaked", False):
+        words = unsnake(page, words)
     out += text_tables(page, tables, words)
     # page-level text lines (office titles etc.) with y, for office detection
     lines = [(sum(center_y(w) for w in ln) / len(ln), " ".join(w["text"] for w in ln)) for ln in cluster_lines(words)]

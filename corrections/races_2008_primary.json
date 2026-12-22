@@ -1,0 +1,39 @@
+{
+ "_note": "Hand fixes for the 2008 primary (Dec 2026), read from the page images. Legislature 13: the surname Green on its own line was taken for a party. Legislature 18's two-year term ran on to 19 and 21. Legislature 49 prints only its recount, so it is the race's result, not a separate recount.",
+ "headers": [
+  [
+   35,
+   0,
+   2,
+   6,
+   "Chris K. Green"
+  ]
+ ],
+ "tables": [
+  [
+   35,
+   0,
+   6,
+   {
+    "term": ""
+   }
+  ],
+  [
+   35,
+   0,
+   7,
+   {
+    "term": ""
+   }
+  ],
+  [
+   39,
+   0,
+   0,
+   {
+    "recount": false
+   }
+  ]
+ ],
+ "renames": {}
+}
