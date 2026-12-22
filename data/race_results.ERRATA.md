@@ -1,15 +1,15 @@
 # ERRATA: `race_results.csv`
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
-and every known limitation. **This dataset is partial: 24 of 28 elections, and only statewide, federal and
+and every known limitation. **This dataset is partial: 25 of 28 elections, and only statewide, federal and
 legislative offices.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 59,381 rows,
-1,132 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 63,030 rows,
+1,191 races.
 
 | column | meaning |
 |---|---|
@@ -22,7 +22,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `district_inferred` | `True` where the book prints no district label for a U.S. House race and I assigned the one congressional district whose counties (taken from the labelled House races in the same book) contain all of the race's counties. This affects the 2002 and 2004 primaries and some Democratic and Libertarian House primaries in 2018-2024. Treat these districts as inferred, not printed |
 | `term` | `Two Year Term`, `Four Year Term`, `Six Year Term`, or empty when the book doesn't say |
 | `primary_ballot` | for primaries, the party whose nomination the race decides (`Republican`, `Democratic`, `Libertarian`, `Nonpartisan`); empty in general elections |
-| `voter_group` | only in the 2002, 2004 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2002 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
+| `voter_group` | only in the 2002, 2004, 2008 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2002 and 2008 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
 | `is_recount` | `True` for the separate recount table some books print (2022 primary Legislative District 18). Recounts are separate races in this file; don't add them to the original |
 | `jurisdiction` | county name, or `Total` for the race total |
 | `jurisdiction_type` | `county` or `race_total` |
@@ -34,7 +34,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `winner` | `True`/`False` only in the 2024 general and the 2026 primary and general, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"** |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
-| `total_derived` | `True` for 276 rows where the book prints no Total row (see below) |
+| `total_derived` | `True` for 317 rows where the book prints no Total row (see below) |
 
 **`Total` is a row, not a column.** To get a race result, filter `jurisdiction_type == "race_total"`. Never
 sum across `jurisdiction` without excluding `Total`, and never sum across `candidate` rows of different
@@ -55,7 +55,7 @@ boards, and ballot measures. Special elections are not in the archive at all.
 
 Included (every check passes, apart from the six source issues listed below):
 
-2002 primary; 2004 primary and general; 2006 primary and general; 2008 general; 2010 primary and general; 2012 primary and general; 2014
+2002 primary; 2004 primary and general; 2006 primary and general; 2008 primary and general; 2010 primary and general; 2012 primary and general; 2014
 primary and general; 2016, 2018, 2020, 2022, 2024 and 2026 primaries and generals.
 
 **Not yet included**, and why:
@@ -63,7 +63,6 @@ primary and general; 2016, 2018, 2020, 2022, 2024 and 2026 primaries and general
 | election | reason |
 |---|---|
 | 2000 primary and general, 2002 general | scanned images, not yet read. The two 2006 books show the method (below); the 2002 general scan is shaded and OCR is poor; the 2000 books are 195 and 339 pages |
-| 2008 primary | the U.S. House pages interleave a continuing county list in the right column with new tables in the left; the text-position parser mis-groups them and 23 candidate totals fail validation |
 
 Nothing from those books is in the CSV. Their absence says nothing about the results.
 
@@ -124,6 +123,26 @@ Defects in the first published versions of this file were found and fixed:
 * **District labels:** side-by-side tables share one line of labels ("District Fifteen   District Seventeen"), and some
   were given their neighbour's district (2016 and 2010 legislative and Regents races, 2024 House primaries). Labels
   are now matched to tables by position, and I checked that no two different races share a `race_id`.
+
+## The 2008 primary
+
+This book has a text layer, but its county lists fill the left half of a page and continue at the top of the right half,
+beside other tables. The reader now moves the continuation under the left half first. Page 33 (Public Service Commission
+and State Board of Education) is transcribed by hand in `corrections/races_2008_primary.txt`; three labels the reader got
+wrong are fixed in `corrections/races_2008_primary.json`. Checks beyond the column totals: every number was compared with
+a second text extractor. All but nine matched; it splits those nine from their county names, and they were confirmed on
+the page images. The U.S. Senate and House totals agree with the book's own summary pages (27 and 32).
+OpenElections does not have this election.
+
+* **Party voters and nonpartisans.** U.S. Senate and House are printed once for party voters and once for nonpartisans,
+  so each is two races here, told apart by `voter_group`. Add them for the combined vote. For President and Public Service
+  Commissioner the book prints one table per party ballot, so `voter_group` is empty.
+* **Legislature District 49** is headed "Recount conducted on 6-11-08". The book prints only the recounted votes, so they
+  are the race's result and `is_recount` is `False`.
+* **More votes than ballots.** In 7 of 1,499 comparisons with `voting_by_party.csv` the book prints slightly more votes
+  than that party's ballots: Wheeler County Democrats (45 ballots; 50 votes for President, 46 for U.S. Senate), Hayes
+  County Democrats (38 ballots, 39 votes for U.S. Senate), and Dawson County's Nebraska Party and Green ballots (0
+  ballots, 1 vote each for President and U.S. Senate). Both numbers are as printed.
 
 ## Scanned books (2006 general)
 
@@ -191,7 +210,7 @@ There is no independent source for this election; OpenElections does not have it
 ## Judgment calls
 
 * **Single-county races print no Total.** When a district lies within one county the book omits the Total
-  row. The county row is copied as the Total with `total_derived = True` (276 rows).
+  row. The county row is copied as the Total with `total_derived = True` (317 rows).
 * **`Total` for a district means the district.** A race that spans parts of several counties is the sum of
   those county parts (`partial_county_precincts` shows when a county is split; the books write it as "(31 precincts)" or "/31 prec").
 * **2012 and 2014 primaries** print each candidate with Rep/Dem/NP/Total sub-columns or by voter group. For

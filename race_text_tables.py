@@ -108,6 +108,34 @@ def wide_bands(words, bound):
     return bands
 
 
+def unsnake(page, words):
+    """2008 primary: a county list fills the left half of the page and continues at the top of the right half, beside
+    other tables. Move the continuation (and whatever is printed below it) under the left half, so the page reads in
+    printed order. Pages whose right half starts with its own "County" header are left alone."""
+    mid = page.width / 2
+    in_table, start = False, None
+    for ln in cluster_lines([w for w in words if w["x0"] >= mid - 10]):
+        if ln[0]["text"] == "County":
+            in_table = True
+        elif not (parse_row(ln) and not NUM.match(ln[0]["text"])):
+            in_table = False
+        elif not in_table:
+            start = ln
+            break
+    left = [w["x0"] for w in words if w["text"] == "County" and w["x0"] < mid - 10]
+    if start is None or not left:
+        return words
+    x, y = start[0]["x0"], min(w["top"] for w in start)
+    dx, dy = x - min(left), page.height
+    out = []
+    for w in words:
+        if w["x0"] >= x - 3 and w["top"] >= y - 3:
+            out.append({**w, "x0": w["x0"] - dx, "x1": w["x1"] - dx, "top": w["top"] + dy, "bottom": w["bottom"] + dy})
+        elif not (w["text"] == str(page.page_number) and w["top"] > 0.92 * page.height):  # the page number would split the list
+            out.append(w)
+    return out
+
+
 def text_tables(page, grid_tables, all_words):
     def inside(w):
         return any(t["bbox"][0] - 1 <= center_x(w) <= t["bbox"][2] + 1 and
