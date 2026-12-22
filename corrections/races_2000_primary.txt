@@ -1,0 +1,2704 @@
+# 2000 primary: every in-scope race, transcribed from the page images (Dec 2026). Page numbers are PDF pages.
+# The PDF holds the same 65-page book three times (pages 1-65, 66-130, 131-195), so only the first copy is entered;
+# the empty @page lines discard the OCR of everything else. Tables that run over two pages are entered whole under
+# the first. Totals are as printed. Four do not match their counties: Tom Osborne (320, counties 594) and John A. Gale
+# (136, counties 143) in U.S. House District 3, nonpartisan voters on the Republican ballot; and the presidential
+# Write In columns on the Democratic (557, counties 1431) and Libertarian (4, counties 15) ballots, where the printed
+# total adds only the right-hand half of the page. Page 48 leaves out Buffalo County and prints Hitchcock twice.
+
+@page 1
+
+@page 2
+
+@page 3
+
+@page 4
+
+@page 5
+
+@page 6
+
+@page 7
+
+@page 8
+
+@page 9
+@race President |  | | Republican |
+@cols George W. Bush | John McCain | Alan Keyes | Write In
+TOTAL 145176 28065 12073 444
+Adams 3119 629 256 3
+Antelope 1049 187 59 0
+Arthur 147 16 12 0
+Banner 216 43 26 0
+Blaine 129 19 3 0
+Boone 710 137 39 0
+Box Butte 1064 236 67 0
+Boyd 308 98 32 0
+Brown 702 162 51 0
+Buffalo 3412 537 228 16
+Burt 646 136 42 2
+Butler 648 116 46 0
+Cass 1463 285 129 3
+Cedar 736 130 65 0
+Chase 579 110 29 0
+Cherry 1156 205 65 1
+Cheyenne 1327 238 109 0
+Clay 845 168 65 0
+Colfax 617 100 42 2
+Cuming 826 126 60 2
+Custer 1591 258 162 0
+Dakota 720 127 78 2
+Dawes 764 180 76 0
+Dawson 1941 323 113 0
+Deuel 356 79 13 0
+Dixon 1418 196 128 4
+Dodge 2429 479 138 10
+Douglas 37082 6989 3521 185
+Dundy 316 58 22 0
+Fillmore 681 140 42 0
+Franklin 444 81 19 0
+Frontier 476 78 36 0
+Furnas 745 137 43 0
+Gage 1392 379 111 9
+Garden 463 100 18 0
+Garfield 328 68 43 0
+Gosper 255 44 19 0
+Grant 197 44 11 0
+Greeley 210 36 15 0
+Hall 4644 942 301 17
+Hamilton 1035 160 104 0
+Harlan 567 76 35 0
+Hayes 258 20 24 0
+Hitchcock 417 76 20 0
+Holt 1332 214 115 3
+Hooker 118 33 5 0
+Howard 651 165 42 0
+Jefferson 723 152 48 2
+Johnson 410 111 38 1
+Kearney 811 121 46 0
+Keith 1435 263 71 0
+Keya Paha 234 44 19 2
+Kimball 589 132 24 1
+Knox 900 136 46 2
+Lancaster 14971 3765 1558 73
+Lincoln 3720 787 250 14
+Logan 151 25 20 0
+Loup 103 12 7 0
+Madison 3435 587 239 9
+McPherson 140 20 16 0
+Merrick 886 169 74 1
+Morrill 574 106 79 1
+Nance 300 49 21 0
+Nemaha 621 138 50 0
+Nuckolls 526 74 28 2
+Otoe 1298 263 85 1
+Pawnee 311 73 24 0
+Perkins 447 45 34 0
+Phelps 1316 161 77 0
+Pierce 831 123 59 0
+Platte 2745 464 157 6
+Polk 690 138 56 0
+Red Willow 1594 265 117 0
+Richardson 812 153 62 0
+Rock 424 57 18 0
+Saline 685 199 62 2
+Sarpy 7587 1326 796 43
+Saunders 1421 305 112 0
+Scotts Bluff 3366 602 274 9
+Seward 1378 297 133 5
+Sheridan 742 123 36 0
+Sherman 309 74 14 0
+Sioux 321 61 17 0
+Stanton 691 140 42 3
+Thayer 772 188 46 0
+Thomas 155 26 10 0
+Thurston 243 49 14 0
+Valley 555 95 69 2
+Washington 1643 324 144 0
+Wayne 1132 212 115 0
+Webster 579 81 28 0
+Wheeler 148 23 11 0
+York 1923 347 148 6
+
+@page 10
+
+@page 11
+
+@page 12
+
+@page 13
+
+@page 14
+
+@page 15
+
+@page 16
+
+@page 17
+
+@page 18
+
+@page 19
+
+@page 20
+
+@page 21
+
+@page 22
+@race U.S. Senate |  | | Republican | Republican voters
+@cols George Grogan | Don Stenberg | Scott Moore | Elliott Rustad | David Hergert | John DeCamp | Write In
+TOTAL 7943 91981 39493 5074 31560 7096 216
+Adams 132 2050 635 122 981 102 2
+Antelope 81 625 141 41 218 193 0
+Arthur 11 40 14 5 89 8 0
+Banner 6 62 27 7 173 6 1
+Blaine 3 42 75 1 27 2 0
+Boone 29 385 198 30 182 49 0
+Box Butte 51 413 201 6 642 55 0
+Boyd 13 200 67 16 61 74 1
+Brown 25 511 132 36 158 42 0
+Buffalo 130 1747 924 108 1174 82 3
+Burt 26 529 124 27 79 35 0
+Butler 18 440 229 19 82 28 0
+Cass 91 1073 366 54 231 68 5
+Cedar 57 515 131 28 89 98 0
+Chase 30 300 113 25 196 43 0
+Cherry 46 529 188 36 415 98 1
+Cheyenne 31 752 242 17 503 70 0
+Clay 42 495 186 31 293 27 0
+Colfax 23 458 125 20 97 26 0
+Cuming 44 580 175 17 112 66 1
+Custer 61 923 260 59 620 53 0
+Dakota 106 361 242 8 84 78 0
+Dawes 29 297 112 9 484 52 0
+Dawson 61 1007 586 52 602 58 0
+Deuel 17 181 62 15 117 26 0
+Dixon 180 826 242 38 192 154 0
+Dodge 95 1763 576 124 392 116 5
+Douglas 2759 27750 10033 1335 2698 1795 106
+Dundy 16 161 68 8 96 36 0
+Fillmore 24 336 273 25 183 15 0
+Franklin 21 247 61 22 183 15 0
+Frontier 30 245 92 14 187 17 0
+Furnas 30 426 198 19 217 19 0
+Gage 73 872 440 37 393 94 1
+Garden 27 171 53 15 232 48 0
+Garfield 16 223 62 14 102 21 0
+Gosper 15 136 65 7 89 7 0
+Grant 24 102 28 2 69 22 1
+Greeley 11 123 41 10 71 14 0
+Hall 213 2770 1185 191 1374 171 6
+Hamilton 37 566 324 25 332 21 0
+Harlan 23 263 126 28 210 20 0
+Hayes 22 136 40 8 77 14 0
+Hitchcock 20 173 94 17 183 19 0
+Holt 58 878 197 50 361 121 2
+Hooker 8 57 16 2 60 9 0
+Howard 33 385 135 31 242 35 0
+Jefferson 38 447 132 29 267 22 0
+Johnson 20 282 107 28 121 16 0
+Kearney 26 375 225 21 309 24 0
+Keith 112 788 298 57 420 69 0
+Keya Paha 11 113 45 9 72 35 0
+Kimball 25 189 84 11 372 48 0
+Knox 58 524 192 21 148 103 0
+Lancaster 496 9604 6722 592 2554 514 43
+Lincoln 241 1891 692 147 1651 121 3
+Logan 11 80 17 4 78 7 0
+Loup 6 45 20 5 34 10 0
+Madison 191 2563 733 87 471 194 3
+McPherson 14 65 7 11 75 2 0
+Merrick 30 484 194 35 337 38 2
+Morrill 27 177 64 6 444 32 0
+Nance 14 173 74 9 95 13 0
+Nemaha 38 426 174 30 111 31 0
+Nuckolls 25 267 102 12 191 26 2
+Otoe 70 918 325 52 212 64 1
+Pawnee 17 213 70 14 76 19 0
+Perkins 36 219 77 18 148 26 0
+Phelps 32 647 337 39 465 27 0
+Pierce 69 516 162 27 126 88 0
+Platte 82 2050 659 73 396 89 3
+Polk 6 302 449 14 110 14 0
+Red Willow 60 894 343 41 557 68 0
+Richardson 45 520 189 51 154 54 0
+Rock 18 231 87 22 101 34 0
+Saline 40 392 215 38 229 44 1
+Sarpy 566 5708 1946 344 576 361 16
+Saunders 64 1039 357 57 60 87 1
+Scotts Bluff 58 1051 841 35 2217 61 4
+Seward 42 620 818 34 294 27 1
+Sheridan 34 273 101 10 401 63 0
+Sherman 24 152 61 17 128 15 0
+Sioux 10 84 53 5 236 5 0
+Stanton 32 519 135 21 94 55 0
+Thayer 27 410 173 27 358 26 0
+Thomas 9 69 40 7 53 12 0
+Thurston 29 138 52 8 34 36 0
+Valley 29 336 111 17 205 13 0
+Washington 105 1173 445 61 207 88 0
+Wayne 93 752 224 46 137 135 0
+Webster 24 343 73 26 229 18 0
+Wheeler 12 69 27 13 43 14 0
+York 29 726 1337 32 312 26 1
+
+@page 23
+
+@page 24
+@race U.S. Senate |  | | Republican | Nonpartisan voters (Republican ballot)
+@cols George Grogan | Don Stenberg | Scott Moore | Elliott Rustad | David Hergert | John DeCamp | Write In
+TOTAL 350 2413 1627 243 668 373 21
+Adams 2 26 5 3 7 3 0
+Antelope 0 3 2 0 2 2 0
+Arthur 0 0 0 0 2 0 0
+Banner 0 0 0 0 1 1 0
+Blaine 0 2 2 0 0 1 0
+Boone 2 5 6 2 4 1 0
+Box Butte 0 11 1 0 5 1 0
+Boyd 0 0 0 0 0 0 0
+Brown 0 1 0 0 1 1 0
+Buffalo 1 11 11 3 11 3 0
+Burt 0 2 4 1 0 0 0
+Butler 0 6 3 0 1 0 0
+Cass 3 32 14 8 14 4 0
+Cedar 0 0 0 0 0 0 0
+Chase 0 1 0 0 0 0 0
+Cherry 1 11 7 1 11 1 0
+Cheyenne 0 12 4 0 12 1 0
+Clay 1 9 4 0 7 1 0
+Colfax 0 2 1 0 1 0 0
+Cuming 0 2 0 0 0 0 0
+Custer 0 0 0 0 0 0 0
+Dakota 2 3 3 0 1 1 0
+Dawes 0 4 2 0 9 0 0
+Dawson 0 0 0 0 0 0 0
+Deuel 1 1 0 0 4 1 0
+Dixon 2 12 6 0 0 6 0
+Dodge 1 18 5 2 7 3 2
+Douglas 231 1436 821 146 201 215 12
+Dundy 1 3 4 0 0 0 0
+Fillmore 1 4 5 0 2 3 0
+Franklin 1 4 2 0 5 0 0
+Frontier 0 4 6 0 2 1 0
+Furnas 0 11 11 0 8 3 0
+Gage 2 13 10 0 3 2 0
+Garden 1 2 2 0 5 1 0
+Garfield 0 5 1 0 2 0 0
+Gosper 1 2 0 0 0 0 0
+Grant 0 1 0 0 3 1 1
+Greeley 2 0 0 0 0 0 0
+Hall 2 29 11 2 15 1 0
+Hamilton 0 5 0 0 2 0 0
+Harlan 3 2 3 0 1 1 0
+Hayes 2 0 0 1 2 1 0
+Hitchcock 0 1 1 1 0 0 0
+Holt 1 12 3 1 4 2 0
+Hooker 0 0 0 0 0 0 0
+Howard 0 10 0 1 5 0 0
+Jefferson 1 1 2 0 2 0 0
+Johnson 3 3 1 0 0 0 0
+Kearney 0 9 3 1 2 0 0
+Keith 3 2 4 0 5 4 0
+Keya Paha 0 4 0 0 2 0 0
+Kimball 0 1 1 0 3 0 0
+Knox 0 1 2 0 1 0 0
+Lancaster 45 416 459 40 145 57 5
+Lincoln 1 14 18 1 13 4 0
+Logan 0 0 0 0 0 0 0
+Loup 0 1 1 0 0 0 0
+Madison 7 62 30 4 13 13 0
+McPherson 1 0 0 0 0 0 0
+Merrick 0 5 0 1 4 0 0
+Morrill 1 1 3 0 7 1 0
+Nance 0 3 1 0 2 0 0
+Nemaha 0 1 1 1 1 0 0
+Nuckolls 0 1 0 0 1 0 0
+Otoe 0 3 3 0 1 0 0
+Pawnee 0 2 3 0 0 0 0
+Perkins 1 5 2 0 8 1 0
+Phelps 0 6 7 0 1 0 0
+Pierce 0 0 0 0 0 0 0
+Platte 2 8 1 0 1 1 0
+Polk 1 2 12 0 0 0 0
+Red Willow 1 4 8 0 12 1 0
+Richardson 1 6 2 4 8 5 0
+Rock 0 3 0 1 0 3 0
+Saline 1 2 0 1 2 1 0
+Sarpy 12 91 58 13 20 14 1
+Saunders 0 0 0 0 0 0 0
+Scotts Bluff 0 8 7 0 31 0 0
+Seward 1 3 10 1 0 1 0
+Sheridan 0 1 3 0 5 1 0
+Sherman 1 9 6 1 2 0 0
+Sioux 0 1 2 0 4 1 0
+Stanton 0 1 0 0 2 1 0
+Thayer 0 0 0 0 2 0 0
+Thomas 0 1 0 0 0 0 0
+Thurston 0 1 0 0 0 0 0
+Valley 0 4 0 1 1 0 0
+Washington 1 4 4 0 0 0 0
+Wayne 1 3 3 0 2 1 0
+Webster 0 1 0 0 0 0 0
+Wheeler 0 0 0 0 0 0 0
+York 1 1 10 1 5 1 0
+
+@page 25
+
+@page 26
+@race U.S. House | District 1 | | Republican | Republican voters
+@cols Doug Bereuter | Write In
+TOTAL 49135 463
+Burt 757 9
+Butler 728 0
+Cass 1167 15
+Cedar 894 0
+Colfax 714 4
+Cuming 950 3
+Dakota 851 7
+Dixon 1652 10
+Dodge 2892 24
+Gage 1750 8
+Johnson 495 3
+Lancaster 18145 287
+Madison 3939 19
+Nemaha 760 0
+Otoe 1533 17
+Pawnee 339 3
+Richardson 882 0
+Saline 860 13
+Saunders 1677 1
+Seward 1646 22
+Stanton 806 3
+Thurston 276 0
+Washington 1884 0
+Wayne 1354 0
+York 2184 15
+@race U.S. House | District 1 | | Republican | Nonpartisan voters (Republican ballot)
+@cols Doug Bereuter | Write In
+TOTAL 1230 53
+Burt 5 0
+Butler 7 0
+Cass 41 2
+Cedar 0 0
+Colfax 2 0
+Cuming 2 0
+Dakota 10 0
+Dixon 32 0
+Dodge 28 3
+Gage 25 0
+Johnson 7 0
+Lancaster 862 47
+Madison 112 1
+Nemaha 4 0
+Otoe 5 0
+Pawnee 5 0
+Richardson 24 0
+Saline 6 0
+Saunders 0 0
+Seward 14 0
+Stanton 3 0
+Thurston 1 0
+Washington 9 0
+Wayne 10 0
+York 16 0
+@race U.S. House | District 2 | | Republican | Republican voters
+@cols Lee Terry | Write In
+TOTAL 52835 644
+Cass 566 5
+Douglas 43197 568
+Sarpy 9072 71
+@race U.S. House | District 2 | | Republican | Nonpartisan voters (Republican ballot)
+@cols Lee Terry | Write In
+TOTAL 2861 114
+Cass 20 0
+Douglas 2651 110
+Sarpy 190 4
+
+@page 27
+@race U.S. House | District 3 | | Republican | Republican voters
+@cols Tom Osborne | John A. Gale | Kathy Wilmot | Write In
+TOTAL 52118 12417 9018 26
+Adams 3159 535 370 0
+Antelope 1087 104 117 0
+Arthur 110 48 20 0
+Banner 194 35 48 1
+Blaine 100 30 17 0
+Boone 691 108 93 0
+Box Butte 1002 228 150 0
+Boyd 325 66 49 0
+Brown 672 101 122 0
+Buffalo 2858 746 593 8
+Chase 503 108 105 0
+Cherry 1047 216 163 1
+Cheyenne 1267 276 138 0
+Clay 839 135 113 0
+Custer 1252 392 370 0
+Dawes 717 146 155 0
+Dawson 1473 587 343 0
+Deuel 311 105 35 0
+Dundy 267 67 61 0
+Fillmore 670 106 86 0
+Franklin 380 88 85 0
+Frontier 318 175 94 0
+Furnas 616 118 178 0
+Garden 468 95 35 0
+Garfield 279 44 115 0
+Gosper 204 58 61 0
+Grant 196 32 27 0
+Greeley 187 42 29 0
+Hall 4404 783 748 7
+Hamilton 978 146 180 0
+Harlan 426 75 176 0
+Hayes 159 56 88 0
+Hitchcock 347 62 104 0
+Holt 1140 245 202 0
+Hooker 85 47 23 0
+Howard 596 130 126 0
+Jefferson 659 103 143 0
+Kearney 673 176 140 0
+Keith 1177 489 111 0
+Keya Paha 224 29 50 0
+Kimball 542 113 78 0
+Knox 896 86 87 0
+Lincoln 2074 2447 323 1
+Logan 88 77 36 0
+Loup 89 14 20 0
+McPherson 56 66 57 0
+Merrick 797 136 189 0
+Morrill 590 78 75 0
+Nance 289 37 49 0
+Nuckolls 508 67 52 0
+Perkins 335 151 50 0
+Phelps 1113 227 227 0
+Pierce 867 80 69 0
+Platte 2849 289 225 3
+Polk 692 90 74 0
+Red Willow 1411 252 311 0
+Rock 372 65 72 0
+Scotts Bluff 3322 413 483 4
+Sheridan 640 107 135 0
+Sherman 249 64 74 0
+Sioux 276 62 40 0
+Thayer 826 91 93 0
+Thomas 116 60 21 0
+Valley 461 86 164 1
+Webster 479 103 115 0
+Wheeler 121 24 36 0
+
+@page 28
+@race U.S. House | District 3 | | Republican | Nonpartisan voters (Republican ballot)
+@cols Tom Osborne | John A. Gale | Kathy Wilmot | Write In
+TOTAL 320 136 109 0
+Adams 38 4 6 0
+Antelope 7 1 0 0
+Arthur 2 0 0 0
+Banner 2 0 0 0
+Blaine 2 0 2 0
+Boone 19 0 1 0
+Box Butte 17 2 0 0
+Boyd 0 0 0 0
+Brown 3 0 2 0
+Buffalo 25 8 7 0
+Chase 0 0 0 0
+Cherry 24 3 7 0
+Cheyenne 19 6 5 0
+Clay 21 2 0 0
+Custer 0 0 0 0
+Dawes 12 2 1 0
+Dawson 0 0 0 0
+Deuel 5 2 0 0
+Dundy 7 2 0 0
+Fillmore 10 4 2 0
+Franklin 10 1 1 0
+Frontier 9 2 2 0
+Furnas 22 5 7 0
+Garden 8 1 2 0
+Garfield 6 1 1 0
+Gosper 1 0 2 0
+Grant 4 1 2 0
+Greeley 1 0 0 0
+Hall 43 11 7 0
+Hamilton 7 2 0 0
+Harlan 9 0 1 0
+Hayes 4 4 0 0
+Hitchcock 2 1 0 0
+Holt 22 8 2 0
+Hooker 0 0 0 0
+Howard 12 1 4 0
+Jefferson 4 2 0 0
+Kearney 13 1 1 0
+Keith 10 5 3 0
+Keya Paha 5 1 1 0
+Kimball 3 2 0 0
+Knox 5 0 0 0
+Lincoln 22 26 6 0
+Logan 0 0 0 0
+Loup 2 0 0 0
+McPherson 1 0 0 0
+Merrick 8 2 0 0
+Morrill 8 1 4 0
+Nance 1 1 0 0
+Nuckolls 2 0 0 0
+Perkins 14 5 0 0
+Phelps 10 3 1 0
+Pierce 2 0 0 0
+Platte 6 2 2 0
+Polk 13 2 0 0
+Red Willow 17 3 7 0
+Rock 8 0 0 0
+Scotts Bluff 36 3 9 0
+Sheridan 6 2 4 0
+Sherman 15 3 3 0
+Sioux 4 3 1 0
+Thayer 1 1 0 0
+Thomas 0 1 1 0
+Valley 4 0 2 0
+Webster 1 0 0 0
+Wheeler 0 0 0 0
+
+@page 29
+
+@page 30
+@race Public Service Commissioner | District 1 | | Republican |
+@cols Frank Landis | Write In
+TOTAL 23776 152
+Cass 1418 11
+Lancaster 15895 114
+Otoe 1286 1
+Sarpy 5177 26
+@race Public Service Commissioner | District 3 | | Republican |
+@cols Dean Chase | Lowell C. Johnson | Write In
+TOTAL 13195 19345 106
+Antelope 337 619 0
+Burt 348 327 2
+Cedar 395 355 0
+Cuming 281 458 0
+Dakota 406 329 3
+Dixon 1386 310 2
+Dodge 587 2208 4
+Douglas 6364 9397 89
+Knox 166 426 1
+Madison 1011 2242 5
+Pierce 530 261 0
+Stanton 199 490 0
+Thurston 107 150 0
+Washington 481 1043 0
+Wayne 597 730 0
+
+@page 31
+@race President |  | | Democratic |
+@cols Al Gore | Bill Bradley | Lyndon H. LaRouche, Jr. | Write In
+TOTAL 73639 27884 3191 557
+Adams 1310 593 60 21
+Antelope 326 192 25 0
+Arthur 13 18 3 1
+Banner 30 10 1 0
+Blaine 21 10 0 0
+Boone 211 142 29 0
+Box Butte 412 174 24 0
+Boyd 91 63 9 1
+Brown 83 39 11 0
+Buffalo 894 480 40 23
+Burt 344 97 7 4
+Butler 534 280 39 0
+Cass 824 279 45 16
+Cedar 396 205 35 0
+Chase 122 110 13 0
+Cherry 184 137 12 1
+Cheyenne 311 155 21 0
+Clay 265 144 16 4
+Colfax 368 178 32 9
+Cuming 222 126 16 4
+Custer 373 188 16 0
+Dakota 475 153 16 7
+Dawes 159 83 18 0
+Dawson 482 245 31 0
+Deuel 62 24 2 0
+Dixon 660 260 36 12
+Dodge 1096 399 52 19
+Douglas 28621 9507 964 684
+Dundy 45 37 7 0
+Fillmore 336 110 14 4
+Franklin 138 83 5 0
+Frontier 104 54 7 0
+Furnas 217 107 7 0
+Gage 787 259 30 16
+Garden 61 39 8 0
+Garfield 68 28 2 0
+Gosper 63 34 4 0
+Grant 28 17 7 0
+Greeley 254 105 18 5
+Hall 2305 782 100 38
+Hamilton 226 119 16 0
+Harlan 200 101 11 0
+Hayes 15 20 3 0
+Hitchcock 106 64 9 0
+Holt 299 188 27 3
+Hooker 23 7 1 2
+Howard 441 217 30 0
+Jefferson 344 94 8 0
+Johnson 222 100 7 3
+Kearney 245 150 17 0
+Keith 307 161 17 0
+Keya Paha 38 32 3 0
+Kimball 100 46 8 8
+Knox 368 143 29 6
+Lancaster 9889 3330 274 229
+Lincoln 1852 667 76 56
+Logan 15 13 2 0
+Loup 20 3 0 0
+Madison 889 429 43 17
+McPherson 27 19 2 0
+Merrick 240 103 8 3
+Morrill 109 49 8 0
+Nance 167 84 14 0
+Nemaha 280 103 9 0
+Nuckolls 246 136 15 8
+Otoe 555 224 30 9
+Pawnee 167 69 7 0
+Perkins 107 88 11 3
+Phelps 258 163 27 0
+Pierce 200 103 12 0
+Platte 955 539 103 29
+Polk 196 86 8 0
+Red Willow 493 232 37 0
+Richardson 394 132 27 0
+Rock 55 42 9 0
+Saline 980 305 80 9
+Sarpy 3949 1392 131 148
+Saunders 785 382 72 0
+Scotts Bluff 996 335 52 8
+Seward 666 246 24 8
+Sheridan 127 70 8 0
+Sherman 350 146 22 0
+Sioux 41 20 1 0
+Stanton 143 64 7 2
+Thayer 334 136 14 0
+Thomas 11 10 1 0
+Thurston 236 98 11 0
+Valley 219 80 12 3
+Washington 455 184 16 0
+Wayne 379 148 14 0
+Webster 243 117 14 0
+Wheeler 34 20 5 0
+York 348 129 17 8
+
+@page 32
+@race U.S. Senate |  | | Democratic | Democratic voters
+@cols Ben Nelson | Al Hamburg | Write In
+TOTAL 102479 8186 521
+Adams 1958 121 7
+Antelope 537 65 0
+Arthur 32 4 0
+Banner 40 2 0
+Blaine 32 3 0
+Boone 390 34 0
+Box Butte 596 45 0
+Boyd 130 35 2
+Brown 143 16 0
+Buffalo 1417 98 7
+Burt 436 32 3
+Butler 938 97 0
+Cass 1116 99 2
+Cedar 650 63 0
+Chase 255 17 0
+Cherry 356 36 2
+Cheyenne 495 43 0
+Clay 431 34 0
+Colfax 592 37 2
+Cuming 376 32 1
+Custer 584 39 0
+Dakota 607 67 1
+Dawes 253 28 0
+Dawson 779 47 0
+Deuel 93 7 0
+Dixon 950 86 4
+Dodge 1538 132 7
+Douglas 37481 3118 233
+Dundy 84 13 0
+Fillmore 467 34 1
+Franklin 204 24 0
+Frontier 174 15 0
+Furnas 332 22 0
+Gage 1083 70 3
+Garden 103 13 0
+Garfield 99 9 0
+Gosper 101 10 0
+Grant 53 4 0
+Greeley 398 26 1
+Hall 3182 220 14
+Hamilton 362 21 0
+Harlan 322 22 0
+Hayes 44 4 0
+Hitchcock 175 18 0
+Holt 519 62 6
+Hooker 33 2 0
+Howard 667 57 0
+Jefferson 439 16 2
+Johnson 332 16 2
+Kearney 424 31 0
+Keith 504 43 0
+Keya Paha 70 10 0
+Kimball 145 27 1
+Knox 509 56 2
+Lancaster 12971 914 119
+Lincoln 2613 171 21
+Logan 31 2 0
+Loup 32 0 0
+Madison 1360 114 1
+McPherson 54 1 0
+Merrick 360 21 0
+Morrill 164 10 0
+Nance 257 26 0
+Nemaha 373 39 0
+Nuckolls 401 38 4
+Otoe 806 54 1
+Pawnee 234 20 0
+Perkins 206 23 1
+Phelps 443 42 0
+Pierce 317 29 0
+Platte 1635 150 11
+Polk 291 18 0
+Red Willow 825 52 0
+Richardson 550 48 0
+Rock 110 13 0
+Saline 1321 109 4
+Sarpy 5343 414 37
+Saunders 1210 121 0
+Scotts Bluff 1370 82 6
+Seward 936 60 6
+Sheridan 193 21 0
+Sherman 519 52 0
+Sioux 66 5 0
+Stanton 210 14 2
+Thayer 490 37 0
+Thomas 22 3 0
+Thurston 331 30 0
+Valley 319 22 0
+Washington 646 40 0
+Wayne 524 43 0
+Webster 368 27 0
+Wheeler 63 6 0
+York 485 33 5
+
+@page 33
+@race U.S. Senate |  | | Democratic | Nonpartisan voters (Democratic ballot)
+@cols Ben Nelson | Al Hamburg | Write In
+TOTAL 3182 296 37
+Adams 14 1 0
+Antelope 5 1 0
+Arthur 0 0 0
+Banner 0 0 1
+Blaine 0 0 0
+Boone 5 0 0
+Box Butte 2 1 0
+Boyd 0 0 0
+Brown 0 0 0
+Buffalo 13 1 0
+Burt 0 1 0
+Butler 2 0 0
+Cass 32 3 0
+Cedar 0 0 0
+Chase 0 0 0
+Cherry 1 0 0
+Cheyenne 6 1 0
+Clay 5 0 0
+Colfax 1 0 0
+Cuming 0 0 0
+Custer 0 0 0
+Dakota 9 1 1
+Dawes 3 0 0
+Dawson 0 0 0
+Deuel 6 0 0
+Dixon 10 0 0
+Dodge 22 1 0
+Douglas 2147 214 28
+Dundy 0 0 0
+Fillmore 2 1 0
+Franklin 12 0 0
+Frontier 2 0 0
+Furnas 7 1 0
+Gage 21 2 0
+Garden 6 0 0
+Garfield 3 0 0
+Gosper 0 0 0
+Grant 1 0 0
+Greeley 0 0 0
+Hall 19 1 0
+Hamilton 6 0 0
+Harlan 5 1 0
+Hayes 1 0 0
+Hitchcock 1 0 0
+Holt 0 0 0
+Hooker 0 0 0
+Howard 0 3 0
+Jefferson 2 0 0
+Johnson 6 1 0
+Kearney 4 0 0
+Keith 4 0 0
+Keya Paha 0 0 0
+Kimball 1 0 0
+Knox 0 0 0
+Lancaster 588 46 7
+Lincoln 4 2 0
+Logan 0 0 0
+Loup 0 0 0
+Madison 32 3 0
+McPherson 0 0 0
+Merrick 2 0 0
+Morrill 1 0 0
+Nance 0 0 0
+Nemaha 1 0 0
+Nuckolls 1 0 0
+Otoe 6 1 0
+Pawnee 6 0 0
+Perkins 2 1 0
+Phelps 6 0 0
+Pierce 0 0 0
+Platte 2 0 0
+Polk 0 0 0
+Red Willow 6 1 0
+Richardson 8 0 0
+Rock 3 0 0
+Saline 6 0 0
+Sarpy 87 5 0
+Saunders 0 0 0
+Scotts Bluff 4 0 0
+Seward 5 0 0
+Sheridan 4 0 0
+Sherman 5 0 0
+Sioux 1 0 0
+Stanton 1 0 0
+Thayer 0 0 0
+Thomas 0 0 0
+Thurston 1 0 0
+Valley 1 0 0
+Washington 1 1 0
+Wayne 6 1 0
+Webster 0 0 0
+Wheeler 2 0 0
+York 4 0 0
+
+@page 34
+@race U.S. House | District 1 | | Democratic | Democratic voters
+@cols Alan Jacobsen | Write In
+TOTAL 25278 239
+Burt 354 0
+Butler 667 0
+Cass 564 6
+Cedar 543 0
+Colfax 484 3
+Cuming 314 1
+Dakota 550 2
+Dixon 812 6
+Dodge 1434 10
+Gage 930 4
+Johnson 265 2
+Lancaster 10764 171
+Madison 1183 6
+Nemaha 322 0
+Otoe 694 4
+Pawnee 194 0
+Richardson 451 0
+Saline 1116 6
+Saunders 1023 0
+Seward 761 12
+Stanton 166 4
+Thurston 268 0
+Washington 557 0
+Wayne 458 0
+York 404 2
+@race U.S. House | District 1 | | Democratic | Nonpartisan voters (Democratic ballot)
+@cols Alan Jacobsen | Write In
+TOTAL 662 17
+Burt 1 0
+Butler 1 0
+Cass 50 1
+Cedar 0 0
+Colfax 1 0
+Cuming 0 0
+Dakota 7 1
+Dixon 10 0
+Dodge 16 0
+Gage 21 0
+Johnson 5 0
+Lancaster 487 15
+Madison 25 0
+Nemaha 1 0
+Otoe 6 0
+Pawnee 6 0
+Richardson 7 0
+Saline 3 0
+Saunders 0 0
+Seward 4 0
+Stanton 1 0
+Thurston 0 0
+Washington 1 0
+Wayne 6 0
+York 3 0
+@race U.S. House | District 2 | | Democratic | Democratic voters
+@cols Allen C. Johnson | Shelley Kiel | Write In
+TOTAL 13064 28963 241
+Cass 158 222 1
+Douglas 11289 25216 211
+Sarpy 1617 3525 29
+@race U.S. House | District 2 | | Democratic | Nonpartisan voters (Democratic ballot)
+@cols Allen C. Johnson | Shelley Kiel | Write In
+TOTAL 660 1615 18
+Cass 5 2 0
+Douglas 627 1551 18
+Sarpy 28 62 0
+
+@page 35
+@race U.S. House | District 3 | | Democratic | Democratic voters
+@cols Roland E. Reynolds | Write In
+TOTAL 23220 217
+Adams 1497 26
+Antelope 409 0
+Arthur 19 2
+Banner 35 0
+Blaine 22 0
+Boone 303 0
+Box Butte 525 0
+Boyd 107 1
+Brown 103 0
+Buffalo 1160 35
+Chase 194 0
+Cherry 250 2
+Cheyenne 393 0
+Clay 361 1
+Custer 448 0
+Dawes 215 0
+Dawson 612 0
+Deuel 75 0
+Dundy 70 0
+Fillmore 370 3
+Franklin 175 0
+Frontier 137 0
+Furnas 273 0
+Garden 89 0
+Garfield 79 1
+Gosper 77 0
+Grant 37 0
+Greeley 253 2
+Hall 2406 62
+Hamilton 299 0
+Harlan 267 0
+Hayes 33 0
+Hitchcock 154 0
+Holt 423 2
+Hooker 24 4
+Howard 580 0
+Jefferson 347 2
+Kearney 363 3
+Keith 411 0
+Keya Paha 49 0
+Kimball 130 2
+Knox 429 3
+Lincoln 2164 5
+Logan 27 0
+Loup 17 0
+McPherson 31 0
+Merrick 300 3
+Morrill 134 1
+Nance 188 0
+Nuckolls 305 5
+Perkins 171 8
+Phelps 382 0
+Pierce 256 0
+Platte 1273 21
+Polk 259 0
+Red Willow 650 0
+Rock 71 0
+Scotts Bluff 1174 20
+Sheridan 164 0
+Sherman 425 0
+Sioux 49 0
+Thayer 348 0
+Thomas 20 0
+Valley 256 3
+Webster 301 0
+Wheeler 52 0
+
+@page 36
+@race U.S. House | District 3 | | Democratic | Nonpartisan voters (Democratic ballot)
+@cols Roland E. Reynolds | Write In
+TOTAL 144 1
+Adams 11 0
+Antelope 5 0
+Arthur 0 0
+Banner 0 0
+Blaine 0 0
+Boone 5 0
+Box Butte 2 0
+Boyd 0 0
+Brown 0 0
+Buffalo 6 0
+Chase 0 0
+Cherry 0 0
+Cheyenne 5 0
+Clay 3 0
+Custer 0 0
+Dawes 2 0
+Dawson 0 0
+Deuel 4 0
+Dundy 0 0
+Fillmore 0 0
+Franklin 2 0
+Frontier 2 0
+Furnas 6 0
+Garden 5 0
+Garfield 3 0
+Gosper 0 0
+Grant 0 0
+Greeley 0 0
+Hall 11 1
+Hamilton 6 0
+Harlan 11 0
+Hayes 0 0
+Hitchcock 1 0
+Holt 2 0
+Hooker 0 0
+Howard 3 0
+Jefferson 2 0
+Kearney 4 0
+Keith 4 0
+Keya Paha 0 0
+Kimball 1 0
+Knox 0 0
+Lincoln 5 0
+Logan 0 0
+Loup 0 0
+McPherson 0 0
+Merrick 1 0
+Morrill 1 0
+Nance 0 0
+Nuckolls 1 0
+Perkins 3 0
+Phelps 6 0
+Pierce 0 0
+Platte 1 0
+Polk 0 0
+Red Willow 4 0
+Rock 2 0
+Scotts Bluff 3 0
+Sheridan 4 0
+Sherman 3 0
+Sioux 1 0
+Thayer 0 0
+Thomas 0 0
+Valley 1 0
+Webster 0 0
+Wheeler 2 0
+
+@page 37
+
+@page 38
+@race Public Service Commissioner | District 1 | | Democratic |
+@cols Write In
+TOTAL 1493
+Cass 48
+Lancaster 1219
+Otoe 48
+Sarpy 178
+@race Public Service Commissioner | District 3 | | Democratic |
+@cols Rich Hurley | Write In
+TOTAL 16589 135
+Antelope 421 0
+Burt 318 0
+Cedar 485 0
+Cuming 288 2
+Dakota 544 1
+Dixon 742 12
+Dodge 1376 11
+Douglas 9406 97
+Knox 255 1
+Madison 1107 10
+Pierce 228 0
+Stanton 166 1
+Thurston 262 0
+Washington 540 0
+Wayne 451 0
+
+@page 39
+@race President |  | | Libertarian |
+@cols Harry Browne | Write In
+TOTAL 140 4
+Adams 5 1
+Antelope 0 0
+Arthur 0 0
+Banner 0 0
+Blaine 0 0
+Boone 0 0
+Box Butte 0 0
+Boyd 0 0
+Brown 0 0
+Buffalo 3 0
+Burt 0 0
+Butler 1 0
+Cass 2 1
+Cedar 0 0
+Chase 0 0
+Cherry 0 0
+Cheyenne 0 0
+Clay 0 0
+Colfax 0 0
+Cuming 0 0
+Custer 0 0
+Dakota 0 0
+Dawes 0 0
+Dawson 0 0
+Deuel 0 0
+Dixon 0 0
+Dodge 0 1
+Douglas 77 8
+Dundy 0 0
+Fillmore 0 0
+Franklin 0 0
+Frontier 0 0
+Furnas 0 0
+Gage 1 0
+Garden 0 0
+Garfield 0 0
+Gosper 0 0
+Grant 0 0
+Greeley 0 0
+Hall 6 0
+Hamilton 0 0
+Harlan 0 0
+Hayes 0 0
+Hitchcock 0 0
+Holt 0 0
+Hooker 0 0
+Howard 0 0
+Jefferson 0 0
+Johnson 0 0
+Kearney 0 0
+Keith 0 0
+Keya Paha 0 0
+Kimball 0 0
+Knox 0 0
+Lancaster 18 2
+Lincoln 1 0
+Logan 0 0
+Loup 0 0
+Madison 0 0
+McPherson 2 0
+Merrick 0 0
+Morrill 0 0
+Nance 0 0
+Nemaha 0 0
+Nuckolls 0 0
+Otoe 0 0
+Pawnee 0 0
+Perkins 0 0
+Phelps 1 0
+Pierce 0 0
+Platte 2 0
+Polk 0 0
+Red Willow 0 0
+Richardson 1 0
+Rock 0 0
+Saline 0 0
+Sarpy 9 0
+Saunders 1 0
+Scotts Bluff 2 2
+Seward 0 0
+Sheridan 1 0
+Sherman 3 0
+Sioux 0 0
+Stanton 0 0
+Thayer 0 0
+Thomas 0 0
+Thurston 0 0
+Valley 2 0
+Washington 2 0
+Wayne 0 0
+Webster 0 0
+Wheeler 0 0
+York 0 0
+
+@page 40
+@race U.S. Senate |  | | Libertarian | Libertarian voters
+@cols Write In
+TOTAL 71
+Adams 0
+Antelope 0
+Arthur 0
+Banner 0
+Blaine 0
+Boone 0
+Box Butte 0
+Boyd 0
+Brown 0
+Buffalo 1
+Burt 0
+Butler 1
+Cass 5
+Cedar 0
+Chase 0
+Cherry 0
+Cheyenne 0
+Clay 0
+Colfax 0
+Cuming 0
+Custer 0
+Dakota 0
+Dawes 0
+Dawson 0
+Deuel 0
+Dixon 0
+Dodge 0
+Douglas 42
+Dundy 0
+Fillmore 0
+Franklin 0
+Frontier 0
+Furnas 0
+Gage 4
+Garden 0
+Garfield 0
+Gosper 0
+Grant 0
+Greeley 0
+Hall 0
+Hamilton 0
+Harlan 0
+Hayes 0
+Hitchcock 0
+Holt 0
+Hooker 0
+Howard 0
+Jefferson 0
+Johnson 0
+Kearney 0
+Keith 0
+Keya Paha 0
+Kimball 0
+Knox 0
+Lancaster 7
+Lincoln 0
+Logan 0
+Loup 0
+Madison 0
+McPherson 0
+Merrick 0
+Morrill 0
+Nance 0
+Nemaha 0
+Nuckolls 0
+Otoe 0
+Pawnee 0
+Perkins 0
+Phelps 0
+Pierce 0
+Platte 2
+Polk 0
+Red Willow 0
+Richardson 0
+Rock 0
+Saline 0
+Sarpy 5
+Saunders 1
+Scotts Bluff 2
+Seward 0
+Sheridan 0
+Sherman 0
+Sioux 0
+Stanton 0
+Thayer 0
+Thomas 0
+Thurston 0
+Valley 0
+Washington 1
+Wayne 0
+Webster 0
+Wheeler 0
+York 0
+@race U.S. Senate |  | | Libertarian | Nonpartisan voters (Libertarian ballot)
+@cols Write In
+TOTAL 27
+Adams 2
+Antelope 0
+Arthur 0
+Banner 0
+Blaine 0
+Boone 0
+Box Butte 0
+Boyd 0
+Brown 0
+Buffalo 0
+Burt 0
+Butler 0
+Cass 0
+Cedar 0
+Chase 0
+Cherry 0
+Cheyenne 0
+Clay 0
+Colfax 0
+Cuming 0
+Custer 0
+Dakota 0
+Dawes 0
+Dawson 0
+Deuel 0
+Dixon 0
+Dodge 0
+Douglas 10
+Dundy 0
+Fillmore 0
+Franklin 0
+Frontier 0
+Furnas 0
+Gage 1
+Garden 0
+Garfield 0
+Gosper 0
+Grant 0
+Greeley 0
+Hall 0
+Hamilton 0
+Harlan 0
+Hayes 0
+Hitchcock 0
+Holt 0
+Hooker 0
+Howard 0
+Jefferson 0
+Johnson 0
+Kearney 0
+Keith 0
+Keya Paha 0
+Kimball 0
+Knox 0
+Lancaster 13
+Lincoln 0
+Logan 0
+Loup 0
+Madison 0
+McPherson 0
+Merrick 0
+Morrill 0
+Nance 0
+Nemaha 0
+Nuckolls 0
+Otoe 0
+Pawnee 0
+Perkins 0
+Phelps 0
+Pierce 0
+Platte 0
+Polk 0
+Red Willow 0
+Richardson 0
+Rock 0
+Saline 0
+Sarpy 1
+Saunders 0
+Scotts Bluff 0
+Seward 0
+Sheridan 0
+Sherman 0
+Sioux 0
+Stanton 0
+Thayer 0
+Thomas 0
+Thurston 0
+Valley 0
+Washington 0
+Wayne 0
+Webster 0
+Wheeler 0
+York 0
+
+@page 41
+@race U.S. House | District 1 | | Libertarian | Libertarian voters
+@cols David Oenbring | Write In
+TOTAL 33 0
+Burt 0 0
+Butler 1 0
+Cass 3 0
+Cedar 0 0
+Colfax 0 0
+Cuming 0 0
+Dakota 0 0
+Dixon 0 0
+Dodge 5 0
+Gage 0 0
+Johnson 0 0
+Lancaster 19 0
+Madison 0 0
+Nemaha 0 0
+Otoe 0 0
+Pawnee 0 0
+Richardson 2 0
+Saline 0 0
+Saunders 1 0
+Seward 0 0
+Stanton 0 0
+Thurston 0 0
+Washington 2 0
+Wayne 0 0
+York 0 0
+@race U.S. House | District 1 | | Libertarian | Nonpartisan voters (Libertarian ballot)
+@cols David Oenbring | Write In
+TOTAL 44 1
+Burt 0 0
+Butler 0 0
+Cass 0 0
+Cedar 0 0
+Colfax 0 0
+Cuming 0 0
+Dakota 0 0
+Dixon 2 0
+Dodge 0 0
+Gage 2 0
+Johnson 0 0
+Lancaster 33 1
+Madison 2 0
+Nemaha 0 0
+Otoe 2 0
+Pawnee 0 0
+Richardson 0 0
+Saline 0 0
+Saunders 0 0
+Seward 0 0
+Stanton 0 0
+Thurston 2 0
+Washington 1 0
+Wayne 0 0
+York 0 0
+@race U.S. House | District 2 | | Libertarian | Libertarian voters
+@cols John J. Graziano | Write In
+TOTAL 93 6
+Cass 1 0
+Douglas 83 4
+Sarpy 9 2
+@race U.S. House | District 2 | | Libertarian | Nonpartisan voters (Libertarian ballot)
+@cols John J. Graziano | Write In
+TOTAL 25 0
+Cass 0 0
+Douglas 24 0
+Sarpy 1 0
+
+@page 42
+@race U.S. House | District 3 | | Libertarian | Libertarian voters
+@cols Jerry Hickman | Write In
+TOTAL 22 2
+Adams 0 0
+Antelope 0 0
+Arthur 0 0
+Banner 0 0
+Blaine 0 0
+Boone 0 0
+Box Butte 0 0
+Boyd 0 0
+Brown 0 0
+Buffalo 3 0
+Chase 0 0
+Cherry 0 0
+Cheyenne 0 0
+Clay 0 0
+Custer 0 0
+Dawes 0 0
+Dawson 0 0
+Deuel 0 0
+Dundy 0 0
+Fillmore 0 0
+Franklin 0 0
+Frontier 0 0
+Furnas 0 0
+Garden 0 0
+Garfield 0 0
+Gosper 0 0
+Grant 0 0
+Greeley 0 0
+Hall 6 0
+Hamilton 0 0
+Harlan 1 0
+Hayes 0 0
+Hitchcock 0 0
+Holt 0 0
+Hooker 0 0
+Howard 0 0
+Jefferson 0 0
+Kearney 0 0
+Keith 0 0
+Keya Paha 0 0
+Kimball 0 0
+Knox 0 0
+Lincoln 1 0
+Logan 0 0
+Loup 0 0
+McPherson 2 0
+Merrick 0 0
+Morrill 0 0
+Nance 0 0
+Nuckolls 0 0
+Perkins 0 0
+Phelps 1 0
+Pierce 0 0
+Platte 2 0
+Polk 0 0
+Red Willow 0 0
+Rock 0 0
+Scotts Bluff 2 1
+Sheridan 1 1
+Sherman 3 0
+Sioux 0 0
+Thayer 0 0
+Thomas 0 0
+Valley 0 0
+Webster 0 0
+Wheeler 0 0
+@race U.S. House | District 3 | | Libertarian | Nonpartisan voters (Libertarian ballot)
+@cols Jerry Hickman | Write In
+TOTAL 15 3
+Adams 0 2
+Antelope 0 0
+Arthur 0 0
+Banner 0 0
+Blaine 0 0
+Boone 0 0
+Box Butte 0 0
+Boyd 0 0
+Brown 0 0
+Buffalo 4 0
+Chase 0 0
+Cherry 0 0
+Cheyenne 0 0
+Clay 0 0
+Custer 0 0
+Dawes 0 0
+Dawson 0 0
+Deuel 0 0
+Dundy 0 0
+Fillmore 0 0
+Franklin 0 0
+Frontier 0 0
+Furnas 0 0
+Garden 0 0
+Garfield 0 0
+Gosper 0 0
+Grant 0 0
+Greeley 0 0
+Hall 0 0
+Hamilton 1 0
+Harlan 0 0
+Hayes 0 0
+Hitchcock 0 0
+Holt 0 0
+Hooker 0 0
+Howard 0 0
+Jefferson 0 0
+Kearney 0 0
+Keith 2 0
+Keya Paha 0 0
+Kimball 0 0
+Knox 0 0
+Lincoln 1 0
+Logan 0 0
+Loup 0 0
+McPherson 0 0
+Merrick 0 0
+Morrill 0 0
+Nance 0 0
+Nuckolls 0 0
+Perkins 0 0
+Phelps 1 0
+Pierce 0 0
+Platte 0 0
+Polk 0 0
+Red Willow 0 0
+Rock 1 0
+Scotts Bluff 1 0
+Sheridan 0 0
+Sherman 3 0
+Sioux 0 0
+Thayer 0 0
+Thomas 0 0
+Valley 1 1
+Webster 0 0
+Wheeler 0 0
+
+@page 43
+
+@page 44
+@race Public Service Commissioner | District 1 | | Libertarian |
+@cols Write In
+TOTAL 3
+Cass 1
+Lancaster 2
+Otoe 0
+Sarpy 0
+@race Public Service Commissioner | District 3 | | Libertarian |
+@cols Write In
+TOTAL 4
+Antelope 0
+Burt 0
+Cedar 0
+Cuming 0
+Dakota 0
+Dixon 0
+Dodge 0
+Douglas 3
+Knox 0
+Madison 0
+Pierce 0
+Stanton 0
+Thurston 0
+Washington 1
+Wayne 0
+
+@page 45
+@race President |  | | Natural Law |
+@cols John Hagelin | Write In
+TOTAL 7 0
+Adams 0 0
+Antelope 0 0
+Arthur 0 0
+Banner 0 0
+Blaine 0 0
+Boone 0 0
+Box Butte 0 0
+Boyd 0 0
+Brown 0 0
+Buffalo 0 0
+Burt 0 0
+Butler 0 0
+Cass 0 0
+Cedar 0 0
+Chase 0 0
+Cherry 0 0
+Cheyenne 0 0
+Clay 0 0
+Colfax 0 0
+Cuming 0 0
+Custer 0 0
+Dakota 0 0
+Dawes 0 0
+Dawson 0 0
+Deuel 0 0
+Dixon 0 0
+Dodge 0 0
+Douglas 1 0
+Dundy 0 0
+Fillmore 0 0
+Franklin 0 0
+Frontier 0 0
+Furnas 0 0
+Gage 0 0
+Garden 0 0
+Garfield 0 0
+Gosper 0 0
+Grant 0 0
+Greeley 0 0
+Hall 1 0
+Hamilton 0 0
+Harlan 0 0
+Hayes 0 0
+Hitchcock 0 0
+Holt 0 0
+Hooker 0 0
+Howard 0 0
+Jefferson 0 0
+Johnson 0 0
+Kearney 0 0
+Keith 0 0
+Keya Paha 0 0
+Kimball 0 0
+Knox 0 0
+Lancaster 4 0
+Lincoln 0 0
+Logan 0 0
+Loup 0 0
+Madison 0 0
+McPherson 0 0
+Merrick 0 0
+Morrill 0 0
+Nance 0 0
+Nemaha 0 0
+Nuckolls 0 0
+Otoe 0 0
+Pawnee 0 0
+Perkins 0 0
+Phelps 0 0
+Pierce 0 0
+Platte 0 0
+Polk 0 0
+Red Willow 0 0
+Richardson 0 0
+Rock 0 0
+Saline 0 0
+Sarpy 0 0
+Saunders 0 0
+Scotts Bluff 0 0
+Seward 0 0
+Sheridan 0 0
+Sherman 0 0
+Sioux 0 0
+Stanton 0 0
+Thayer 0 0
+Thomas 0 0
+Thurston 0 0
+Valley 0 0
+Washington 0 0
+Wayne 0 0
+Webster 0 0
+Wheeler 0 0
+York 1 0
+
+@page 46
+@race U.S. Senate |  | | Natural Law | Natural Law voters
+@cols Write In
+TOTAL 1
+Adams 0
+Antelope 0
+Arthur 0
+Banner 0
+Blaine 0
+Boone 0
+Box Butte 0
+Boyd 0
+Brown 0
+Buffalo 0
+Burt 0
+Butler 0
+Cass 0
+Cedar 0
+Chase 0
+Cherry 0
+Cheyenne 0
+Clay 0
+Colfax 0
+Cuming 0
+Custer 0
+Dakota 0
+Dawes 0
+Dawson 0
+Deuel 0
+Dixon 0
+Dodge 0
+Douglas 0
+Dundy 0
+Fillmore 0
+Franklin 0
+Frontier 0
+Furnas 0
+Gage 0
+Garden 0
+Garfield 0
+Gosper 0
+Grant 0
+Greeley 0
+Hall 0
+Hamilton 0
+Harlan 0
+Hayes 0
+Hitchcock 0
+Holt 0
+Hooker 0
+Howard 0
+Jefferson 0
+Johnson 0
+Kearney 0
+Keith 0
+Keya Paha 0
+Kimball 0
+Knox 0
+Lancaster 1
+Lincoln 0
+Logan 0
+Loup 0
+Madison 0
+McPherson 0
+Merrick 0
+Morrill 0
+Nance 0
+Nemaha 0
+Nuckolls 0
+Otoe 0
+Pawnee 0
+Perkins 0
+Phelps 0
+Pierce 0
+Platte 0
+Polk 0
+Red Willow 0
+Richardson 0
+Rock 0
+Saline 0
+Sarpy 0
+Saunders 0
+Scotts Bluff 0
+Seward 0
+Sheridan 0
+Sherman 0
+Sioux 0
+Stanton 0
+Thayer 0
+Thomas 0
+Thurston 0
+Valley 0
+Washington 0
+Wayne 0
+Webster 0
+Wheeler 0
+York 0
+@race U.S. Senate |  | | Natural Law | Nonpartisan voters (Natural Law ballot)
+@cols Write In
+TOTAL 22
+Adams 3
+Antelope 0
+Arthur 0
+Banner 0
+Blaine 0
+Boone 0
+Box Butte 0
+Boyd 0
+Brown 0
+Buffalo 0
+Burt 0
+Butler 0
+Cass 0
+Cedar 0
+Chase 0
+Cherry 0
+Cheyenne 0
+Clay 0
+Colfax 0
+Cuming 0
+Custer 0
+Dakota 1
+Dawes 0
+Dawson 0
+Deuel 0
+Dixon 0
+Dodge 1
+Douglas 8
+Dundy 0
+Fillmore 0
+Franklin 0
+Frontier 0
+Furnas 0
+Gage 0
+Garden 0
+Garfield 0
+Gosper 0
+Grant 0
+Greeley 0
+Hall 0
+Hamilton 0
+Harlan 0
+Hayes 0
+Hitchcock 0
+Holt 0
+Hooker 0
+Howard 0
+Jefferson 0
+Johnson 0
+Kearney 0
+Keith 0
+Keya Paha 0
+Kimball 0
+Knox 0
+Lancaster 7
+Lincoln 0
+Logan 0
+Loup 0
+Madison 1
+McPherson 0
+Merrick 0
+Morrill 0
+Nance 0
+Nemaha 0
+Nuckolls 0
+Otoe 0
+Pawnee 0
+Perkins 0
+Phelps 0
+Pierce 0
+Platte 0
+Polk 0
+Red Willow 0
+Richardson 0
+Rock 0
+Saline 0
+Sarpy 1
+Saunders 0
+Scotts Bluff 0
+Seward 0
+Sheridan 0
+Sherman 0
+Sioux 0
+Stanton 0
+Thayer 0
+Thomas 0
+Thurston 0
+Valley 0
+Washington 0
+Wayne 0
+Webster 0
+Wheeler 0
+York 0
+
+@page 47
+@race U.S. House | District 1 | | Natural Law | Natural Law voters
+@cols Write In
+TOTAL 1
+Burt 0
+Butler 0
+Cass 0
+Cedar 0
+Colfax 0
+Cuming 0
+Dakota 0
+Dixon 0
+Dodge 0
+Gage 0
+Johnson 0
+Lancaster 1
+Madison 0
+Nemaha 0
+Otoe 0
+Pawnee 0
+Richardson 0
+Saline 0
+Saunders 0
+Seward 0
+Stanton 0
+Thurston 0
+Washington 0
+Wayne 0
+York 0
+@race U.S. House | District 1 | | Natural Law | Nonpartisan voters (Natural Law ballot)
+@cols Write In
+TOTAL 3
+Burt 0
+Butler 0
+Cass 0
+Cedar 0
+Colfax 0
+Cuming 0
+Dakota 0
+Dixon 0
+Dodge 0
+Gage 0
+Johnson 0
+Lancaster 3
+Madison 0
+Nemaha 0
+Otoe 0
+Pawnee 0
+Richardson 0
+Saline 0
+Saunders 0
+Seward 0
+Stanton 0
+Thurston 0
+Washington 0
+Wayne 0
+York 0
+@race U.S. House | District 2 | | Natural Law | Natural Law voters
+@cols Write In
+TOTAL 0
+Cass 0
+Douglas 0
+Sarpy 0
+@race U.S. House | District 2 | | Natural Law | Nonpartisan voters (Natural Law ballot)
+@cols Write In
+TOTAL 1
+Cass 0
+Douglas 0
+Sarpy 1
+
+@page 48
+@race U.S. House | District 3 | | Natural Law | Natural Law voters
+@cols Write In
+TOTAL 0
+Adams 0
+Antelope 0
+Arthur 0
+Banner 0
+Blaine 0
+Boone 0
+Box Butte 0
+Boyd 0
+Brown 0
+Chase 0
+Cherry 0
+Cheyenne 0
+Clay 0
+Custer 0
+Dawes 0
+Dawson 0
+Deuel 0
+Dundy 0
+Fillmore 0
+Franklin 0
+Frontier 0
+Furnas 0
+Garden 0
+Garfield 0
+Gosper 0
+Grant 0
+Greeley 0
+Hall 0
+Hamilton 0
+Harlan 0
+Hayes 0
+Hitchcock 0
+Holt 0
+Hooker 0
+Howard 0
+Jefferson 0
+Kearney 0
+Keith 0
+Keya Paha 0
+Kimball 0
+Knox 0
+Lincoln 0
+Logan 0
+Loup 0
+McPherson 0
+Merrick 0
+Morrill 0
+Nance 0
+Nuckolls 0
+Perkins 0
+Phelps 0
+Pierce 0
+Platte 0
+Polk 0
+Red Willow 0
+Rock 0
+Scotts Bluff 0
+Sheridan 0
+Sherman 0
+Sioux 0
+Thayer 0
+Thomas 0
+Valley 0
+Webster 0
+Wheeler 0
+@race U.S. House | District 3 | | Natural Law | Nonpartisan voters (Natural Law ballot)
+@cols Write In
+TOTAL 4
+Adams 4
+Antelope 0
+Arthur 0
+Banner 0
+Blaine 0
+Boone 0
+Box Butte 0
+Boyd 0
+Brown 0
+Chase 0
+Cherry 0
+Cheyenne 0
+Clay 0
+Custer 0
+Dawes 0
+Dawson 0
+Deuel 0
+Dundy 0
+Fillmore 0
+Franklin 0
+Frontier 0
+Furnas 0
+Garden 0
+Garfield 0
+Gosper 0
+Grant 0
+Greeley 0
+Hall 0
+Hamilton 0
+Harlan 0
+Hayes 0
+Hitchcock 0
+Holt 0
+Hooker 0
+Howard 0
+Jefferson 0
+Kearney 0
+Keith 0
+Keya Paha 0
+Kimball 0
+Knox 0
+Lincoln 0
+Logan 0
+Loup 0
+McPherson 0
+Merrick 0
+Morrill 0
+Nance 0
+Nuckolls 0
+Perkins 0
+Phelps 0
+Pierce 0
+Platte 0
+Polk 0
+Red Willow 0
+Rock 0
+Scotts Bluff 0
+Sheridan 0
+Sherman 0
+Sioux 0
+Thayer 0
+Thomas 0
+Valley 0
+Webster 0
+Wheeler 0
+
+@page 49
+
+@page 50
+@race Public Service Commissioner | District 1 | | Natural Law |
+@cols Write In
+TOTAL 0
+Cass 0
+Lancaster 0
+Otoe 0
+Sarpy 0
+@race Public Service Commissioner | District 3 | | Natural Law |
+@cols Write In
+TOTAL 0
+Antelope 0
+Burt 0
+Cedar 0
+Cuming 0
+Dakota 0
+Dixon 0
+Dodge 0
+Douglas 0
+Knox 0
+Madison 0
+Pierce 0
+Stanton 0
+Thurston 0
+Washington 0
+Wayne 0
+
+@page 51
+@race State Board of Education | District 1 | | |
+@cols Kim Peterson | Marilyn Meerkatz | Write In
+Lancaster 18842 6262 158
+@race State Board of Education | District 2 | | |
+@cols Ann Mactier | John W. Bauer | Write In
+Douglas 23784 14367 218
+@race State Board of Education | District 3 | | |
+@cols Beverly Peterson | Write In
+TOTAL 25651 152
+Burt 951 27
+Cedar 1250 0
+Colfax 1006 12
+Cuming 1081 8
+Dakota 1259 9
+Dixon 2262 6
+Dodge 3963 40
+Madison 4745 21
+Platte 3876 27
+Stanton 829 2
+Thurston 505 0
+Washington 2190 0
+Wayne 1734 0
+@race State Board of Education | District 4 | | |
+@cols Doris Shoffner | Frank C. Wellenstein | John T. Davis | Lon D. Gowen | Rachel Bone | Write In
+TOTAL 4434 5125 6746 1748 7969 98
+Cass 335 507 593 153 736 6
+Douglas 604 310 880 211 867 24
+Johnson 107 149 170 42 178 0
+Lancaster 328 504 641 163 435 15
+Nemaha 101 272 260 37 274 0
+Otoe 199 409 706 93 583 2
+Pawnee 75 120 109 34 104 0
+Richardson 188 399 282 63 277 0
+Sarpy 2497 2455 3105 952 4515 51
+
+@page 52
+@race Legislature | District 1 | | |
+@cols Floyd P. Vrtiska | Lavern Bartels | Mike Powers | Write In
+Gage 362 76 53 0
+Johnson 566 319 51 0
+Nemaha 1075 90 77 0
+Otoe 323 68 122 0
+Pawnee 502 161 41 0
+Richardson 1352 176 115 0
+TOTAL 4180 890 459 0
+@race Legislature | District 3 | | |
+@cols Jon Bruning | Write In
+Sarpy 4343 33
+@race Legislature | District 5 | | |
+@cols Don Preister | Tim Krajicek | Write In
+Douglas 3406 2614 7
+Sarpy 266 157 1
+TOTAL 3672 2771 8
+@race Legislature | District 7 | | |
+@cols John Hilgert | Write In
+Douglas 4027 97
+@race Legislature | District 9 | | |
+@cols Bob Kelly | Chip Maxwell | David Bywater | Michael Siderewicz | Scott Knudsen | Thomas J. Dugdale | Van A. Argyrakis | Write In
+Douglas 1594 1404 303 184 1413 247 116 30
+@race Legislature | District 11 | | |
+@cols Ernie Chambers | Write In
+Douglas 2672 147
+@race Legislature | District 13 | | |
+@cols Dan Lynch | Lowen Kruse | Ralph E. Peppard | Write In
+Douglas 2642 2082 683 18
+@race Legislature | District 15 | | |
+@cols Ray Janssen | Write In
+Dodge 4159 70
+@race Legislature | District 17 | | |
+@cols L. Patrick Engel | Write In
+Cuming 127 0
+Dakota 1457 24
+Dixon 422 6
+Thurston 561 0
+Wayne 1365 0
+TOTAL 3932 30
+
+@page 53
+@race Legislature | District 18 | | |
+@cols Bob Dickey | Chuck Meyer | Douglas D. Cunningham | Write In
+Cedar 751 118 843 0
+Dixon 936 348 1148 0
+Knox 29 19 295 0
+Pierce 575 105 666 0
+Stanton 531 244 314 0
+Wayne 227 59 280 0
+TOTAL 3049 893 3546 0
+@race Legislature | District 19 | | |
+@cols Gene Tyson | Write In
+Madison 4848 87
+@race Legislature | District 21 | | |
+@cols Carol L. Hudkins | Write In
+Douglas 948 6
+Lancaster 1439 27
+Saunders 1851 2
+TOTAL 4238 35
+@race Legislature | District 23 | | |
+@cols Curt Bromm | Write In
+Butler 1542 0
+Colfax 1241 2
+Cuming 50 0
+Dodge 186 2
+Platte 247 4
+Polk 544 0
+Saunders 959 0
+TOTAL 4769 8
+@race Legislature | District 25 | | |
+@cols Ron Raikes | Write In
+Lancaster 6845 96
+@race Legislature | District 27 | | |
+@cols DiAnna R. Schimek | Paul Edwards | Write In
+Lancaster 2807 1540 15
+@race Legislature | District 29 | | |
+@cols Angelika Turtle Lady | Bob Valentine | James W. Hewitt | Mike Foley | Write In
+Lancaster 504 1297 2392 2724 10
+@race Legislature | District 31 | | |
+@cols Joseph L. Hopkins | Mark Quandahl | Write In
+Douglas 2876 3800 27
+@race Legislature | District 33 | | |
+@cols Brian J. Tessman | Carroll Burling | Janet K. Hibbs | Phil Odom | Write In
+Adams 1263 2284 1370 1516 2
+Hall 54 299 92 185 1
+TOTAL 1317 2583 1462 1701 3
+@race Legislature | District 35 | | |
+@cols Larry G. Gibreal | Lonnie L. Logan | Ray Aguilar | Write In
+Hall 342 2200 4183 7
+@race Legislature | District 37 | | |
+@cols Doug Kristensen | Write In
+Buffalo 3362 17
+Kearney 1276 11
+TOTAL 4638 28
+
+@page 54
+@race Legislature | District 39 | | |
+@cols Dwite A. Pedersen | L. Todd Petersen | Write In
+Douglas 5107 2850 33
+Sarpy 244 163 2
+TOTAL 5351 3013 35
+@race Legislature | District 41 | | |
+@cols Don Smith | Errol Wells | Richard G. Hanisch | Richard N. McDonald | Write In
+Boone 190 410 76 338 0
+Custer 2 12 1 6 0
+Garfield 62 195 34 170 0
+Greeley 37 331 128 196 0
+Hall 188 233 192 675 0
+Howard 76 580 459 565 0
+Sherman 131 227 96 349 0
+Valley 65 647 70 247 1
+Wheeler 34 94 21 73 0
+TOTAL 785 2729 1077 2619 1
+@race Legislature | District 43 | | |
+@cols James E. Jones | Cleve Trimble (Write-In) | Write In
+Blaine 143 37 0
+Brown 535 497 0
+Cherry 1167 466 1
+Custer 1948 336 0
+Grant 222 6 2
+Hooker 128 11 0
+Keya Paha 235 94 0
+Logan 204 7 0
+Loup 120 11 0
+McPherson 188 4 0
+Rock 371 175 0
+Sheridan 297 22 0
+Thomas 185 5 0
+TOTAL 5743 1671 3
+@race Legislature | District 45 | | |
+@cols D. Paul Hartnett | Doug Patton | Write In
+Sarpy 2594 2193 10
+@race Legislature | District 47 | | |
+@cols Gerald E. Matzke | Philip Erdman | Write In
+Arthur 83 121 0
+Cheyenne 1645 672 0
+Deuel 287 284 0
+Garden 235 498 0
+Keith 1359 1030 0
+Kimball 512 383 0
+Morrill 303 655 2
+TOTAL 4424 3643 2
+@race Legislature | District 49 | | |
+@cols Bob Wickersham | Dana F. Cooley | Write In
+Banner 259 62 1
+Box Butte 1822 258 0
+Dawes 979 311 0
+Scotts Bluff 512 92 2
+Sheridan 505 156 0
+Sioux 353 112 0
+TOTAL 4430 991 3
+
+@page 55
+@race University Regents | District 3 | | |
+@cols Chuck Hassebrook | Jeff Johnson | Write In
+Burt 856 284 0
+Cedar 1145 335 0
+Colfax 857 396 2
+Cuming 1017 277 0
+Dakota 908 465 4
+Dixon 1838 662 8
+Dodge 2840 1400 15
+Madison 3687 1544 4
+Platte 2743 1876 5
+Stanton 714 261 1
+Thurston 489 111 0
+Washington 1200 1212 0
+Wayne 1398 490 0
+TOTAL 19692 9313 39
+@race University Regents | District 5 | | |
+@cols Jay Matzke | Paul Toms | Robert J. Prokop | Write In
+Adams 2433 1740 1099 15
+Butler 614 182 677 0
+Clay 534 518 344 2
+Fillmore 393 466 364 1
+Franklin 410 99 217 0
+Gage 1440 349 969 9
+Gosper 220 50 78 0
+Harlan 342 166 283 0
+Jefferson 558 199 511 0
+Kearney 678 287 266 2
+Lancaster 423 153 315 3
+Nuckolls 465 136 254 1
+Phelps 905 493 322 0
+Polk 378 454 303 0
+Saline 1006 299 983 8
+Saunders 1020 461 1023 2
+Seward 1675 507 611 1
+TOTAL 13494 6559 8619 44
+@race University Regents | District 4 | | |
+@cols Bob Whitehouse | Drew Miller | Gary L. Rogge | John Breslow | Write In
+Cass 500 733 213 1352 14
+Douglas 945 572 223 1594 14
+Johnson 106 150 148 414 0
+Lancaster 376 464 345 1654 6
+Nemaha 159 225 448 365 0
+Otoe 440 655 282 971 3
+Pawnee 88 145 85 270 0
+Richardson 235 313 277 612 0
+Sarpy 3759 4316 744 6864 24
+TOTAL 6608 7573 2765 14096 61
+@race University Regents | District 8 | | |
+@cols Gary D. Thompson | Randy Ferlic | Rosemary M Skrupa | Write In
+Douglas 8259 9333 23287 170
+
+@page 56
+
+@page 57
+
+@page 58
+
+@page 59
+
+@page 60
+
+@page 61
+
+@page 62
+
+@page 63
+
+@page 64
+
+@page 65
+
+@page 66
+
+@page 67
+
+@page 68
+
+@page 69
+
+@page 70
+
+@page 71
+
+@page 72
+
+@page 73
+
+@page 74
+
+@page 75
+
+@page 76
+
+@page 77
+
+@page 78
+
+@page 79
+
+@page 80
+
+@page 81
+
+@page 82
+
+@page 83
+
+@page 84
+
+@page 85
+
+@page 86
+
+@page 87
+
+@page 88
+
+@page 89
+
+@page 90
+
+@page 91
+
+@page 92
+
+@page 93
+
+@page 94
+
+@page 95
+
+@page 96
+
+@page 97
+
+@page 98
+
+@page 99
+
+@page 100
+
+@page 101
+
+@page 102
+
+@page 103
+
+@page 104
+
+@page 105
+
+@page 106
+
+@page 107
+
+@page 108
+
+@page 109
+
+@page 110
+
+@page 111
+
+@page 112
+
+@page 113
+
+@page 114
+
+@page 115
+
+@page 116
+
+@page 117
+
+@page 118
+
+@page 119
+
+@page 120
+
+@page 121
+
+@page 122
+
+@page 123
+
+@page 124
+
+@page 125
+
+@page 126
+
+@page 127
+
+@page 128
+
+@page 129
+
+@page 130
+
+@page 131
+
+@page 132
+
+@page 133
+
+@page 134
+
+@page 135
+
+@page 136
+
+@page 137
+
+@page 138
+
+@page 139
+
+@page 140
+
+@page 141
+
+@page 142
+
+@page 143
+
+@page 144
+
+@page 145
+
+@page 146
+
+@page 147
+
+@page 148
+
+@page 149
+
+@page 150
+
+@page 151
+
+@page 152
+
+@page 153
+
+@page 154
+
+@page 155
+
+@page 156
+
+@page 157
+
+@page 158
+
+@page 159
+
+@page 160
+
+@page 161
+
+@page 162
+
+@page 163
+
+@page 164
+
+@page 165
+
+@page 166
+
+@page 167
+
+@page 168
+
+@page 169
+
+@page 170
+
+@page 171
+
+@page 172
+
+@page 173
+
+@page 174
+
+@page 175
+
+@page 176
+
+@page 177
+
+@page 178
+
+@page 179
+
+@page 180
+
+@page 181
+
+@page 182
+
+@page 183
+
+@page 184
+
+@page 185
+
+@page 186
+
+@page 187
+
+@page 188
+
+@page 189
+
+@page 190
+
+@page 191
+
+@page 192
+
+@page 193
+
+@page 194
+
+@page 195

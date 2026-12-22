@@ -1,15 +1,15 @@
 # ERRATA: `race_results.csv`
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
-and every known limitation. **This dataset is partial: 26 of 28 elections, and only statewide, federal and
+and every known limitation. **This dataset is partial: 27 of 28 elections, and only statewide, federal and
 legislative offices.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 65,259 rows,
-1,235 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 71,036 rows,
+1,313 races.
 
 | column | meaning |
 |---|---|
@@ -22,7 +22,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `district_inferred` | `True` where the book prints no district label for a U.S. House race and I assigned the one congressional district whose counties (taken from the labelled House races in the same book) contain all of the race's counties. This affects the 2002 and 2004 primaries and some Democratic and Libertarian House primaries in 2018-2024. Treat these districts as inferred, not printed |
 | `term` | `Two Year Term`, `Four Year Term`, `Six Year Term`, or empty when the book doesn't say |
 | `primary_ballot` | for primaries, the party whose nomination the race decides (`Republican`, `Democratic`, `Libertarian`, `Nonpartisan`); empty in general elections |
-| `voter_group` | only in the 2002, 2004, 2008 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2002 and 2008 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
+| `voter_group` | only in the 2000, 2002, 2004, 2008 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2000, 2002 and 2008 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Natural Law voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
 | `is_recount` | `True` for the separate recount table some books print (2022 primary Legislative District 18). Recounts are separate races in this file; don't add them to the original |
 | `jurisdiction` | county name, or `Total` for the race total |
 | `jurisdiction_type` | `county` or `race_total` |
@@ -34,7 +34,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `winner` | `True`/`False` only in the 2024 general and the 2026 primary and general, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"** |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
-| `total_derived` | `True` for 341 rows where the book prints no Total row (see below) |
+| `total_derived` | `True` for 393 rows where the book prints no Total row (see below) |
 
 **`Total` is a row, not a column.** To get a race result, filter `jurisdiction_type == "race_total"`. Never
 sum across `jurisdiction` without excluding `Total`, and never sum across `candidate` rows of different
@@ -53,18 +53,18 @@ boards, and ballot measures. Special elections are not in the archive at all.
 
 ## Coverage
 
-Included (every check passes, apart from the seven source issues listed below):
+Included (every check passes, apart from the twelve source issues listed below):
 
-2002 primary and general; 2004 primary and general; 2006 primary and general; 2008 primary and general; 2010 primary and general; 2012 primary and general; 2014
+2000 primary; 2002 primary and general; 2004 primary and general; 2006 primary and general; 2008 primary and general; 2010 primary and general; 2012 primary and general; 2014
 primary and general; 2016, 2018, 2020, 2022, 2024 and 2026 primaries and generals.
 
 **Not yet included**, and why:
 
 | election | reason |
 |---|---|
-| 2000 primary and general | scanned images, not yet read, of 195 and 339 pages. The 2002 general and the two 2006 books show the method (below) |
+| 2000 general | scanned images, not yet read, of 339 pages. The 2000 primary, 2002 general and two 2006 books show the method (below) |
 
-Nothing from those books is in the CSV. Their absence says nothing about the results.
+Nothing from that book is in the CSV. Its absence says nothing about the results.
 
 ## How it was built
 
@@ -143,6 +143,55 @@ OpenElections does not have this election.
   than that party's ballots: Wheeler County Democrats (45 ballots; 50 votes for President, 46 for U.S. Senate), Hayes
   County Democrats (38 ballots, 39 votes for U.S. Senate), and Dawson County's Nebraska Party and Green ballots (0
   ballots, 1 vote each for President and U.S. Senate). Both numbers are as printed.
+
+## The 2000 primary
+
+**Dixon County's votes are almost certainly doubled in the book. They are kept as printed.** All 44 of Dixon's non-zero
+numbers in this file are even; no other county has only even numbers. Its Republican presidential vote (1,746) is 195%
+of its Republican ballots (895 in `voting_by_party.csv`); every other county is between 88% and 99%. Halved, every Dixon
+race fits its ballots. Two pages of the book that are not in this file show the same thing: Dixon's 15 votes for First
+District Republican convention delegates are all even, and it has 2,820 votes (418 and 2,402) on Amendment 1 against
+1,529 ballots. The printed Totals include the doubled votes, with one exception below.
+
+* To correct for it, divide Dixon's votes by two and take the same amount off the race Total. The exception is the
+  Democratic presidential write-ins, whose printed Total (557) never included Dixon: start from the county sum (1,431)
+  and take off 6. Across all races in this
+  file that removes 9,017 votes. It does not change the order of the candidates in any race.
+* Races affected: President, U.S. Senate, U.S. House District 1, Public Service Commissioner District 3, State Board of
+  Education District 3, University Regents District 3, and Legislative Districts 17 and 18.
+* This is an inference from the numbers. The book does not mention it, and I have not found a second source.
+
+**Four printed Totals do not match their counties** (listed under "Source inconsistencies"). In the two presidential
+write-in columns the printed Total adds only the right-hand half of the page. **For these four, use the sum of the
+county rows, not the `Total` row.** The two in U.S. House District 3 are unexplained; the counties match the page.
+
+How the book was read: it is a scan, and the PDF holds the same 65-page book three times. All 78 in-scope races were
+**transcribed by hand from the page images** (`corrections/races_2000_primary.txt`, 5,725 numbers) from the first copy.
+Checks:
+
+1. Every other column with a printed Total adds up to it.
+2. The rule lines were erased and the pages read by OCR in ten settings. 5,457 of the 5,725 numbers were found on the
+   right county's row in at least two settings. The other 268 were checked on enlarged images, and none needed correcting.
+3. County votes were compared with ballots cast in `voting_by_party.csv`. 1,506 of 1,528 fit. Eleven of the other 22
+   are Dixon County. In the remaining eleven the book prints one to four more votes than ballots: U.S. Senate, Republican
+   voters, in Saline; U.S. House District 3, Republican voters, in Thomas; U.S. Senate, Democratic voters, in Dodge and
+   Thomas; six Libertarian races (Dodge, Douglas, Gage, Sheridan, and Scotts Bluff twice); and President, Natural Law,
+   in Lancaster.
+4. Candidate names were compared with the OCR text and with other years. OCR did not confirm Dan Lynch, Phil Odom or the
+   first name DiAnna (Schimek); those were read from enlarged images.
+
+There is no independent source for this election; OpenElections does not have it.
+
+* **Summary pages disagree with the county pages.** The book also prints one-page summaries by voter group (not in this
+  file). They differ from the county pages for U.S. House District 3, Republican (Kathy Wilmot 8,998 against 9,018 and,
+  for nonpartisans, Gale 156 against 136 and Wilmot 129 against 109); District 3, Democratic (write-ins 274 against 217);
+  and District 2, Democratic, nonpartisans (Allen C. Johnson 28 against 660). The county pages are used.
+* **Buffalo County is missing** from the two Natural Law tables for U.S. House District 3. The book leaves it out and
+  prints Hitchcock twice, both times with 0. No Buffalo row is stored there.
+* **Write-in-only races.** The book prints tables for party ballots with no candidate, so some Libertarian and Natural Law
+  races, and Public Service Commissioner District 1 (Democratic), have only a `Write In` row. Some are all zeros.
+* **Problems the state reported** (PDF page 4): in Lancaster County's Garfield 2 precinct, 15 voters got the ballot for
+  Legislative District 21 instead of 27; in Douglas County's precinct 9-7, 78 voters were not given a nonpartisan ballot.
 
 ## Scanned books (2002 general)
 
@@ -242,7 +291,7 @@ There is no independent source for this election; OpenElections does not have it
 ## Judgment calls
 
 * **Single-county races print no Total.** When a district lies within one county the book omits the Total
-  row. The county row is copied as the Total with `total_derived = True` (341 rows).
+  row. The county row is copied as the Total with `total_derived = True` (393 rows).
 * **`Total` for a district means the district.** A race that spans parts of several counties is the sum of
   those county parts (`partial_county_precincts` shows when a county is split; the books write it as "(31 precincts)" or "/31 prec").
 * **2012 and 2014 primaries** print each candidate with Rep/Dem/NP/Total sub-columns or by voter group. For
@@ -261,6 +310,11 @@ There is no independent source for this election; OpenElections does not have it
 |---|---|---|
 | 2016 general | President, District 1, Jill Stein & Ajamu Baraka | county rows sum to 3,375, printed Total is 3,374 |
 | 2016 primary | President, Libertarian, John McAfee | county rows sum to 124, printed Total is 123 |
+| 2000 primary | Dixon County, every race | votes appear to be doubled (see "The 2000 primary") |
+| 2000 primary | U.S. House District 3, Republican ballot, nonpartisan voters, Tom Osborne | county rows sum to 594, printed Total is 320 |
+| 2000 primary | U.S. House District 3, Republican ballot, nonpartisan voters, John A. Gale | county rows sum to 143, printed Total is 136 |
+| 2000 primary | President, Democratic, Write In | county rows sum to 1,431, printed Total is 557 (right half of the page only) |
+| 2000 primary | President, Libertarian, Write In | county rows sum to 15, printed Total is 4 (right half of the page only) |
 | 2002 general | State Board of Education District 7, Kathy Wilmot | county rows sum to 28,486, printed Total is 28,485 |
 | 2002 primary | U.S. Senate, Democratic ballot, nonpartisan voters, Charlie A. Matulka | county rows sum to 562, printed Total is 561 |
 | 2006 primary | U.S. House District 2, Democratic, Jim Esch, Sarpy County | printed 39,978; stored as 2,726 (the one value in this file not kept as printed; see "Scanned books (2006 primary)") |
