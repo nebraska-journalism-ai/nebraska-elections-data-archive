@@ -1,0 +1,156 @@
+# President, 1988-11-08: transcribed from the page images of pdfs/1988_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1988-11-08
+@office President
+@page 4
+@group
+@col George Bush | George Bush & Dan Quayle | Republican*
+@col Michael S. Dukakis | Michael S Dukakis & Lloyd Bentsen | Democratic
+@col Lenora B. Fulani | Lenora B Fulani & Joyce Dattner | New Alliance
+@col Ron Paul | Ron Paul & Andre V Marrou | Libertarian
+Adams 8063 4145 30 49
+Antelope 2626 933 0 0
+Arthur 210 58 1 0
+Banner 361 112 2 2
+Blaine 338 72 1 0
+Boone 2160 976 6 8
+Box Butte 3253 2466 17 28
+Boyd 967 480 4 16
+Brown 1335 435 3 9
+Buffalo 9980 4700 45 100
+Burt 2050 1458 8 15
+Butler 2083 1715 7 11
+Cass 4658 3674 22 24
+Cedar 2462 1759 4 13
+Chase 1446 597 8 31
+Cherry 2240 642 4 10
+Cheyenne 2862 1333 8 20
+Clay 2352 1097 6 15
+Colfax 2329 1542 7 20
+Cuming 3201 1238 10 14
+Custer 4202 1496 20 7
+Dakota 2744 2941 6 5
+Dawes 2618 1122 11 16
+Dawson 5529 2184 20 22
+Deuel 769 302 4 5
+Dixon 1802 1166 4 5
+Dodge 8412 6116 22 42
+Douglas 99806 76444 544 561
+Dundy 828 333 5 12
+Fillmore 1952 1433 8 20
+Franklin 1294 768 8 15
+Frontier 1057 384 3 15
+Furnas 1830 791 8 16
+Gage 5114 4008 19 44
+Garden 986 366 5 5
+Garfield 803 234 3 17
+Gosper 694 331 4 5
+Grant 301 89 1 1
+Greeley 763 670 1 4
+Hall 12020 6822 76 32
+Hamilton 3019 1289 7 16
+Harlan 1403 725 10 16
+Hayes 512 160 4 6
+Hitchcock 1132 480 5 13
+Holt 4081 1327 15 43
+Hooker 378 91 1 1
+Howard 1526 1186 10 21
+Jefferson 2470 1819 10 23
+Johnson 1182 1162 3 7
+Kearney 2120 1056 8 29
+Keith 2879 1067 6 24
+Keya Paha 446 145 0 4
+Kimball 1321 540 12 17
+Knox 2644 1477 9 17
+Lancaster 44605 44260 250 332
+Lincoln 8395 6070 19 72
+Logan 373 93 1 1
+Loup 295 97 3 4
+Madison 9135 2779 15 44
+McPherson 229 60 1 2
+Merrick 2376 1192 9 15
+Morrill 1554 753 7 14
+Nance 1185 794 2 9
+Nemaha 2293 1457 10 25
+Nuckolls 1750 1114 13 14
+Otoe 3724 2616 5 21
+Pawnee 975 767 7 9
+Perkins 1117 467 3 15
+Phelps 3316 1047 9 15
+Pierce 2474 914 4 7
+Platte 9029 3285 24 47
+Polk 1768 944 4 7
+Red Willow 3325 1505 16 27
+Richardson 2702 1926 12 18
+Rock 756 198 1 1
+Saline 2352 3119 19 10
+Sarpy 20179 10936 63 83
+Saunders 4454 3524 21 34
+Scotts Bluff 8594 4454 61 33
+Seward 3467 2682 21 29
+Sheridan 2251 612 10 25
+Sherman 914 839 2 15
+Sioux 568 194 1 4
+Stanton 1709 637 4 6
+Thayer 1981 1322 9 14
+Thomas 383 81 1 1
+Thurston 1105 1225 5 5
+Valley 1603 873 5 21
+Washington 4567 2552 11 25
+Wayne 2473 1111 13 17
+Webster 1314 891 8 13
+Wheeler 309 141 1 4
+York 4744 1748 5 25
+TOTAL 397956 259235 1740 2534
+
+@page 3
+@group New residents
+@col George Bush | George Bush & Dan Quayle | Republican
+@col Michael S. Dukakis | Michael S Dukakis & Lloyd Bentsen | Democratic
+@col Lenora B. Fulani | Lenora B Fulani & Joyce Dattner | New Alliance
+@col Ron Paul | Ron Paul & Andre V Marrou | Libertarian
+Adams 10 11 0 0
+Box Butte 0 2 0 0
+Brown 1 0 0 0
+Buffalo 1 2 0 0
+Butler 3 0 0 0
+Cass 6 3 0 0
+Cuming 7 1 0 0
+Custer 1 0 0 0
+Dakota 0 1 0 0
+Dawes 3 1 0 0
+Dodge 5 0 0 0
+Douglas 110 97 2 1
+Fillmore 3 2 0 0
+Gage 1 0 0 0
+Greeley 0 0 0 0
+Hall 42 31 0 0
+Hamilton 3 0 0 0
+Jefferson 1 0 0 0
+Johnson 0 2 0 0
+Kearney 1 0 0 0
+Keith 7 8 0 0
+Lancaster 139 136 0 1
+Lincoln 30 48 0 0
+Loup 0 1 0 0
+Madison 2 0 0 0
+Morrill 2 1 0 0
+Nemaha 2 0 0 0
+Perkins 1 1 0 0
+Platte 11 0 0 0
+Polk 1 0 0 0
+Red Willow 6 6 0 0
+Richardson 1 0 0 0
+Rock 1 0 0 0
+Saline 3 6 0 0
+Sarpy 13 11 0 0
+Saunders 5 2 0 0
+Scotts Bluff 19 10 0 0
+Seward 5 8 0 0
+Sherman 1 0 0 0
+Stanton 2 2 0 0
+Valley 1 0 0 0
+Washington 20 15 0 0
+Webster 0 0 0 0
+York 21 3 1 0
+TOTAL 491 411 3 2

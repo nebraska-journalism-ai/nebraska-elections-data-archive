@@ -1,0 +1,102 @@
+# President, 1956-11-06: transcribed from the page images of pdfs/1956_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1956-11-06
+@office President - Vice President
+@page 2
+@group
+@col Dwight D. Eisenhower | Dwight D. Eisenhower | Republican
+@col Adlai E. Stevenson | Adlai E. Stevenson | Democratic
+Adams 8186 4045
+Antelope 3607 1334
+Arthur 248 68
+Banner 329 185
+Blaine 416 149
+Boone 3021 1277
+Box Butte 2991 1362
+Boyd 1414 848
+Brown 1566 548
+Buffalo 7342 3100
+Burt 3459 1519
+Butler 2864 2244
+Cass 4814 2723
+Cedar 3809 2078
+Chase 1444 670
+Cherry 2414 884
+Cheyenne 3809 2182
+Clay 3099 1240
+Colfax 2843 1526
+Cuming 4223 1302
+Custer 5798 2425
+Dakota 2516 2224
+Dawes 2523 893
+Dawson 6503 2039
+Deuel 1165 294
+Dixon 2493 1726
+Dodge 9210 4088
+Douglas 73270 50110
+Dundy 1196 495
+Fillmore 3137 1549
+Franklin 1955 888
+Frontier 1602 634
+Furnas 2894 1111
+Gage 7514 3595
+Garden 1167 335
+Garfield 936 262
+Gosper 814 325
+Grant 433 87
+Greeley 1240 910
+Hall 9536 4815
+Hamilton 3217 1075
+Harlan 1850 848
+Hayes 726 311
+Hitchcock 1570 741
+Holt 4237 1874
+Hooker 368 64
+Howard 1701 1449
+Jefferson 4267 1722
+Johnson 2160 1140
+Kearney 2158 1172
+Keith 2624 930
+Keya Paha 635 263
+Kimball 1590 656
+Knox 3814 2110
+Lancaster 35591 19217
+Lincoln 7523 4475
+Logan 367 148
+Loup 441 139
+McPherson 281 98
+Madison 7968 2949
+Merrick 2857 1126
+Morrill 1810 1029
+Nance 1779 779
+Nemaha 3141 1434
+Nuckolls 2672 1485
+Otoe 5275 2296
+Pawnee 1830 1022
+Perkins 1296 666
+Phelps 3502 1313
+Pierce 2800 1152
+Platte 6574 2922
+Polk 2482 1135
+Red Willow 3806 1625
+Richardson 4480 2514
+Rock 928 281
+Saline 3248 3395
+Sarpy 3826 2501
+Saunders 4973 3335
+Scotts Bluff 8027 4690
+Seward 3688 1910
+Sheridan 2618 893
+Sherman 1429 1219
+Sioux 499 260
+Stanton 1676 897
+Thayer 3346 1447
+Thomas 422 121
+Thurston 1722 1406
+Valley 2189 1089
+Washington 3531 1731
+Wayne 3040 1143
+Webster 2298 956
+Wheeler 391 218
+York 5065 1569
+TOTAL 378108 199029

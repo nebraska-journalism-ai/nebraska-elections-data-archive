@@ -1,0 +1,102 @@
+# President, 1948-11-02: transcribed from the page images of pdfs/1948_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1948-11-02
+@office President and Vice President
+@page 2
+@group
+@col Thomas E. Dewey | Thomas E. Dewey | Republican
+@col Harry S. Truman | Harry S. Truman | Democratic
+Adams 5560 4652
+Antelope 2868 1873
+Arthur 199 147
+Banner 309 229
+Blaine 252 248
+Boone 2235 1778
+Box Butte 2351 2023
+Boyd 1060 1035
+Brown 1174 700
+Buffalo 4862 3716
+Burt 2656 1900
+Butler 2105 2605
+Cass 3527 3041
+Cedar 2616 2578
+Chase 1094 736
+Cherry 2141 1492
+Cheyenne 2161 2139
+Clay 2511 1589
+Colfax 1928 1897
+Cuming 2930 1657
+Custer 4057 3356
+Dakota 1379 2372
+Dawes 2399 1499
+Dawson 4203 2603
+Deuel 1043 412
+Dixon 1899 1722
+Dodge 5848 4870
+Douglas 47175 49258
+Dundy 935 646
+Fillmore 2677 1896
+Franklin 1555 1340
+Frontier 1307 846
+Furnas 2258 1494
+Gage 5311 4124
+Garden 923 519
+Garfield 702 542
+Gosper 621 572
+Grant 273 139
+Greeley 829 1265
+Hall 5694 4590
+Hamilton 2406 1509
+Harlan 1490 1220
+Hayes 529 418
+Hitchcock 1208 923
+Holt 3147 2622
+Hooker 249 86
+Howard 1133 1893
+Jefferson 3352 2208
+Johnson 1817 1291
+Kearney 1440 1400
+Keith 1600 1109
+Keya Paha 538 397
+Kimball 1024 672
+Knox 2778 2597
+Lancaster 23620 18338
+Lincoln 4419 4131
+Logan 254 233
+Loup 294 263
+McPherson 209 98
+Madison 5486 3304
+Merrick 2074 1267
+Morrill 1478 1320
+Nance 1339 1019
+Nemaha 2413 1687
+Nuckolls 2036 1827
+Otoe 4060 2515
+Pawnee 1725 1271
+Perkins 904 863
+Phelps 2489 1815
+Pierce 1866 1383
+Platte 3812 3317
+Polk 2026 1396
+Red Willow 2610 2238
+Richardson 3778 3519
+Rock 809 455
+Saline 2641 3598
+Sarpy 2367 2635
+Saunders 3660 3979
+Scotts Bluff 5409 4386
+Seward 2916 2274
+Sheridan 2180 1181
+Sherman 1003 1608
+Sioux 657 520
+Stanton 1259 989
+Thayer 2601 1931
+Thomas 312 238
+Thurston 1149 1890
+Valley 1670 1385
+Washington 2400 1906
+Wayne 2323 1158
+Webster 1964 1365
+Wheeler 264 327
+York 3960 2091
+TOTAL 264774 224165

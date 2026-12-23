@@ -1003,6 +1003,8 @@ def main():
         if not args:
             from extract_special import race_rows as special_rows
             allrows += special_rows()
+            from extract_president import race_rows as president_rows
+            allrows += president_rows()
         order = {"race_total": 0, "county": 1}
         allrows.sort(key=lambda r: (r["election_date"], r["race_id"], order[r["jurisdiction_type"]],
                                     r["jurisdiction"], r["candidate_as_printed"]))

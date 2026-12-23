@@ -1,0 +1,168 @@
+# President, 1980-11-04: transcribed from the page images of pdfs/1980_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1980-11-04
+@office President
+@page 4
+@group
+@col Ronald Reagan | Ronald Reagan & George Bush | Republican*
+@col Jimmy Carter | Jimmy Carter & Walter F Mondale | Democratic
+@col Ed Clark | Ed Clark & David Koch | Libertarian
+@col John B. Anderson | John B Anderson & Patrick J Lucey | Independent
+Adams 8469 3361 215 879
+Antelope 3192 659 56 150
+Arthur 242 55 8 9
+Banner 481 33 4 14
+Blaine 361 63 3 15
+Boone 2598 769 60 176
+Box Butte 3898 1206 105 307
+Boyd 1261 376 34 62
+Brown 1614 341 26 105
+Buffalo 9764 3162 278 1028
+Burt 2806 814 41 232
+Butler 2596 1112 62 159
+Cass 5180 2007 131 487
+Cedar 3257 1265 61 273
+Chase 1593 324 95 91
+Cherry 2517 489 44 105
+Cheyenne 3073 776 63 196
+Clay 2739 840 55 190
+Colfax 3259 892 72 230
+Cuming 3999 803 55 266
+Custer 4562 1011 74 285
+Dakota 3165 1928 76 317
+Dawes 3281 703 90 228
+Dawson 6687 1462 100 357
+Deuel 943 192 19 63
+Dixon 2328 822 35 200
+Dodge 9514 3556 174 988
+Douglas 96741 51504 2110 13198
+Dundy 1135 192 25 55
+Fillmore 2435 1025 64 221
+Franklin 1675 441 40 109
+Frontier 1345 259 9 84
+Furnas 2483 536 40 113
+Gage 6072 2258 130 722
+Garden 1297 202 18 63
+Garfield 811 238 16 42
+Gosper 783 181 18 47
+Grant 373 76 3 13
+Greeley 1028 495 24 78
+Hall 12083 4391 280 981
+Hamilton 3199 777 48 245
+Harlan 1690 486 32 109
+Hayes 617 82 10 21
+Hitchcock 1471 328 45 115
+Holt 4488 1016 82 243
+Hooker 386 63 5 18
+Howard 1969 788 40 170
+Jefferson 3090 1125 60 297
+Johnson 1716 623 37 180
+Kearney 2510 726 65 227
+Keith 3373 710 63 199
+Keya Paha 524 130 5 27
+Kimball 1615 385 39 97
+Knox 3404 1057 83 245
+Lancaster 38630 27040 1005 9221
+Lincoln 9631 3762 225 841
+Logan 442 71 6 17
+Loup 368 74 7 21
+Madison 9715 1924 129 552
+McPherson 285 49 4 5
+Merrick 2710 712 60 212
+Morrill 1887 512 39 96
+Nance 1439 561 40 100
+Nemaha 2693 929 65 221
+Nuckolls 2180 899 44 159
+Otoe 4611 1471 86 391
+Pawnee 1418 431 22 122
+Perkins 1338 313 24 81
+Phelps 3465 734 54 192
+Pierce 2935 517 29 155
+Platte 8781 2385 234 546
+Polk 2206 538 43 149
+Red Willow 4019 892 71 254
+Richardson 3634 1350 96 264
+Rock 855 145 19 39
+Saline 2934 1908 94 480
+Sarpy 15523 5678 275 1685
+Saunders 5222 2034 133 516
+Scotts Bluff 9485 2851 208 677
+Seward 3525 1799 102 533
+Sheridan 2747 369 31 121
+Sherman 1253 576 22 116
+Sioux 759 120 18 32
+Stanton 1942 361 41 118
+Thayer 2514 925 32 178
+Thomas 306 65 5 26
+Thurston 1454 724 36 140
+Valley 2100 654 48 124
+Washington 4560 1445 81 356
+Wayne 2844 733 43 300
+Webster 1676 547 42 138
+Wheeler 371 93 12 22
+York 5065 1118 89 323
+TOTAL 419214 166424 9041 44854
+
+@page 3
+@group New residents
+@col Ronald Reagan | Ronald Reagan & George Bush | Republican
+@col Jimmy Carter | Jimmy Carter & Walter F Mondale | Democratic
+@col Ed Clark | Ed Clark & David Koch | Libertarian
+@col John B. Anderson | John B Anderson & Patrick J Lucey | Independent
+Adams 31 11 1 6
+Arthur 3 2 0 0
+Box Butte 14 2 0 0
+Brown 1 0 0 0
+Buffalo 5 5 1 0
+Cass 13 0 0 0
+Cedar 2 0 0 0
+Colfax 0 1 0 0
+Cuming 7 0 0 1
+Custer 1 0 0 1
+Dakota 0 2 0 0
+Dawes 2 2 0 0
+Dawson 2 1 0 0
+Deuel 3 0 0 0
+Dodge 8 8 2 0
+Douglas 167 164 7 39
+Dundy 3 0 1 0
+Fillmore 0 0 1 0
+Frontier 1 0 0 0
+Gage 17 1 0 1
+Garfield 0 0 0 1
+Hall 83 31 2 6
+Hamilton 1 1 0 0
+Hitchcock 3 1 0 0
+Holt 7 0 0 2
+Howard 2 1 0 0
+Johnson 3 3 1 2
+Kearney 2 0 0 0
+Keith 8 0 1 0
+Keya Paha 2 0 0 0
+Lancaster 150 122 5 60
+Lincoln 12 6 0 2
+Madison 3 2 1 3
+Morrill 6 0 0 0
+Nance 3 0 0 0
+Nemaha 2 1 0 0
+Perkins 4 0 0 2
+Pierce 3 0 0 0
+Platte 22 4 2 1
+Red Willow 31 7 2 2
+Rock 0 1 0 0
+Sarpy 29 11 0 1
+Saunders 1 0 0 0
+Scotts Bluff 19 3 2 4
+Seward 2 4 0 0
+Sheridan 2 1 0 0
+Sherman 1 2 0 0
+Sioux 1 0 1 1
+Stanton 3 1 0 0
+Thayer 0 1 0 0
+Thurston 0 2 0 0
+Valley 1 1 1 0
+Washington 10 9 0 2
+Wayne 0 0 0 1
+Wheeler 3 0 0 0
+York 24 13 1 1
+TOTAL 723 427 32 139

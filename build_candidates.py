@@ -35,7 +35,14 @@ for a, b in NICK:
 SUFFIX = re.compile(r",?\s+(jr|sr|ii|iii|iv)\.?$", re.I)
 
 
+# people the name rules would wrongly match with someone else
+DISTINCT = {"George Bush": ["george-h-w", "bush"],  # president 1989-1993, not George W. Bush
+            "John W. Davis": ["john-w", "davis"]}  # nominee in 1924, not John T. Davis (State Board of Education, 2000)
+
+
 def tokens(name):
+    if name in DISTINCT:
+        return DISTINCT[name]
     n = SUFFIX.sub("", name.strip())
     n = re.sub(r"\"[^\"]*\"|\([^)]*\)", " ", n)  # nicknames in quotes or parentheses
     parts = [p for p in re.split(r"[\s.]+", n.lower().replace(",", " ")) if p]

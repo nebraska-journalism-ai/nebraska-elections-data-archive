@@ -1,0 +1,102 @@
+# President, 1960-11-08: transcribed from the page images of pdfs/1960_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1960-11-08
+@office President - Vice President
+@page 2
+@group
+@col John F. Kennedy | John F. Kennedy & Lyndon B. Johnson | Democratic
+@col Richard M. Nixon | Richard M. Nixon & Henry Cabot Lodge | Republican
+Adams 4364 7932
+Antelope 1470 3617
+Arthur 68 283
+Banner 211 424
+Blaine 113 420
+Boone 1547 2809
+Box Butte 1886 3157
+Boyd 768 1393
+Brown 514 1735
+Buffalo 3891 7595
+Burt 1366 3613
+Butler 2742 2253
+Cass 2799 4506
+Cedar 2939 3060
+Chase 657 1482
+Cherry 1044 2695
+Cheyenne 2580 3814
+Clay 1331 3005
+Colfax 1975 2504
+Cuming 1879 3894
+Custer 2350 5716
+Dakota 2327 2977
+Dawes 1279 3106
+Dawson 2388 6480
+Deuel 398 1276
+Dixon 1384 2713
+Dodge 4702 9638
+Douglas 64060 72005
+Dundy 486 1245
+Fillmore 1810 2842
+Franklin 1003 1798
+Frontier 582 1615
+Furnas 1091 2854
+Gage 3861 7754
+Garden 426 1376
+Garfield 305 1047
+Gosper 339 854
+Grant 127 410
+Greeley 1263 960
+Hall 5496 9763
+Hamilton 1223 3249
+Harlan 893 1766
+Hayes 281 699
+Hitchcock 678 1634
+Holt 2438 4150
+Hooker 71 443
+Howard 1518 1676
+Jefferson 1895 4047
+Johnson 1151 2098
+Kearney 1263 2065
+Keith 1211 2680
+Keya Paha 241 646
+Kimball 1016 2152
+Knox 2122 3847
+Lancaster 22564 37725
+Lincoln 4812 7685
+Logan 163 391
+Loup 129 445
+McPherson 67 303
+Madison 3050 8350
+Merrick 1234 2744
+Morrill 1199 2020
+Nance 1012 1699
+Nemaha 1377 3031
+Nuckolls 1570 2441
+Otoe 2543 5057
+Pawnee 1009 1728
+Perkins 697 1301
+Phelps 1252 3795
+Pierce 1107 2963
+Platte 4387 6129
+Polk 1184 2397
+Red Willow 1922 3890
+Richardson 2670 4481
+Rock 253 1084
+Saline 3523 2881
+Sarpy 3777 4672
+Saunders 3556 4702
+Scotts Bluff 5646 8728
+Seward 2095 3588
+Sheridan 1144 2870
+Sherman 1427 1131
+Sioux 415 745
+Stanton 857 1680
+Thayer 1550 3202
+Thomas 141 420
+Thurston 1315 1757
+Valley 1248 2045
+Washington 1694 3772
+Wayne 1025 3274
+Webster 1103 2026
+Wheeler 239 424
+York 1764 5205
+TOTAL 232542 380553

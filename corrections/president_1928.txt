@@ -1,0 +1,103 @@
+# President, 1928-11-06: transcribed from the page images of pdfs/1928_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1928-11-06
+@office President and Vice President
+@page 2
+@group
+@col Herbert Hoover | Herbert Hoover & Charles Curtis | Republican
+@col Alfred E. Smith | Alfred E. Smith & Joseph T. Robinson | Democratic
+@col Norman Thomas | Norman Thomas & James H. Maurer | Socialist
+Adams 7194 2926 66
+Antelope 4277 2016 15
+Arthur 402 169 8
+Banner 548 81 6
+Blaine 484 175 3
+Boone 3816 2260 23
+Box Butte 3028 1238 16
+Boyd 1653 1143 19
+Brown 1907 636 32
+Buffalo 7460 2801 68
+Burt 3551 1783 19
+Butler 2930 3465 23
+Cass 4970 2739 68
+Cedar 3206 3241 20
+Chase 1540 579 23
+Cherry 2905 1285 18
+Cheyenne 2618 1563 22
+Clay 4105 1767 54
+Colfax 1432 2746 16
+Cuming 2418 2597 28
+Custer 8379 2506 82
+Dakota 1709 1754 0
+Dawes 3276 1173 19
+Dawson 5125 1718 59
+Deuel 1197 403 9
+Dixon 2982 1607 12
+Dodge 6250 4030 35
+Douglas 47551 42267 587
+Dundy 1575 472 14
+Fillmore 3479 2235 32
+Franklin 2533 1443 17
+Frontier 2335 879 40
+Furnas 3760 1339 40
+Gage 8378 3526 94
+Garden 1470 404 15
+Garfield 1180 235 6
+Gosper 975 480 10
+Grant 398 160 3
+Greeley 1457 2098 9
+Hall 6862 3391 53
+Hamilton 3634 1606 44
+Harlan 2702 1055 104
+Hayes 917 440 36
+Hitchcock 2022 698 23
+Holt 3746 3126 10
+Hooker 355 110 2
+Howard 1937 2197 23
+Jefferson 4359 2193 57
+Johnson 2632 1485 17
+Kearney 2426 1093 34
+Keith 1715 832 9
+Keya Paha 989 232 19
+Kimball 1296 438 17
+Knox 3668 2914 32
+Lancaster 30523 9840 242
+Lincoln 5946 2381 98
+Logan 595 195 10
+Loup 594 106 9
+McPherson 419 69 9
+Madison 6229 3407 48
+Merrick 3269 1403 27
+Morrill 2318 765 38
+Nance 2299 1318 16
+Nemaha 3777 1767 4
+Nuckolls 3299 1684 44
+Otoe 5063 2959 55
+Pawnee 2825 1547 22
+Perkins 1461 631 14
+Phelps 3297 927 27
+Pierce 2542 1586 9
+Platte 3435 4748 27
+Polk 3096 1494 19
+Red Willow 3559 1770 55
+Richardson 5833 3072 57
+Rock 1034 305 2
+Saline 3347 3955 26
+Sarpy 2011 1900 29
+Saunders 5356 3793 37
+Scotts Bluff 6677 1403 87
+Seward 3539 2367 24
+Sheridan 3030 1226 59
+Sherman 1675 1733 27
+Sioux 1178 435 11
+Stanton 1211 1296 7
+Thayer 3552 2173 23
+Thomas 406 152 4
+Thurston 1538 1837 18
+Valley 2768 1205 23
+Washington 2750 1912 22
+Wayne 2354 1235 39
+Webster 2924 1342 20
+Wheeler 534 293 5
+York 5769 1979 31
+TOTAL 345745 197959 3434

@@ -1,0 +1,106 @@
+# President, 1996-11-05: transcribed from the page images of pdfs/1996_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1996-11-05
+@office President of the United States
+@page 6
+@group
+@col Bill Clinton | Bill Clinton | Democratic
+@col Bob Dole | Bob Dole | Republican
+@col Harry Browne | Harry Browne | Libertarian
+@col John Hagelin | John Hagelin | Natural Law
+@col Ross Perot | Ross Perot | Reform
+@col Howard Phillips | Howard Phillips | U.S. Taxpayers
+Adams 3935 6924 60 11 1513 53
+Antelope 884 2005 11 3 457 10
+Arthur 25 187 0 0 46 0
+Banner 62 309 2 0 30 3
+Blaine 53 284 1 1 39 0
+Boone 806 1695 7 6 424 3
+Box Butte 1782 2458 18 7 695 15
+Boyd 372 778 5 3 181 3
+Brown 359 1105 4 1 289 8
+Buffalo 4277 10004 49 26 1484 16
+Burt 1237 1707 21 3 497 31
+Butler 1099 2042 19 10 512 14
+Cass 3477 4878 41 21 1239 29
+Cedar 1218 2171 10 2 739 19
+Chase 365 1277 9 3 197 3
+Cherry 551 1905 2 3 332 7
+Cheyenne 1059 2571 31 8 287 10
+Clay 880 1982 6 2 425 16
+Colfax 1065 1954 9 4 492 14
+Cuming 1033 2520 10 5 503 20
+Custer 1293 3453 10 3 615 9
+Dakota 2632 2592 13 6 721 21
+Dawes 1108 1991 20 6 442 8
+Dawson 2180 4794 26 6 1044 15
+Deuel 245 629 3 3 111 0
+Dixon 931 1478 4 3 414 15
+Dodge 5181 7484 44 32 1894 53
+Douglas 70708 92334 803 410 14863 603
+Dundy 224 752 4 2 112 7
+Fillmore 1058 1696 9 3 321 8
+Franklin 483 1013 2 1 215 2
+Frontier 310 901 2 3 169 2
+Furnas 663 1475 56 3 207 7
+Gage 4008 4413 37 12 1346 27
+Garden 279 851 7 2 155 3
+Garfield 249 625 0 0 111 3
+Gosper 275 609 1 0 150 1
+Grant 84 258 0 1 55 0
+Greeley 472 642 4 1 155 3
+Hall 6708 10183 78 18 2403 26
+Hamilton 1172 2623 17 2 457 3
+Harlan 520 1120 8 3 203 4
+Hayes 87 439 1 2 39 2
+Hitchcock 409 977 2 3 173 5
+Holt 1107 3436 14 7 677 23
+Hooker 115 308 3 2 83 3
+Howard 853 1294 8 7 417 4
+Jefferson 1520 1979 12 4 495 15
+Johnson 770 1009 5 6 309 4
+Kearney 782 1953 12 5 296 0
+Keith 830 2504 21 3 460 5
+Keya Paha 94 385 2 0 47 6
+Kimball 527 1011 24 2 212 8
+Knox 1266 2123 3 3 531 12
+Lancaster 43339 44812 486 266 8595 210
+Lincoln 5165 7482 71 17 2043 26
+Logan 79 294 0 2 72 1
+Loup 74 229 2 0 28 0
+Madison 3047 7965 28 14 1554 41
+McPherson 50 233 3 0 33 3
+Merrick 997 2084 9 5 449 8
+Morrill 620 1296 13 2 262 9
+Nance 585 892 2 1 238 6
+Nemaha 1232 1888 15 6 485 9
+Nuckolls 757 1383 14 1 306 8
+Otoe 2279 3290 28 4 877 27
+Pawnee 580 766 8 2 207 6
+Perkins 352 1018 6 1 163 1
+Phelps 1071 3015 14 4 465 9
+Pierce 697 1923 8 3 446 5
+Platte 3010 7948 39 9 1353 39
+Polk 750 1504 20 10 268 4
+Red Willow 1365 3112 25 7 499 3
+Richardson 1517 2089 26 4 633 7
+Rock 180 564 0 2 135 4
+Saline 2523 1945 12 3 689 3
+Sarpy 12806 23023 157 60 3722 109
+Saunders 2777 4514 36 17 1223 30
+Scotts Bluff 4547 7641 55 12 1251 35
+Seward 2432 3479 24 6 745 23
+Sheridan 573 1834 14 4 289 3
+Sherman 567 822 6 5 266 6
+Sioux 138 551 1 0 75 3
+Stanton 577 1457 9 4 386 10
+Thayer 933 1698 12 5 334 7
+Thomas 64 303 0 0 62 0
+Thurston 962 835 11 3 293 10
+Valley 758 1346 4 4 274 6
+Washington 2248 4391 34 12 971 44
+Wayne 1048 2150 11 5 440 22
+Webster 621 1094 1 2 236 1
+Wheeler 106 241 0 1 69 1
+York 1653 4266 18 3 559 8
+TOTAL 236761 363467 2792 1189 71278 1928

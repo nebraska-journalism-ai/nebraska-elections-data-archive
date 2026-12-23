@@ -1,0 +1,203 @@
+# President, 1968-11-05: transcribed from the page images of pdfs/1968_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1968-11-05
+@office President Vice-President
+@page 2
+@group
+@col Richard M. Nixon | Richard M. Nixon & Spiro T. Agnew | Republican
+@col Hubert H. Humphrey | Hubert H. Humphrey & Edmund S. Muskie | Democratic
+@col George C. Wallace | George C. Wallace & S. Marvin Griffin | American
+Adams 7138 3509 641
+Antelope 2799 948 359
+Arthur 217 46 15
+Banner 349 72 69
+Blaine 344 64 25
+Boone 2174 934 290
+Box Butte 2718 1051 262
+Boyd 1247 435 247
+Brown 1336 366 162
+Buffalo 6709 2856 727
+Burt 2605 935 261
+Butler 1644 1544 324
+Cass 3183 1732 604
+Cedar 2849 1444 337
+Chase 1171 363 193
+Cherry 2194 577 220
+Cheyenne 2718 987 411
+Clay 2272 935 204
+Colfax 2261 932 315
+Cuming 3246 925 295
+Custer 4316 1403 398
+Dakota 2361 1534 283
+Dawes 2598 739 273
+Dawson 5215 1613 419
+Deuel 995 244 77
+Dixon 2049 889 183
+Dodge 8031 3741 818
+Douglas 69285 51356 15665
+Dundy 999 260 128
+Fillmore 2213 1297 203
+Franklin 1447 626 152
+Frontier 1181 345 157
+Furnas 2135 700 223
+Gage 5436 3694 636
+Garden 1117 205 98
+Garfield 792 183 63
+Gosper 701 229 57
+Grant 309 84 20
+Greeley 881 735 140
+Hall 8417 4548 831
+Hamilton 2588 918 143
+Harlan 1392 579 201
+Hayes 496 127 73
+Hitchcock 1166 387 191
+Holt 3312 1276 429
+Hooker 350 36 12
+Howard 1255 1003 186
+Jefferson 2787 1568 270
+Johnson 1506 757 215
+Kearney 1804 825 190
+Keith 2126 694 178
+Keya Paha 531 109 50
+Kimball 1416 411 236
+Knox 3125 1130 328
+Lancaster 32790 23374 2927
+Lincoln 5985 3480 780
+Logan 361 130 54
+Loup 331 64 38
+McPherson 236 40 34
+Madison 7045 2358 610
+Merrick 2031 840 211
+Morrill 1512 479 285
+Nance 1312 675 172
+Nemaha 2271 1008 292
+Nuckolls 1889 1125 172
+Otoe 3833 1501 473
+Pawnee 1209 583 213
+Perkins 1165 360 127
+Phelps 2966 824 251
+Pierce 2406 672 196
+Platte 5805 2995 764
+Polk 1792 689 201
+Red Willow 3051 1143 364
+Richardson 3123 1590 525
+Rock 779 145 93
+Saline 2334 2540 349
+Sarpy 5966 3488 1934
+Saunders 3419 1983 556
+Scotts Bluff 7328 2634 946
+Seward 2909 1645 253
+Sheridan 2235 454 241
+Sherman 955 850 180
+Sioux 565 157 69
+Stanton 1402 408 153
+Thayer 2320 1061 175
+Thomas 351 75 31
+Thurston 1322 795 210
+Valley 1747 789 179
+Washington 3054 1269 484
+Wayne 2568 782 190
+Webster 1521 781 186
+Wheeler 323 131 49
+York 3899 1235 258
+TOTAL 319616 170052 44712
+
+@page 2
+@group New residents
+@col Richard M. Nixon | Richard M. Nixon & Spiro T. Agnew | Republican
+@col Hubert H. Humphrey | Hubert H. Humphrey & Edmund S. Muskie | Democratic
+@col George C. Wallace | George C. Wallace & S. Marvin Griffin | American
+Adams 53 15 6
+Antelope 6 4 1
+Arthur 1 1 0
+Banner 1 0 0
+Blaine 0 0 0
+Boone 5 0 1
+Box Butte 10 1 1
+Boyd 3 2 0
+Brown 4 3 0
+Buffalo 77 19 6
+Burt 10 2 2
+Butler 2 0 0
+Cass 2 7 1
+Cedar 4 0 3
+Chase 0 0 0
+Cherry 5 5 2
+Cheyenne 7 6 3
+Clay 1 0 2
+Colfax 3 0 0
+Cuming 8 10 1
+Custer 9 4 3
+Dakota 22 7 3
+Dawes 2 2 0
+Dawson 6 1 0
+Deuel 2 6 1
+Dixon 2 1 0
+Dodge 28 14 4
+Douglas 523 261 74
+Dundy 2 1 0
+Fillmore 0 0 0
+Franklin 0 0 0
+Frontier 2 0 0
+Furnas 2 1 0
+Gage 29 10 1
+Garden 3 1 1
+Garfield 5 0 0
+Gosper 0 0 0
+Grant 2 0 0
+Greeley 1 4 2
+Hall 40 23 2
+Hamilton 4 0 1
+Harlan 0 0 2
+Hayes 0 0 0
+Hitchcock 7 0 2
+Holt 7 2 1
+Hooker 0 0 0
+Howard 1 0 0
+Jefferson 6 4 2
+Johnson 2 2 0
+Kearney 2 0 1
+Keith 0 0 0
+Keya Paha 0 0 0
+Kimball 7 3 1
+Knox 4 1 0
+Lancaster 261 165 13
+Lincoln 11 11 2
+Logan 2 0 0
+Loup 0 0 0
+McPherson 0 0 0
+Madison 21 6 4
+Merrick 0 0 1
+Morrill 4 1 0
+Nance 4 2 0
+Nemaha 19 15 3
+Nuckolls 5 2 0
+Otoe 7 7 1
+Pawnee 0 0 0
+Perkins 0 0 0
+Phelps 10 1 3
+Pierce 2 2 1
+Platte 12 4 4
+Polk 3 1 0
+Red Willow 15 2 0
+Richardson 10 1 2
+Rock 12 1 1
+Saline 7 3 1
+Sarpy 53 18 11
+Saunders 10 7 0
+Scotts Bluff 28 15 0
+Seward 30 13 1
+Sheridan 1 0 0
+Sherman 0 1 0
+Sioux 0 0 0
+Stanton 6 3 1
+Thayer 11 0 2
+Thomas 3 1 0
+Thurston 19 7 0
+Valley 12 4 0
+Washington 9 10 8
+Wayne 14 4 2
+Webster 0 0 0
+Wheeler 0 0 0
+York 24 2 1
+TOTAL 1547 732 192

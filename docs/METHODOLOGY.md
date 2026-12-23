@@ -102,6 +102,13 @@ the number of check marks. The ERRATA lists every check.
 The June 2022 special election in Congressional District 1 has a book of its own with three small tables. `extract_special.py` reads
 them with `pdftotext`, checks them, and hands the rows to the registration, voting-by-method and race extractors.
 
+## President, 1916-1996
+
+The books before 2000 are images, many with worn or blotted type, and OCR misread too much of them. The presidential tables were typed by eye from
+enlarged page images into `corrections/president_<year>.txt`. `extract_president.py` checks that all 93 counties are there and that every column adds up to its printed
+total, then hands the rows to `extract_races.py`. The county votes were also compared with the tables in Wikipedia's articles, which led to 31 cells
+being re-read. The ERRATA lists them.
+
 ## Scanned PDFs
 
 The 2000 primary and general, 2002 general, and 2006 primary and general books are images. For each:

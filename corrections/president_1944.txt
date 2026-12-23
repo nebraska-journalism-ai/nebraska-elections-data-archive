@@ -1,0 +1,102 @@
+# President, 1944-11-07: transcribed from the page images of pdfs/1944_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1944-11-07
+@office President and Vice President
+@page 2
+@group
+@col Thomas E. Dewey | Thomas E. Dewey & John W. Bricker | Republican
+@col Franklin D. Roosevelt | Franklin D. Roosevelt & Harry S. Truman | Democratic
+Adams 7165 4612
+Antelope 3888 1618
+Arthur 268 153
+Banner 378 154
+Blaine 366 248
+Boone 2865 1665
+Box Butte 2994 1736
+Boyd 1456 895
+Brown 1549 745
+Buffalo 6073 3852
+Burt 3189 2162
+Butler 2493 2922
+Cass 4588 3144
+Cedar 3616 1839
+Chase 1444 648
+Cherry 2314 1371
+Cheyenne 2654 1752
+Clay 3375 1530
+Colfax 2314 2178
+Cuming 4008 1401
+Custer 5330 3321
+Dakota 1703 1989
+Dawes 2747 1447
+Dawson 5017 2270
+Deuel 1125 406
+Dixon 2382 1463
+Dodge 6803 4278
+Douglas 53443 63762
+Dundy 1320 613
+Fillmore 3362 1788
+Franklin 2085 969
+Frontier 1855 758
+Furnas 2870 1329
+Gage 7352 4238
+Garden 1248 541
+Garfield 896 408
+Gosper 935 484
+Grant 327 172
+Greeley 1242 1265
+Hall 7651 4768
+Hamilton 3057 1330
+Harlan 1991 1006
+Hayes 782 387
+Hitchcock 1556 877
+Holt 4198 2565
+Hooker 330 103
+Howard 1556 2042
+Jefferson 4257 2187
+Johnson 2649 1019
+Kearney 1782 1267
+Keith 1739 1147
+Keya Paha 781 334
+Kimball 1169 576
+Knox 3762 2487
+Lancaster 26715 19338
+Lincoln 5969 4344
+Logan 450 244
+Loup 488 182
+McPherson 310 118
+Madison 6892 3373
+Merrick 2691 1390
+Morrill 1998 1108
+Nance 1697 1113
+Nemaha 3267 1785
+Nuckolls 2685 1607
+Otoe 5291 2664
+Pawnee 2254 1275
+Perkins 1301 806
+Phelps 2460 1451
+Pierce 2956 1204
+Platte 4509 3448
+Polk 2357 1517
+Red Willow 3107 2132
+Richardson 4482 3483
+Rock 984 506
+Saline 3255 3899
+Sarpy 2641 2654
+Saunders 6615 4199
+Scotts Bluff 6947 3733
+Seward 3721 2083
+Sheridan 2570 1031
+Sherman 1309 1584
+Sioux 876 408
+Stanton 1682 874
+Thayer 3554 1644
+Thomas 338 214
+Thurston 1584 1632
+Valley 2096 1475
+Washington 2844 2274
+Wayne 2886 1021
+Webster 2523 1094
+Wheeler 392 310
+York 4885 1808
+TOTAL 329880 233246

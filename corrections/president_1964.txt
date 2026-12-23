@@ -1,0 +1,102 @@
+# President, 1964-11-03: transcribed from the page images of pdfs/1964_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1964-11-03
+@office President Vice-President
+@page 2
+@group
+@col Lyndon B. Johnson | Lyndon B. Johnson & Hubert H. Humphrey | Democratic
+@col Barry M. Goldwater | Barry M. Goldwater & William E. Miller | Republican
+Adams 6441 5586
+Antelope 2004 2566
+Arthur 126 243
+Banner 196 357
+Blaine 195 326
+Boone 1905 1893
+Box Butte 1968 2725
+Boyd 908 1100
+Brown 885 1272
+Buffalo 5436 5425
+Burt 2074 2459
+Butler 2993 1642
+Cass 3975 2947
+Cedar 3104 2299
+Chase 907 1081
+Cherry 1428 2244
+Cheyenne 2689 3129
+Clay 2001 1879
+Colfax 2207 1972
+Cuming 2265 3064
+Custer 3475 3916
+Dakota 2654 1906
+Dawes 1569 2518
+Dawson 3790 4577
+Deuel 533 972
+Dixon 1912 1845
+Dodge 6731 6812
+Douglas 77480 61613
+Dundy 712 911
+Fillmore 2497 1936
+Franklin 1409 1241
+Frontier 841 1090
+Furnas 1669 2011
+Gage 6411 4035
+Garden 559 1106
+Garfield 483 761
+Gosper 512 547
+Grant 199 304
+Greeley 1305 775
+Hall 8273 6715
+Hamilton 1886 2105
+Harlan 1195 1283
+Hayes 362 503
+Hitchcock 946 1149
+Holt 2739 3194
+Hooker 137 335
+Howard 2025 1019
+Jefferson 2804 2275
+Johnson 1554 1312
+Kearney 1767 1352
+Keith 1784 1927
+Keya Paha 320 506
+Kimball 1242 1573
+Knox 2617 2752
+Lancaster 34503 23887
+Lincoln 6446 4811
+Logan 296 267
+Loup 176 348
+McPherson 104 219
+Madison 4661 6155
+Merrick 1741 1798
+Morrill 1228 1649
+Nance 1323 1155
+Nemaha 2084 1936
+Nuckolls 2181 1546
+Otoe 3169 3626
+Pawnee 1111 1166
+Perkins 877 912
+Phelps 2153 2440
+Pierce 1631 1965
+Platte 5160 4705
+Polk 1730 1607
+Red Willow 2416 2740
+Richardson 3245 2850
+Rock 376 835
+Saline 4125 1780
+Sarpy 5581 4418
+Saunders 4172 3345
+Scotts Bluff 6368 6965
+Seward 3347 2221
+Sheridan 1156 2440
+Sherman 1632 762
+Sioux 379 698
+Stanton 1014 1299
+Thayer 2298 2132
+Thomas 212 319
+Thurston 1700 1194
+Valley 1545 1657
+Washington 2701 2638
+Wayne 1630 2359
+Webster 1657 1191
+Wheeler 248 317
+York 2832 3410
+TOTAL 307307 276847
