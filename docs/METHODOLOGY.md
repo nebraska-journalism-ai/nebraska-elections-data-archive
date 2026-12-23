@@ -97,6 +97,11 @@ page, and the 2006 general with OpenElections.
 Totals cannot catch a table filed under the wrong seat, so seats are also compared across years, with the primary, and with
 the number of check marks. The ERRATA lists every check.
 
+## The special election
+
+The June 2022 special election in Congressional District 1 has a book of its own with three small tables. `extract_special.py` reads
+them with `pdftotext`, checks them, and hands the rows to the registration, voting-by-method and race extractors.
+
 ## Scanned PDFs
 
 The 2000 primary and general, 2002 general, and 2006 primary and general books are images. For each:

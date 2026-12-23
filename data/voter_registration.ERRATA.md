@@ -6,16 +6,16 @@ the extraction, so a later researcher doesn't have to rediscover them.
 ## What the dataset is
 
 Registered voters by county and party for every Nebraska **primary and general election, 2000–2026**
-(28 elections), taken from the "Number of Registered Voters" table in each Nebraska Secretary of State
+(28 elections) and the June 2022 special election (below), taken from the "Number of Registered Voters" table in each Nebraska Secretary of State
 canvass book (the "Official Results" PDFs at <https://sos.nebraska.gov/previous-elections>, archived in
-`pdfs/`). One row per election × jurisdiction × party. 15,787 rows.
+`pdfs/`). One row per election × jurisdiction × party. 15,865 rows.
 
 | column | meaning |
 |---|---|
 | `election_date` | ISO date of the election |
-| `election_type` | `primary` or `general` |
-| `jurisdiction` | county name, or `Statewide` |
-| `jurisdiction_type` | `county` or `state` |
+| `election_type` | `primary`, `general` or `special` |
+| `jurisdiction` | county name, `Statewide`, or `Congressional District 1` (the special) |
+| `jurisdiction_type` | `county`, `state`, or `district` (the special) |
 | `precincts` | number of precincts as printed (repeated on each party row; **empty** where the book prints none, see below) |
 | `party` | party name, or `Total` |
 | `count` | registered voters |
@@ -26,6 +26,18 @@ excluding `Statewide`.** Both are stored as ordinary rows so that a single filte
 
 These are the counts printed in the canvass book for that election, i.e. the registration snapshot the
 state used for that election, not a single date-stamped statewide file.
+
+## The special election of June 28, 2022
+
+`election_type` `special` is one election: Congressional District 1, to finish a U.S. House term. It covers **12 counties, not
+the state**.
+
+* **There is no `Statewide` row.** The book labels its total "Statewide Total", but it is the total of the district. It is stored as
+  `Congressional District 1`, with `jurisdiction_type` `district`.
+* **Polk and Sarpy counties are only partly counted.** The numbers are for the 3 Polk and 57 Sarpy precincts in the district. Sarpy has
+  90,582 registered voters here and 121,561 in the May 2022 primary.
+  Leave this election out of any county trend.
+* Every row and column adds up to the printed totals (`extract_special.py`).
 
 ## How it was built
 

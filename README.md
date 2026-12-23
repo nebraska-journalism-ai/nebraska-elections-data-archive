@@ -14,10 +14,10 @@ natural resources districts.
 
 | file | what it holds | elections | rows |
 |---|---|---|---|
-| [`data/voter_registration.csv`](data/voter_registration.csv) | Registered voters by county and party, plus number of precincts | 28 (14 primary, 14 general) | 15,787 |
-| [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 28 | 13,912 |
+| [`data/voter_registration.csv`](data/voter_registration.csv) | Registered voters by county and party, plus number of precincts | 28 (14 primary, 14 general) + 1 special | 15,865 |
+| [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 28 + 1 special | 13,990 |
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 14 (primaries only) | 8,366 |
-| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | 28 | 73,606 |
+| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | 28 + 1 special | 73,632 |
 | [`data/ballot_measures.csv`](data/ballot_measures.csv) | Votes by county on every statewide constitutional amendment, initiative and referendum: 62 measures | 18 (the other 10 had none) | 11,656 |
 | [`data/judicial_retention.csv`](data/judicial_retention.csv) | Yes and No votes by county on keeping each judge in office: 624 retention votes, from the Supreme Court to county courts | 14 (generals only) | 15,352 |
 | [`data/local_results.csv`](data/local_results.csv) | Votes by county and candidate for local boards: community colleges, natural resources districts, public power districts, Educational Service Units and others. 4,962 races | 28 | 32,477 |
@@ -34,8 +34,8 @@ Each dataset has an **ERRATA file next to it** (`data/<name>.ERRATA.md`). Read i
 data. It records the schema, the method, every judgment call, every inconsistency in the source, and every
 hand correction.
 
-**Two things to know first.** School board, city and county races are not in the state's books, so they are not here. And
-some votes appear to be doubled in the books themselves: every Dixon County vote in the 2000 primary, and Boyd
+**Three things to know first.** School board, city and county races are not in the state's books, so they are not here. The
+June 2022 special election (`election_type` `special`) covers one congressional district, not the state. And some votes appear to be doubled in the books themselves: every Dixon County vote in the 2000 primary, and Boyd
 County's votes for the Lower Niobrara Natural Resources District in the 2002 general. The ERRATA files explain how to
 correct for it.
 
@@ -55,9 +55,9 @@ Common columns:
 | column | meaning |
 |---|---|
 | `election_date` | ISO date of the election |
-| `election_type` | `primary` or `general` |
-| `jurisdiction` | county name (93 counties) or `Statewide` |
-| `jurisdiction_type` | `county` or `state` |
+| `election_type` | `primary`, `general` or `special` |
+| `jurisdiction` | county name (93 counties), `Statewide`, or the district in the special election |
+| `jurisdiction_type` | `county`, `state` or `district` |
 | `party` / `method` | the category; the value `Total` is the printed total |
 | `*_as_printed` | the heading the book used, so you can undo or refine my standardization |
 | `count` | the number |
@@ -125,13 +125,14 @@ See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) for the full approach.
 ## Repository layout
 
 ```
-pdfs/                      the 28 source canvass books (general and primary, 2000-2026)
+pdfs/                      the 29 source canvass books (general and primary, 2000-2026, and the 2022 special)
 manifest.csv               source URL, file size and SHA-256 of every PDF
 data/                      the tidy CSVs and their ERRATA files
   ocr_raw*/                cached OCR candidates for the scanned books
 corrections/               hand transcriptions that override OCR
 download_pdfs.py           fetches the PDFs from sos.nebraska.gov
 extract_*.py               one extractor per topic; each rebuilds its CSV and prints validation
+extract_special.py         reads the 2022 special election for three of the extractors
 check_openelections.py     compares race_results.csv with OpenElections' Nebraska files
 race_blocks.py, race_text_tables.py   table finders used by extract_races.py (grid lines; text positions)
 ocr_*.py, build_scanned_* OCR passes and assembly for the scanned books
@@ -162,10 +163,6 @@ All PDFs come from the Nebraska Secretary of State's
 [Previous Elections](https://sos.nebraska.gov/previous-elections) page. `manifest.csv` lists the exact URL
 and checksum of each file. The Secretary of State's office is the authority on these numbers; this project
 only restructures them. If you find an error, please open an issue with the election, county and page.
-
-## Roadmap
-
-* Special elections, which this project does not yet cover.
 
 ## License
 

@@ -12684,6 +12684,84 @@ election_date,election_type,jurisdiction,jurisdiction_type,precincts,party,count
 2022-05-10,primary,York,county,12,Legal Marijuana NOW,16
 2022-05-10,primary,York,county,12,Nonpartisan,1645
 2022-05-10,primary,York,county,12,Total,9922
+2022-06-28,special,Congressional District 1,district,414,Republican,186841
+2022-06-28,special,Congressional District 1,district,414,Democratic,119249
+2022-06-28,special,Congressional District 1,district,414,Libertarian,6778
+2022-06-28,special,Congressional District 1,district,414,Legal Marijuana NOW,1015
+2022-06-28,special,Congressional District 1,district,414,Nonpartisan,94284
+2022-06-28,special,Congressional District 1,district,414,Total,408167
+2022-06-28,special,Butler,county,11,Republican,3643
+2022-06-28,special,Butler,county,11,Democratic,1089
+2022-06-28,special,Butler,county,11,Libertarian,42
+2022-06-28,special,Butler,county,11,Legal Marijuana NOW,9
+2022-06-28,special,Butler,county,11,Nonpartisan,866
+2022-06-28,special,Butler,county,11,Total,5649
+2022-06-28,special,Cass,county,30,Republican,9977
+2022-06-28,special,Cass,county,30,Democratic,4050
+2022-06-28,special,Cass,county,30,Libertarian,344
+2022-06-28,special,Cass,county,30,Legal Marijuana NOW,35
+2022-06-28,special,Cass,county,30,Nonpartisan,4607
+2022-06-28,special,Cass,county,30,Total,19013
+2022-06-28,special,Colfax,county,5,Republican,2712
+2022-06-28,special,Colfax,county,5,Democratic,1689
+2022-06-28,special,Colfax,county,5,Libertarian,60
+2022-06-28,special,Colfax,county,5,Legal Marijuana NOW,10
+2022-06-28,special,Colfax,county,5,Nonpartisan,781
+2022-06-28,special,Colfax,county,5,Total,5252
+2022-06-28,special,Cuming,county,6,Republican,3870
+2022-06-28,special,Cuming,county,6,Democratic,970
+2022-06-28,special,Cuming,county,6,Libertarian,53
+2022-06-28,special,Cuming,county,6,Legal Marijuana NOW,4
+2022-06-28,special,Cuming,county,6,Nonpartisan,937
+2022-06-28,special,Cuming,county,6,Total,5834
+2022-06-28,special,Dodge,county,32,Republican,11640
+2022-06-28,special,Dodge,county,32,Democratic,5315
+2022-06-28,special,Dodge,county,32,Libertarian,324
+2022-06-28,special,Dodge,county,32,Legal Marijuana NOW,56
+2022-06-28,special,Dodge,county,32,Nonpartisan,4802
+2022-06-28,special,Dodge,county,32,Total,22137
+2022-06-28,special,Lancaster,county,198,Republican,80098
+2022-06-28,special,Lancaster,county,198,Democratic,69676
+2022-06-28,special,Lancaster,county,198,Libertarian,3432
+2022-06-28,special,Lancaster,county,198,Legal Marijuana NOW,532
+2022-06-28,special,Lancaster,county,198,Nonpartisan,46500
+2022-06-28,special,Lancaster,county,198,Total,200238
+2022-06-28,special,Madison,county,19,Republican,13397
+2022-06-28,special,Madison,county,19,Democratic,4067
+2022-06-28,special,Madison,county,19,Libertarian,277
+2022-06-28,special,Madison,county,19,Legal Marijuana NOW,56
+2022-06-28,special,Madison,county,19,Nonpartisan,4140
+2022-06-28,special,Madison,county,19,Total,21937
+2022-06-28,special,Platte,county,27,Republican,13066
+2022-06-28,special,Platte,county,27,Democratic,3877
+2022-06-28,special,Platte,county,27,Libertarian,229
+2022-06-28,special,Platte,county,27,Legal Marijuana NOW,53
+2022-06-28,special,Platte,county,27,Nonpartisan,3335
+2022-06-28,special,Platte,county,27,Total,20560
+2022-06-28,special,Polk,county,3,Republican,1145
+2022-06-28,special,Polk,county,3,Democratic,310
+2022-06-28,special,Polk,county,3,Libertarian,11
+2022-06-28,special,Polk,county,3,Legal Marijuana NOW,0
+2022-06-28,special,Polk,county,3,Nonpartisan,249
+2022-06-28,special,Polk,county,3,Total,1715
+2022-06-28,special,Sarpy,county,57,Republican,37716
+2022-06-28,special,Sarpy,county,57,Democratic,25426
+2022-06-28,special,Sarpy,county,57,Libertarian,1810
+2022-06-28,special,Sarpy,county,57,Legal Marijuana NOW,231
+2022-06-28,special,Sarpy,county,57,Nonpartisan,25399
+2022-06-28,special,Sarpy,county,57,Total,90582
+2022-06-28,special,Seward,county,16,Republican,6857
+2022-06-28,special,Seward,county,16,Democratic,2266
+2022-06-28,special,Seward,county,16,Libertarian,164
+2022-06-28,special,Seward,county,16,Legal Marijuana NOW,22
+2022-06-28,special,Seward,county,16,Nonpartisan,2136
+2022-06-28,special,Seward,county,16,Total,11445
+2022-06-28,special,Stanton,county,10,Republican,2720
+2022-06-28,special,Stanton,county,10,Democratic,514
+2022-06-28,special,Stanton,county,10,Libertarian,32
+2022-06-28,special,Stanton,county,10,Legal Marijuana NOW,7
+2022-06-28,special,Stanton,county,10,Nonpartisan,532
+2022-06-28,special,Stanton,county,10,Total,3805
 2022-11-08,general,Statewide,state,1323,Republican,606862
 2022-11-08,general,Statewide,state,1323,Democratic,345208
 2022-11-08,general,Statewide,state,1323,Libertarian,18370

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download general/primary election results PDFs from sos.nebraska.gov/previous-elections."""
+"""Download general, primary and special election results PDFs from sos.nebraska.gov/previous-elections."""
 import csv, hashlib, html, re, sys, time, urllib.request
 from pathlib import Path
 from urllib.parse import quote, urljoin
@@ -21,11 +21,9 @@ def links():
 
 def classify(text, href):
     t = text.lower()
-    if "special" in t or "special" in href.lower():
-        return None
     if not re.search(r"official results|election results|canvass", t):
         return None
-    kind = "primary" if "primary" in t or "primary" in href.lower() else "general" if "general" in t or "gen" in href.lower() else None
+    kind = "special" if "special" in t else "primary" if "primary" in t or "primary" in href.lower() else "general" if "general" in t or "gen" in href.lower() else None
     if kind is None:
         return None
     y = re.search(r"/elections/(\d{4})/", href) or re.search(r"(20\d\d)", text + href)
@@ -51,8 +49,13 @@ def main():
         rows.append(dict(year=year, election=kind, file=dest.name, bytes=len(data),
                          sha256=hashlib.sha256(data).hexdigest(), link_text=text, source_url=url))
         print(dest.name, len(data))
+    manifest = OUT.parent / "manifest.csv"
+    if manifest.exists():  # keep books that are archived but not linked on the page
+        with open(manifest, newline="") as f:
+            have = {r["file"] for r in rows}
+            rows += [r for r in csv.DictReader(f) if r["file"] not in have and (OUT / r["file"]).exists()]
     rows.sort(key=lambda r: (r["year"], r["election"]))
-    with open(OUT.parent / "manifest.csv", "w", newline="") as f:
+    with open(manifest, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 
 if __name__ == "__main__":

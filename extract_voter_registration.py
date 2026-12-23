@@ -305,7 +305,10 @@ def main():
         rows, colnames = extract(stem)
         ok &= validate(stem, rows, colnames)
         allrows += to_long(stem, rows, colnames)
-    allrows.sort(key=lambda r: (r["election_date"], r["election_type"], r["jurisdiction_type"] != "state",
+    if not sys.argv[1:]:
+        from extract_special import registration_rows
+        allrows += registration_rows()
+    allrows.sort(key=lambda r: (r["election_date"], r["election_type"], r["jurisdiction_type"] == "county",
                                 r["jurisdiction"], PARTY_ORDER.index(r["party"])))
     out = ROOT / "data" / "voter_registration.csv"
     out.parent.mkdir(exist_ok=True)
