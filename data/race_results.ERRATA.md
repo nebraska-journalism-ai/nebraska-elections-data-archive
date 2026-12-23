@@ -728,8 +728,8 @@ There is no independent source for this election; OpenElections does not have it
 * **Completeness is checked by census, not proof.** I tabulated races per office per election and looked for
   gaps. A race the parser never found would not trigger a sum failure.
 * **Ballot-measure, judicial and local races are absent** (see above).
-* **Candidate identity is the printed name.** The same person can be spelled differently across years; there
-  is no candidate ID.
+* **Candidate identity is the printed name.** The same person can be spelled differently across years. This
+  file has no candidate ID; `candidates.csv` links the spellings (join on name and year).
 * **Over- and undervotes are not in the books.** These are votes for candidates only.
 
 ## Reproducing
