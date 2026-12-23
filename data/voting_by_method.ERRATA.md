@@ -6,15 +6,15 @@ the extraction. (The companion dataset is `voter_registration.csv`; see `voter_r
 ## What the dataset is
 
 Ballots cast, by county and by method of voting, for every Nebraska **primary and general election,
-2000–2026** (28 elections), from the "Total Voting by Method / Location" table in each Secretary of State
-canvass book (archived in `pdfs/`). One row per election × jurisdiction × method. 13,912 rows.
+2000–2026** (28 elections) and the June 2022 special election (below), from the "Total Voting by Method / Location" table in each Secretary of State
+canvass book (archived in `pdfs/`). One row per election × jurisdiction × method. 13,990 rows.
 
 | column | meaning |
 |---|---|
 | `election_date` | ISO date of the election |
-| `election_type` | `primary` or `general` |
-| `jurisdiction` | county name, or `Statewide` |
-| `jurisdiction_type` | `county` or `state` |
+| `election_type` | `primary`, `general` or `special` |
+| `jurisdiction` | county name, `Statewide`, or `Congressional District 1` (the special) |
+| `jurisdiction_type` | `county`, `state`, or `district` (the special) |
 | `method` | standardized method name (below); `Total` is the printed total |
 | `method_as_printed` | the column heading the book used (the 2000–2006 scanned books: as read from the page image) |
 | `in_total` | `FALSE` if this method's count is **not** included in the printed `Total` (see 2018) |
@@ -41,6 +41,17 @@ define the terms, so whether these are strictly the same category across 25 year
 `method_as_printed` lets you undo or refine the grouping. The set of methods differs by election (the
 number of available methods grew over time, and a few appear in only some books); a method a book doesn't
 print has **no rows** for that election.
+
+## The special election of June 28, 2022
+
+`election_type` `special` is one election: Congressional District 1, to finish a U.S. House term. It covers **12 counties, not
+the state**.
+
+* **There is no `Statewide` row.** The book labels its total "Statewide Total", but it is the total of the district. It is stored as
+  `Congressional District 1`, with `jurisdiction_type` `district`.
+* **Polk and Sarpy counties are only partly counted.** The numbers are for the 3 Polk and 57 Sarpy precincts in the district.
+  Leave this election out of any county trend.
+* Every row and column adds up to the printed totals (`extract_special.py`).
 
 ## How it was built
 

@@ -1,26 +1,26 @@
 # ERRATA: `race_results.csv`
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
-and every known limitation. **All 28 elections from 2000 to 2026 are included, but only for statewide,
+and every known limitation. **All 28 regular elections from 2000 to 2026, and the 2022 special election, are included, but only for statewide,
 federal and legislative offices.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 73,606 rows,
+column headings; this file has one row per election × race × jurisdiction × candidate. 73,632 rows,
 1,357 races.
 
 | column | meaning |
 |---|---|
-| `election_date`, `election_type` | as in the other datasets (`primary` or `general`) |
+| `election_date`, `election_type` | as in the other datasets (`primary`, `general` or `special`) |
 | `race_id` | stable identifier for one race: date, office, district, term, party ballot, recount flag |
 | `office` | standardized office (list below) |
 | `office_level` | `federal`, `state` or `legislative` |
 | `office_as_printed` | the title line the book used |
 | `district` | `District 3`, or empty for statewide offices. Words and leading zeros are normalized ("District Three", "District 03" → `District 3`). For `President`, a district value means the by-congressional-district tabulation |
 | `district_inferred` | `True` where the book prints no district label for a U.S. House race and I assigned the one congressional district whose counties (taken from the labelled House races in the same book) contain all of the race's counties. This affects the 2002 and 2004 primaries and some Democratic and Libertarian House primaries in 2018-2024. Treat these districts as inferred, not printed |
-| `term` | `Two Year Term`, `Four Year Term`, `Six Year Term`, or empty when the book doesn't say |
+| `term` | `Two Year Term`, `Four Year Term`, `Six Year Term`, `Remainder of Term` (the 2022 special), or empty when the book doesn't say |
 | `primary_ballot` | for primaries, the party whose nomination the race decides (`Republican`, `Democratic`, `Libertarian`, `Nonpartisan`); empty in general elections |
 | `voter_group` | only in the 2000, 2002, 2004, 2008 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2000, 2002 and 2008 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Natural Law voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
 | `is_recount` | `True` for the separate recount table some books print (2022 primary Legislative District 18). Recounts are separate races in this file; don't add them to the original |
@@ -49,13 +49,30 @@ books, so there are no `Lieutenant Governor` rows.)
 
 **Not included:** local boards such as community colleges, Educational Service Units, natural resources districts and public
 power districts (in `local_results.csv`), school boards (not in the books), judicial retention (in `judicial_retention.csv`) and
-ballot measures (statewide measures are in `ballot_measures.csv`). Special elections are not in the archive at all.
+ballot measures (statewide measures are in `ballot_measures.csv`). Races for the
+rest of a term that were held with a regular election, such as the 2024 U.S. Senate race with `term` `Two Year Term`, are
+under that election.
 
 ## Coverage
 
 Included (every check passes, apart from the fourteen source issues listed below):
 
-The primary and general election of every even year from 2000 to 2026: 28 elections.
+The primary and general election of every even year from 2000 to 2026: 28 elections. Also one special election.
+
+### The special election of June 28, 2022
+
+Congressional District 1 elected someone to finish Jeff Fortenberry's term. It is the only special election with its own results
+on the Secretary of State's Previous Elections page, which was checked in December 2026. The rows have `election_type` `special`.
+
+* **Don't mix it up with November.** Mike Flood and Patty Pansing Brooks ran against each other twice in 2022, in June and in November.
+* **`party` is not printed in this book.** It is filled in from the 2022 general book, which lists the same two candidates.
+* **`winner` is empty.** The book shows Flood's column in bold type, which this dataset does not capture.
+* **Lines.** The race used the district lines drawn in 2021, not the ones Fortenberry was elected under. Polk and Sarpy counties are split,
+  and only 3 and 57 of their precincts are in the district (`partial_county_precincts`).
+* **Checks.** All columns add up to the printed totals, and no county has more votes than ballots. The 268 ballots with no vote for
+  either candidate (116,068 cast, 115,800 votes) are not explained in the book, which reports no write-ins. OpenElections has no file for this
+  election, so there is no independent check.
+* **Not included:** the book's list of special congressional elections since 1889, which has only total votes.
 
 ## How it was built
 

@@ -1000,6 +1000,9 @@ def main():
     if write:
         if not ok:
             sys.exit("not writing: unresolved problems")
+        if not args:
+            from extract_special import race_rows as special_rows
+            allrows += special_rows()
         order = {"race_total": 0, "county": 1}
         allrows.sort(key=lambda r: (r["election_date"], r["race_id"], order[r["jurisdiction_type"]],
                                     r["jurisdiction"], r["candidate_as_printed"]))

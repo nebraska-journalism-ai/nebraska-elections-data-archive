@@ -243,7 +243,10 @@ def main():
         rows, cols, printed = extract(stem)
         ok &= validate(stem, rows, cols)
         allrows += to_long(stem, rows, cols, printed)
-    allrows.sort(key=lambda r: (r["election_date"], r["election_type"], r["jurisdiction_type"] != "state",
+    if not sys.argv[1:]:
+        from extract_special import method_rows
+        allrows += method_rows()
+    allrows.sort(key=lambda r: (r["election_date"], r["election_type"], r["jurisdiction_type"] == "county",
                                 r["jurisdiction"], METHOD_ORDER.index(r["method"])))
     out = ROOT / "data" / "voting_by_method.csv"
     with open(out, "w", newline="") as f:

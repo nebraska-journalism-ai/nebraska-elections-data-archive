@@ -78,8 +78,8 @@ def check_list(measures):
 
 def main():
     measures = read("data/measures.csv")
-    ballots = {(r["election_date"], r["jurisdiction"]): int(r["count"])
-               for r in read("data/voting_by_method.csv") if r["method"] == "Total"}
+    ballots = {(r["election_date"], r["jurisdiction"]): int(r["count"]) for r in read("data/voting_by_method.csv")
+               if r["method"] == "Total" and r["election_type"] != "special"}  # the special covered one district
     counties = sorted({j for _, j in ballots if j != "Statewide"})
     problems, over, out = check_list(measures), set(), []
     for m in measures:

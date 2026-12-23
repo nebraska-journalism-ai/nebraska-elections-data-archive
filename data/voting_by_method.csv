@@ -10997,6 +10997,84 @@ election_date,election_type,jurisdiction,jurisdiction_type,method,method_as_prin
 2022-05-10,primary,York,county,Provisional,Provisional,TRUE,11
 2022-05-10,primary,York,county,Military & Overseas,Military & Overseas,TRUE,0
 2022-05-10,primary,York,county,Total,Total Voting,TRUE,3511
+2022-06-28,special,Congressional District 1,district,Polling Place,At Polls,TRUE,69484
+2022-06-28,special,Congressional District 1,district,Early/Absentee,Early Voting,TRUE,43635
+2022-06-28,special,Congressional District 1,district,All Mail Precincts,All Mail Precincts,TRUE,2110
+2022-06-28,special,Congressional District 1,district,Provisional,Provisional,TRUE,766
+2022-06-28,special,Congressional District 1,district,Military & Overseas,Military & Overseas,TRUE,73
+2022-06-28,special,Congressional District 1,district,Total,Total Voting,TRUE,116068
+2022-06-28,special,Butler,county,Polling Place,At Polls,TRUE,1324
+2022-06-28,special,Butler,county,Early/Absentee,Early Voting,TRUE,122
+2022-06-28,special,Butler,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Butler,county,Provisional,Provisional,TRUE,2
+2022-06-28,special,Butler,county,Military & Overseas,Military & Overseas,TRUE,0
+2022-06-28,special,Butler,county,Total,Total Voting,TRUE,1448
+2022-06-28,special,Cass,county,Polling Place,At Polls,TRUE,3174
+2022-06-28,special,Cass,county,Early/Absentee,Early Voting,TRUE,1092
+2022-06-28,special,Cass,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Cass,county,Provisional,Provisional,TRUE,10
+2022-06-28,special,Cass,county,Military & Overseas,Military & Overseas,TRUE,5
+2022-06-28,special,Cass,county,Total,Total Voting,TRUE,4281
+2022-06-28,special,Colfax,county,Polling Place,At Polls,TRUE,902
+2022-06-28,special,Colfax,county,Early/Absentee,Early Voting,TRUE,92
+2022-06-28,special,Colfax,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Colfax,county,Provisional,Provisional,TRUE,0
+2022-06-28,special,Colfax,county,Military & Overseas,Military & Overseas,TRUE,0
+2022-06-28,special,Colfax,county,Total,Total Voting,TRUE,994
+2022-06-28,special,Cuming,county,Polling Place,At Polls,TRUE,747
+2022-06-28,special,Cuming,county,Early/Absentee,Early Voting,TRUE,382
+2022-06-28,special,Cuming,county,All Mail Precincts,All Mail Precincts,TRUE,266
+2022-06-28,special,Cuming,county,Provisional,Provisional,TRUE,0
+2022-06-28,special,Cuming,county,Military & Overseas,Military & Overseas,TRUE,0
+2022-06-28,special,Cuming,county,Total,Total Voting,TRUE,1395
+2022-06-28,special,Dodge,county,Polling Place,At Polls,TRUE,3086
+2022-06-28,special,Dodge,county,Early/Absentee,Early Voting,TRUE,2256
+2022-06-28,special,Dodge,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Dodge,county,Provisional,Provisional,TRUE,6
+2022-06-28,special,Dodge,county,Military & Overseas,Military & Overseas,TRUE,2
+2022-06-28,special,Dodge,county,Total,Total Voting,TRUE,5350
+2022-06-28,special,Lancaster,county,Polling Place,At Polls,TRUE,39202
+2022-06-28,special,Lancaster,county,Early/Absentee,Early Voting,TRUE,32356
+2022-06-28,special,Lancaster,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Lancaster,county,Provisional,Provisional,TRUE,666
+2022-06-28,special,Lancaster,county,Military & Overseas,Military & Overseas,TRUE,49
+2022-06-28,special,Lancaster,county,Total,Total Voting,TRUE,72273
+2022-06-28,special,Madison,county,Polling Place,At Polls,TRUE,3951
+2022-06-28,special,Madison,county,Early/Absentee,Early Voting,TRUE,1697
+2022-06-28,special,Madison,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Madison,county,Provisional,Provisional,TRUE,10
+2022-06-28,special,Madison,county,Military & Overseas,Military & Overseas,TRUE,0
+2022-06-28,special,Madison,county,Total,Total Voting,TRUE,5658
+2022-06-28,special,Platte,county,Polling Place,At Polls,TRUE,3641
+2022-06-28,special,Platte,county,Early/Absentee,Early Voting,TRUE,1605
+2022-06-28,special,Platte,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Platte,county,Provisional,Provisional,TRUE,14
+2022-06-28,special,Platte,county,Military & Overseas,Military & Overseas,TRUE,1
+2022-06-28,special,Platte,county,Total,Total Voting,TRUE,5261
+2022-06-28,special,Polk,county,Polling Place,At Polls,TRUE,220
+2022-06-28,special,Polk,county,Early/Absentee,Early Voting,TRUE,250
+2022-06-28,special,Polk,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Polk,county,Provisional,Provisional,TRUE,0
+2022-06-28,special,Polk,county,Military & Overseas,Military & Overseas,TRUE,0
+2022-06-28,special,Polk,county,Total,Total Voting,TRUE,470
+2022-06-28,special,Sarpy,county,Polling Place,At Polls,TRUE,10715
+2022-06-28,special,Sarpy,county,Early/Absentee,Early Voting,TRUE,3489
+2022-06-28,special,Sarpy,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Sarpy,county,Provisional,Provisional,TRUE,48
+2022-06-28,special,Sarpy,county,Military & Overseas,Military & Overseas,TRUE,15
+2022-06-28,special,Sarpy,county,Total,Total Voting,TRUE,14267
+2022-06-28,special,Seward,county,Polling Place,At Polls,TRUE,2522
+2022-06-28,special,Seward,county,Early/Absentee,Early Voting,TRUE,294
+2022-06-28,special,Seward,county,All Mail Precincts,All Mail Precincts,TRUE,0
+2022-06-28,special,Seward,county,Provisional,Provisional,TRUE,10
+2022-06-28,special,Seward,county,Military & Overseas,Military & Overseas,TRUE,1
+2022-06-28,special,Seward,county,Total,Total Voting,TRUE,2827
+2022-06-28,special,Stanton,county,Polling Place,At Polls,TRUE,0
+2022-06-28,special,Stanton,county,Early/Absentee,Early Voting,TRUE,0
+2022-06-28,special,Stanton,county,All Mail Precincts,All Mail Precincts,TRUE,1844
+2022-06-28,special,Stanton,county,Provisional,Provisional,TRUE,0
+2022-06-28,special,Stanton,county,Military & Overseas,Military & Overseas,TRUE,0
+2022-06-28,special,Stanton,county,Total,Total Voting,TRUE,1844
 2022-11-08,general,Statewide,state,Polling Place,At Polls,TRUE,412213
 2022-11-08,general,Statewide,state,Early/Absentee,Early Voting,TRUE,225416
 2022-11-08,general,Statewide,state,All Mail Precincts,All Mail Precincts,TRUE,38525

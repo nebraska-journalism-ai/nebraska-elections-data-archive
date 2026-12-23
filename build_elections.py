@@ -75,7 +75,7 @@ def main():
                 "source_url": m["source_url"],
                 "sha256": m["sha256"],
             })
-    rows.sort(key=lambda r: (r["year"], r["election_type"] != "primary"))
+    rows.sort(key=lambda r: r["election_date"])
     with open(ROOT / "data" / "elections.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
