@@ -1,0 +1,105 @@
+# U.S. Senate, 1952-11-04: transcribed from the page images of pdfs/1952_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1952-11-04
+@office U. S. Senator (Full Term)
+@term Full Term
+@page 2
+@group
+@col Hugh Butler | Hugh Butler | Republican
+@col Stanley D. Long | Stanley D. Long | Democratic
+@col Dwight Dell | (By Petition) Dwight Dell | By Petition
+@col Write-in | Scattering |
+Adams 8551 3565 442 0
+Antelope 4384 850 101 0
+Arthur 292 47 10 0
+Banner 455 141 11 0
+Blaine 440 121 21 0
+Boone 3539 945 94 0
+Box Butte 3622 1201 111 0
+Boyd 1709 590 48 0
+Brown 1934 453 50 0
+Buffalo 7917 2427 300 0
+Burt 4085 1061 109 0
+Butler 3564 1580 112 0
+Cass 5052 2251 173 0
+Cedar 4568 1229 129 0
+Chase 1736 421 174 0
+Cherry 3060 830 70 0
+Cheyenne 4112 1945 198 0
+Clay 3447 1011 164 0
+Colfax 3349 1129 145 0
+Cuming 4720 743 105 0
+Custer 6962 1777 309 0
+Dakota 2596 1698 78 0
+Dawes 3561 938 84 0
+Dawson 7014 1563 184 0
+Deuel 1310 222 33 0
+Dixon 3013 995 91 0
+Dodge 9132 3260 205 27
+Douglas 71075 47906 2461 2
+Dundy 1613 375 61 0
+Fillmore 3484 1130 135 0
+Franklin 2319 780 78 0
+Frontier 2035 423 67 0
+Furnas 3538 799 83 0
+Gage 7097 2277 2463 0
+Garden 1400 290 48 0
+Garfield 1035 209 29 0
+Gosper 1042 213 14 0
+Grant 438 82 20 0
+Greeley 1539 817 40 0
+Hall 8904 5219 341 0
+Hamilton 3407 1005 235 0
+Harlan 2223 640 96 0
+Hayes 934 164 25 0
+Hitchcock 1907 618 94 0
+Holt 4952 1410 229 0
+Hooker 382 54 36 0
+Howard 2038 1297 88 0
+Jefferson 4634 1331 329 0
+Johnson 2671 794 162 0
+Kearney 2281 916 82 0
+Keith 2679 674 82 0
+Keya Paha 745 173 12 0
+Kimball 1534 473 69 0
+Knox 4836 1306 135 1
+Lancaster 33493 17263 2318 0
+Lincoln 8078 3312 311 0
+Logan 450 113 21 0
+Loup 478 90 21 0
+McPherson 340 57 6 0
+Madison 8322 2130 183 0
+Merrick 3185 843 92 0
+Morrill 2407 783 112 0
+Nance 2069 606 57 0
+Nemaha 3730 1202 112 0
+Nuckolls 3145 1254 94 0
+Otoe 6045 1669 147 0
+Pawnee 2249 655 243 0
+Perkins 1614 423 62 0
+Phelps 3742 963 111 0
+Pierce 3363 665 85 0
+Platte 6689 2096 212 0
+Polk 2974 761 83 0
+Red Willow 4409 1446 137 0
+Richardson 6503 2102 158 0
+Rock 1166 244 27 0
+Saline 4317 2212 165 0
+Sarpy 3655 2252 144 0
+Saunders 5613 2468 192 1
+Scotts Bluff 9102 3502 402 0
+Seward 4301 1434 130 0
+Sheridan 3299 786 103 0
+Sherman 1749 1027 58 0
+Sioux 1043 270 42 0
+Stanton 2104 455 35 0
+Thayer 3835 1113 158 0
+Thomas 479 89 25 0
+Thurston 2001 835 53 0
+Valley 2633 846 58 0
+Washington 3736 1430 88 0
+Wayne 3370 650 82 0
+Webster 2624 818 147 0
+Wheeler 474 180 15 0
+York 5319 1248 533 0
+TOTAL 408971 164660 18087 31

@@ -38,7 +38,9 @@ SUFFIX = re.compile(r",?\s+(jr|sr|ii|iii|iv)\.?$", re.I)
 
 # people the name rules would wrongly match with someone else
 DISTINCT = {"George Bush": ["george-h-w", "bush"],  # president 1989-1993, not George W. Bush
-            "John W. Davis": ["john-w", "davis"]}  # nominee in 1924, not John T. Davis (State Board of Education, 2000)
+            "John W. Davis": ["john-w", "davis"],  # nominee in 1924, not John T. Davis (State Board of Education, 2000)
+            "John L. Kennedy": ["john-l", "kennedy"],  # U.S. Senate 1916, not John F. Kennedy
+            "John Y. McCollister": ["john-y", "mccollister"]}  # U.S. Senate 1976, not John S. McCollister (2008-2018)
 
 
 def tokens(name):

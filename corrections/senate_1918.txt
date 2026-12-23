@@ -1,0 +1,102 @@
+# U.S. Senate, 1918-11-05: transcribed from the page images of pdfs/1918_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1918-11-05
+@office U. S. Senator
+@page 2
+@group
+@col John H. Morehead | John H. Morehead (D) | Democratic
+@col George W. Norris | George W. Norris (R) | Republican
+Adams 1670 2641
+Antelope 1229 1554
+Arthur 166 111
+Banner 121 183
+Blaine 169 196
+Boone 1173 1607
+Box Butte 503 514
+Boyd 697 720
+Brown 549 545
+Buffalo 1728 2387
+Burt 1066 1399
+Butler 1704 1124
+Cass 1757 2133
+Cedar 1431 1392
+Chase 418 510
+Cherry 960 841
+Cheyenne 763 766
+Clay 1225 2056
+Colfax 1113 841
+Cuming 911 1609
+Custer 2293 2983
+Dakota 743 561
+Dawes 583 787
+Dawson 1252 1722
+Deuel 299 357
+Dixon 928 1176
+Dodge 1925 2251
+Douglas 11906 9894
+Dundy 423 578
+Fillmore 1300 1710
+Franklin 790 1193
+Frontier 544 1082
+Furnas 921 1638
+Gage 2083 3144
+Garden 507 383
+Garfield 282 292
+Gosper 336 543
+Grant 115 97
+Greeley 974 636
+Hall 1403 2456
+Hamilton 1109 1662
+Harlan 765 1069
+Hayes 163 333
+Hitchcock 469 654
+Holt 1548 1591
+Hooker 173 97
+Howard 1104 875
+Jefferson 1210 1910
+Johnson 795 1415
+Kearney 971 1033
+Keith 477 466
+Keya Paha 300 302
+Kimball 273 371
+Knox 1617 1523
+Lancaster 4952 6001
+Lincoln 1380 1600
+Logan 220 168
+Loup 135 166
+McPherson 86 147
+Madison 1536 1984
+Merrick 845 1264
+Morrill 547 580
+Nance 759 955
+Nemaha 1218 1515
+Nuckolls 1148 1460
+Otoe 1543 1996
+Pawnee 899 1232
+Perkins 376 315
+Phelps 729 1535
+Pierce 830 1114
+Platte 1565 1865
+Polk 997 1274
+Red Willow 791 1323
+Richardson 1884 1990
+Rock 343 394
+Saline 2106 1467
+Sarpy 922 947
+Saunders 2018 2135
+Scotts Bluff 649 1204
+Seward 1291 2088
+Sheridan 763 767
+Sherman 748 774
+Sioux 366 348
+Stanton 661 783
+Thayer 1108 1737
+Thomas 216 125
+Thurston 1116 755
+Valley 708 1116
+Washington 1266 1262
+Wayne 736 1080
+Webster 844 1504
+Wheeler 189 237
+York 1272 2366
+TOTAL 99690 120086

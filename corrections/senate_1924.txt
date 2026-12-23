@@ -1,0 +1,103 @@
+# U.S. Senate, 1924-11-04: transcribed from the page images of pdfs/1924_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints a Scattering total of 14, with no county figures. Left out here and in the CSV.
+@election 1924-11-04
+@office U. S. Senator
+@page 2
+@group
+@col John J. Thomas | John J. Thomas Dem. and Prog. | Democratic
+@col George W. Norris | George W. Norris Rep. | Republican
+Adams 2726 5598
+Antelope 1451 3763
+Arthur 140 235
+Banner 117 337
+Blaine 182 375
+Boone 1860 3390
+Box Butte 1138 2173
+Boyd 663 1813
+Brown 731 1612
+Buffalo 2636 5731
+Burt 1901 2947
+Butler 3021 2225
+Cass 3040 4023
+Cedar 2254 3537
+Chase 527 1312
+Cherry 1284 2263
+Cheyenne 825 2301
+Clay 1849 3510
+Colfax 1454 2024
+Cuming 1274 2964
+Custer 2621 6411
+Dakota 1115 1787
+Dawes 913 2630
+Dawson 1665 4051
+Deuel 311 920
+Dixon 1217 2730
+Dodge 2959 4855
+Douglas 27004 34376
+Dundy 434 1118
+Fillmore 2488 2724
+Franklin 1386 2243
+Frontier 603 2178
+Furnas 1422 3170
+Gage 3772 6215
+Garden 447 995
+Garfield 322 350
+Gosper 406 1017
+Grant 173 319
+Greeley 1263 1491
+Hall 2272 5763
+Hamilton 1760 3317
+Harlan 1267 2277
+Hayes 300 754
+Hitchcock 631 1428
+Holt 1781 3863
+Hooker 154 251
+Howard 1436 1831
+Jefferson 1864 3577
+Johnson 1369 2295
+Kearney 1173 1953
+Keith 644 1393
+Keya Paha 349 787
+Kimball 437 948
+Knox 1879 3949
+Lancaster 14969 16944
+Lincoln 2027 4671
+Logan 163 462
+Loup 151 401
+McPherson 118 354
+Madison 2524 5653
+Merrick 1135 2958
+Morrill 852 1534
+Nance 1148 1986
+Nemaha 1918 2803
+Nuckolls 1776 2833
+Otoe 2633 3480
+Pawnee 1479 2177
+Perkins 462 1105
+Phelps 984 2824
+Pierce 1022 2425
+Platte 2818 3619
+Polk 1576 2433
+Red Willow 1207 3069
+Richardson 3073 3957
+Rock 384 776
+Saline 3489 2719
+Sarpy 1515 1886
+Saunders 3221 4240
+Scotts Bluff 1444 3702
+Seward 2358 3225
+Sheridan 964 2402
+Sherman 1104 1715
+Sioux 360 901
+Stanton 811 1468
+Thayer 2111 3100
+Thomas 231 304
+Thurston 1230 1604
+Valley 1017 2462
+Washington 1545 2434
+Wayne 995 2293
+Webster 1204 2682
+Wheeler 215 479
+York 2227 4468
+TOTAL 165370 274647

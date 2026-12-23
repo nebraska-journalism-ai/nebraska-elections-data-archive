@@ -1,0 +1,106 @@
+# U.S. Senate, 1922-11-07: transcribed from the page images of pdfs/1922_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book prints Beebe's party as "Pro." and every Progressive's as "Prog."; read as Prohibition.
+@election 1922-11-07
+@office United States Senator
+@page 5
+@group
+@col R. B. Howell | R. B. Howell, R. | Republican
+@col Gilbert M. Hitchcock | Gilbert M. Hitchcock, D. | Democratic
+@col James L. Beebe | James L. Beebe, Pro. | Prohibition
+@col Write-in | Scattering |
+@col Robert Simmons | Robert Simmons |
+Adams 3768 2822 371 0 0
+Antelope 3230 1241 248 0 0
+Arthur 245 148 79 0 0
+Banner 241 110 45 0 0
+Blaine 402 174 39 0 0
+Boone 3154 1734 121 0 0
+Box Butte 1441 1097 85 0 0
+Boyd 1526 697 157 0 0
+Brown 1409 821 95 0 0
+Buffalo 4723 2610 303 0 0
+Burt 2258 1509 43 0 0
+Butler 2135 2587 123 0 0
+Cass 3183 2097 664 0 0
+Cedar 3133 2231 143 0 0
+Chase 802 649 53 0 0
+Cherry 1621 1271 130 0 0
+Cheyenne 1429 1029 230 0 0
+Clay 3321 1835 121 0 0
+Colfax 1618 1315 114 0 0
+Cuming 2763 1200 183 0 0
+Custer 5557 2301 550 0 0
+Dakota 1055 1173 57 0 0
+Dawes 1913 880 62 0 0
+Dawson 3316 1518 181 0 0
+Deuel 664 345 238 0 0
+Dixon 1882 1410 91 0 0
+Dodge 4019 2606 257 0 0
+Douglas 21361 24336 4433 0 0
+Dundy 918 542 95 0 0
+Fillmore 2683 2150 92 0 0
+Franklin 1971 1501 68 0 0
+Frontier 1728 758 131 0 0
+Furnas 2557 1436 187 0 0
+Gage 5269 2950 166 0 0
+Garden 746 629 84 0 0
+Garfield 628 272 84 0 0
+Gosper 954 451 66 0 0
+Grant 234 187 12 0 0
+Greeley 1186 1453 112 0 0
+Hall 4056 2072 535 0 0
+Hamilton 3075 1547 108 0 0
+Harlan 1777 1047 276 0 0
+Hayes 674 387 70 0 0
+Hitchcock 1134 612 122 0 0
+Holt 3366 2216 186 0 0
+Hooker 145 171 14 0 0
+Howard 1645 1368 163 0 0
+Jefferson 3650 1596 144 0 0
+Johnson 2024 1236 87 0 0
+Kearney 1719 1364 111 0 0
+Keith 1179 747 150 0 0
+Keya Paha 698 316 47 0 0
+Kimball 635 411 78 0 0
+Knox 2939 2054 203 0 0
+Lancaster 13345 8066 493 1 0
+Lincoln 3144 1512 947 0 0
+Logan 346 177 86 0 0
+Loup 344 108 55 0 0
+McPherson 239 127 77 0 0
+Madison 4429 2071 221 0 0
+Merrick 2421 1111 146 0 0
+Morrill 1250 1065 65 0 1
+Nance 1895 922 90 0 0
+Nemaha 2477 1794 91 0 0
+Nuckolls 2620 1494 108 0 0
+Otoe 2956 2132 177 0 0
+Pawnee 1982 1536 59 0 0
+Perkins 820 634 93 0 0
+Phelps 2383 904 103 0 0
+Pierce 2235 1167 154 0 0
+Platte 3131 2583 187 0 0
+Polk 2189 1190 155 0 0
+Red Willow 2058 1116 410 0 0
+Richardson 3396 2978 150 0 0
+Rock 770 382 99 0 0
+Saline 2528 3633 100 0 0
+Sarpy 1457 1395 156 0 0
+Saunders 3297 2884 470 0 0
+Scotts Bluff 2419 1299 137 0 0
+Seward 2995 2041 122 0 0
+Sheridan 1680 887 131 0 0
+Sherman 1688 990 194 0 0
+Sioux 517 254 59 0 0
+Stanton 1309 704 94 0 0
+Thayer 3359 1816 109 0 0
+Thomas 346 230 44 0 0
+Thurston 1430 1414 78 0 0
+Valley 2345 799 121 0 0
+Washington 1871 1679 115 0 0
+Wayne 1862 1007 92 0 0
+Webster 2413 1033 262 0 0
+Wheeler 495 213 41 0 0
+York 4155 1699 178 0 0
+TOTAL 220350 148265 19076 1 1

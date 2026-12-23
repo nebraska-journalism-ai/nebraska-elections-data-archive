@@ -1,0 +1,104 @@
+# U.S. Senate, 1954-11-02: transcribed from the page images of pdfs/1954_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1954-11-02
+@office United States Senator (Full Term)
+@term Full Term
+@page 2
+@group
+@col Carl T. Curtis | Carl T. Curtis | Republican
+@col Keith Neville | Keith Neville | Democratic
+@col Write-in | Scattering |
+Adams 4401 3184 0
+Antelope 2838 1191 0
+Arthur 182 82 0
+Banner 357 191 0
+Blaine 389 191 0
+Boone 2270 1192 0
+Box Butte 2183 1266 0
+Boyd 1045 548 0
+Brown 1237 519 0
+Buffalo 4783 2849 1
+Burt 2471 1053 0
+Butler 2419 2244 0
+Cass 3193 2325 0
+Cedar 2612 1367 0
+Chase 1192 552 0
+Cherry 2034 1010 0
+Cheyenne 2230 1652 0
+Clay 2127 1008 0
+Colfax 2019 1096 0
+Cuming 2751 826 0
+Custer 4321 2294 0
+Dakota 1932 1701 0
+Dawes 2295 1092 0
+Dawson 4065 1620 0
+Deuel 995 432 0
+Dixon 2057 1195 0
+Dodge 5344 2834 0
+Douglas 43738 38185 4
+Dundy 1187 551 0
+Fillmore 2304 1375 0
+Franklin 1695 1022 0
+Frontier 1264 673 0
+Furnas 2324 1014 0
+Gage 4517 2524 0
+Garden 942 398 0
+Garfield 718 294 0
+Gosper 613 322 0
+Grant 253 101 0
+Greeley 838 780 0
+Hall 5944 3598 0
+Hamilton 2191 1043 0
+Harlan 1429 886 0
+Hayes 692 298 0
+Hitchcock 1170 662 0
+Holt 3251 1778 0
+Hooker 268 73 0
+Howard 1245 1323 0
+Jefferson 3034 1722 0
+Johnson 1756 977 0
+Kearney 1519 1310 0
+Keith 1720 1054 0
+Keya Paha 550 202 0
+Kimball 1094 534 0
+Knox 3150 1603 0
+Lancaster 20965 15786 0
+Lincoln 4275 3742 0
+Logan 327 197 0
+Loup 387 142 0
+McPherson 253 96 0
+Madison 5533 2399 0
+Merrick 2047 882 0
+Morrill 1352 758 0
+Nance 1289 693 0
+Nemaha 2276 1184 0
+Nuckolls 1678 1147 0
+Otoe 3856 2019 0
+Pawnee 1534 801 0
+Perkins 1006 650 0
+Phelps 2569 1397 0
+Pierce 1923 785 0
+Platte 4194 2459 0
+Polk 1934 1008 0
+Red Willow 2445 1423 0
+Richardson 3712 2115 0
+Rock 787 295 0
+Saline 2457 2900 0
+Sarpy 2296 1967 0
+Saunders 3579 2672 0
+Scotts Bluff 5574 3151 0
+Seward 2539 1651 0
+Sheridan 2193 924 0
+Sherman 1145 980 0
+Sioux 587 345 0
+Stanton 1548 742 0
+Thayer 2781 1375 0
+Thomas 315 127 0
+Thurston 1338 1013 0
+Valley 1741 905 0
+Washington 2266 1200 0
+Wayne 2329 747 0
+Webster 1708 945 0
+Wheeler 344 202 0
+York 3465 1350 1
+TOTAL 255695 162990 6

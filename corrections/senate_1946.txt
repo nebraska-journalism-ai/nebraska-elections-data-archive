@@ -1,0 +1,102 @@
+# U.S. Senate, 1946-11-05: transcribed from the page images of pdfs/1946_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1946-11-05
+@office United States Senator
+@page 2
+@group
+@col Hugh Butler | Hugh Butler | Republican
+@col John E. Mekota | John E. Mekota | Democratic
+Adams 5788 2364
+Antelope 3380 761
+Arthur 222 72
+Banner 277 59
+Blaine 263 93
+Boone 2618 672
+Box Butte 2437 639
+Boyd 1184 433
+Brown 1299 324
+Buffalo 5075 1564
+Burt 2230 642
+Butler 2311 1730
+Cass 3839 1508
+Cedar 2980 836
+Chase 1049 275
+Cherry 1813 621
+Cheyenne 2342 671
+Clay 2669 826
+Colfax 1951 1121
+Cuming 3040 492
+Custer 4186 1479
+Dakota 1565 663
+Dawes 2403 545
+Dawson 4094 885
+Deuel 816 170
+Dixon 1940 628
+Dodge 5427 1921
+Douglas 47756 28080
+Dundy 1124 231
+Fillmore 2595 1316
+Franklin 1974 688
+Frontier 1570 311
+Furnas 2653 590
+Gage 5894 2285
+Garden 908 196
+Garfield 786 196
+Gosper 749 198
+Grant 256 66
+Greeley 1099 586
+Hall 6059 2453
+Hamilton 2393 714
+Harlan 1780 728
+Hayes 603 139
+Hitchcock 1231 392
+Holt 3330 1126
+Hooker 295 45
+Howard 1559 1269
+Jefferson 3588 1253
+Johnson 2012 632
+Kearney 1509 653
+Keith 1523 468
+Keya Paha 706 181
+Kimball 1039 271
+Knox 3077 1064
+Lancaster 20838 12231
+Lincoln 4486 1478
+Logan 263 83
+Loup 373 106
+McPherson 277 49
+Madison 5551 1498
+Merrick 1834 597
+Morrill 1542 398
+Nance 1394 446
+Nemaha 2681 854
+Nuckolls 1955 856
+Otoe 4269 1259
+Pawnee 1901 738
+Perkins 969 258
+Phelps 2707 662
+Pierce 2613 610
+Platte 4279 1511
+Polk 1917 548
+Red Willow 2562 689
+Richardson 3277 1583
+Rock 754 194
+Saline 2094 3537
+Sarpy 2319 1173
+Saunders 4294 2235
+Scotts Bluff 4931 1564
+Seward 3074 1312
+Sheridan 2095 449
+Sherman 1263 835
+Sioux 708 182
+Stanton 1489 457
+Thayer 3012 1066
+Thomas 395 111
+Thurston 1656 622
+Valley 1657 683
+Washington 2334 801
+Wayne 2335 378
+Webster 2096 586
+Wheeler 383 134
+York 3365 853
+TOTAL 271208 111751

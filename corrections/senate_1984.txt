@@ -1,0 +1,103 @@
+# U.S. Senate, 1984-11-06: transcribed from the page images of pdfs/1984_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1984-11-06
+@office United States Senator
+@page 5
+@group
+@col J. J. Exon | J J Exon | Democratic*
+@col Nancy Hoch | Nancy Hoch | Republican
+@col Write-in | Write in |
+Adams 5070 6304 1
+Antelope 1908 2020 0
+Arthur 78 207 0
+Banner 178 350 0
+Blaine 146 265 0
+Boone 1708 1543 0
+Box Butte 2596 3078 1
+Boyd 805 717 0
+Brown 813 1030 0
+Buffalo 7156 7376 0
+Burt 1859 1933 0
+Butler 2589 1320 0
+Cass 4574 3471 6
+Cedar 2987 1514 0
+Chase 960 1150 0
+Cherry 1332 1877 0
+Cheyenne 1879 2167 0
+Clay 1876 1933 1
+Colfax 2326 1752 1
+Cuming 2384 2424 0
+Custer 3028 2944 0
+Dakota 3500 2492 0
+Dawes 1826 2400 0
+Dawson 3786 4849 0
+Deuel 430 735 0
+Dixon 1819 1421 0
+Dodge 7483 7086 11
+Douglas 92755 78358 230
+Dundy 588 593 0
+Fillmore 2075 1530 0
+Franklin 1135 1004 0
+Frontier 739 881 0
+Furnas 1587 1410 0
+Gage 5249 4180 0
+Garden 433 938 0
+Garfield 528 601 0
+Gosper 516 515 0
+Grant 193 281 0
+Greeley 939 533 0
+Hall 8653 9017 0
+Hamilton 2123 2199 0
+Harlan 1138 1096 0
+Hayes 335 355 0
+Hitchcock 950 815 0
+Holt 2254 3153 0
+Hooker 229 278 0
+Howard 1678 1170 0
+Jefferson 2383 2190 2
+Johnson 1445 1006 0
+Kearney 1703 1583 0
+Keith 1407 2673 0
+Keya Paha 274 348 0
+Kimball 864 1237 0
+Knox 2758 1785 0
+Lancaster 38174 30747 0
+Lincoln 7859 7472 9
+Logan 214 292 0
+Loup 214 197 0
+McPherson 147 211 0
+Madison 5347 6781 0
+Merrick 1858 1694 0
+Morrill 896 1517 1
+Nance 1047 890 0
+Nemaha 2017 1799 1
+Nuckolls 1646 1517 0
+Otoe 3878 2835 1
+Pawnee 1102 777 0
+Perkins 789 965 0
+Phelps 2138 2422 0
+Pierce 1890 1746 0
+Platte 6364 5869 2
+Polk 1479 1320 0
+Red Willow 2728 2393 1
+Richardson 2741 2395 0
+Rock 534 510 0
+Saline 3734 1714 0
+Sarpy 12939 14042 27
+Saunders 4613 3389 4
+Scotts Bluff 5401 8348 0
+Seward 3589 2372 3
+Sheridan 1001 2089 0
+Sherman 1220 673 0
+Sioux 309 550 0
+Stanton 1241 1262 0
+Thayer 2030 1614 1
+Thomas 203 275 0
+Thurston 1531 947 1
+Valley 1636 1250 0
+Washington 3351 3353 0
+Wayne 2011 1985 0
+Webster 1228 1148 0
+Wheeler 266 206 0
+York 2825 3494 0
+TOTAL 332217 307147 304

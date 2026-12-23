@@ -1,0 +1,104 @@
+# U.S. Senate, 1916-11-07: transcribed from the page images of pdfs/1916_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1916-11-07
+@office United States Senator
+@page 5
+@group
+@col Gilbert M. Hitchcock | Gilbert M. Hitchcock, D. & P. I. | Democratic
+@col John L. Kennedy | John L. Kennedy, Rep. & Prog. | Republican
+@col E. E. Olmstead | E. E. Olmstead, Soc. | Socialist
+@col D. B. Gilbert | D. B. Gilbert, Prob. | Prohibition
+Adams 2451 2274 127 93
+Antelope 1519 1866 59 62
+Arthur 242 145 16 9
+Banner 109 172 20 7
+Blaine 213 205 11 11
+Boone 1569 1644 58 58
+Box Butte 791 686 32 43
+Boyd 830 841 48 21
+Brown 730 654 44 25
+Buffalo 2555 2450 152 104
+Burt 1298 1650 25 25
+Butler 2136 1345 47 34
+Cass 2337 2283 111 77
+Cedar 1957 1518 27 32
+Chase 427 462 54 28
+Cherry 1521 1247 134 50
+Cheyenne 841 544 40 57
+Clay 1772 1930 68 52
+Colfax 1570 966 42 25
+Cuming 1814 1149 73 19
+Custer 2829 2812 248 171
+Dakota 1001 628 26 15
+Dawes 895 919 33 16
+Dawson 1652 1710 52 41
+Deuel 282 229 19 20
+Dixon 1277 1250 29 45
+Dodge 2598 2358 155 109
+Douglas 21878 17563 1747 238
+Dundy 425 482 49 22
+Fillmore 1778 1687 30 41
+Franklin 1355 1066 28 44
+Frontier 917 919 48 42
+Furnas 1293 1414 52 73
+Gage 3483 3259 99 135
+Garden 500 378 35 23
+Garfield 336 346 74 20
+Gosper 598 436 28 26
+Grant 215 166 11 3
+Greeley 1170 685 58 23
+Hall 2441 2400 114 70
+Hamilton 1577 1671 46 68
+Harlan 1054 1036 92 50
+Hayes 302 294 41 8
+Hitchcock 605 541 30 18
+Holt 2078 1685 71 50
+Hooker 184 141 7 10
+Howard 1507 890 65 46
+Jefferson 1683 1924 168 101
+Johnson 1180 1287 18 20
+Kearney 1101 1031 46 42
+Keith 497 413 43 20
+Keya Paha 334 361 44 30
+Kimball 270 327 31 27
+Knox 2248 1978 64 63
+Lancaster 6799 9043 338 238
+Lincoln 1748 1749 221 73
+Logan 232 207 26 14
+Loup 169 193 35 9
+McPherson 139 139 15 17
+Madison 2369 2327 41 49
+Merrick 1202 1319 51 57
+Morrill 749 597 58 53
+Nance 894 1188 23 30
+Nemaha 1596 1498 44 42
+Nuckolls 1543 1590 73 57
+Otoe 2539 1885 52 77
+Pawnee 1079 1363 34 41
+Perkins 314 280 45 18
+Phelps 971 1403 87 57
+Pierce 1179 1030 12 26
+Platte 2686 1551 45 45
+Polk 1294 1284 44 72
+Red Willow 1199 1123 142 47
+Richardson 2505 2228 61 89
+Rock 352 456 39 27
+Saline 2551 1629 38 44
+Sarpy 1326 932 43 22
+Saunders 2302 2329 82 56
+Scotts Bluff 1240 1413 176 75
+Seward 1936 1685 30 35
+Sheridan 975 718 87 43
+Sherman 1065 826 93 45
+Sioux 630 421 31 31
+Stanton 985 642 19 23
+Thayer 1704 1605 64 68
+Thomas 204 185 22 14
+Thurston 1217 862 25 25
+Valley 1088 1132 58 27
+Washington 1617 1266 79 24
+Wayne 1109 1137 21 34
+Webster 1244 1366 53 55
+Wheeler 228 221 60 12
+York 1878 2220 69 96
+TOTAL 143082 131359 7425 4429

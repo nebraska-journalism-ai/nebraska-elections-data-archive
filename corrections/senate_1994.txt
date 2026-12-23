@@ -1,0 +1,104 @@
+# U.S. Senate, 1994-11-08: transcribed from the page images of pdfs/1994_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1994-11-08
+@office United States Senator (6 YR TERM)
+@term Six Year Term
+@page 5
+@group
+@col Bob Kerrey | Bob Kerrey | Democratic*
+@col Jan Stoney | Jan Stoney | Republican
+@col Write-in | Write in |
+Adams 5152 4913 30
+Antelope 1414 1654 0
+Arthur 69 218 0
+Banner 185 288 0
+Blaine 145 289 0
+Boone 1499 1340 0
+Box Butte 2275 2019 3
+Boyd 662 668 0
+Brown 603 1141 0
+Buffalo 6394 6482 0
+Burt 2114 1237 0
+Butler 1824 1301 0
+Cass 4662 3087 29
+Cedar 2669 1714 0
+Chase 738 992 0
+Cherry 777 1742 0
+Cheyenne 1385 1981 0
+Clay 1608 1366 5
+Colfax 1939 1316 3
+Cuming 2222 1633 12
+Custer 2112 2799 7
+Dakota 3070 1725 7
+Dawes 1020 1758 0
+Dawson 3460 3739 0
+Deuel 386 598 2
+Dixon 1313 1093 0
+Dodge 8040 4754 27
+Douglas 88751 66380 544
+Dundy 505 528 0
+Fillmore 1807 1067 6
+Franklin 881 733 0
+Frontier 581 659 1
+Furnas 1280 1047 0
+Gage 6267 2679 0
+Garden 454 832 0
+Garfield 364 614 0
+Gosper 480 423 0
+Grant 125 249 0
+Greeley 853 496 1
+Hall 8677 7624 62
+Hamilton 1753 1990 0
+Harlan 993 917 0
+Hayes 230 350 0
+Hitchcock 734 674 0
+Holt 1730 3083 0
+Hooker 174 303 0
+Howard 1410 975 2
+Jefferson 2560 1455 3
+Johnson 1284 599 1
+Kearney 1390 1376 1
+Keith 1195 2412 0
+Keya Paha 161 439 0
+Kimball 767 935 2
+Knox 1832 1623 3
+Lancaster 45937 28197 302
+Lincoln 5954 6860 38
+Logan 122 312 0
+Loup 109 152 0
+McPherson 88 234 0
+Madison 4051 6141 20
+Merrick 1757 1548 0
+Morrill 811 1095 0
+Nance 1106 688 0
+Nemaha 1967 1240 3
+Nuckolls 1297 1041 1
+Otoe 3355 2218 8
+Pawnee 1063 502 0
+Perkins 529 891 0
+Phelps 2058 2233 0
+Pierce 1400 1462 3
+Platte 4855 5747 35
+Polk 1382 1048 1
+Red Willow 2207 1986 5
+Richardson 2553 1689 0
+Rock 353 600 0
+Saline 3397 1264 0
+Sarpy 16631 14921 0
+Saunders 4756 2896 20
+Scotts Bluff 5113 5979 0
+Seward 3688 2195 24
+Sheridan 690 1513 2
+Sherman 1004 712 0
+Sioux 280 444 0
+Stanton 949 1040 1
+Thayer 1763 1106 0
+Thomas 163 306 0
+Thurston 1216 582 1
+Valley 978 1118 2
+Washington 3301 2998 13
+Wayne 1470 1626 0
+Webster 1148 798 0
+Wheeler 205 215 1
+York 2616 2762 9
+TOTAL 317297 260668 1240

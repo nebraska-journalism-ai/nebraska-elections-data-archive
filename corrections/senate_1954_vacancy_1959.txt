@@ -1,0 +1,104 @@
+# U.S. Senate, 1954-11-02: transcribed from the page images of pdfs/1954_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1954-11-02
+@office United States Senator (Short Term—To Fill Vacancy Expiring January, 1959)
+@term Short Term Expiring January 1959
+@page 2
+@group
+@col Roman L. Hruska | Roman L. Hruska | Republican
+@col James F. Green | James F. Green | Democratic
+@col Write-in | Scattering |
+Adams 4521 3055 0
+Antelope 2632 1250 0
+Arthur 170 71 0
+Banner 364 163 0
+Blaine 358 185 0
+Boone 2091 1263 0
+Box Butte 2143 1248 0
+Boyd 1016 541 0
+Brown 1166 533 0
+Buffalo 4461 3056 0
+Burt 2420 1034 0
+Butler 2865 1865 0
+Cass 3338 2193 0
+Cedar 2381 1459 0
+Chase 1045 580 0
+Cherry 1888 992 0
+Cheyenne 2200 1660 0
+Clay 2038 1018 0
+Colfax 2077 1097 0
+Cuming 2519 1018 0
+Custer 3988 2441 0
+Dakota 1843 1745 0
+Dawes 2231 1069 0
+Dawson 3747 1828 0
+Deuel 1042 344 0
+Dixon 1848 1320 0
+Dodge 5276 2783 0
+Douglas 44124 38017 2
+Dundy 1011 580 0
+Fillmore 2308 1285 0
+Franklin 1510 1069 0
+Frontier 1137 679 0
+Furnas 2029 1171 0
+Gage 4513 2367 0
+Garden 914 350 0
+Garfield 678 284 0
+Gosper 521 362 0
+Grant 258 78 0
+Greeley 763 803 0
+Hall 5664 3763 0
+Hamilton 2091 1068 0
+Harlan 1288 939 0
+Hayes 584 273 0
+Hitchcock 1067 643 0
+Holt 2994 1823 0
+Hooker 250 64 0
+Howard 1248 1273 0
+Jefferson 2930 1690 0
+Johnson 1657 1019 0
+Kearney 1385 1337 0
+Keith 1769 894 0
+Keya Paha 506 206 0
+Kimball 1091 498 0
+Knox 3130 1554 0
+Lancaster 21918 14415 0
+Lincoln 4390 3270 0
+Logan 315 174 0
+Loup 343 151 0
+McPherson 226 79 0
+Madison 5146 2575 0
+Merrick 1966 854 0
+Morrill 1315 740 0
+Nance 1308 684 0
+Nemaha 2134 1173 0
+Nuckolls 1566 1197 0
+Otoe 3800 2066 0
+Pawnee 1531 732 0
+Perkins 963 608 0
+Phelps 2361 1505 0
+Pierce 1677 952 0
+Platte 3862 2695 0
+Polk 1841 1026 0
+Red Willow 2329 1424 0
+Richardson 3515 2089 0
+Rock 752 285 0
+Saline 2940 2402 0
+Sarpy 2391 1872 0
+Saunders 3878 2329 0
+Scotts Bluff 5642 3048 0
+Seward 2536 1596 0
+Sheridan 2084 914 0
+Sherman 1061 1006 0
+Sioux 407 314 0
+Stanton 1529 704 0
+Thayer 2578 1453 0
+Thomas 290 129 0
+Thurston 1223 1056 0
+Valley 1818 767 0
+Washington 2244 1208 0
+Wayne 2177 836 0
+Webster 1541 1052 0
+Wheeler 301 213 1
+York 3355 1388 0
+TOTAL 250341 160881 3

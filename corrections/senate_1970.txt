@@ -1,0 +1,103 @@
+# U.S. Senate, 1970-11-03: transcribed from the page images of pdfs/1970_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1970-11-03
+@office United States Senator
+@page 2
+@group
+@col Roman L. Hruska | Roman L. Hruska | Republican
+@col Frank B. Morrison | Frank B. Morrison | Democratic
+@col Write-in | Scattering |
+Adams 4345 4952 3
+Antelope 2041 1662 8
+Arthur 198 97 0
+Banner 241 174 0
+Blaine 295 111 0
+Boone 1566 1491 0
+Box Butte 2064 1391 0
+Boyd 959 771 0
+Brown 737 487 0
+Buffalo 4862 3905 15
+Burt 1926 1184 0
+Butler 1481 2340 0
+Cass 2732 2561 0
+Cedar 2009 2246 0
+Chase 857 608 0
+Cherry 1591 857 0
+Cheyenne 1650 1238 0
+Clay 1541 1321 0
+Colfax 1671 1738 1
+Cuming 2318 1784 0
+Custer 3460 2094 0
+Dakota 1940 1934 0
+Dawes 1869 1049 0
+Dawson 3521 2216 0
+Deuel 644 373 0
+Dixon 1532 1095 0
+Dodge 6089 5208 0
+Douglas 56048 55768 118
+Dundy 729 400 0
+Fillmore 1787 1683 0
+Franklin 1025 833 0
+Frontier 874 646 0
+Furnas 1681 1042 0
+Gage 3454 4618 0
+Garden 918 436 0
+Garfield 725 330 0
+Gosper 458 369 0
+Grant 261 91 0
+Greeley 590 1050 0
+Hall 5682 6344 0
+Hamilton 1702 1275 0
+Harlan 1071 814 1
+Hayes 410 258 0
+Hitchcock 914 636 0
+Holt 2667 2041 0
+Hooker 269 89 0
+Howard 996 1506 0
+Jefferson 2307 2042 1
+Johnson 1077 1151 0
+Kearney 1329 1207 0
+Keith 1469 1084 0
+Keya Paha 378 217 0
+Kimball 1111 651 0
+Knox 2345 1526 0
+Lancaster 24117 23571 229
+Lincoln 4084 4714 0
+Logan 214 163 0
+Loup 247 129 0
+McPherson 195 97 0
+Madison 5127 3586 0
+Merrick 1453 1299 1
+Morrill 1164 907 0
+Nance 1001 1047 0
+Nemaha 1738 1257 0
+Nuckolls 1334 1540 0
+Otoe 3219 2271 2
+Pawnee 957 824 0
+Perkins 825 674 0
+Phelps 2101 1372 0
+Pierce 1728 1392 0
+Platte 4569 4996 0
+Polk 1336 1174 2
+Red Willow 2168 1765 0
+Richardson 2284 2213 0
+Rock 533 272 0
+Saline 1781 2877 0
+Sarpy 5397 5248 8
+Saunders 2987 2988 0
+Scotts Bluff 4563 3326 0
+Seward 2350 2004 0
+Sheridan 1626 808 0
+Sherman 692 998 0
+Sioux 438 215 0
+Stanton 1081 821 0
+Thayer 1713 1404 0
+Thomas 308 174 0
+Thurston 1061 996 0
+Valley 1366 1053 0
+Washington 2561 1901 0
+Wayne 1790 1106 0
+Webster 1044 1260 0
+Wheeler 260 184 0
+York 3066 2061 2
+TOTAL 240894 217681 391

@@ -1,0 +1,105 @@
+# U.S. Senate, 1988-11-08: transcribed from the page images of pdfs/1988_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# Smudged type; see data/race_results.ERRATA.md for the cells that are uncertain.
+@election 1988-11-08
+@office United States Senator
+@page 5
+@group
+@col Dave Karnes | Dave Karnes | Republican
+@col Bob Kerrey | Bob Kerrey | Democratic*
+@col Ernie Chambers | Ernie Chambers | New Alliance
+@col Write-in | Write in |
+Adams 5704 6841 93 0
+Antelope 2056 1617 29 0
+Arthur 181 90 1 0
+Banner 316 172 2 0
+Blaine 303 118 5 0
+Boone 1636 1545 27 0
+Box Butte 2796 3049 49 0
+Boyd 852 642 12 0
+Brown 1147 647 18 0
+Buffalo 6789 7998 194 0
+Burt 1400 2199 35 3
+Butler 1416 2415 48 0
+Cass 2852 5473 106 8
+Cedar 1964 2283 37 0
+Chase 1170 916 16 0
+Cherry 1988 945 20 0
+Cheyenne 2535 1707 17 1
+Clay 1633 1898 17 0
+Colfax 1613 2332 43 2
+Cuming 2354 2126 40 0
+Custer 3421 2268 51 0
+Dakota 2194 3544 31 0
+Dawes 2380 1306 40 0
+Dawson 4084 3565 40 0
+Deuel 661 447 14 0
+Dixon 1503 1498 30 0
+Dodge 5268 9348 94 11
+Douglas 62606 110173 4720 369
+Dundy 624 550 6 0
+Fillmore 1516 1887 44 1
+Franklin 896 1176 12 0
+Frontier 864 615 10 0
+Furnas 1277 1369 21 0
+Gage 3362 5918 95 0
+Garden 859 480 20 0
+Garfield 674 385 16 0
+Gosper 471 576 7 0
+Grant 291 102 2 0
+Greeley 589 868 12 0
+Hall 8400 10568 172 0
+Hamilton 2145 2193 21 0
+Harlan 977 1194 22 0
+Hayes 396 283 7 0
+Hitchcock 845 806 24 0
+Holt 3441 2002 28 0
+Hooker 333 137 3 0
+Howard 1164 1621 23 0
+Jefferson 1866 2507 43 2
+Johnson 800 1565 17 0
+Kearney 1424 1825 28 2
+Keith 2476 1481 28 0
+Keya Paha 432 156 16 0
+Kimball 1208 671 15 0
+Knox 2116 2180 31 0
+Lancaster 29973 57689 2144 87
+Lincoln 7024 7711 84 7
+Logan 330 150 5 0
+Loup 212 183 10 0
+McPherson 231 62 5 0
+Madison 6742 5391 90 0
+Merrick 1753 1856 35 0
+Morrill 1463 899 9 0
+Nance 846 1171 8 0
+Nemaha 1397 2408 36 2
+Nuckolls 1259 1593 14 1
+Otoe 2347 4010 73 6
+Pawnee 623 1155 20 0
+Perkins 947 661 10 0
+Phelps 2311 2176 45 0
+Pierce 1929 1485 19 2
+Platte 5917 6481 107 11
+Polk 1164 1578 21 1
+Red Willow 2536 2338 30 1
+Richardson 2001 2691 44 0
+Rock 658 320 7 0
+Saline 1481 4041 65 0
+Sarpy 12026 18916 349 0
+Saunders 2807 5220 124 0
+Scotts Bluff 7931 5506 66 0
+Seward 2186 3977 72 0
+Sheridan 2149 749 26 0
+Sherman 739 1047 24 0
+Sioux 539 231 2 0
+Stanton 1185 1154 28 3
+Thayer 1486 1935 22 0
+Thomas 325 145 4 0
+Thurston 810 1456 48 0
+Valley 1311 1229 22 0
+Washington 2920 4231 52 0
+Wayne 2026 1626 37 0
+Webster 878 1376 17 0
+Wheeler 230 230 5 0
+York 3290 3344 50 1
+TOTAL 278250 378717 10372 521

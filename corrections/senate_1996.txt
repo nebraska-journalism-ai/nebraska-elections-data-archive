@@ -1,0 +1,105 @@
+# U.S. Senate, 1996-11-05: transcribed from the page images of pdfs/1996_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1996-11-05
+@office United States Senator
+@page 7
+@group
+@col Ben Nelson | Ben Nelson | Democratic
+@col Chuck Hagel | Chuck Hagel | Republican
+@col John DeCamp | John DeCamp | Libertarian
+@col Bill Dunn | Bill Dunn | Natural Law
+@col Write-in | Write in |
+Adams 5538 6632 252 73 5
+Antelope 1108 2074 159 16 0
+Arthur 41 209 3 2 0
+Banner 95 303 7 1 0
+Blaine 82 294 3 3 0
+Boone 1063 1742 63 19 0
+Box Butte 2159 2691 96 24 2
+Boyd 574 677 39 12 0
+Brown 418 1342 10 14 0
+Buffalo 6042 9491 223 107 11
+Burt 1473 1922 58 27 1
+Butler 1663 1962 58 32 0
+Cass 4042 5330 143 54 8
+Cedar 1705 2352 65 35 0
+Chase 569 1231 25 13 0
+Cherry 697 2040 30 24 0
+Cheyenne 1268 2632 54 33 1
+Clay 1264 1955 50 30 3
+Colfax 1488 1999 42 22 1
+Cuming 1301 2714 57 28 1
+Custer 1812 3480 80 37 0
+Dakota 2980 2827 90 57 3
+Dawes 1410 2014 62 44 3
+Dawson 2856 4987 145 50 4
+Deuel 292 685 15 5 0
+Dixon 1126 1647 39 16 2
+Dodge 6089 8315 177 86 7
+Douglas 76986 98805 2211 1393 278
+Dundy 331 727 15 10 0
+Fillmore 1358 1683 45 18 5
+Franklin 704 955 29 16 0
+Frontier 464 879 23 9 0
+Furnas 995 1473 18 15 0
+Gage 4856 4764 184 70 9
+Garden 377 869 17 16 0
+Garfield 299 674 7 2 0
+Gosper 401 631 5 1 0
+Grant 111 276 25 1 0
+Greeley 666 609 15 4 0
+Hall 8987 10098 320 101 9
+Hamilton 1524 2628 83 25 6
+Harlan 765 1048 29 18 0
+Hayes 158 399 5 2 1
+Hitchcock 610 940 20 9 0
+Holt 1368 3636 140 28 0
+Hooker 154 342 11 4 0
+Howard 1197 1293 61 20 2
+Jefferson 1746 2195 74 27 2
+Johnson 945 1111 23 20 1
+Kearney 1144 1832 44 31 0
+Keith 1075 2624 57 20 0
+Keya Paha 137 381 7 5 0
+Kimball 608 1136 40 13 0
+Knox 1362 2473 79 36 0
+Lancaster 48934 46632 1122 833 196
+Lincoln 6325 7986 326 122 15
+Logan 129 308 4 2 0
+Loup 91 227 7 1 0
+McPherson 79 227 8 3 0
+Madison 4211 8216 213 55 5
+Merrick 1356 2111 65 12 0
+Morrill 761 1385 35 13 0
+Nance 808 885 22 6 1
+Nemaha 1364 2172 36 35 1
+Nuckolls 1067 1342 42 12 1
+Otoe 2677 3656 114 41 3
+Pawnee 733 801 22 11 0
+Perkins 459 1025 19 6 0
+Phelps 1639 2888 51 13 4
+Pierce 949 2068 47 24 1
+Platte 4068 8214 129 51 5
+Polk 908 1526 39 12 2
+Red Willow 2316 2566 61 20 1
+Richardson 1819 2311 56 37 0
+Rock 195 704 10 8 0
+Saline 2870 2199 77 38 5
+Sarpy 15038 24058 449 242 30
+Saunders 3624 4781 140 73 7
+Scotts Bluff 5116 8161 189 78 6
+Seward 3083 3544 72 41 2
+Sheridan 718 1905 38 20 0
+Sherman 717 867 24 15 0
+Sioux 205 551 7 10 0
+Stanton 793 1583 53 11 3
+Thayer 1235 1688 57 18 0
+Thomas 107 295 5 3 1
+Thurston 926 991 33 29 1
+Valley 950 1403 14 12 0
+Washington 2635 4892 111 38 0
+Wayne 1287 2273 48 30 3
+Webster 855 1050 37 10 1
+Wheeler 156 250 5 7 0
+York 2218 4164 64 36 4
+TOTAL 281904 379933 9483 4806 663

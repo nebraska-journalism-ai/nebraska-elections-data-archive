@@ -1,0 +1,104 @@
+# U.S. Senate, 1930-11-04: transcribed from the page images of pdfs/1930_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints a Scattering total of 7, with no county figures. Left out here and in the CSV.
+@election 1930-11-04
+@office United States Senator
+@page 2
+@group
+@col George W. Norris | George W. Norris | Republican
+@col Gilbert M. Hitchcock | Gilbert M. Hitchcock | Democratic
+@col Beatrice Fenton Craig | Beatrice Fenton Craig | By Petition
+Adams 4798 2994 295
+Antelope 3076 2076 172
+Arthur 236 202 86
+Banner 355 237 30
+Blaine 407 168 29
+Boone 3036 2097 190
+Box Butte 1712 1304 115
+Boyd 1649 882 51
+Brown 1434 925 90
+Buffalo 3896 3213 263
+Burt 1879 1654 64
+Butler 2198 2750 169
+Cass 3412 2393 205
+Cedar 3917 1778 79
+Chase 1008 625 101
+Cherry 1735 1583 168
+Cheyenne 1921 1377 108
+Clay 3645 1704 289
+Colfax 1663 1758 40
+Cuming 2642 1600 47
+Custer 5716 3340 582
+Dakota 2126 823 63
+Dawes 2192 1487 146
+Dawson 3444 2076 277
+Deuel 599 420 50
+Dixon 2851 1015 86
+Dodge 4360 3738 280
+Douglas 27515 33126 1285
+Dundy 1353 572 64
+Fillmore 2734 1999 220
+Franklin 2124 1446 189
+Frontier 2067 813 79
+Furnas 2759 1375 250
+Gage 5638 3370 445
+Garden 1113 655 99
+Garfield 688 480 40
+Gosper 888 418 42
+Grant 272 264 10
+Greeley 1828 1172 128
+Hall 5310 2649 174
+Hamilton 3033 1458 150
+Harlan 2140 970 138
+Hayes 923 371 61
+Hitchcock 1229 811 111
+Holt 3651 1982 236
+Hooker 273 212 8
+Howard 2158 1332 59
+Jefferson 4575 1556 204
+Johnson 2320 1217 150
+Kearney 1923 984 124
+Keith 1258 1006 101
+Keya Paha 790 545 37
+Kimball 955 649 60
+Knox 3583 2190 102
+Lancaster 12992 10230 1546
+Lincoln 3288 2230 208
+Logan 436 349 69
+Loup 366 151 34
+McPherson 223 142 37
+Madison 3834 3195 143
+Merrick 2572 1116 220
+Morrill 1617 938 76
+Nance 1909 1041 122
+Nemaha 2659 1855 143
+Nuckolls 2593 1580 179
+Otoe 3009 2337 213
+Pawnee 2082 1517 128
+Perkins 970 653 78
+Phelps 2251 1176 92
+Pierce 1926 1426 94
+Platte 3820 2390 88
+Polk 2384 1268 228
+Red Willow 2892 1108 76
+Richardson 4581 2720 129
+Rock 848 461 58
+Saline 3566 2995 120
+Sarpy 2041 1636 76
+Saunders 4318 3297 180
+Scotts Bluff 3155 2296 207
+Seward 3518 1808 162
+Sheridan 1783 1577 188
+Sherman 1667 1218 138
+Sioux 839 417 59
+Stanton 1330 1211 71
+Thayer 3050 1738 155
+Thomas 297 258 17
+Thurston 1838 1181 45
+Valley 1882 982 160
+Washington 2165 2092 78
+Wayne 2315 1147 91
+Webster 2554 1174 140
+Wheeler 614 207 18
+York 3927 1837 377
+TOTAL 247118 172795 14884

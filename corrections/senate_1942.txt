@@ -1,0 +1,104 @@
+# U.S. Senate, 1942-11-03: transcribed from the page images of pdfs/1942_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1942-11-03
+@office United States Senator
+@page 2
+@group
+@col Kenneth S. Wherry | Kenneth S. Wherry | Republican
+@col Foster May | Foster May | Democratic
+@col Albert F. Ruthven | Albert F. Ruthven | Independent
+@col George W. Norris | George W. Norris | Independent
+Adams 2662 1142 10 2109
+Antelope 2097 924 20 906
+Arthur 180 45 2 158
+Banner 325 34 1 81
+Blaine 318 170 3 176
+Boone 1918 976 15 834
+Box Butte 1593 189 17 935
+Boyd 885 531 15 591
+Brown 896 328 8 428
+Buffalo 2842 1042 27 2135
+Burt 1652 803 8 780
+Butler 1719 1231 13 1170
+Cass 2765 1626 15 1357
+Cedar 2153 1169 19 1340
+Chase 898 111 5 585
+Cherry 1491 490 16 1067
+Cheyenne 1454 162 14 1050
+Clay 1995 721 11 896
+Colfax 1304 1244 16 927
+Cuming 2173 883 17 907
+Custer 3744 1289 27 2350
+Dakota 963 949 10 869
+Dawes 1811 164 11 1129
+Dawson 2889 688 19 1516
+Deuel 866 45 4 472
+Dixon 1171 687 13 946
+Dodge 3222 2155 18 2049
+Douglas 27754 16572 227 17563
+Dundy 918 177 10 535
+Fillmore 2185 996 15 923
+Franklin 1271 633 8 614
+Frontier 1142 317 13 708
+Furnas 2004 706 12 876
+Gage 4147 1789 22 2019
+Garden 833 91 8 596
+Garfield 547 221 1 280
+Gosper 433 210 4 485
+Grant 246 46 3 155
+Greeley 758 568 9 677
+Hall 3563 1548 31 1899
+Hamilton 1985 861 8 862
+Harlan 1244 546 13 750
+Hayes 504 144 3 336
+Hitchcock 1091 257 11 616
+Holt 2449 1452 18 1379
+Hooker 170 69 1 116
+Howard 940 920 13 867
+Jefferson 2499 1017 17 1296
+Johnson 1994 729 8 690
+Kearney 956 524 4 864
+Keith 1161 210 14 978
+Keya Paha 555 204 8 321
+Kimball 1001 116 7 389
+Knox 1871 1147 26 1306
+Lancaster 13197 4709 51 8984
+Lincoln 3280 788 23 2410
+Logan 301 80 1 223
+Loup 312 179 3 201
+McPherson 222 52 1 172
+Madison 3694 1888 20 1674
+Merrick 1542 714 10 511
+Morrill 1124 143 9 802
+Nance 1145 637 11 489
+Nemaha 2401 917 14 949
+Nuckolls 1649 725 11 988
+Otoe 3153 1555 17 1046
+Pawnee 2417 226 0 679
+Perkins 851 192 6 661
+Phelps 1338 474 11 1180
+Pierce 1615 889 13 625
+Platte 2621 2043 27 1535
+Polk 1477 896 5 803
+Red Willow 1599 459 5 1224
+Richardson 2980 1233 21 1879
+Rock 673 302 7 317
+Saline 1934 1767 18 1923
+Sarpy 1390 780 9 752
+Saunders 2668 1722 20 1444
+Scotts Bluff 3849 365 24 1405
+Seward 2170 1084 14 1266
+Sheridan 1893 182 14 955
+Sherman 714 567 9 855
+Sioux 622 76 10 323
+Stanton 916 538 9 498
+Thayer 1996 855 12 906
+Thomas 235 90 2 170
+Thurston 726 1000 15 837
+Valley 1329 605 11 781
+Washington 1733 996 10 958
+Wayne 1714 551 15 643
+Webster 1522 567 7 718
+Wheeler 232 199 3 183
+York 2766 850 12 1069
+TOTAL 186207 83763 1348 108851

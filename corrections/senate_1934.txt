@@ -1,0 +1,106 @@
+# U.S. Senate, 1934-11-06: transcribed from the page images of pdfs/1934_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints a Scattering total of 44, with no county figures. Left out here and in the CSV.
+@election 1934-11-06
+@office United States Senator (Full Term)
+@term Full Term
+@page 2
+@group
+@col Edward R. Burke | Edward R. Burke | Democratic
+@col Robert G. Simmons | Robert G. Simmons | Republican
+@col Henry Hoffman | Henry Hoffman | By Petition
+@col E. D. O'Sullivan | E. D. O'Sullivan Write In | Write-In
+Adams 5673 3661 135 0
+Antelope 3288 3172 72 0
+Arthur 201 391 14 0
+Banner 372 318 13 0
+Blaine 384 404 23 0
+Boone 3495 2745 71 13
+Box Butte 2200 1946 85 0
+Boyd 1548 1276 112 0
+Brown 1289 1381 39 0
+Buffalo 5342 4388 146 11
+Burt 2987 2311 54 6
+Butler 4267 2263 45 10
+Cass 4669 3299 87 45
+Cedar 4331 2596 89 23
+Chase 1310 1000 48 4
+Cherry 2296 2054 47 2
+Cheyenne 2549 1567 79 0
+Clay 2779 3091 80 8
+Colfax 3346 1548 82 0
+Cuming 3645 2155 83 4
+Custer 5150 5897 201 0
+Dakota 2414 1460 64 0
+Dawes 2249 2243 49 2
+Dawson 3368 3463 117 10
+Deuel 999 708 26 0
+Dixon 2509 2112 120 6
+Dodge 6686 4017 107 69
+Douglas 51936 25013 889 1813
+Dundy 1073 1052 36 0
+Fillmore 3091 3032 46 0
+Franklin 2417 1815 61 0
+Frontier 1676 1806 84 0
+Furnas 2301 2960 57 4
+Gage 6195 5173 121 6
+Garden 922 1031 34 1
+Garfield 649 811 25 2
+Gosper 1061 564 74 0
+Grant 350 316 9 0
+Greeley 2346 1178 45 11
+Hall 5494 4183 119 22
+Hamilton 2478 2779 36 8
+Harlan 1909 1886 60 0
+Hayes 636 772 31 0
+Hitchcock 1514 1378 59 0
+Holt 3747 3475 119 13
+Hooker 296 240 14 0
+Howard 2857 1262 78 17
+Jefferson 3691 3277 123 0
+Johnson 2266 2157 37 0
+Kearney 2272 1291 102 0
+Keith 1698 1127 43 0
+Keya Paha 538 766 18 0
+Kimball 1193 814 28 0
+Knox 4152 3059 142 0
+Lancaster 16893 20410 355 110
+Lincoln 5116 3831 172 10
+Logan 485 450 18 0
+Loup 238 537 24 0
+McPherson 226 393 14 0
+Madison 6264 4684 108 25
+Merrick 2258 2327 69 0
+Morrill 1745 1621 61 5
+Nance 1959 1873 35 3
+Nemaha 3253 2443 43 0
+Nuckolls 2652 2392 80 0
+Otoe 3984 3934 73 18
+Pawnee 2143 2055 66 0
+Perkins 1396 927 37 0
+Phelps 2142 2089 132 15
+Pierce 2413 1978 88 5
+Platte 5693 3090 140 31
+Polk 2371 2328 39 10
+Red Willow 2982 2060 107 19
+Richardson 4776 3556 100 0
+Rock 650 918 17 0
+Saline 5023 2732 137 4
+Sarpy 2917 1306 44 28
+Saunders 5618 3668 102 0
+Scotts Bluff 4475 4477 145 11
+Seward 3605 3100 53 25
+Sheridan 2282 2172 42 0
+Sherman 2388 1334 107 3
+Sioux 864 839 53 0
+Stanton 2032 1240 50 10
+Thayer 3187 2723 70 1
+Thomas 343 346 16 0
+Thurston 2335 1269 123 19
+Valley 1799 2135 81 0
+Washington 2912 2151 73 35
+Wayne 2143 2139 74 4
+Webster 2183 2220 52 0
+Wheeler 534 477 38 0
+York 3575 4219 54 0
+TOTAL 305958 237126 7670 2501

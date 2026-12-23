@@ -1,0 +1,103 @@
+# U.S. Senate, 1940-11-05: transcribed from the page images of pdfs/1940_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1940-11-05
+@office United States Senator
+@page 2
+@group
+@col R. L. Cochran | R. L. Cochran | Democratic
+@col Hugh A. Butler | Hugh A. Butler | Republican
+@col Albert F. Ruthven | Albert F. Ruthven | By Petition
+Adams 3611 6822 184
+Antelope 2006 4182 118
+Arthur 208 288 8
+Banner 229 402 19
+Blaine 245 467 17
+Boone 1572 3540 81
+Box Butte 2171 2694 62
+Boyd 1126 1531 40
+Brown 998 1628 37
+Buffalo 2921 6983 166
+Burt 2648 3102 68
+Butler 3042 2917 42
+Cass 3221 4728 134
+Cedar 3295 3381 78
+Chase 994 1331 58
+Cherry 1838 2389 47
+Cheyenne 2071 2051 55
+Clay 1340 3767 109
+Colfax 2321 2401 75
+Cuming 2272 3680 58
+Custer 3673 6425 193
+Dakota 2181 1975 81
+Dawes 1937 2750 32
+Dawson 2610 5078 96
+Deuel 624 1009 24
+Dixon 2082 2605 58
+Dodge 4259 6690 170
+Douglas 63955 51378 1396
+Dundy 852 1366 26
+Fillmore 1853 3557 69
+Franklin 1088 2499 49
+Frontier 916 2150 44
+Furnas 1221 3647 53
+Gage 4588 7939 232
+Garden 801 1127 42
+Garfield 485 1018 29
+Gosper 601 994 23
+Grant 258 367 13
+Greeley 1395 1518 50
+Hall 3719 7706 271
+Hamilton 1455 3361 65
+Harlan 1140 2253 73
+Hayes 563 744 15
+Hitchcock 1198 1518 34
+Holt 3306 4112 108
+Hooker 160 348 15
+Howard 1719 1996 85
+Jefferson 2870 4456 121
+Johnson 1319 2787 53
+Kearney 1101 2107 77
+Keith 1676 1888 61
+Keya Paha 558 857 21
+Kimball 696 1112 38
+Knox 3598 3612 106
+Lancaster 15600 29303 928
+Lincoln 4824 5624 161
+Logan 320 452 17
+Loup 318 466 20
+McPherson 142 398 8
+Madison 3874 6973 172
+Merrick 1241 2992 91
+Morrill 1541 1916 41
+Nance 1227 1994 42
+Nemaha 2477 3562 95
+Nuckolls 1651 3014 95
+Otoe 2962 5370 100
+Pawnee 1517 2497 57
+Perkins 1018 1297 49
+Phelps 1487 2744 65
+Pierce 1405 3039 78
+Platte 3851 4536 128
+Polk 1341 2787 58
+Red Willow 2290 3124 68
+Richardson 4244 4077 126
+Rock 641 984 19
+Saline 3804 3793 77
+Sarpy 2495 2040 56
+Saunders 3755 4997 129
+Scotts Bluff 4186 7589 166
+Seward 2335 4064 102
+Sheridan 1730 2676 45
+Sherman 1614 1589 58
+Sioux 652 941 37
+Stanton 1106 1912 56
+Thayer 2101 3621 96
+Thomas 265 449 20
+Thurston 2032 1631 51
+Valley 1376 2451 61
+Washington 2449 2785 74
+Wayne 1582 2851 48
+Webster 1125 2875 69
+Wheeler 386 478 19
+York 2109 5126 121
+TOTAL 247659 340250 8982

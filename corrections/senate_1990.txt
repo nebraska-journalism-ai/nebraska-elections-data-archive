@@ -1,0 +1,104 @@
+# U.S. Senate, 1990-11-06: transcribed from the page images of pdfs/1990_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1990-11-06
+@office United States Senator (6 YR)
+@term Six Year Term
+@page 3
+@group
+@col Hal Daub | Hal Daub | Republican
+@col J. J. Exon | J J Exon | Democratic*
+@col Write-in | Write in |
+Adams 4793 6054 22
+Antelope 1744 1590 0
+Arthur 149 54 0
+Banner 218 236 0
+Blaine 292 133 0
+Boone 1176 1625 0
+Box Butte 1916 3002 0
+Boyd 1052 630 0
+Brown 1389 326 0
+Buffalo 6082 8336 0
+Burt 1356 2146 0
+Butler 1101 2439 0
+Cass 2868 4773 18
+Cedar 1613 2430 0
+Chase 913 1027 0
+Cherry 1891 633 0
+Cheyenne 1878 1693 7
+Clay 1388 1945 19
+Colfax 1185 2464 1
+Cuming 1692 2155 2
+Custer 2315 2426 0
+Dakota 1866 2703 1
+Dawes 1814 1618 1
+Dawson 3538 3514 0
+Deuel 569 348 0
+Dixon 1268 1453 2
+Dodge 4677 8653 14
+Douglas 61981 89724 552
+Dundy 554 618 0
+Fillmore 1097 2085 2
+Franklin 773 1141 0
+Frontier 630 738 0
+Furnas 1021 1397 0
+Gage 2875 6201 0
+Garden 786 538 0
+Garfield 522 361 0
+Gosper 381 488 0
+Grant 241 135 0
+Greeley 348 766 0
+Hall 7256 9532 40
+Hamilton 1684 2261 0
+Harlan 921 1247 0
+Hayes 264 270 0
+Hitchcock 625 860 0
+Holt 3231 1599 0
+Hooker 282 171 0
+Howard 924 1512 0
+Jefferson 1512 2743 1
+Johnson 712 1545 3
+Kearney 1271 1638 2
+Keith 2169 1252 1
+Keya Paha 531 83 0
+Kimball 832 747 0
+Knox 1866 1949 0
+Lancaster 24573 57849 285
+Lincoln 5222 7662 10
+Logan 265 200 0
+Loup 174 141 0
+McPherson 176 95 0
+Madison 5615 4591 6
+Merrick 1374 1720 0
+Morrill 1203 1117 3
+Nance 581 1187 0
+Nemaha 1379 2385 2
+Nuckolls 1020 1704 2
+Otoe 2115 3815 1
+Pawnee 623 1128 0
+Perkins 776 678 0
+Phelps 2236 2007 0
+Pierce 1534 1527 2
+Platte 4459 6230 6
+Polk 963 1632 4
+Red Willow 1999 2575 1
+Richardson 1795 2577 0
+Rock 584 272 0
+Saline 1114 3968 6
+Sarpy 12403 14894 0
+Saunders 2503 5262 10
+Scotts Bluff 5728 6218 0
+Seward 1877 4070 1
+Sheridan 1697 909 0
+Sherman 571 1077 0
+Sioux 333 350 0
+Stanton 899 1202 3
+Thayer 1156 2019 0
+Thomas 253 155 0
+Thurston 693 1347 0
+Valley 958 1160 0
+Washington 3035 3486 5
+Wayne 1691 1634 0
+Webster 771 1341 0
+Wheeler 210 230 0
+York 2423 3358 1
+TOTAL 243013 349779 1036
