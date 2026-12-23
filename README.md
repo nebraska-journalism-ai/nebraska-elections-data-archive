@@ -6,7 +6,8 @@ tables into **tidy, analysis-ready long CSVs**, one file per topic, with every e
 combined into each file.
 
 The archive covers who was registered, how people voted, which party's primary they voted in, and who
-got how many votes in each county for statewide, federal and legislative races.
+got how many votes in each county for statewide, federal and legislative races. It also has the county vote on
+every statewide ballot measure.
 
 ## The datasets
 
@@ -16,21 +17,23 @@ got how many votes in each county for statewide, federal and legislative races.
 | [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 28 | 13,912 |
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 14 (primaries only) | 8,366 |
 | [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | 28 | 73,606 |
+| [`data/ballot_measures.csv`](data/ballot_measures.csv) | Votes by county on every statewide constitutional amendment, initiative and referendum: 62 measures | 18 (the other 10 had none) | 11,656 |
 
-Two lookup files sit beside them:
+Three lookup files sit beside them:
 
 | file | what it holds |
 |---|---|
 | [`data/elections.csv`](data/elections.csv) | One row per canvass book: date, type, the PDF, its page count and how many pages have a text layer, how many rows each dataset holds for it, and the source URL and checksum. Built by `build_elections.py` |
 | [`data/candidates.csv`](data/candidates.csv) | **Draft, under review.** One row per candidate name in `race_results.csv`, with a `person_id` that groups spellings of the same person ("Dave Copple", "David Copple"). Rows marked `needs_review` are guesses. Built by `build_candidates.py` |
+| [`data/measures.csv`](data/measures.csv) | One row per ballot measure: type, number, the wording the book prints and its PDF pages. Join on `measure_id`. Maintained by hand |
 
 Each dataset has an **ERRATA file next to it** (`data/<name>.ERRATA.md`). Read it before you analyze the
 data. It records the schema, the method, every judgment call, every inconsistency in the source, and every
 hand correction.
 
-**Race results leave out some contests.** Judicial retention, local contests and ballot measures are not
-included. In the 2000 primary, Dixon County's votes appear to be doubled in the state's book; the ERRATA
-explains how to correct for it.
+**Some contests are not in the archive yet.** Judicial retention and local contests are not included. In the
+2000 primary, Dixon County's votes appear to be doubled in the state's book, in both the race results and the
+ballot measure; the ERRATA files explain how to correct for it.
 
 ### Shape of the data
 
@@ -56,7 +59,8 @@ Common columns:
 | `count` | the number |
 
 Race results add `race_id`, `office`, `district`, `candidate`, `party` and `votes`, with the race total as a
-`Total` row (`jurisdiction_type == "race_total"`). Per-dataset columns and caveats are in the ERRATA files. The two rules that apply everywhere:
+`Total` row (`jurisdiction_type == "race_total"`). Ballot measures use `measure_id`, `choice` (`For`/`Against`,
+`Yes`/`No` or `Retain`/`Repeal`, as printed) and `votes`. Per-dataset columns and caveats are in the ERRATA files. The two rules that apply everywhere:
 
 * **Don't sum across `party` or `method` without excluding `Total`.**
 * **Don't sum across `jurisdiction` without excluding `Statewide`.**
@@ -98,7 +102,7 @@ consistent reading. Every other row was **transcribed by hand from the page imag
 
 Race results are also compared with [OpenElections](https://github.com/openelections/openelections-data-ne), which
 collected Nebraska results separately from precinct and county data files. For the general elections from 2006 to 2020 and
-the 2016 primary, 10,936 county votes agree. Sixteen don't, and in each the canvass book has our number. Run
+the 2016 primary, 10,936 county votes agree. Seventeen don't, and in each the canvass book has our number. Run
 `python3 check_openelections.py` after any change to the race results; it fails if anything new disagrees. The other
 elections have no independent source to check against yet.
 
@@ -136,6 +140,7 @@ python3 extract_voter_registration.py
 python3 extract_voting_by_method.py
 python3 extract_voting_by_party.py
 python3 extract_races.py --write
+python3 extract_ballot_measures.py      # needs pdftotext (poppler) and voting_by_method.csv
 python3 check_openelections.py          # compare race results with an independent source
 ```
 
@@ -151,7 +156,7 @@ only restructures them. If you find an error, please open an issue with the elec
 
 ## Roadmap
 
-* Ballot measures, judicial retention and local contests.
+* Judicial retention and local contests.
 * Special elections, which this project does not yet cover.
 
 ## License
