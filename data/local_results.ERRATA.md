@@ -49,9 +49,10 @@ One row per candidate × jurisdiction, 24,043 rows.
 
 ## Uncontested races
 
-* **In primaries, most races are missing on purpose.** When no more candidates file than can advance, the race is not on the
-  ballot. The books list those names under "Nominated without opposition", with no votes, and they are not in this file. That
-  is why a primary has 9 to 49 races and a general has 265 to 391.
+* **In primaries, most races are missing on purpose.** The books usually list candidates without enough opposition under
+  "Nominated without opposition", with no votes, and they are not in this file. That is why a primary has 9 to 49 races and a
+  general has 265 to 391. There are exceptions: the 2002 primary prints votes for 22 candidates who ran alone, and a few later
+  primaries print one or two such races.
 * **In generals, most races have one candidate:** 2,969 of 3,838. Those candidates still have votes.
 * **Seats nobody filed for** ("No candidate filed") have no rows, unless the book prints votes for write-ins.
 * **2004 general:** the book reports no Educational Service Unit races.
@@ -75,7 +76,8 @@ One row per candidate × jurisdiction, 24,043 rows.
   the Learning Community. A Learning Community voter chooses one candidate, and two are elected.
 * **Most districts split counties.** A county's votes are often from part of the county, so do not divide them by the county's
   ballots cast.
-* **Names are not merged across years or offices.** "D.C. Evans" and longer forms of a name can be the same person. Some people
+* **Names are not merged across years or offices.** "Rodney Garwood" and "Rodney V. Garwood", for example, held
+  the same ESU 1 seat. Some people
   run for two boards in one election.
 * **Winners are not worked out from the votes.** The books print winners in bold in every year. Bold type is not captured.
 
@@ -133,13 +135,13 @@ Zochol's printed total, 8,723, is also the total printed for Subdistrict 2 just 
 These come from the "Reported Problems" pages. The votes are as certified, so **the results below may not reflect what
 voters would have done**.
 
-**May have changed the result, according to the book:**
+**Changed the result, or could have, according to the book:**
 
 * **2014 primary, Upper Big Blue NRD, Subdistrict 4, York County:** 1,056 voters did not get the race, and the margin was 18
-  votes. The recount also left out ballots without a poll worker's initials. The book prints the recount (Boehr 3,004, Roesler
+  votes. The book says the error "impacted the outcome of the election". The recount also left out ballots without a poll worker's initials. The book prints the recount (Boehr 3,004, Roesler
   2,563, Ulmer 2,539) in the results. The first count was 3,422, 2,852 and 2,870.
 * **2024 general, Dawson Public Power District, Dawson Subdivision:** ballots said "Vote for ONE" when voters could choose two.
-  It affected 61 voters, and the margin was 20.
+  It affected 61 voters, and the margin was 20. The book says those voters "could have impacted the outcome".
 
 **Others:**
 
@@ -170,25 +172,30 @@ voters would have done**.
 Every run of `extract_local.py` checks these, and writes nothing if one fails without a listed explanation:
 
 * each candidate's counties add to the printed total
-* every number on the pages ends up in the data
+* every number on the pages ends up in the data, apart from page numbers, dates and numbers in labels
 * every race has a board and a district, and no county, candidate or `race_id` appears twice
 * no county has more votes than its ballots cast times the number of votes allowed
-* in the 2022, 2024 and 2026 generals, the number of check marks equals the number of seats
+* in the books with check marks, the marks are on the candidates with the most votes, and in the generals there are as many
+  marks as seats
 
 I also made these checks once:
 
 * **An independent source, 2008 general.** All 1,767 county votes were compared with
-  [OpenElections](https://github.com/openelections/openelections-data-ne)' precinct file, added up by county. One differs, by one
-  vote (above). In 28 the book prints a zero and OpenElections has no row. Eight belong to four people who ran for two boards,
-  and there the two races together match. **The other 22 elections have no independent check.**
+  [OpenElections](https://github.com/openelections/openelections-data-ne)' precinct file, added up by county and matched on board,
+  seat and candidate. 1,738 agree. In 28 the book prints a zero and OpenElections has no row. One differs, by one vote
+  (above). OpenElections has no votes in these races that are missing here. **The other 22 elections have no independent
+  check.**
 * **Completeness.** Every board in each general book's contents list has races here, or the book prints that nobody filed (six
   cases, looked up on the page). Many boards in the primary contents have no races here. No numbers on those pages were left
   unread, so they had no vote tables.
 * **Primary against general.** In 183 seats with votes in both, the general election candidates all come from the primary, apart
   from one spelling, one changed surname and two boards that had a two-year and a four-year race for the same seat.
-* **District labels.** Each seat's counties were compared with the elections before and after it. That is how the Perennial
-  label was found.
-* **Page images.** I compared about 25 pages with the data by eye, including every page with a mismatched total.
+* **District labels.** Each seat's counties were compared with the elections before and after it. Thirteen had no county in
+  common with their neighbors. I looked at those: the labels match what the book prints, and only Perennial's looks like
+  the book's mistake.
+* **Page images.** Every table on three pages (2008 general p. 48, 2010 general p. 58, 2020 general p. 64), and the Norris
+  and ESU 1 tables on ten more, were compared with the finished data by eye. All match. The seven mismatched totals were also
+  confirmed on the page.
 
 A wrong district label or candidate name that breaks none of these would not have been caught.
 

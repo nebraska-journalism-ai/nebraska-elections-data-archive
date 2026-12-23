@@ -530,6 +530,11 @@ def read_election(stem, pages, election):
         marks = sum(c[4] for c in cands)
         if stem.endswith("general") and stem in MARKED and marks != min(int(seats or vote_for or 1), len([c for c in cands if not c[3]])):
             problems.append(f"{where}: {marks} winners marked, vote for {vote_for or '?'}, {seats or '?'} seats, {len(cands)} candidates")
+        named = [(v, c[4]) for c, v in zip(cands, total) if not c[3]]
+        if marks and min(v for v, m in named if m) < max([v for v, m in named if not m] or [0]):
+            problems.append(f"{where}: a check mark is not on the top vote-getters: {named}")
+        if stem in MARKED and not marks:
+            problems.append(f"{where}: no check mark")
         if stem not in MARKED and marks:
             problems.append(f"{where}: a check mark in a book that has none")
         for name, v in [("Total", total)] + counties:
