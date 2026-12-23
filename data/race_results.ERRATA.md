@@ -31,7 +31,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `party` | the candidate's party as printed (`Republican`, `Democratic`, `Libertarian`, `By Petition`, ...); empty for nonpartisan offices (Legislature, Regents, State Board of Education) and write-ins. **In primaries, where the book prints no per-candidate party, it is set to the `primary_ballot`** |
 | `candidate_as_printed` | the heading text for that column, kept so you can re-derive the above |
 | `is_write_in` | `True` for "Write-In Scatterings" rows. These are the sum of all write-in votes, not a person |
-| `winner` | `True`/`False` only in the 2024 general and the 2026 primary and general, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"** |
+| `winner` | `True`/`False` only in the 2024 general and the 2026 primary and general, books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"**. The 2022 general book also marks winners, but as drawn shapes that this extractor does not read, so `winner` is empty there too |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
 | `total_derived` | `True` for 434 rows where the book prints no Total row (see below) |
@@ -47,9 +47,8 @@ Public Accounts`, `State Treasurer`, `Attorney General`, `Public Service Commiss
 `State Board of Education`, `University Regents`. (Governor and Lieutenant Governor are one ticket in the
 books, so there are no `Lieutenant Governor` rows.)
 
-**Not included:** community college boards, school and Educational Service Unit boards,
-Natural Resources Districts, public power and utility districts, reclamation districts, learning community
-boards, judicial retention (in `judicial_retention.csv`) and
+**Not included:** local boards such as community colleges, Educational Service Units, natural resources districts and public
+power districts (in `local_results.csv`), school boards (not in the books), judicial retention (in `judicial_retention.csv`) and
 ballot measures (statewide measures are in `ballot_measures.csv`). Special elections are not in the archive at all.
 
 ## Coverage
@@ -272,12 +271,12 @@ Governor) were checked by eye against the images but not exhaustively.
   District 12).
 * **University Regents District 4** is headed "Six Year Term" in the primary book and "Four Year Term" in the general
   book. Both are kept as printed, so the two `race_id` values differ in the term.
-* Local contests are not extracted. The ballot measures (Amendment 1, Initiatives 440-442) are in `ballot_measures.csv`,
+* Local boards are in `local_results.csv`. The ballot measures (Amendment 1, Initiatives 440-442) are in `ballot_measures.csv`,
   and judicial retention is in `judicial_retention.csv`.
 * New party labels in the general: `Nebraska Working People` and `America First`.
 * Each book's "Reported Problems" page describes ballot-style errors in local contests (general: ESU 7 District 7 in
   Butler County and the Upper Republican NRD At Large seat in Dundy County; primary: Learning Community Subcouncil 1
-  in Washington County). None is in scope here.
+  in Washington County). They are listed in `local_results.ERRATA.md`.
 
 * **Legal Marijuana NOW primaries:** that party's nomination heading was not recognized, so its 2022 and 2024 primary
   races had an empty `primary_ballot` and `party`. Both are now filled, which changes those rows' `race_id`.
