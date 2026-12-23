@@ -1,0 +1,105 @@
+# Governor, 1920-11-02: transcribed from the page images of pdfs/1920_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1920-11-02
+@office Governor
+@page 3
+@group
+@col Samuel R. McKelvie | Samuel R. McKelvie | Republican
+@col John H. Morehead | John H. Morehead | Democratic
+@col J. D. Graves | J. D. Graves | Prohibition
+@col Arthur G. Wray | Arthur G. Wray | Independent
+@col Write-in | Scattering |
+Adams 3305 1941 70 1642 0
+Antelope 2421 1075 82 1072 0
+Arthur 83 57 6 134 0
+Banner 168 76 12 89 0
+Blaine 256 184 18 70 0
+Boone 1534 1608 84 1270 0
+Box Butte 1310 754 40 327 0
+Boyd 993 645 47 457 0
+Brown 1063 748 60 102 0
+Buffalo 2760 2167 187 2090 0
+Burt 2475 1423 27 247 0
+Butler 1539 2250 51 606 0
+Cass 2331 2322 116 1345 0
+Cedar 2268 1709 52 1170 0
+Chase 685 491 28 270 0
+Cherry 1126 886 58 358 0
+Cheyenne 1094 743 55 614 0
+Clay 2400 1641 116 863 0
+Colfax 1013 1297 39 643 0
+Cuming 1257 1430 45 1282 0
+Custer 2589 1733 180 3887 0
+Dakota 1243 880 43 65 0
+Dawes 1491 1038 47 151 0
+Dawson 1765 1062 118 2344 0
+Deuel 414 362 31 229 0
+Dixon 2066 1149 77 149 0
+Dodge 2869 2453 82 1337 0
+Douglas 18392 17530 450 11640 0
+Dundy 732 367 25 438 0
+Fillmore 1948 1907 41 572 0
+Franklin 1395 1422 60 482 0
+Frontier 974 579 50 982 0
+Furnas 1334 1239 98 1363 0
+Gage 3830 3142 160 1504 0
+Garden 571 635 34 145 0
+Garfield 402 289 21 219 0
+Gosper 248 334 24 782 0
+Grant 169 191 4 20 0
+Greeley 629 1026 40 609 0
+Hall 2515 1735 113 2702 0
+Hamilton 1915 1142 82 1226 0
+Harlan 1108 812 62 946 0
+Hayes 332 253 7 212 0
+Hitchcock 762 676 28 345 0
+Holt 2204 1933 95 652 0
+Hooker 143 138 13 56 0
+Howard 722 1094 42 1135 0
+Jefferson 1888 1870 93 1251 0
+Johnson 1363 1552 46 404 0
+Kearney 1035 1464 55 477 0
+Keith 564 476 28 541 0
+Keya Paha 347 237 11 106 0
+Kimball 702 361 35 180 0
+Knox 2261 1549 66 1361 0
+Lancaster 10336 8203 369 6037 3
+Lincoln 1829 1298 111 2345 0
+Logan 211 143 12 183 0
+Loup 198 117 9 175 0
+McPherson 66 34 3 232 0
+Madison 3163 2055 145 1689 0
+Merrick 1412 1130 170 937 0
+Morrill 1065 683 51 259 0
+Nance 1163 805 35 688 0
+Nemaha 1794 2276 82 308 0
+Nuckolls 1766 1371 63 896 0
+Otoe 2366 2149 101 1017 0
+Pawnee 1666 1611 63 201 0
+Perkins 465 423 21 255 1
+Phelps 1347 809 59 1603 0
+Pierce 1431 852 30 966 0
+Platte 1634 2364 53 1612 0
+Polk 1387 1385 73 881 0
+Red Willow 1399 961 67 917 0
+Richardson 2943 3623 96 532 0
+Rock 520 251 21 71 0
+Saline 1822 3197 47 362 0
+Sarpy 898 1352 44 454 0
+Saunders 2092 2336 87 1644 0
+Scotts Bluff 2333 846 112 1068 0
+Seward 1832 2492 52 823 0
+Sheridan 1203 922 61 418 0
+Sherman 729 638 40 1201 0
+Sioux 419 283 11 246 0
+Stanton 822 651 22 492 0
+Thayer 1847 2490 64 278 0
+Thomas 217 231 20 67 0
+Thurston 1283 1117 33 140 0
+Valley 1027 581 40 1338 0
+Washington 1592 1417 56 618 0
+Wayne 1488 923 30 613 0
+Webster 1556 809 54 1258 0
+Wheeler 165 160 12 260 0
+York 2374 1315 68 2653 0
+TOTAL 152863 130433 6041 88905 4

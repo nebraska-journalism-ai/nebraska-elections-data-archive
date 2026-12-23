@@ -2,14 +2,14 @@
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
 and every known limitation. **All 28 regular elections from 2000 to 2026, and the 2022 special election, are included, but only for statewide,
-federal and legislative offices. From 1916 to 1996 only the general-election vote for President is included.** The coverage section says exactly which, and why.
+federal and legislative offices. Before 2000, only the general-election votes for President (1916-1996) and Governor (1916-1998) are included.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 82,567 rows,
-1,386 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 92,625 rows,
+1,420 races.
 
 | column | meaning |
 |---|---|
@@ -20,7 +20,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `office_as_printed` | the title line the book used |
 | `district` | `District 3`, or empty for statewide offices. Words and leading zeros are normalized ("District Three", "District 03" → `District 3`). For `President`, a district value means the by-congressional-district tabulation |
 | `district_inferred` | `True` where the book prints no district label for a U.S. House race and I assigned the one congressional district whose counties (taken from the labelled House races in the same book) contain all of the race's counties. This affects the 2002 and 2004 primaries and some Democratic and Libertarian House primaries in 2018-2024. Treat these districts as inferred, not printed |
-| `term` | `Two Year Term`, `Four Year Term`, `Six Year Term`, `Remainder of Term` (the 2022 special), or empty when the book doesn't say |
+| `term` | Empty for every election before 2000. `Two Year Term`, `Four Year Term`, `Six Year Term`, `Remainder of Term` (the 2022 special), or empty when the book doesn't say |
 | `primary_ballot` | for primaries, the party whose nomination the race decides (`Republican`, `Democratic`, `Libertarian`, `Nonpartisan`); empty in general elections |
 | `voter_group` | `New residents` for President in 1968-1992 (see "President, 1916-1996"). Otherwise only in the 2000, 2002, 2004, 2008 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2000, 2002 and 2008 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Natural Law voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
 | `is_recount` | `True` for the separate recount table some books print (2022 primary Legislative District 18). Recounts are separate races in this file; don't add them to the original |
@@ -28,10 +28,10 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `jurisdiction_type` | `county` or `race_total` |
 | `partial_county_precincts` | when a county is split between districts the book writes "Sarpy (57 precincts)"; this is that number |
 | `candidate` | candidate name as printed, with the party label and the winner mark removed. Presidential tickets are one candidate ("Donald J. Trump & JD Vance"). For 1916-1996 it is the presidential nominee alone |
-| `party` | the candidate's party as printed (`Republican`, `Democratic`, `Libertarian`, `By Petition`, ...); empty for nonpartisan offices (Legislature, Regents, State Board of Education) and write-ins. **In primaries, where the book prints no per-candidate party, it is set to the `primary_ballot`**. Filled in by me for some presidential elections before 2000 |
+| `party` | the candidate's party as printed (`Republican`, `Democratic`, `Libertarian`, `By Petition`, ...); empty for nonpartisan offices (Legislature, Regents, State Board of Education) and write-ins. **In primaries, where the book prints no per-candidate party, it is set to the `primary_ballot`**. Filled in by me for some elections before 2000 |
 | `candidate_as_printed` | the heading text for that column, kept so you can re-derive the above |
 | `is_write_in` | `True` for "Write-In Scatterings" rows. These are the sum of all write-in votes, not a person |
-| `winner` | `True`/`False` only in the 2022, 2024 and 2026 generals, the 2026 primary, and President in 1972-1992, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"**. The 2022 general was empty in this file until December 2026, because that book draws its marks as shapes instead of typing them |
+| `winner` | `True`/`False` only in the 2022, 2024 and 2026 generals, the 2026 primary, President in 1972-1992 and Governor in 1974-1994, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"**. The 2022 general was empty in this file until December 2026, because that book draws its marks as shapes instead of typing them |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
 | `total_derived` | `True` for 434 rows where the book prints no Total row (see below) |
@@ -55,10 +55,10 @@ under that election.
 
 ## Coverage
 
-Included (every check passes, apart from the seventeen source issues listed below):
+Included (every check passes, apart from the source issues listed below):
 
-The primary and general election of every even year from 2000 to 2026: 28 elections. Also one special election, and President only in the 21
-presidential general elections from 1916 to 1996.
+The primary and general election of every even year from 2000 to 2026: 28 elections. Also one special election, and from the older books only two offices:
+President in the 21 presidential general elections from 1916 to 1996, and Governor in the 34 elections for that office from 1916 to 1998.
 
 ### The special election of June 28, 2022
 
@@ -77,7 +77,7 @@ on the Secretary of State's Previous Elections page, which was checked in Decemb
 
 ## President, 1916-1996
 
-The county vote for President in the 21 presidential general elections from 1916 to 1996. **President is the only office converted
+The county vote for President in the 21 presidential general elections from 1916 to 1996. **President and Governor (next section) are the only offices converted
 from the books before 2000.** All 84 older books (every primary and general from 1916 to 1998) are in `pdfs/`, but their other
 races, their primaries and their other tables are not in any dataset yet.
 
@@ -88,7 +88,7 @@ full totals, filter on `office == "President"` and the date and sum by candidate
 counties that had such voters, so a county missing from that race had none. Books before 1968 and the 1996 book have no such table.
 
 **How the numbers were read.** The books are images, and OCR was not reliable on them. Every county figure was typed by eye from
-enlarged page images into `corrections/president_<year>.txt`, which `extract_president.py` checks and adds to this file. `ocr_derived` is `False`.
+enlarged page images into `corrections/president_<year>.txt`, which `extract_older_books.py` checks and adds to this file. `ocr_derived` is `False`.
 
 **Checks.**
 
@@ -139,6 +139,66 @@ empty for the others and for all new-resident races.
 
 **Scattering.** 1920 prints write-ins as a county column (90 votes, `is_write_in` `True`). Four books only mention a statewide number, which is not in the data: 4 in 1924,
 6 in 1928, 2 in 1932 and 1 in 1948. The 1916 book has scattered votes for individual electors, also left out.
+
+## Governor, 1916-1998
+
+The county vote for Governor in all 34 general elections from 1916 to 1998, typed by eye from enlarged page images into
+`corrections/governor_<year>.txt`. The election was every two years through 1964. The 1966 election was the first for a four-year term.
+The tables print no term, so `term` is empty. `ocr_derived` is `False` for all of these rows.
+
+**Checks.**
+
+* All 93 counties are present in every election. Every column adds up to its printed total in 26 of the 34 elections. In the other
+  eight, ten candidates' columns do not (see "Source inconsistencies"). Those columns were read a second time at higher magnification.
+* The columns that do not add up fall into two groups. In 1918, 1936, 1948 and 1950 the type is legible, and I cannot say whether the book's total or one of its
+  county figures is wrong. In 1918 McKelvie's counties add up to exactly 300 more than his total. Butler (1,552) and Lancaster (6,767) are the likely spots: both are clear in print, but both
+  counties show more votes than their printed total vote, and either would fit it with 300 fewer. In 1920, 1962, 1964 and 1986 some digits in the column are broken or worn, so **a county figure here may be a misreading**. The gaps are 53 and 5
+  votes in 1920, 5 and 16 in 1962, 20 in 1964 and 5 in 1986.
+* **There is almost no independent check by county.** Wikipedia's articles have a usable county table for only two of these elections. For 1978, 79 counties
+  could be compared and all 158 votes agree. For 1970 only seven counties are filled in, and they agree. No other county figures were checked against an outside source.
+* Every candidate's statewide total and party agrees with those articles, which call most petition candidates independents. That excludes J. N. Norton's one vote in 1922, which they fold into other write-ins. That shows the
+  totals were read correctly, but little more, because at least some of the articles cite these same canvass books.
+* A total cannot reveal two counties' rows being swapped, or two errors that cancel out. To look for those, each county was compared with the elections before and after,
+  and, for 1916-1964, with its vote for President in the same book. Rows that stood out in the comparison with President were checked on the page. Most of those that stood out from neighboring elections were
+  checked against the county's printed total vote or explained by a candidate's home county, and the rest on the page.
+* In 21 elections the book also prints a total vote for each county, which is not in the data. In 45 county rows the votes for Governor are higher than that number, as printed. The largest gaps are Custer in 1958
+  (6,223 votes, 4,826 printed), Polk in 1942 (3,164, 2,229), Merrick in 1956 (4,504, 4,028) and Nemaha in 1932 (5,656, 5,306). Eleven of the 45 are in 1918. The book does not explain them.
+
+**Cells changed after the first reading.** In the "solved" group a digit is broken or overprinted, and it was chosen with
+help from another number, so those are the weakest cells here.
+
+| group | cells |
+|---|---|
+| read again on an enlarged image | 1918 McKelvie: Antelope 1,636, Boone 1,663. 1922 Randall: Platte 1,608. 1926 McMullen: Holt 2,855. 1928 Haffner: Nuckolls 19. 1938 Warner: Garfield 724. 1958 Brooks: Dixon 1,618. 1962 Seaton: Dundy 758, Pierce 1,580, Richardson 2,793. 1986 Orr: Kimball 1,213 |
+| solved with help from another number | 1946 Sorrell: Richardson 1,898 (column total). 1958 Brooks: Red Willow 1,866 (column total). 1960 Cooper: Thurston 1,268 (column total). 1920 Wray: Boyd 457 (only the right edge of the 4 is left; 157 would leave the county 375 votes short of the 2,217 ballots listed in the 1922 book). 1986 Boosalis: Pawnee 859 (first read as 659, but that would give Pawnee fewer votes for Governor than for Secretary of State, while most counties have about 6% more). 1964 scattering: Douglas 8 (an 8 and a 9 are printed over each other; column total) |
+| pointed out by Wikipedia's county table, then confirmed on the page | 1978 Thone: Boyd 834 |
+
+**Cells that remain doubtful.**
+
+* 1962 Seaton, Phelps 1,866: the third digit is broken. It was first read as 1,836, and 1,866 leaves only 2 of the county's 3,912 voters without a vote for Governor.
+* 1962 Seaton, Banner 232: most of the last digit is missing. It could be 231 or 233.
+* 1964 Morrison, Dixon 1,967: it could be 1,987, which would make the column add up. It was left as read, because the digit does not clearly show an 8.
+* 1986 Boosalis, Sheridan 609: it could be 605.
+* 1918 McKelvie, Stanton 829: the first digit is worn and could pass for a 6, but 629 would leave the county 229 votes short of its printed total vote of 1,490.
+
+**Names and parties.**
+
+* `party` is not printed for 1920, 1944, 1946, 1948, 1950, 1952, 1954, 1958, 1960, 1962, 1964, 1966 and 1998, or for the two major-party candidates in 1956. I filled it in from
+  the party that nominated each candidate. Arthur G. Wray (1920) is `Independent`, following Wikipedia.
+* The 1916 book heads the two main candidates "D. & P. I." and "Rep. & Prog."; `party` has the first of each.
+* From 1974 on, Governor and Lieutenant Governor were elected together, and `candidate` has both names ("Kay A. Orr & Bill Nichol"). Before that the lieutenant governor was a separate race, which is not in this file.
+* Charles W. Bryan ran as a Democrat in 1922, 1926, 1928, 1930, 1932 and 1942 and by petition in 1938. Ernest W. Chambers (1974) and Ernie Chambers (1994) are the same person. The 1974 book lists
+  him as "By Petition"; Wikipedia calls him a write-in candidate.
+
+**Winner.** The 1974, 1978, 1982, 1986, 1990 and 1994 books mark the winner with asterisks, so `winner` is filled in for those. It is empty for the others. In 1998 the winner's total is in bold type, which this dataset does not capture.
+
+**Write-ins.**
+
+* A "Scattering" or "Write in" column is a `Write-in` row (`is_write_in` `True`).
+* People named in a write-in column have a row of their own with `is_write_in` `False`, as elsewhere in this file: J. N. Norton in 1922 (one vote, in Box Butte County, with no party printed), Mort and Jacqueline Sullivan in 1990 and Ernie Chambers in 1994.
+* The 1994 book has three write-in columns with no names, under one heading. They are added together here. Their totals are 2,262, 2,976 and 313. The county figures for each are in
+  `corrections/governor_1994.txt`.
+* Votes printed only as a statewide number are not in the data: 3 scattered votes in 1916, 1 for James Dahlman in 1922, 3 scattered in 1930, 7 in 1934 and 19 in 1948.
 
 ## How it was built
 
@@ -414,6 +474,16 @@ There is no independent source for this election; OpenElections does not have it
 |---|---|---|
 | 1936 general | President, Franklin D. Roosevelt | county rows sum to 347,445, printed Total is 347,454 (two digits swapped) |
 | 1936 general | President, Alfred M. Landon | county rows sum to 247,731, printed Total is 248,731 |
+| 1918 general | Governor, Samuel R. McKelvie | county rows sum to 121,188, printed Total is 120,888 |
+| 1920 general | Governor, John H. Morehead | county rows sum to 130,380, printed Total is 130,433 |
+| 1920 general | Governor, Arthur G. Wray | county rows sum to 88,900, printed Total is 88,905 |
+| 1936 general | Governor, Dwight Griswold | county rows sum to 257,279, printed Total is 257,267 |
+| 1948 general | Governor, Frank Sorrell | county rows sum to 190,223, printed Total is 190,214 |
+| 1950 general | Governor, Val Peterson | county rows sum to 247,089, printed Total is 247,081 |
+| 1962 general | Governor, Frank B. Morrison | county rows sum to 242,664, printed Total is 242,669 (broken type; a county may be misread) |
+| 1962 general | Governor, Fred A. Seaton | county rows sum to 221,869, printed Total is 221,885 (broken type; a county may be misread) |
+| 1964 general | Governor, Frank B. Morrison | county rows sum to 347,006, printed Total is 347,026 (Dixon may be 1,987, not 1,967) |
+| 1986 general | Governor, Helen Boosalis | county rows sum to 265,151, printed Total is 265,156 (worn type) |
 | 1976 general | President, Jimmy Carter | county rows sum to 233,293, printed Total is 233,287; a handwritten note on the page corrects it to 233,293 |
 | 2016 general | President, District 1, Jill Stein & Ajamu Baraka | county rows sum to 3,375, printed Total is 3,374 |
 | 2016 primary | President, Libertarian, John McAfee | county rows sum to 124, printed Total is 123 |

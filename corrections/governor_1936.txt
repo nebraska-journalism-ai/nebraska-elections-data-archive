@@ -1,0 +1,103 @@
+# Governor, 1936-11-03: transcribed from the page images of pdfs/1936_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1936-11-03
+@office Governor
+@page 4-5
+@group
+@col R. L. Cochran | R. L. Cochran | Democratic
+@col Dwight Griswold | Dwight Griswold | Republican
+@col Peter Mehrens | Peter Mehrens | By Petition
+Adams 5780 4656 77
+Antelope 3144 3263 57
+Arthur 196 339 11
+Banner 289 342 9
+Blaine 318 383 5
+Boone 2926 2975 43
+Box Butte 2137 2369 61
+Boyd 1437 1406 44
+Brown 1177 1391 25
+Buffalo 5481 5214 91
+Burt 3206 2489 32
+Butler 4224 2539 41
+Cass 4642 3791 82
+Cedar 3814 2746 76
+Chase 1366 1138 13
+Cherry 1762 2071 27
+Cheyenne 2763 1575 24
+Clay 2748 3073 51
+Colfax 3123 1839 61
+Cuming 3242 2439 69
+Custer 5415 5598 109
+Dakota 2377 1705 59
+Dawes 2470 2460 37
+Dawson 3855 3614 59
+Deuel 1017 734 22
+Dixon 2562 2132 45
+Dodge 6192 4884 94
+Douglas 72479 30354 1546
+Dundy 1198 1135 14
+Fillmore 3031 2948 26
+Franklin 2123 1938 42
+Frontier 1778 1664 34
+Furnas 2243 3085 33
+Gage 6887 5566 86
+Garden 869 1033 13
+Garfield 622 800 21
+Gosper 949 801 16
+Grant 205 358 10
+Greeley 2047 1383 41
+Hall 6127 5498 85
+Hamilton 2695 2670 29
+Harlan 1835 1911 24
+Hayes 708 738 12
+Hitchcock 1656 1304 8
+Holt 4040 3508 48
+Hooker 146 323 5
+Howard 2832 1484 51
+Jefferson 4426 2991 49
+Johnson 2263 2204 21
+Kearney 1986 1660 26
+Keith 1805 1230 25
+Keya Paha 522 808 12
+Kimball 1067 892 19
+Knox 4225 3148 72
+Lancaster 21950 21299 467
+Lincoln 6272 4232 99
+Logan 425 429 5
+Loup 292 475 8
+McPherson 158 405 8
+Madison 5859 5183 100
+Merrick 2114 2672 38
+Morrill 1721 1594 31
+Nance 1775 1929 22
+Nemaha 3540 2609 31
+Nuckolls 2801 2247 30
+Otoe 4026 4339 49
+Pawnee 2171 2121 28
+Perkins 1263 1114 24
+Phelps 2285 2133 34
+Pierce 1990 2363 59
+Platte 5780 3320 85
+Polk 2536 2174 29
+Red Willow 3417 2112 50
+Richardson 5647 3777 30
+Rock 661 959 10
+Saline 5184 2856 38
+Sarpy 3076 1476 41
+Saunders 5346 4073 74
+Scotts Bluff 4535 5191 144
+Seward 3882 3063 48
+Sheridan 2047 2348 69
+Sherman 2393 1529 57
+Sioux 736 885 16
+Stanton 1547 1524 46
+Thayer 3319 2680 38
+Thomas 345 377 3
+Thurston 2147 1582 43
+Valley 1796 2217 35
+Washington 3319 2250 28
+Wayne 2147 2236 53
+Webster 2130 2142 41
+Wheeler 456 425 9
+York 3897 4340 34
+TOTAL 333412 257267 5746

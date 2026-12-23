@@ -1,0 +1,102 @@
+# Governor, 1944-11-07: transcribed from the page images of pdfs/1944_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1944-11-07
+@office Governor
+@page 2
+@group
+@col Dwight Griswold | Dwight Griswold | Republican
+@col George W. Olsen | George W. Olsen | Democratic
+Adams 8571 2583
+Antelope 4655 940
+Arthur 334 67
+Banner 428 87
+Blaine 456 137
+Boone 3292 966
+Box Butte 3513 996
+Boyd 1712 554
+Brown 1775 439
+Buffalo 7606 2055
+Burt 4125 995
+Butler 3497 1689
+Cass 5823 1701
+Cedar 4191 1052
+Chase 1534 466
+Cherry 2773 801
+Cheyenne 3380 893
+Clay 3787 987
+Colfax 3232 1143
+Cuming 4567 752
+Custer 6732 1943
+Dakota 2247 1161
+Dawes 3121 849
+Dawson 5669 1156
+Deuel 1242 251
+Dixon 2739 924
+Dodge 8635 2099
+Douglas 78321 33026
+Dundy 1464 378
+Fillmore 3787 1176
+Franklin 2275 624
+Frontier 2082 449
+Furnas 3069 796
+Gage 8798 2349
+Garden 1410 310
+Garfield 1031 226
+Gosper 1103 259
+Grant 397 82
+Greeley 1574 804
+Hall 9340 2463
+Hamilton 3477 811
+Harlan 2291 626
+Hayes 906 210
+Hitchcock 1753 582
+Holt 5080 1356
+Hooker 365 55
+Howard 2200 1262
+Jefferson 4917 1312
+Johnson 2926 639
+Kearney 2316 650
+Keith 2133 643
+Keya Paha 875 217
+Kimball 1370 328
+Knox 4569 1457
+Lancaster 33742 10820
+Lincoln 7732 2205
+Logan 533 134
+Loup 567 87
+McPherson 347 71
+Madison 8220 1864
+Merrick 3163 765
+Morrill 1943 663
+Nance 2046 648
+Nemaha 3829 1027
+Nuckolls 3155 973
+Otoe 6248 1408
+Pawnee 2683 707
+Perkins 1612 425
+Phelps 2977 817
+Pierce 3329 692
+Platte 5530 2015
+Polk 3098 763
+Red Willow 3676 1348
+Richardson 5588 1884
+Rock 1167 274
+Saline 4554 2304
+Sarpy 3691 1417
+Saunders 6175 2361
+Scotts Bluff 8145 2331
+Seward 4462 1195
+Sheridan 2929 590
+Sherman 1767 1029
+Sioux 1019 231
+Stanton 1953 545
+Thayer 3988 1009
+Thomas 421 129
+Thurston 2090 860
+Valley 2578 828
+Washington 3749 1117
+Wayne 3244 528
+Webster 2753 724
+Wheeler 521 159
+York 5447 1037
+TOTAL 410136 128760

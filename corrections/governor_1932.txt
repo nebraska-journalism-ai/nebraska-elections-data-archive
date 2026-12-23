@@ -1,0 +1,103 @@
+# Governor, 1932-11-08: transcribed from the page images of pdfs/1932_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1932-11-08
+@office Governor
+@page 2
+@group
+@col Charles W. Bryan | Charles W. Bryan | Democratic
+@col Dwight Griswold | Dwight Griswold | Republican
+@col John M. Paul | John M. Paul | Socialist
+Adams 3992 5599 226
+Antelope 3119 3220 58
+Arthur 364 217 13
+Banner 311 335 4
+Blaine 344 335 7
+Boone 3547 2645 45
+Box Butte 2746 1721 41
+Boyd 1282 1611 29
+Brown 1383 1314 20
+Buffalo 4921 4791 157
+Burt 3311 2240 37
+Butler 3472 2587 34
+Cass 4770 3201 74
+Cedar 3395 3174 48
+Chase 1089 1295 53
+Cherry 2447 2160 41
+Cheyenne 2525 1827 32
+Clay 2571 3445 306
+Colfax 2940 1718 62
+Cuming 3609 1950 33
+Custer 5290 5564 166
+Dakota 2320 1511 30
+Dawes 2078 2432 87
+Dawson 4022 3322 85
+Deuel 1075 646 26
+Dixon 2310 2276 58
+Dodge 5622 4937 88
+Douglas 54584 37242 1102
+Dundy 1143 1114 18
+Fillmore 2961 2882 31
+Franklin 1941 2112 40
+Frontier 1686 1816 34
+Furnas 2345 3041 48
+Gage 5480 5913 134
+Garden 1026 952 20
+Garfield 599 777 29
+Gosper 950 778 18
+Grant 361 275 18
+Greeley 2439 1186 66
+Hall 4902 5067 379
+Hamilton 2486 2681 57
+Harlan 1946 1876 63
+Hayes 734 736 23
+Hitchcock 1264 1665 28
+Holt 4036 3042 25
+Hooker 352 150 4
+Howard 2701 1384 138
+Jefferson 3481 3816 61
+Johnson 1956 2175 28
+Kearney 1832 1695 49
+Keith 1620 1304 32
+Keya Paha 623 688 10
+Kimball 1017 994 40
+Knox 3826 3128 59
+Lancaster 16378 22691 449
+Lincoln 5286 3841 185
+Logan 505 393 12
+Loup 331 353 17
+McPherson 397 255 2
+Madison 5295 5428 85
+Merrick 2300 2312 68
+Morrill 1747 1642 55
+Nance 1778 1837 22
+Nemaha 3235 2395 26
+Nuckolls 2641 2637 48
+Otoe 3891 3983 45
+Pawnee 2467 1617 24
+Perkins 1252 1023 65
+Phelps 2321 2048 38
+Pierce 2048 1997 35
+Platte 5086 3263 101
+Polk 2640 1963 21
+Red Willow 2987 2447 93
+Richardson 5054 3015 41
+Rock 621 811 11
+Saline 4470 3294 47
+Sarpy 2776 1422 58
+Saunders 4350 4556 144
+Scotts Bluff 3862 4996 56
+Seward 3392 3105 38
+Sheridan 2662 2093 68
+Sherman 2140 1484 45
+Sioux 873 808 13
+Stanton 1827 1009 18
+Thayer 2823 2913 42
+Thomas 348 345 14
+Thurston 2333 1453 51
+Valley 1858 2111 42
+Washington 3236 1763 40
+Wayne 2016 2043 53
+Webster 1947 2404 77
+Wheeler 576 296 21
+York 3222 4280 49
+TOTAL 296117 260888 6733

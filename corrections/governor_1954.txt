@@ -1,0 +1,103 @@
+# Governor, 1954-11-02: transcribed from the page images of pdfs/1954_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1954-11-02
+@office Governor
+@page 3
+@group
+@col Victor E. Anderson | Victor E. Anderson | Republican
+@col William Ritchie | William Ritchie | Democratic
+@col Write-in | Scattering |
+Adams 4737 2912 1
+Antelope 2694 1302 0
+Arthur 186 76 0
+Banner 334 200 0
+Blaine 358 212 0
+Boone 2092 1349 0
+Box Butte 1976 1488 0
+Boyd 921 682 0
+Brown 1166 582 0
+Buffalo 4654 2860 0
+Burt 2386 1091 2
+Butler 2263 2349 0
+Cass 3288 2301 0
+Cedar 2393 1580 0
+Chase 1050 628 0
+Cherry 1930 1078 0
+Cheyenne 2174 1601 0
+Clay 2020 1068 0
+Colfax 1911 1209 0
+Cuming 2603 929 0
+Custer 4116 2375 0
+Dakota 1881 1751 0
+Dawes 2119 1273 0
+Dawson 3950 1662 0
+Deuel 945 463 0
+Dixon 1874 1346 0
+Dodge 5351 2747 0
+Douglas 45172 36953 4
+Dundy 986 672 0
+Fillmore 2174 1467 0
+Franklin 1637 978 0
+Frontier 1249 637 0
+Furnas 2046 1112 0
+Gage 4550 2454 0
+Garden 875 444 0
+Garfield 704 298 0
+Gosper 583 322 0
+Grant 243 102 0
+Greeley 739 857 0
+Hall 5739 3734 0
+Hamilton 2022 1185 0
+Harlan 1420 838 0
+Hayes 616 317 0
+Hitchcock 1088 701 0
+Holt 2878 2126 0
+Hooker 260 75 0
+Howard 1094 1442 0
+Jefferson 3038 1657 0
+Johnson 1453 1026 0
+Kearney 1622 1099 0
+Keith 1710 1041 0
+Keya Paha 507 237 0
+Kimball 980 627 0
+Knox 2907 1794 0
+Lancaster 21799 14493 0
+Lincoln 4366 3524 0
+Logan 316 193 0
+Loup 329 198 1
+McPherson 242 91 0
+Madison 5481 2360 0
+Merrick 1956 952 0
+Morrill 1220 879 0
+Nance 1222 744 0
+Nemaha 2172 1199 0
+Nuckolls 1590 1189 0
+Otoe 3742 2113 0
+Pawnee 1476 829 0
+Perkins 908 705 0
+Phelps 2644 1274 0
+Pierce 1774 910 0
+Platte 3879 2736 0
+Polk 1859 1063 0
+Red Willow 2445 1348 0
+Richardson 3670 2083 0
+Rock 654 439 0
+Saline 2303 2932 0
+Sarpy 2314 1961 0
+Saunders 3388 2810 0
+Scotts Bluff 5412 3139 0
+Seward 2478 1699 0
+Sheridan 2061 1072 0
+Sherman 976 1128 0
+Sioux 566 366 0
+Stanton 1475 791 0
+Thayer 2693 1426 0
+Thomas 297 145 0
+Thurston 1235 1063 0
+Valley 1620 983 0
+Washington 2238 1229 0
+Wayne 2208 844 0
+Webster 1683 929 0
+Wheeler 283 262 0
+York 3442 1343 0
+TOTAL 250080 164753 8

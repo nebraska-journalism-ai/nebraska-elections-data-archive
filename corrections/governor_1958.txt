@@ -1,0 +1,103 @@
+# Governor, 1958-11-04: transcribed from the page images of pdfs/1958_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1958-11-04
+@office Governor
+@page 2
+@group
+@col Victor E. Anderson | Victor E. Anderson | Republican
+@col Ralph G. Brooks | Ralph G. Brooks | Democratic
+@col Write-in | Scattering |
+Adams 3778 4008 0
+Antelope 2193 1413 0
+Arthur 209 94 0
+Banner 202 216 0
+Blaine 286 218 0
+Boone 1966 1531 0
+Box Butte 1380 1490 0
+Boyd 853 955 0
+Brown 1117 606 0
+Buffalo 3257 3413 3
+Burt 1685 1463 0
+Butler 1616 2469 0
+Cass 2426 2774 0
+Cedar 2407 2135 0
+Chase 981 839 0
+Cherry 1676 997 0
+Cheyenne 2163 2288 0
+Clay 1401 1350 0
+Colfax 1626 1726 0
+Cuming 2485 1584 0
+Custer 3192 3031 0
+Dakota 1973 1936 0
+Dawes 1761 1503 0
+Dawson 3031 2295 0
+Deuel 853 491 0
+Dixon 1766 1618 0
+Dodge 4110 4229 0
+Douglas 40756 46543 9
+Dundy 715 593 0
+Fillmore 1541 1767 0
+Franklin 1177 1214 0
+Frontier 807 611 0
+Furnas 1491 1337 0
+Gage 4271 3924 0
+Garden 920 548 0
+Garfield 519 386 0
+Gosper 315 297 1
+Grant 355 155 0
+Greeley 543 772 0
+Hall 4865 4579 0
+Hamilton 1537 1320 0
+Harlan 1073 920 0
+Hayes 511 402 0
+Hitchcock 852 851 0
+Holt 2277 1857 0
+Hooker 236 106 0
+Howard 1054 1416 0
+Jefferson 2538 2007 1
+Johnson 1035 1296 0
+Kearney 1173 1308 0
+Keith 1589 1433 0
+Keya Paha 469 255 0
+Kimball 1075 839 0
+Knox 2167 1952 0
+Lancaster 18885 22275 0
+Lincoln 3575 4004 0
+Logan 223 193 0
+Loup 298 255 0
+McPherson 185 107 0
+Madison 5495 3361 0
+Merrick 1397 1255 0
+Morrill 1130 1302 1
+Nance 1023 1033 0
+Nemaha 1783 1674 0
+Nuckolls 1267 1600 0
+Otoe 2789 2813 0
+Pawnee 1135 1032 0
+Perkins 794 780 0
+Phelps 1908 1524 0
+Pierce 1766 1201 0
+Platte 3894 3674 0
+Polk 1264 1155 0
+Red Willow 2202 1866 0
+Richardson 3205 2173 0
+Rock 637 342 0
+Saline 1734 3267 0
+Sarpy 2041 2728 0
+Saunders 2334 3235 0
+Scotts Bluff 3975 6361 2
+Seward 1673 2229 0
+Sheridan 1701 1352 0
+Sherman 817 1219 0
+Sioux 432 518 0
+Stanton 1257 955 0
+Thayer 1824 1749 0
+Thomas 245 184 0
+Thurston 1039 1225 0
+Valley 1406 1196 0
+Washington 1717 1530 0
+Wayne 2003 1087 0
+Webster 1400 1297 0
+Wheeler 234 263 0
+York 2764 1971 0
+TOTAL 209705 211345 17

@@ -28,7 +28,8 @@ NICK = [("dave", "david"), ("bob", "robert"), ("rob", "robert"), ("bill", "willi
         ("al", "albert"), ("al", "alan"), ("ben", "benjamin"), ("sam", "samuel"), ("fred", "frederick"),
         ("ted", "theodore"), ("terry", "terrence"), ("vince", "vincent"), ("liz", "elizabeth"), ("beth", "elizabeth"),
         ("chris", "christopher"), ("nick", "nicholas"), ("jack", "john"), ("jake", "jacob"), ("pete", "peter"),
-        ("phil", "phillip"), ("phil", "philip"), ("gene", "eugene"), ("les", "lester"), ("lou", "louis")]
+        ("phil", "phillip"), ("phil", "philip"), ("gene", "eugene"), ("les", "lester"), ("lou", "louis"),
+        ("ernie", "ernest")]
 CANON = {}
 for a, b in NICK:
     CANON.setdefault(a, b)

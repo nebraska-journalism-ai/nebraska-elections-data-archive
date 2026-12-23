@@ -1,4 +1,4 @@
-# President, 1940-11-05: transcribed from the page images of pdfs/1940_general.pdf (December 2026). Read by extract_president.py.
+# President, 1940-11-05: transcribed from the page images of pdfs/1940_general.pdf (December 2026). Read by extract_older_books.py.
 # @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
 @election 1940-11-05
 @office President and Vice-Pres.

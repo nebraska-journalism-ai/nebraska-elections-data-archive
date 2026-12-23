@@ -1,0 +1,103 @@
+# Governor, 1928-11-06: transcribed from the page images of pdfs/1928_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1928-11-06
+@office Governor
+@page 2
+@group
+@col Arthur J. Weaver | Arthur J. Weaver | Republican
+@col Charles W. Bryan | Charles W. Bryan | Democratic
+@col F. Philip Haffner | F. Phillip Haffner | Socialist
+Adams 6246 3816 42
+Antelope 3623 2636 7
+Arthur 303 231 6
+Banner 459 162 2
+Blaine 390 236 7
+Boone 3351 2676 16
+Box Butte 2739 1505 11
+Boyd 1538 1160 24
+Brown 1647 862 10
+Buffalo 6535 3759 33
+Burt 3450 1801 9
+Butler 2809 3511 18
+Cass 4431 3340 23
+Cedar 3040 3237 12
+Chase 1236 860 9
+Cherry 2537 1518 16
+Cheyenne 2334 1795 13
+Clay 3389 2598 25
+Colfax 1625 2466 22
+Cuming 2340 2632 14
+Custer 7038 3771 40
+Dakota 1409 1831 26
+Dawes 3345 1347 13
+Dawson 4118 2631 12
+Deuel 1065 549 4
+Dixon 2384 2139 5
+Dodge 6236 3963 17
+Douglas 45074 42272 688
+Dundy 1184 824 9
+Fillmore 3062 2672 6
+Franklin 2216 1763 13
+Frontier 2039 1185 12
+Furnas 3312 1811 17
+Gage 7215 4699 52
+Garden 1138 700 10
+Garfield 1006 374 5
+Gosper 799 661 1
+Grant 356 190 4
+Greeley 1309 2213 8
+Hall 6318 3857 22
+Hamilton 3150 2122 10
+Harlan 2159 1621 17
+Hayes 782 566 10
+Hitchcock 1750 943 15
+Holt 3527 3252 19
+Hooker 282 171 2
+Howard 1627 2467 23
+Jefferson 3724 2795 19
+Johnson 2269 1878 8
+Kearney 2039 1519 11
+Keith 1437 1088 9
+Keya Paha 814 387 6
+Kimball 1150 544 9
+Knox 3386 3083 35
+Lancaster 25947 14386 89
+Lincoln 5036 3236 49
+Logan 468 306 4
+Loup 483 203 3
+McPherson 332 140 3
+Madison 6201 3607 21
+Merrick 2886 1756 16
+Morrill 1967 1014 16
+Nance 2089 1507 9
+Nemaha 3408 2258 3
+Nuckolls 2740 2245 19
+Otoe 4606 3375 23
+Pawnee 2477 1910 5
+Perkins 1007 1057 8
+Phelps 2714 1541 6
+Pierce 2337 1721 19
+Platte 3387 4767 26
+Polk 2552 2047 9
+Red Willow 3247 2004 20
+Richardson 5070 3754 25
+Rock 913 400 4
+Saline 3103 4134 17
+Sarpy 1676 2185 11
+Saunders 4746 4324 14
+Scotts Bluff 5774 2229 43
+Seward 3348 2682 11
+Sheridan 2743 1462 20
+Sherman 1482 1880 15
+Sioux 1013 564 8
+Stanton 1288 1220 10
+Thayer 3297 2424 5
+Thomas 325 217 5
+Thurston 1359 1911 17
+Valley 2530 1406 12
+Washington 2452 2144 8
+Wayne 2265 1329 11
+Webster 2577 1673 17
+Wheeler 401 404 10
+York 5275 2529 8
+TOTAL 308262 230640 2095

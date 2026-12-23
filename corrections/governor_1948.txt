@@ -1,0 +1,103 @@
+# Governor, 1948-11-02: transcribed from the page images of pdfs/1948_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints a Scattering total of 19, with no county figures. Left out here and in the CSV.
+@election 1948-11-02
+@office Governor
+@page 3
+@group
+@col Val Peterson | Val Peterson | Republican
+@col Frank Sorrell | Frank Sorrell | Democratic
+Adams 5850 4156
+Antelope 3184 1475
+Arthur 199 128
+Banner 360 154
+Blaine 241 249
+Boone 2484 1456
+Box Butte 2187 2076
+Boyd 1227 791
+Brown 1241 567
+Buffalo 5174 3204
+Burt 3248 1169
+Butler 2064 2526
+Cass 3641 2757
+Cedar 3177 1734
+Chase 1207 558
+Cherry 2228 1218
+Cheyenne 2583 1581
+Clay 2496 1533
+Colfax 2033 1678
+Cuming 3448 1024
+Custer 4659 2793
+Dakota 1793 1748
+Dawes 2578 1173
+Dawson 4726 1902
+Deuel 1066 336
+Dixon 2315 1185
+Dodge 6516 4013
+Douglas 54407 39305
+Dundy 974 551
+Fillmore 2503 1957
+Franklin 1704 1095
+Frontier 1404 691
+Furnas 2322 1314
+Gage 5887 3337
+Garden 907 483
+Garfield 812 386
+Gosper 804 361
+Grant 248 147
+Greeley 977 1046
+Hall 5506 4520
+Hamilton 2436 1498
+Harlan 1602 1063
+Hayes 577 340
+Hitchcock 1268 781
+Holt 3553 2006
+Hooker 229 99
+Howard 1178 1804
+Jefferson 3434 1929
+Johnson 1590 1477
+Kearney 1785 1019
+Keith 1677 954
+Keya Paha 612 290
+Kimball 1074 592
+Knox 3187 2069
+Lancaster 22777 18688
+Lincoln 4694 3661
+Logan 298 169
+Loup 288 244
+McPherson 219 95
+Madison 5795 2796
+Merrick 2201 1062
+Morrill 1693 1010
+Nance 1534 737
+Nemaha 2319 1647
+Nuckolls 2310 1455
+Otoe 3052 3420
+Pawnee 1759 1163
+Perkins 1050 657
+Phelps 2967 1251
+Pierce 2015 1059
+Platte 3819 3129
+Polk 2203 1148
+Red Willow 2932 1782
+Richardson 4118 2910
+Rock 738 481
+Saline 3050 3035
+Sarpy 2845 2045
+Saunders 4090 3355
+Scotts Bluff 5978 3502
+Seward 2997 2102
+Sheridan 2133 1145
+Sherman 1051 1454
+Sioux 688 442
+Stanton 1467 705
+Thayer 2902 1525
+Thomas 350 187
+Thurston 1440 1319
+Valley 1809 1132
+Washington 2833 1344
+Wayne 2572 851
+Webster 1983 1282
+Wheeler 345 240
+York 4223 1696
+TOTAL 286119 190214

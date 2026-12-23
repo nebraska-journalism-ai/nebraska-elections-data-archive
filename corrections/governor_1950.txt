@@ -1,0 +1,103 @@
+# Governor, 1950-11-07: transcribed from the page images of pdfs/1950_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1950-11-07
+@office Governor
+@page 2
+@group
+@col Val Peterson | Val Peterson | Republican
+@col Walter R. Raecke | Walter R. Raecke | Democratic
+@col Write-in | Scattering |
+Adams 4568 3687 0
+Antelope 2735 1809 0
+Arthur 242 64 0
+Banner 274 229 0
+Blaine 296 193 0
+Boone 2303 1838 0
+Box Butte 2278 1517 0
+Boyd 990 1010 0
+Brown 1145 606 0
+Buffalo 4197 3867 0
+Burt 2680 1326 0
+Butler 1886 2478 0
+Cass 3227 2845 0
+Cedar 3091 1718 0
+Chase 1202 700 0
+Cherry 1925 1045 0
+Cheyenne 1857 1387 0
+Clay 1860 1739 0
+Colfax 1551 1702 0
+Cuming 2735 2007 0
+Custer 3513 3483 0
+Dakota 2097 1519 0
+Dawes 2221 1032 0
+Dawson 3780 2646 0
+Deuel 892 512 0
+Dixon 2106 1256 0
+Dodge 4666 4137 0
+Douglas 52403 40355 0
+Dundy 1181 534 0
+Fillmore 1997 1798 0
+Franklin 1618 1160 0
+Frontier 1128 869 0
+Furnas 2068 1439 0
+Gage 4283 3724 0
+Garden 676 590 1
+Garfield 648 356 0
+Gosper 633 333 0
+Grant 305 126 0
+Greeley 919 1040 0
+Hall 4132 5138 0
+Hamilton 1694 1860 0
+Harlan 1165 1389 0
+Hayes 536 417 0
+Hitchcock 1322 852 0
+Holt 3213 2452 0
+Hooker 294 87 0
+Howard 1002 1916 0
+Jefferson 3075 2256 0
+Johnson 1877 1353 0
+Kearney 1476 1302 0
+Keith 1555 1148 0
+Keya Paha 603 235 0
+Kimball 764 956 0
+Knox 3122 1981 0
+Lancaster 17706 18289 0
+Lincoln 4122 3931 0
+Logan 260 188 0
+Loup 292 219 0
+McPherson 229 78 0
+Madison 4853 3409 0
+Merrick 1169 2315 0
+Morrill 1340 1113 0
+Nance 1114 1116 0
+Nemaha 2371 1863 0
+Nuckolls 1857 1474 0
+Otoe 4192 2445 0
+Pawnee 1428 1256 0
+Perkins 914 852 0
+Phelps 2205 1476 0
+Pierce 2042 1321 0
+Platte 3819 2988 0
+Polk 1530 1475 0
+Red Willow 2454 1734 0
+Richardson 3474 2660 0
+Rock 803 449 0
+Saline 2863 3142 0
+Sarpy 2379 2053 0
+Saunders 3003 3671 0
+Scotts Bluff 4595 4632 0
+Seward 2411 2202 0
+Sheridan 1913 1011 0
+Sherman 810 1265 0
+Sioux 660 433 0
+Stanton 1105 895 0
+Thayer 2562 1799 0
+Thomas 402 174 0
+Thurston 1376 1154 0
+Valley 1467 1412 0
+Washington 2270 1552 0
+Wayne 2054 952 0
+Webster 1663 1330 0
+Wheeler 274 289 0
+York 3102 2003 0
+TOTAL 247081 202638 1

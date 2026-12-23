@@ -1,0 +1,103 @@
+# Governor, 1918-11-05: transcribed from the page images of pdfs/1918_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1918-11-05
+@office Governor
+@page 2
+@group
+@col Keith Neville | Keith Neville | Democratic
+@col Samuel R. McKelvie | Samuel R. McKelvie | Republican
+@col J. D. Graves | J. D. Graves | Prohibition
+Adams 1598 2470 46
+Antelope 1109 1636 59
+Arthur 162 84 6
+Banner 114 183 12
+Blaine 185 183 5
+Boone 1102 1663 39
+Box Butte 466 606 25
+Boyd 589 818 23
+Brown 535 549 35
+Buffalo 1821 2276 56
+Burt 1020 1454 21
+Butler 1624 1552 0
+Cass 1689 2191 49
+Cedar 1285 1584 75
+Chase 433 473 25
+Cherry 992 870 26
+Cheyenne 734 780 28
+Clay 1252 2029 37
+Colfax 1038 949 12
+Cuming 845 1661 38
+Custer 2245 2920 177
+Dakota 712 578 39
+Dawes 593 775 18
+Dawson 1409 1542 70
+Deuel 296 364 11
+Dixon 944 1162 72
+Dodge 1933 2227 55
+Douglas 12387 9509 266
+Dundy 358 548 20
+Fillmore 1235 1730 27
+Franklin 827 1157 24
+Frontier 631 982 24
+Furnas 1081 1437 48
+Gage 1983 3256 81
+Garden 488 389 13
+Garfield 260 317 12
+Gosper 373 496 20
+Grant 121 91 2
+Greeley 979 631 19
+Hall 1397 2448 64
+Hamilton 1136 1646 26
+Harlan 785 1041 30
+Hayes 215 279 7
+Hitchcock 487 642 8
+Holt 1401 1699 47
+Hooker 166 106 4
+Howard 1081 882 37
+Jefferson 1107 1992 52
+Johnson 776 1442 19
+Kearney 983 1016 23
+Keith 481 472 8
+Keya Paha 310 278 25
+Kimball 279 372 7
+Knox 1473 1645 50
+Lancaster 4496 6767 185
+Lincoln 1584 1432 74
+Logan 223 165 12
+Loup 137 168 10
+McPherson 96 130 3
+Madison 1363 2181 63
+Merrick 900 1205 37
+Morrill 552 566 35
+Nance 716 1000 25
+Nemaha 1217 1510 36
+Nuckolls 1136 1467 30
+Otoe 1515 2057 37
+Pawnee 875 1258 22
+Perkins 388 301 11
+Phelps 889 1316 70
+Pierce 707 1205 31
+Platte 1690 1762 36
+Polk 967 1316 39
+Red Willow 844 1215 42
+Richardson 1661 2189 45
+Rock 319 424 11
+Saline 1905 1681 22
+Sarpy 860 1005 22
+Saunders 1792 2363 40
+Scotts Bluff 696 1155 38
+Seward 1137 2235 28
+Sheridan 780 734 26
+Sherman 736 775 34
+Sioux 370 368 16
+Stanton 600 829 32
+Thayer 1087 1758 41
+Thomas 196 142 7
+Thurston 1040 791 43
+Valley 718 1086 43
+Washington 1258 1272 26
+Wayne 653 1160 28
+Webster 839 1520 24
+Wheeler 214 198 15
+York 1205 2400 48
+TOTAL 97886 120888 3409

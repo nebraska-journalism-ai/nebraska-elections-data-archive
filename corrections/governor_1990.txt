@@ -1,0 +1,104 @@
+# Governor, 1990-11-06: transcribed from the page images of pdfs/1990_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1990-11-06
+@office Governor, Lt Governor
+@page 6
+@group
+@col Kay A. Orr & Jack Maddux | Kay A Orr/Jack Maddux | Republican
+@col Ben Nelson & Maxine Moul | Ben Nelson/Maxine Moul | Democratic*
+@col Mort Sullivan & Jacqueline A. Sullivan | Mort Sullivan/Jacqueline A Sullivan (Write in) | Write-In
+@col Write-in | Write in |
+Adams 5344 5227 28 133
+Antelope 1920 1373 0 0
+Arthur 146 46 0 0
+Banner 302 140 5 0
+Blaine 277 141 2 0
+Boone 1487 1221 28 0
+Box Butte 2305 2568 13 0
+Boyd 702 1012 0 0
+Brown 1029 628 27 0
+Buffalo 7234 6803 60 0
+Burt 1497 1933 3 4
+Butler 1364 2039 0 0
+Cass 3059 4446 15 87
+Cedar 1818 2225 0 0
+Chase 1076 857 17 0
+Cherry 1622 868 13 0
+Cheyenne 2144 1358 41 0
+Clay 1673 1554 22 0
+Colfax 1664 1931 14 7
+Cuming 2291 1468 0 6
+Custer 2732 1909 24 0
+Dakota 1784 2771 2 13
+Dawes 1747 1662 0 1
+Dawson 4131 2800 2 0
+Deuel 529 381 14 0
+Dixon 1366 1281 8 0
+Dodge 6046 7098 13 92
+Douglas 75722 75114 229 817
+Dundy 593 574 0 0
+Fillmore 1476 1541 0 0
+Franklin 811 1043 26 0
+Frontier 816 539 1 0
+Furnas 1204 1179 18 0
+Gage 3877 4799 61 0
+Garden 751 556 3 0
+Garfield 500 345 16 0
+Gosper 457 399 0 0
+Grant 239 130 1 0
+Greeley 495 600 6 0
+Hall 8193 8306 40 128
+Hamilton 2201 1598 10 0
+Harlan 1034 1123 26 0
+Hayes 299 227 0 2
+Hitchcock 661 808 11 0
+Holt 2443 2216 51 0
+Hooker 285 155 0 0
+Howard 1059 1302 17 0
+Jefferson 1793 2244 52 12
+Johnson 852 1345 25 9
+Kearney 1449 1363 27 12
+Keith 2024 1306 16 1
+Keya Paha 399 192 10 0
+Kimball 958 581 15 0
+Knox 1875 1920 1 0
+Lancaster 34692 45074 166 1570
+Lincoln 6533 6103 8 17
+Logan 280 172 0 0
+Loup 171 135 5 1
+McPherson 199 69 1 0
+Madison 6203 3842 12 15
+Merrick 1727 1301 7 0
+Morrill 1250 1013 41 2
+Nance 778 953 4 0
+Nemaha 1662 2028 41 12
+Nuckolls 1064 1542 35 12
+Otoe 2686 3142 42 0
+Pawnee 682 1025 17 0
+Perkins 779 666 6 0
+Phelps 2392 1702 36 0
+Pierce 1689 1347 0 7
+Platte 6020 4398 14 21
+Polk 1355 1166 11 31
+Red Willow 1895 2608 19 1
+Richardson 1879 2429 37 0
+Rock 498 301 38 0
+Saline 1559 3372 34 32
+Sarpy 13695 13351 17 0
+Saunders 3195 4480 24 0
+Scotts Bluff 6743 4876 7 0
+Seward 2531 3211 19 37
+Sheridan 1694 846 41 0
+Sherman 639 973 12 0
+Sioux 395 271 2 0
+Stanton 1023 1028 7 0
+Thayer 1365 1652 80 0
+Thomas 263 139 0 0
+Thurston 764 1228 0 36
+Valley 1090 963 13 0
+Washington 3276 3158 19 15
+Wayne 1974 1298 1 0
+Webster 812 1228 31 0
+Wheeler 239 185 5 0
+York 3295 2251 22 10
+TOTAL 288741 292771 1887 3143

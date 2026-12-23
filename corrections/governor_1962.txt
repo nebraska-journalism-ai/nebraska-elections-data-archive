@@ -1,0 +1,103 @@
+# Governor, 1962-11-06: transcribed from the page images of pdfs/1962_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1962-11-06
+@office Governor
+@page 4
+@group
+@col Frank B. Morrison | Frank B. Morrison | Democratic
+@col Fred A. Seaton | Fred A. Seaton | Republican
+@col Write-in | Scattering |
+Adams 4709 5094 2
+Antelope 1805 2008 0
+Arthur 162 154 0
+Banner 231 232 0
+Blaine 241 247 0
+Boone 1754 1560 0
+Box Butte 1922 1993 0
+Boyd 984 818 0
+Brown 920 1076 0
+Buffalo 3940 4108 0
+Burt 1596 1909 0
+Butler 2757 1533 0
+Cass 3164 2635 0
+Cedar 2695 1736 0
+Chase 977 938 0
+Cherry 1213 1486 0
+Cheyenne 2451 2149 0
+Clay 1602 1482 0
+Colfax 2053 1506 0
+Cuming 1844 2084 0
+Custer 3030 3185 0
+Dakota 2184 1932 0
+Dawes 1660 1938 0
+Dawson 2641 3201 0
+Deuel 607 917 0
+Dixon 1635 1554 0
+Dodge 4552 5893 0
+Douglas 57992 46121 10
+Dundy 615 758 0
+Fillmore 1851 1770 0
+Franklin 1175 1090 0
+Frontier 867 712 0
+Furnas 1361 1485 0
+Gage 4412 3563 0
+Garden 636 887 0
+Garfield 377 523 0
+Gosper 511 441 0
+Grant 206 343 0
+Greeley 1204 518 0
+Hall 5692 5684 0
+Hamilton 1417 1706 0
+Harlan 1098 1037 0
+Hayes 399 480 0
+Hitchcock 830 923 0
+Holt 2483 2482 1
+Hooker 136 283 0
+Howard 1542 934 0
+Jefferson 2128 2126 0
+Johnson 1469 1413 0
+Kearney 1570 1244 0
+Keith 1718 1665 0
+Keya Paha 343 372 0
+Kimball 1113 1126 0
+Knox 2282 2109 0
+Lancaster 24108 20218 15
+Lincoln 4887 3972 0
+Logan 240 258 0
+Loup 260 299 0
+McPherson 93 166 0
+Madison 3697 4813 0
+Merrick 1426 1603 0
+Morrill 1115 1102 0
+Nance 1118 906 0
+Nemaha 1840 1926 0
+Nuckolls 1729 1332 0
+Otoe 2510 3739 1
+Pawnee 1088 1050 0
+Perkins 863 810 0
+Phelps 2044 1866 0
+Pierce 1559 1580 0
+Platte 3697 3399 0
+Polk 1420 1276 0
+Red Willow 2122 1952 0
+Richardson 3071 2793 0
+Rock 465 706 0
+Saline 3100 1454 0
+Sarpy 4020 2826 0
+Saunders 3186 2785 0
+Scotts Bluff 5699 5180 1
+Seward 2389 1846 0
+Sheridan 1155 2114 0
+Sherman 1437 823 0
+Sioux 465 484 1
+Stanton 851 887 0
+Thayer 1881 1934 0
+Thomas 175 247 0
+Thurston 1357 836 0
+Valley 1400 1225 0
+Washington 2032 1999 0
+Wayne 1196 1845 0
+Webster 1470 1321 0
+Wheeler 308 274 0
+York 2435 2860 0
+TOTAL 242669 221885 31

@@ -102,12 +102,13 @@ the number of check marks. The ERRATA lists every check.
 The June 2022 special election in Congressional District 1 has a book of its own with three small tables. `extract_special.py` reads
 them with `pdftotext`, checks them, and hands the rows to the registration, voting-by-method and race extractors.
 
-## President, 1916-1996
+## President and Governor before 2000
 
-The books before 2000 are images, many with worn or blotted type, and OCR misread too much of them. The presidential tables were typed by eye from
-enlarged page images into `corrections/president_<year>.txt`. `extract_president.py` checks that all 93 counties are there and that every column adds up to its printed
-total, then hands the rows to `extract_races.py`. The county votes were also compared with the tables in Wikipedia's articles, which led to 31 cells
-being re-read. The ERRATA lists them.
+The books before 2000 are images, many with worn or blotted type, and OCR misread too much of them. The tables for President and Governor were typed by eye from
+enlarged page images into `corrections/president_<year>.txt` and `corrections/governor_<year>.txt`. `extract_older_books.py` checks that all 93 counties are there and that every column adds up to its printed
+total, then hands the rows to `extract_races.py`. The presidential county votes were also compared with the tables in Wikipedia's articles, which led to 31 cells
+being re-read. For Governor, Wikipedia has a usable county table only for 1978 (and seven counties in 1970), so columns that did not add up were read a second time at 600 dpi, and
+counties were compared with neighboring elections, with the vote for President, and with the printed total vote where there is one. The ERRATA lists every cell that changed and every column that still does not add up.
 
 ## Scanned PDFs
 

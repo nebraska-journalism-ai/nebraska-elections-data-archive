@@ -1,0 +1,103 @@
+# Governor, 1982-11-02: transcribed from the page images of pdfs/1982_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1982-11-02
+@office Governor & Lieutenant Governor
+@page 5
+@group
+@col Charles Thone & Roland A. Luedtke | Charles Thone/Roland A Luedtke | Republican
+@col Bob Kerrey & Don McGinley | Bob Kerrey/Don McGinley | Democratic*
+@col Write-in | Write in |
+Adams 5085 5783 0
+Antelope 2290 1551 2
+Arthur 190 70 0
+Banner 200 306 0
+Blaine 331 168 1
+Boone 1742 1526 0
+Box Butte 2419 1908 5
+Boyd 1019 641 0
+Brown 1254 684 0
+Buffalo 5633 6126 6
+Burt 1971 1471 0
+Butler 1643 1996 0
+Cass 3268 3946 6
+Cedar 2596 1613 0
+Chase 1053 740 0
+Cherry 1850 1033 0
+Cheyenne 1919 1479 0
+Clay 1736 1630 0
+Colfax 2264 1777 1
+Cuming 2581 1348 0
+Custer 3064 2152 0
+Dakota 2128 2442 0
+Dawes 1912 1623 0
+Dawson 4244 3020 0
+Deuel 779 400 0
+Dixon 1637 1148 0
+Dodge 6026 5733 7
+Douglas 60181 71157 123
+Dundy 673 443 3
+Fillmore 1574 1946 0
+Franklin 1132 1095 0
+Frontier 865 581 2
+Furnas 1553 1135 0
+Gage 3931 4503 2
+Garden 732 498 0
+Garfield 617 387 0
+Gosper 434 507 1
+Grant 307 130 0
+Greeley 585 807 0
+Hall 7476 7443 3
+Hamilton 2246 1846 0
+Harlan 1131 1062 1
+Hayes 387 256 0
+Hitchcock 927 666 0
+Holt 3386 1737 0
+Hooker 359 163 0
+Howard 1299 1432 0
+Jefferson 2077 2154 6
+Johnson 1198 1264 0
+Kearney 1560 1772 0
+Keith 2149 1335 1
+Keya Paha 440 233 0
+Kimball 1026 755 1
+Knox 2465 1701 0
+Lancaster 27269 42245 42
+Lincoln 5799 6616 11
+Logan 317 169 1
+Loup 249 206 0
+McPherson 249 118 0
+Madison 5387 4194 0
+Merrick 1752 1569 0
+Morrill 1144 1153 2
+Nance 908 938 0
+Nemaha 1785 1683 0
+Nuckolls 1417 1517 1
+Otoe 2957 3030 2
+Pawnee 913 912 0
+Perkins 1002 687 1
+Phelps 2213 1699 0
+Pierce 1808 1219 0
+Platte 6102 4426 8
+Polk 1360 1309 0
+Red Willow 2393 1764 0
+Richardson 2540 2320 0
+Rock 636 418 0
+Saline 1880 3326 0
+Sarpy 9136 9798 13
+Saunders 3413 3871 3
+Scotts Bluff 4866 5284 2
+Seward 2686 3073 1
+Sheridan 1629 979 0
+Sherman 824 1130 2
+Sioux 498 334 0
+Stanton 1318 942 2
+Thayer 1801 1577 0
+Thomas 316 178 0
+Thurston 1087 1157 0
+Valley 1312 1153 0
+Washington 2995 2427 0
+Wayne 1931 1264 0
+Webster 1116 1167 0
+Wheeler 325 211 1
+York 3326 2051 0
+TOTAL 270203 277436 263
