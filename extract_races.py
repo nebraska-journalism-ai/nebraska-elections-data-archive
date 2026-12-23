@@ -6,7 +6,7 @@ See data/race_results.ERRATA.md.
 
 Scope: President, U.S. Senate, U.S. House, Governor, Lt. Governor, Secretary of State, Auditor, Treasurer,
 Attorney General, Public Service Commission, Legislature, State Board of Education, University Regents.
-Judicial retention and ballot measures have their own extractors. Local contests are out of scope for now.
+Judicial retention and ballot measures have their own extractors. Local boards are in extract_local.py.
 
 How it works (see docs/METHODOLOGY.md): race_blocks.py finds each table on a page from its grid lines;
 this module groups tables into races (a headerless table continues the previous one; so does a table with the

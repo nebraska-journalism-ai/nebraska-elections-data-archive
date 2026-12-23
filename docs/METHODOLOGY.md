@@ -83,6 +83,16 @@ show that a judge was filed under the wrong heading, so the script also checks t
 have the same counties. The scanned books were transcribed by hand. As with ballot measures, nothing is written if a total
 or the ballots-cast check fails, apart from the errors in the 2012 book listed in the ERRATA.
 
+## Local boards
+
+`extract_local.py` reads the 23 books with a text layer. A county name followed by numbers is a row, and rows stacked in one
+place are a table. The box above the rows gives the candidates, the label above it gives the seat, and the heading above that
+gives the board. The 2016 and 2018 generals run down the left column of a page and then the right; the other books are read
+across. In the 2022 general the winners' check marks are drawn shapes, not characters, and are read from their position.
+
+Totals cannot catch a table filed under the wrong seat, so seats are also compared across years, with the primary, and with
+the number of check marks. The ERRATA lists every check.
+
 ## Scanned PDFs
 
 The 2000 primary and general, 2002 general, and 2006 primary and general books are images. For each:
