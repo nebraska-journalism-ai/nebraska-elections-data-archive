@@ -223,15 +223,15 @@ one in 1934, one in 1952 and two in 1954. `ocr_derived` is `False` for all of th
 **Checks.**
 
 * All 93 counties are present in every contest. Every column adds up to its printed total in 23 of the 32 contests. In the other nine, 13 columns do not (see
-  "Source inconsistencies"). Those columns were read a second time at higher magnification.
+  "Source inconsistencies"). Those columns were read a second time at higher magnification, except 1960 Conrad: there the counties add up to a corrected total written on the page by hand.
 * In 1918, 1922, 1942, 1952 (two-year term) and 1960 the type is legible, and the difference seems to be in the book. In 1928, 1936 and 1988 the type is broken, blotted or smudged,
   so **a county figure in those columns may be a misreading** (details below). 1976 is a special case (also below).
 * **There is almost no independent check by county.** Of Wikipedia's articles on these elections, only the one for 1970 has a full county table. All 93 counties agree with it.
 * Statewide totals were compared with the same articles, candidate by candidate: 93 of 103 agree. Of the other ten, 1924 John J. Thomas is 165,370 in the book and 164,370 there;
-  1942 Foster May is 83,763 in the book and 108,391 there; 1960 Robert B. Conrad has the corrected total there (245,837); 1976 John Y. McCollister has the table's total there (279,284).
-  The remaining six are write-in votes that the articles leave out, or combine into one number. This says little about the county figures, and at least some of the articles cite these same books.
+  1942 Foster May is 83,763 in the book and 108,391 there (that is Terry Carpenter's total from 1936); 1960 Robert B. Conrad has the corrected total there (245,837); 1976 John Y. McCollister has the table's total there (279,284).
+  The remaining six are write-in votes that the articles leave out, or combine into one number. This says little about the county figures, and most of the articles cite these same books.
 * A total cannot reveal two counties' rows being swapped, or two errors that cancel out. To look for those, each county's votes were compared with its votes for Governor or President in the same
-  book. These stood out, were checked on the page, and are as printed: Garfield in 1924 (672 votes for Senate, 1,225 for Governor), McPherson in the 1952 two-year race (198, 406),
+  book. The largest gaps were checked on the page and are as printed: Garfield in 1924 (672 votes for Senate, 1,225 for Governor), McPherson in the 1952 two-year race (198, 406),
   Hooker in 1960 (311, 498), Sioux in the 1954 race for the term to 1959 (721, 932), and Lancaster and Thomas in 1984 (68,921 for Senate and 81,975 for President; 478 and 374).
 * In 14 contests the county votes were also compared with the total vote the book prints for each county. In 17 county rows the Senate votes are higher, as printed: Adams, Boone, Kimball, Nemaha and Pierce in 1918;
   Dawes, Deuel, Fillmore, Gage, Hamilton, Nuckolls and Polk in 1942; Harlan in 1946; Custer in 1958 and 1966; and Greeley and Keith in 1970. The largest gaps are
@@ -245,8 +245,16 @@ presidential page of that book. That method got 94 percent of the digits on the 
 | changed because the shapes clearly fit another digit better | Karnes: Deuel 661, Garden 859, Greeley 589. Kerrey: Adams 6,841. Chambers: Box Butte 49, Brown 18, Deuel 14, Kearney 28, Richardson 44 |
 | too close to call by shape; chosen with help from the column total | Karnes: Antelope 2,056, Dodge 5,268 |
 
-Karnes's column therefore adds up partly because two cells were chosen that way, so its total is not proof that every county is right. Kerrey's column is 19 votes under its total and Chambers's is 9 over. At
-least one cell in each is probably still misread, most likely by a few votes, and I could not tell which. Do not rely on small differences between counties for Chambers, whose county votes are often under 50.
+Karnes's column therefore adds up partly because two cells were chosen that way, so its total is not proof that every county is right. Kerrey's column is 19 votes under its total and Chambers's is 9 over. Some
+cells in each are probably misread. In these cells the shapes slightly favored another digit, but too weakly to change what I had read (a margin under 15, against 25 or more for the first group above):
+
+| candidate | stored, and what the shapes slightly favored |
+|---|---|
+| Karnes | Dixon 1,503 (1,502), Pawnee 623 (622), Red Willow 2,536 (2,636), Rock 658 (656), Thomas 325 (326) |
+| Kerrey | Cass 5,473 (5,472), Custer 2,268 (2,266), Franklin 1,176 (1,175) |
+| Chambers | Burt 35 (36), Butler 48 (46), Logan 5 (6), Pierce 19 (18), Sheridan 26 (28), Stanton 28 (25) |
+
+Kerrey's vote in Furnas County (1,369) could also be 1,389, which would close most of that gap. Do not rely on small differences between counties for Chambers, whose county votes are often under 50.
 
 **1936: blotted type.** Norris's column adds up to 73 more than its printed total. The least certain cells are Nance 1,360, Pawnee 1,845, Sioux 397, Stanton 1,205, Thayer 2,829, Thomas 246,
 Thurston 1,787, Valley 1,542 and Wheeler 320. Sioux may be 307 and Thurston 1,707. They were left as read.
@@ -274,7 +282,7 @@ Thurston 1,787, Valley 1,542 and Wheeler 320. Sioux may be 307 and Thurston 1,70
 * George W. Norris ran as a Republican in 1918, 1924 and 1930, by petition in 1936 and as an independent in 1942.
 * `candidate` is Hazel Abel where the 1954 book prints "Mrs. George P. Abel".
 
-**Winner.** The 1972, 1976, 1978, 1982, 1984, 1988, 1990 and 1994 books mark the winner with asterisks, so `winner` is filled in for those. It is empty for the others.
+**Winner.** The 1972, 1976, 1978, 1982, 1984, 1988, 1990 and 1994 books mark the winner with asterisks, so `winner` is filled in for those. It is empty for the others. No total is clearly marked in the 1996 book.
 
 **Write-ins.**
 
@@ -604,9 +612,9 @@ There is no independent source for this election; OpenElections does not have it
   never read. Two later checks narrow this. The build now fails if a text-layer book prints a number on a county row
   that lands in no table, or if a county name is not one of the 93. And in December 2026 the county votes were compared
   with OpenElections' separately collected Nebraska files (the 2006-2020 general elections and the 2016 primary, for the
-  offices those files carry), matched on surname, office and district: 10,936 county votes agree and 16 do not. All 16
+  offices those files carry), matched on surname, office and district: 10,936 county votes agree and 17 do not. All 17
   were looked up in the canvass books, and this file matches the book each time. `check_openelections.py` repeats the
-  comparison and lists the 16. Elections outside that list have not had an independent check. Before that, I checked names on the
+  comparison and lists the 17. Elections outside that list have not had an independent check. Before that, I checked names on the
   2024 general (where the winner mark must be on the top vote-getter: all 44 races) and the 2026 general (all 42) and spot-checked other
   years against the PDFs, but I did not hand-verify every name.
 * **Completeness is checked by census, not proof.** I tabulated races per office per election and looked for
