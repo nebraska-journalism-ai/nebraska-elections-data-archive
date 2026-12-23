@@ -58,8 +58,8 @@ under that election.
 Included (every check passes, apart from the source issues listed below):
 
 The primary and general election of every even year from 2000 to 2026: 28 elections. Also one special election, and from the older books only four offices:
-President in the 21 presidential general elections from 1916 to 1996, Governor in the 34 elections for that office from 1916 to 1998, and U.S. Senate in 32 contests
-at 28 general elections from 1916 to 1996.
+President in the 21 presidential general elections from 1916 to 1996, Governor in the 34 elections for that office from 1916 to 1998, U.S. Senate in 32 contests
+at 28 general elections from 1916 to 1996, and U.S. House in 172 contests at the 42 general elections from 1916 to 1998.
 
 ### The special election of June 28, 2022
 
@@ -296,7 +296,7 @@ Thurston 1,787, Valley 1,542 and Wheeler 320. Sioux may be 307 and Thurston 1,70
 The county vote for U.S. House in every district at the general elections from 1916 to 1998, typed by eye from enlarged page images into `corrections/house_<year>.txt`:
 172 contests, 170 of them regular and two in 1922 (Districts 1 and 6) to finish a term. `ocr_derived` is `False` for all of these rows.
 
-**Districts change.** Nebraska had six districts through 1930, five in 1932-1940, four in 1942-1960 and three from 1962. The lines moved at other times too, so "District 3" is not the same place in different years.
+**Districts change.** Nebraska had six districts through 1930, five in 1932-1940, four in 1942-1960 and three from 1962. The lines also moved in 1968, 1982 and 1992, so "District 3" is not the same place in different years.
 The counties listed for a race are the district. In 1982-1998 Cass County is split between Districts 1 and 2 and has a row in each, holding only that part's votes. The tables do not say how many precincts are in each part, so `partial_county_precincts` is empty.
 
 **Terms.** The two 1922 contests to finish a term have `term` `To Fill Vacancy` and were held on the same day as the regular ones, so filter on `race_id` or `term`. In 1990 and 1994 `term` is `Two Year Term` (printed "2 YR", "2 YR TERM"). It is empty for the others.
