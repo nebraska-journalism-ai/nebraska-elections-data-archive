@@ -111,8 +111,9 @@ Race results are also compared with [OpenElections](https://github.com/openelect
 collected Nebraska results separately from precinct and county data files. For the general elections from 2006 to 2020 and
 the 2016 primary, 10,936 county votes agree. Seventeen don't, and in each the canvass book has our number. Run
 `python3 check_openelections.py` after any change to the race results; it fails if anything new disagrees. The other
-elections from 2000 on have no independent source to check against yet. The votes before 2000 were typed from page images. Those for President were
-and compared with Wikipedia's county tables, a weaker check that the ERRATA describes.
+elections from 2000 on have no independent source to check against yet. The votes before 2000 were typed from page images. The presidential
+votes were compared with Wikipedia's county tables, a weaker check that the ERRATA describes. The votes for Governor have almost no outside check by county, because
+Wikipedia has a usable table only for 1978 and seven counties in 1970.
 
 Where the state's own tables disagree with themselves, the value is **kept as printed** and the
 discrepancy is documented. There are two deliberate exceptions. A printed −258 early-voting count in Kimball

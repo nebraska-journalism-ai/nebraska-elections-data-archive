@@ -148,17 +148,19 @@ The tables print no term, so `term` is empty. `ocr_derived` is `False` for all o
 
 **Checks.**
 
-* All 93 counties are present in every election. Every column adds up to its printed total in 27 of the 34 elections. In the other
-  seven, ten candidates' columns do not (see "Source inconsistencies"). Those columns were read a second time at higher magnification.
+* All 93 counties are present in every election. Every column adds up to its printed total in 26 of the 34 elections. In the other
+  eight, ten candidates' columns do not (see "Source inconsistencies"). Those columns were read a second time at higher magnification.
 * The columns that do not add up fall into two groups. In 1918, 1936, 1948 and 1950 the type is legible, and I cannot say whether the book's total or one of its
-  county figures is wrong. In 1920, 1962, 1964 and 1986 some digits in the column are broken or worn, so **a county figure here may be a misreading**. The gaps are 53 and 5
+  county figures is wrong. In 1918 McKelvie's counties add up to exactly 300 more than his total. Butler (1,552) and Lancaster (6,767) are the likely spots: both are clear in print, but both
+  counties show more votes than their printed total vote, and either would fit it with 300 fewer. In 1920, 1962, 1964 and 1986 some digits in the column are broken or worn, so **a county figure here may be a misreading**. The gaps are 53 and 5
   votes in 1920, 5 and 16 in 1962, 20 in 1964 and 5 in 1986.
 * **There is almost no independent check by county.** Wikipedia's articles have a usable county table for only two of these elections. For 1978, 79 counties
   could be compared and all 158 votes agree. For 1970 only seven counties are filled in, and they agree. No other county figures were checked against an outside source.
 * Every candidate's statewide total and party agrees with those articles, which call most petition candidates independents. That excludes J. N. Norton's one vote in 1922, which they fold into other write-ins. That shows the
   totals were read correctly, but little more, because at least some of the articles cite these same canvass books.
 * A total cannot reveal two counties' rows being swapped, or two errors that cancel out. To look for those, each county was compared with the elections before and after,
-  and, for 1916-1964, with its vote for President in the same book. The rows that stood out were checked on the page.
+  and, for 1916-1964, with its vote for President in the same book. Rows that stood out in the comparison with President were checked on the page. Most of those that stood out from neighboring elections were
+  checked against the county's printed total vote or explained by a candidate's home county, and the rest on the page.
 * In 21 elections the book also prints a total vote for each county, which is not in the data. In 45 county rows the votes for Governor are higher than that number, as printed. The largest gaps are Custer in 1958
   (6,223 votes, 4,826 printed), Polk in 1942 (3,164, 2,229), Merrick in 1956 (4,504, 4,028) and Nemaha in 1932 (5,656, 5,306). Eleven of the 45 are in 1918. The book does not explain them.
 
@@ -171,13 +173,18 @@ help from another number, so those are the weakest cells here.
 | solved with help from another number | 1946 Sorrell: Richardson 1,898 (column total). 1958 Brooks: Red Willow 1,866 (column total). 1960 Cooper: Thurston 1,268 (column total). 1920 Wray: Boyd 457 (only the right edge of the 4 is left; 157 would leave the county 375 votes short of the 2,217 ballots listed in the 1922 book). 1986 Boosalis: Pawnee 859 (first read as 659, but that would give Pawnee fewer votes for Governor than for Secretary of State, while most counties have about 6% more). 1964 scattering: Douglas 8 (an 8 and a 9 are printed over each other; column total) |
 | pointed out by Wikipedia's county table, then confirmed on the page | 1978 Thone: Boyd 834 |
 
-Two cells remain doubtful. Seaton's vote in Phelps County in 1962 (1,866) has a broken third digit that could be another number. Morrison's in Dixon County in
-1964 (1,967) could be 1,987, which would make that column add up. It was left as read, because the digit does not clearly show an 8.
+**Cells that remain doubtful.**
+
+* 1962 Seaton, Phelps 1,866: the third digit is broken. It was first read as 1,836, and 1,866 leaves only 2 of the county's 3,912 voters without a vote for Governor.
+* 1962 Seaton, Banner 232: most of the last digit is missing. It could be 231 or 233.
+* 1964 Morrison, Dixon 1,967: it could be 1,987, which would make the column add up. It was left as read, because the digit does not clearly show an 8.
+* 1986 Boosalis, Sheridan 609: it could be 605.
+* 1918 McKelvie, Stanton 829: the first digit is worn and could pass for a 6, but 629 would leave the county 229 votes short of its printed total vote of 1,490.
 
 **Names and parties.**
 
 * `party` is not printed for 1920, 1944, 1946, 1948, 1950, 1952, 1954, 1958, 1960, 1962, 1964, 1966 and 1998, or for the two major-party candidates in 1956. I filled it in from
-  the party that nominated each candidate. Arthur G. Wray (1920) is `Independent`, following Wikipedia; he had the backing of the Nonpartisan League.
+  the party that nominated each candidate. Arthur G. Wray (1920) is `Independent`, following Wikipedia.
 * The 1916 book heads the two main candidates "D. & P. I." and "Rep. & Prog."; `party` has the first of each.
 * From 1974 on, Governor and Lieutenant Governor were elected together, and `candidate` has both names ("Kay A. Orr & Bill Nichol"). Before that the lieutenant governor was a separate race, which is not in this file.
 * Charles W. Bryan ran as a Democrat in 1922, 1926, 1928, 1930, 1932 and 1942 and by petition in 1938. Ernest W. Chambers (1974) and Ernie Chambers (1994) are the same person. The 1974 book lists
