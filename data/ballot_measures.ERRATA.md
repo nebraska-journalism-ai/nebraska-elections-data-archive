@@ -106,4 +106,4 @@ county-level source has been checked.
 ## Not included
 
 Local ballot measures (city, county, school district): the state's books do not report them. Judicial retention votes
-are in the books but not yet in the archive.
+are in `judicial_retention.csv`.
