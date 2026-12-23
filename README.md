@@ -27,7 +27,7 @@ Three lookup files sit beside them:
 | file | what it holds |
 |---|---|
 | [`data/elections.csv`](data/elections.csv) | One row per canvass book: date, type, the PDF, its page count and how many pages have a text layer, how many rows each dataset holds for it, and the source URL and checksum. `election_date` is blank for the 42 older books that are archived but not converted. Built by `build_elections.py` |
-| [`data/candidates.csv`](data/candidates.csv) | **Draft, under review.** One row per candidate name in `race_results.csv`, with a `person_id` that groups spellings of the same person ("Dave Copple", "David Copple"). Rows marked `needs_review` are guesses. Built by `build_candidates.py` |
+| [`data/candidates.csv`](data/candidates.csv) | One row per candidate name in `race_results.csv`, with a `person_id` that groups spellings of the same person ("Dave Copple", "David Copple"). Two names were each used by two people, so join on the name and the year. Rows marked `needs_review` are guesses. Built by `build_candidates.py` |
 | [`data/measures.csv`](data/measures.csv) | One row per ballot measure: type, number, the wording the book prints and its PDF pages. Join on `measure_id`. Maintained by hand |
 
 Each dataset has an **ERRATA file next to it** (`data/<name>.ERRATA.md`). Read it before you analyze the

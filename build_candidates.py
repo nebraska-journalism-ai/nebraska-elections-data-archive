@@ -1,15 +1,16 @@
-"""Draft data/candidates.csv: one row per candidate name in race_results.csv, with a person_id that groups
+"""Build data/candidates.csv: one row per candidate name in race_results.csv, with a person_id that groups
 spellings of the same person across elections ("Dave Copple" and "David Copple").
 
     python3 build_candidates.py
 
-This is a DRAFT for a person to review. Grouping rules, most certain first:
+Do not edit the CSV by hand: this script rewrites it. Record decisions in DISTINCT, SPLIT_NAME and CONFIRMED.
+A name in SPLIT_NAME gets one row for each person who used it. Grouping rules, most certain first:
   1. Same name after dropping punctuation, middle initials and suffixes (Jr., Sr., II, III).
   2. Same last name, first names that are the same or a common nickname pair (Dave/David, Bob/Robert),
      and at least one office in common.
   3. Presidential and governor tickets ("A & B", "A and B") are grouped by the first person on the ticket.
 Groups made by rule 2, groups where only some spellings carry a suffix, and groups whose spellings share no
-office get needs_review = yes, and so do the names in SAME_NAME. Write-in rows are not people and are left out.
+office get needs_review = yes until they are listed in CONFIRMED. Write-in rows are not people and are left out.
 """
 import csv
 import re
@@ -43,10 +44,50 @@ DISTINCT = {"George Bush": ["george-h-w", "bush"],  # president 1989-1993, not G
             "John Y. McCollister": ["john-y", "mccollister"],  # Congress 1970-1976, not John S. McCollister (2008-2018)
             "Thomas C. Osborne": ["thomas-c", "osborne"],  # U.S. House 1926, not Tom Osborne (2000-2006)
             "Daniel Hill": ["daniel-1932", "hill"],  # U.S. House 1932, not Dan Hill (2010)
-            "John J. Cavanaugh": ["john-j", "cavanaugh"]}  # U.S. House 1976-1978, not John Cavanaugh (2020-2026)
-# one printed name that covers two people, or may: one row here, always marked for review
-SAME_NAME = {"Lee Terry",  # the 1976 candidate is not the one of 1998-2014
-             "Paul Burke"}  # 1940-1946 and 1988: probably two people
+            "John J. Cavanaugh": ["john-j", "cavanaugh"],  # U.S. House 1976-1978, not John Cavanaugh (2020-2026)
+            "Tony Raimondo Jr.": ["tony-jr", "raimondo"]}  # Regents 2012, not Tony Raimondo (U.S. Senate 2008)
+# one printed name that covers two people: {name: [(first year, last year, person_id), ...]}, one row for each person
+SPLIT_NAME = {"Lee Terry": [(1976, 1976, "lee-terry-1976"), (1998, 2014, "lee-terry")],
+              "Paul Burke": [(1940, 1946, "paul-burke-1940"), (1988, 1988, "paul-burke")]}
+# groups the archive's maintainer confirmed are one person (December 2026). A new spelling that joins one of these
+# groups later is not covered, so the group goes back to needs_review
+CONFIRMED = [
+    {"Adrian Petrescu", "Adrian S. Petrescu"},
+    {"Amanda M. McGill", "Amanda McGill"},
+    {"Ben Nelson", "Ben Nelson & Kim Robak", "Ben Nelson & Maxine Moul"},
+    {"Bob Kerrey", "Bob Kerrey & Don McGinley"},
+    {"Bob Tiemann", "Robert Tiemann"},
+    {"C. David Hergert", "Dave Hergert", "David Hergert"},
+    {"Charles Thone", "Charles Thone & Roland A. Luedtke"},
+    {"Charlie A. Matulka", "Charlie Matulka"},
+    {"Chase Oliver & Mike ter Maat", "Chase Russell Oliver"},
+    {"Clarice Jackson", "Clarice L. Jackson"},
+    {"Dave Copple", "David Copple"},
+    {"Don Bacon", "Donald Bacon"},
+    {"Duane Dufek", "Duane E F Dufek"},
+    {"Ernest W. Chambers", "Ernie Chambers"},
+    {"George C. Dungan III", "George Dungan"},
+    {"Gerald T. Whelan", "Gerald T. Whelan & Orval Keyes"},
+    {"Jack Graziano", "John J. Graziano"},
+    {"Jessica L. Turek", "Jessica Lynn Turek"},
+    {"John Cavanaugh", "John Cavanaugh Jr."},
+    {"Jack Pokorny", "John Jack Pokorny"},
+    {"John P. Stinner", "John P. Stinner Sr."},
+    {"Joe Higgins", "Joseph Higgins"},
+    {"Joe Biden", "Joseph R. Biden & Kamala D. Harris", "Joseph R. Biden Jr."},
+    {"Larry Brock", "Lawrence Brock"},
+    {"Larry Bolinger", "Larry L.S. Bolinger"},
+    {"Lynne M. Walz", "Lynne Walz", "Lynne Walz and Ben Steffen"},
+    {"Mark Elworth Jr.", "Mark G. Elworth Jr.", "Mark G. Elworth Jr. and Scott Zimmerman"},
+    {"Marsha E. Fangmeyer", "Marsha Fangmeyer"},
+    {"Michael Groene", "Mike Groene"},
+    {"Pat McPherson", "Patrick J. McPherson"},
+    {"Ray Aguilar", "Raymond M. Aguilar"},
+    {"Richard Carter", "Richard N. Carter"},
+    {"Tim Gragert", "Timothy J. Gragert"},
+    {"Tony J. Ojeda", "Tony Ojeda"},
+    {"Tyson Larson", "Tyson Rope Larson"},
+]
 
 
 def tokens(name):
@@ -74,18 +115,31 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def empty():
+    return {"offices": set(), "years": set(), "parties": set(), "races": set()}
+
+
+def split_id(name, year):
+    ids = [pid for first, last, pid in SPLIT_NAME[name] if first <= int(year) <= last]
+    if len(ids) != 1:
+        raise SystemExit(f"{name} in {year}: add the year to SPLIT_NAME")
+    return ids[0]
+
+
 def main():
-    seen = defaultdict(lambda: {"offices": set(), "years": set(), "parties": set(), "races": set()})
+    seen = defaultdict(empty)
+    split = defaultdict(empty)  # (name, person_id) for the names in SPLIT_NAME
     with open(ROOT / "data" / "race_results.csv", newline="") as f:
         for r in csv.DictReader(f):
             if r["is_write_in"] == "True" or r["jurisdiction_type"] != "race_total":
                 continue
-            d = seen[r["candidate"]]
-            d["offices"].add(r["office"])
-            d["years"].add(r["election_date"][:4])
-            if r["party"]:
-                d["parties"].add(r["party"])
-            d["races"].add(r["race_id"])
+            c, year = r["candidate"], r["election_date"][:4]
+            for d in [seen[c]] + ([split[c, split_id(c, year)]] if c in SPLIT_NAME else []):
+                d["offices"].add(r["office"])
+                d["years"].add(year)
+                if r["party"]:
+                    d["parties"].add(r["party"])
+                d["races"].add(r["race_id"])
     ticket = re.compile(r"\s+(?:&|and)\s+")
     lead = {c: (ticket.split(c)[0].strip() if seen[c]["offices"] & {"President", "Governor"} else c) for c in seen}
     # rule 1 and 3
@@ -121,17 +175,22 @@ def main():
         offs = [set().union(seen[c]["offices"]) for c in cs]
         if len(cs) > 1 and (len(sufs) > 1 or not set.intersection(*offs)):
             review.add(root)  # "Jr." on one spelling only, or no office in common: may be two people
+    for names in CONFIRMED:
+        if not any(names <= cs for cs in merged.values()):
+            raise SystemExit(f"CONFIRMED names are not in one group: {sorted(names)}")
     rows = []
     for root, cs in merged.items():
         # display name: the spelling used most recently, then the longest
         display = lead[max(cs, key=lambda c: (max(seen[c]["years"]), c == lead[c], len(c)))]
         pid = slug(display)
+        needs = root in review and len(cs) > 1 and not any(cs <= names for names in CONFIRMED)
         for c in sorted(cs):
-            d = seen[c]
-            rows.append({"candidate": c, "person_id": pid, "display_name": display,
-                         "offices": "; ".join(sorted(d["offices"])), "parties": "; ".join(sorted(d["parties"])),
-                         "first_year": min(d["years"]), "last_year": max(d["years"]), "races": len(d["races"]),
-                         "spellings": len(cs), "needs_review": "yes" if (root in review and len(cs) > 1) or cs & SAME_NAME else ""})
+            people = [(p, split[c, p]) for _, _, p in SPLIT_NAME[c]] if c in SPLIT_NAME else [(pid, seen[c])]
+            for p, d in people:
+                rows.append({"candidate": c, "person_id": p, "display_name": display,
+                             "offices": "; ".join(sorted(d["offices"])), "parties": "; ".join(sorted(d["parties"])),
+                             "first_year": min(d["years"]), "last_year": max(d["years"]), "races": len(d["races"]),
+                             "spellings": len(cs), "needs_review": "yes" if needs else ""})
     ids = defaultdict(set)
     for r in rows:
         ids[r["person_id"]].add(r["display_name"])
@@ -143,7 +202,7 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
-    print("wrote data/candidates.csv:", len(rows), "names,", len({r["person_id"] for r in rows}), "people,",
+    print("wrote data/candidates.csv:", len(rows), "rows,", len({r["person_id"] for r in rows}), "people,",
           sum(1 for r in rows if r["spellings"] > 1), "names in multi-spelling groups,",
           sum(1 for r in rows if r["needs_review"]), "to review")
 
