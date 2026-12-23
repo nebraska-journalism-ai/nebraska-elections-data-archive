@@ -20,7 +20,7 @@ natural resources districts.
 | [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | 28 | 73,606 |
 | [`data/ballot_measures.csv`](data/ballot_measures.csv) | Votes by county on every statewide constitutional amendment, initiative and referendum: 62 measures | 18 (the other 10 had none) | 11,656 |
 | [`data/judicial_retention.csv`](data/judicial_retention.csv) | Yes and No votes by county on keeping each judge in office: 624 retention votes, from the Supreme Court to county courts | 14 (generals only) | 15,352 |
-| [`data/local_results.csv`](data/local_results.csv) | Votes by county and candidate for local boards: community colleges, natural resources districts, public power districts, Educational Service Units and others. 4,070 races | 23 (not yet the five scanned books) | 24,043 |
+| [`data/local_results.csv`](data/local_results.csv) | Votes by county and candidate for local boards: community colleges, natural resources districts, public power districts, Educational Service Units and others. 4,962 races | 28 | 32,477 |
 
 Three lookup files sit beside them:
 
@@ -34,10 +34,10 @@ Each dataset has an **ERRATA file next to it** (`data/<name>.ERRATA.md`). Read i
 data. It records the schema, the method, every judgment call, every inconsistency in the source, and every
 hand correction.
 
-**Some contests are not in the archive yet.** Local boards are missing for the five scanned books (2000 primary and general,
-2002 general, 2006 primary and general). School board, city and county races are not in the state's books. In the
-2000 primary, Dixon County's votes appear to be doubled in the state's book, in both the race results and the
-ballot measure; the ERRATA files explain how to correct for it.
+**Two things to know first.** School board, city and county races are not in the state's books, so they are not here. And
+some votes appear to be doubled in the books themselves: every Dixon County vote in the 2000 primary, and Boyd
+County's votes for the Lower Niobrara Natural Resources District in the 2002 general. The ERRATA files explain how to
+correct for it.
 
 ### Shape of the data
 
@@ -165,7 +165,6 @@ only restructures them. If you find an error, please open an issue with the elec
 
 ## Roadmap
 
-* Local boards in the five scanned books.
 * Special elections, which this project does not yet cover.
 
 ## License

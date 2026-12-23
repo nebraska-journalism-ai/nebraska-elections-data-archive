@@ -5,24 +5,24 @@ problem in the source.
 
 ## What the dataset is
 
-Votes by county and candidate for the local boards in the state's canvass books: 4,070 races for 83 boards.
+Votes by county and candidate for the local boards in the state's canvass books: 4,962 races for 84 boards, in all 28 elections.
 
 | office | races |
 |---|---|
-| Natural Resources District Board | 1,840 |
-| Public Power District Board (public power, and public power and irrigation) | 947 |
-| Educational Service Unit Board | 719 |
-| Community College Board of Governors | 423 |
-| Reclamation District Board | 61 |
+| Natural Resources District Board | 2,303 |
+| Public Power District Board (public power, and public power and irrigation) | 1,192 |
+| Educational Service Unit Board | 750 |
+| Community College Board of Governors | 559 |
+| Reclamation District Board | 78 |
 | Learning Community Coordinating Council | 60 |
 | Metropolitan Utilities District Board (2020 and later) | 20 |
 
-**23 of the 28 elections are covered. The five scanned books are not in this file yet:** the 2000 primary and general,
-the 2002 general, and the 2006 primary and general. A missing year is a gap in this file, not an election without races.
+**Five of the books are scanned paper:** the 2000 primary and general, the 2002 general, and the 2006 primary and general.
+Their 892 races were transcribed from the page images. "How it was checked" says how far those numbers can be trusted.
 
 **School boards, cities, villages and county offices are not here.** The state's books do not report them.
 
-One row per candidate × jurisdiction, 24,043 rows.
+One row per candidate × jurisdiction, 32,477 rows.
 
 | column | meaning |
 |---|---|
@@ -51,16 +51,20 @@ One row per candidate × jurisdiction, 24,043 rows.
 
 * **In primaries, most races are missing on purpose.** The books usually list candidates without enough opposition under
   "Nominated without opposition", with no votes, and they are not in this file. That is why a primary has 9 to 49 races and a
-  general has 265 to 391. There are exceptions: the 2002 primary prints votes for 22 candidates who ran alone, and a few later
-  primaries print one or two such races.
-* **In generals, most races have one candidate:** 2,969 of 3,838. Those candidates still have votes.
+  general has 250 to 391. There are exceptions: the 2000 primary prints votes for 26 candidates who ran alone, the 2002 primary
+  for 22, and a few later primaries print one or two such races.
+* **In generals, most races have one candidate:** 3,565 of 4,667. Those candidates still have votes.
 * **Seats nobody filed for** ("No candidate filed") have no rows, unless the book prints votes for write-ins.
-* **2004 general:** the book reports no Educational Service Unit races.
+* **2000 general and 2004 general:** the books report no Educational Service Unit races.
 
 ## Judgment calls
 
 * **Board names are standardized.** "Butler County Public Power District" and "Butler Public Power District" are one board,
   for example, and so are the versions with and without "Rural". `board_as_printed` has the original.
+* **Southern Nebraska Rural Public Power District** (2000 and 2002) is stored as Southern Public Power District, the name from
+  2004 on. The seats are numbered the same way and the same directors appear under both names.
+* **Educational Service Unit No. 14** has races only in 2002. Its counties (Cheyenne, Deuel, Garden and Kimball) are in ESU 13's
+  race in 2006.
 * **The word for a seat is kept as printed.** The same board's seats can be a "Subdivision" in one book and a "District" or
   "Subdistrict" in another. This happens for Butler, McCook, Middle Loup, Norris, North Loup River, Northeast Nebraska,
   Northwest Rural, Polk County, Roosevelt, South Central and Southwest power districts, the North Central Reclamation District,
@@ -80,10 +84,17 @@ One row per candidate × jurisdiction, 24,043 rows.
   the same ESU 1 seat. Some people
   run for two boards in one election.
 * **Winners are not worked out from the votes.** The books print winners in bold in every year. Bold type is not captured.
+* **Ties.** Two races in the scanned books ended even. 2002 general, Howard Greeley Rural Public Power District, Subdivision 4:
+  Jim Hirschman and Robert Dvorak had 348 each after a recount, and the book says the Canvass Board declared Hirschman elected by
+  drawing. 2006 general, Upper Republican NRD, Subdistrict 10: Greg Pelster and Brett Bullock had 151 each.
+* **Write-ins in the 2000 books.** The community college races have a "Write In" column, kept with `is_write_in` `True`. In the
+  2000 primary, Southeast Community College District 1 has only that column.
+* **Spelling slips in the scanned books' labels** ("Sundistrict Four", "Subdivison Five", "North Subdivison" in 2002) are corrected in
+  `district_as_printed`.
 
 ## Recounts
 
-`is_recount` is `True` for 11 races, and their `race_id` ends in `-recount`.
+`is_recount` is `True` for 14 races, and their `race_id` ends in `-recount`.
 
 Four were counted twice in the book, so **both counts are in the file. Drop one**:
 
@@ -94,7 +105,9 @@ Four were counted twice in the book, so **both counts are in the file. Drop one*
 | 2012 general, Southeast Community College, At Large | Garver 62,916, Ottmann 63,315 | 62,913, 63,314 |
 | 2020 general, Lower Platte North NRD, Subdistrict 5 | Hannah 9,820, Lawrence 9,821 | 9,819, 9,821 |
 
-For the other seven the book prints only the recounted numbers, so **keep them**: 2008 primary, Nebraska Public Power
+For the other ten the book prints only the recounted numbers, so **keep them**: 2002 general, Upper Niobrara
+White NRD, Subdistrict 5, Howard Greeley Rural Public Power District, Subdivision 4, and KBR Rural Public Power District, Rock
+Subdivision; 2008 primary, Nebraska Public Power
 District, Subdivision 9; 2010 primary, Lower Loup NRD, At Large; 2014 primary, Upper Big Blue NRD, Subdistrict 4; 2014 general,
 Lower Elkhorn NRD, Subdistrict 1, Metropolitan Community College, District 1, and Omaha Public Power District, Subdivision 2;
 2024 general, Dawson Public Power District, Dawson Subdivision.
@@ -107,6 +120,9 @@ All numbers are kept as printed.
 
 | election | race | candidate | counties add to | printed total |
 |---|---|---|---|---|
+| 2000 primary | Western Community College, District 2 | Write In | 1 | 0 |
+| 2000 general | Western Community College, District 2 | Dennis W. Miller, Jr. | 6,138 | 6,136 |
+| 2000 general | Wheat Belt Public Power District, North Subdivision | Paul D. Robinson | 542 | 562 |
 | 2004 general | Northeast Community College, District 3 | Betty J. Curry | 7,327 | 8,327 |
 | 2004 general | Middle Republican NRD, At Large | Mary J. Robinson | 2,864 | 2,870 |
 | 2012 general | Wheat Belt Public Power District, South Subdivision, 4-year term | Brian Zimmerman | 1,129 | 1,229 |
@@ -117,8 +133,22 @@ All numbers are kept as printed.
 
 Zochol's printed total, 8,723, is also the total printed for Subdistrict 2 just below it.
 
+**Votes that appear to be doubled:**
+
+* **2002 general, Lower Niobrara NRD, Boyd County, all seven races.** Boyd has 1,022 to 1,252 votes in each, but only 992 people voted
+  in the county. All seven numbers are even, and halved they are 511 to 626, in line with Boyd's 653 votes for Northeast Community
+  College. Boyd's other results in the book look normal. The printed totals include these votes. To correct for it, halve
+  Boyd's votes and take the same amount off the race total. All seven candidates ran alone, so no result changes.
+* **2000 primary, Dixon County.** Every Dixon number in this book appears to be doubled (see `race_results.ERRATA.md`). Here that
+  means Northeast Community College, District 3 (Curry 2,456, Write In 16) and At Large (McIntosh 2,092, Write In 10); 1,529 people
+  voted. The same correction applies.
+
 **Other numbers and labels that look wrong:**
 
+* **2000 primary, Mid-Plains Community College, Hooker County:** in District 3, Louis Stithem has 0 votes and "Write In" has 118. In
+  every other county Stithem has all the votes, so the two columns may be swapped.
+* **2000 general, Nebraska Public Power District, Subdivision 5:** Darrell Nelson, who ran alone, has 0 votes in Thomas County.
+  The race's counties add to the printed total without Thomas.
 * **2012 general, Nebraska Public Power District, Subdivision 11, Wayne County:** 4,233 votes, but only 3,712 people voted in
   Wayne County. The race's counties do add to its printed totals.
 * **2004 general, Northeast Nebraska Public Power District:** two races are both headed "Subdivision One", with different
@@ -145,6 +175,13 @@ voters would have done**.
 
 **Others:**
 
+* **2000 primary:** in one Douglas County precinct (9-7), 78 voters did not get a nonpartisan ballot. The book says Metropolitan
+  Community College District 1 was affected: 17 votes separate second and third place (Olsen 3,186, Evans 3,169).
+* **2000 general, Wheat Belt Public Power District, South Subdivision:** the Deuel County clerk gave the race to every voter in the
+  county, not only the 317 who lived in the district. **The book reports Deuel as 0; that is not a count of votes.** It says 317
+  votes could not have changed the result (Morgan 659, Freeman 300).
+* **2006 primary, North Platte NRD, Subdistrict 2:** the race was left off Sioux County's ballot, so Sioux has 0 votes. The book
+  says 53 voters were affected, too few to change the outcome.
 * **2002 primary:** Hayes County left the Mid-Plains Community College board off its ballot and Banner County left off the
   Western Community College board. Both races were unopposed.
 * **2004 general:** in Howard Greeley Rural Public Power District, 25 votes for Rassmussen were reported as 125 on election
@@ -172,7 +209,7 @@ voters would have done**.
 Every run of `extract_local.py` checks these, and writes nothing if one fails without a listed explanation:
 
 * each candidate's counties add to the printed total
-* every number on the pages ends up in the data, apart from page numbers, dates and numbers in labels
+* in the 23 books with a text layer, every number on the pages ends up in the data, apart from page numbers, dates and numbers in labels
 * every race has a board and a district, and no county, candidate or `race_id` appears twice
 * no county has more votes than its ballots cast times the number of votes allowed
 * in the books with check marks, the marks are on the candidates with the most votes, and in the generals there are as many
@@ -180,16 +217,27 @@ Every run of `extract_local.py` checks these, and writes nothing if one fails wi
 
 I also made these checks once:
 
+* **An independent source, 2006 general.** All 2,199 county votes that
+  [OpenElections](https://github.com/openelections/openelections-sources-ne)' copy of the state's precinct file has for these
+  races, added up by county, equal the transcribed numbers. Twelve more are zeros with no row in that file.
 * **An independent source, 2008 general.** All 1,767 county votes were compared with
   [OpenElections](https://github.com/openelections/openelections-data-ne)' precinct file, added up by county and matched on board,
   seat and candidate. 1,738 agree. In 28 the book prints a zero and OpenElections has no row. One differs, by one vote
-  (above). OpenElections has no votes in these races that are missing here. **The other 22 elections have no independent
+  (above). OpenElections has no votes in these races that are missing here. **The other 26 elections have no independent
   check.**
+* **The transcribed books.** Every number was read by eye from an enlarged page image and compared with seven automatic (OCR)
+  readings of the same page. Where no OCR reading agreed, the number was looked at again or is confirmed by its printed total. Races in one county
+  have no printed total to add up to: 266 of the 892. They rest on that double reading alone, except the 89 in the 2006 general,
+  which OpenElections confirms. Weakly read ones were looked at a second time. Names were compared with the OCR and with other years.
+* **Repeated pages.** The PDFs for 2000 hold three copies of each book. The copies are identical, and only the first is used.
 * **Completeness.** Every board in each general book's contents list has races here, or the book prints that nobody filed (six
   cases, looked up on the page). Many boards in the primary contents have no races here. No numbers on those pages were left
   unread, so they had no vote tables.
 * **Primary against general.** In 183 seats with votes in both, the general election candidates all come from the primary, apart
   from one spelling, one changed surname and two boards that had a two-year and a four-year race for the same seat.
+  In the 111 seats that involve a scanned book, there are two surprises: Keith Harvey (2000, Northeast Community
+  College, District 2, a declared write-in) was not in the primary, and in Lower Platte South NRD Subdistrict 8 (2000), Dale Flowerday ran alone although
+  Dale Watermeier had led the primary.
 * **District labels.** Each seat's counties were compared with the elections before and after it. Thirteen had no county in
   common with their neighbors. I looked at those: the labels match what the book prints, and only Perennial's looks like
   the book's mistake.

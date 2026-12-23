@@ -1,0 +1,85 @@
+# 2006 primary: every local board race, transcribed from the page images (PDF pages 39-55, Dec 2026).
+# Every printed TOTAL equals the counties. Seats listed as "Nominated without opposition" have no votes and are left out.
+# Tables of one county have no TOTAL. Read by extract_local.py.
+
+@page 39
+@board Member of Board of Governors Metropolitan Community College
+@race District Two
+@cols Dave Newell | James G. Brown | Roger Humphries
+Douglas 5118 2879 2693
+@race District Four
+@cols Steve Brock | Gary Kiel | Crystal Rhoades
+Douglas 3920 4584 4975
+@race District Five
+@cols Steven Grabowski | Fred Uhe | Ruben P. Aguilera
+Sarpy 8361 5043 2460
+@race At Large
+@cols Tim Potter | Tom Stark | John Hancock Proud | Paul Anderson
+TOTAL 29193 16968 7882 23604; Dodge 1823 1483 616 3087; Douglas 21349 11316 5424 14902; Sarpy 5302 3495 1570 4276; Washington 719 674 272 1339
+
+@page 40
+@board Member of Board of Governors Mid-Plains Community College
+@race District Four
+@cols Glenda L. Hasenauer | Cecelia Lawrence | Joan Simmons
+TOTAL 2063 1487 1409; Lincoln 1983 1460 1348; McPherson 80 27 61
+
+@page 42
+@board Director Central Platte Natural Resources District
+@race Subdistrict Four
+@cols Tim Kelliher | Craig Alan Wietjes | Robert Schanou
+TOTAL 683 899 974; Buffalo 674 889 900; Hall 9 10 74
+@race Subdistrict Seven
+@cols Jim Eriksen | Ed Stoltenberg | Margaret Landis
+Hall 1004 1202 743
+@race At Large
+@cols Mick Reynolds | Dick Mercer | Carroll Sheldon
+TOTAL 5312 11990 5718; Buffalo 1384 4955 1640; Custer 24 63 26; Dawson 1089 1831 1091; Frontier 52 66 41; Hall 2270 4170 2333; Hamilton 36 61 29; Howard 59 45 47; Merrick 355 665 420; Nance 5 12 7; Platte 10 18 32; Polk 28 104 52
+
+@page 44
+@board Director Lower Elkhorn Natural Resources District
+@race At Large
+@cols Timothy J. Tighe | Jean Lutt | Joel Hansen
+TOTAL 4944 5476 5719; Antelope 0 4 1; Burt 173 203 322; Cedar 75 238 222; Colfax 148 181 229; Cuming 400 524 525; Dakota 21 12 11; Dixon 96 237 123; Dodge 265 305 399; Knox 35 59 109; Madison 2555 1587 1588; Pierce 364 460 579; Platte 152 54 77; Stanton 323 347 411; Thurston 115 174 164; Wayne 222 1091 959
+
+@page 47
+@board Director Lower Platte South Natural Resources District
+@race At Large
+@cols Terry Kubicek | David M. Landis | Paul Morrison
+TOTAL 14252 31258 6971; Butler 97 51 28; Cass 1131 1819 915; Lancaster 12472 28705 5723; Otoe 11 44 21; Saunders 410 444 216; Seward 131 195 68
+
+@page 48
+@board Director Lower Republican Natural Resources District
+@race Subdistrict Three
+@cols Timothy C. Kahrs | Matt Harrison | Wayne J. Hinrichs
+TOTAL 1137 1863 1504; Franklin 341 366 299; Furnas 238 606 476; Harlan 229 463 279; Nuckolls 93 192 262; Webster 236 236 188
+
+@page 49
+@board Director North Platte Natural Resources District
+@race Subdistrict Two
+@cols Ted C. Cannon | Brian Lind | David Ostdiek
+TOTAL 3416 1602 3562; Banner 63 49 113; Garden 263 161 252; Morrill 230 213 752; Scotts Bluff 2860 1179 2445; Sioux 0 0 0
+
+@page 50
+@board Director Papio Missouri River Natural Resources District
+@race Subdistrict Ten
+@cols Allen Wilde | Patrick Lutz | David Klug
+Sarpy 1878 3435 3306
+
+@page 54
+@board Director Loup River Public Power District
+@race Subdivision Eight
+@cols Chuck Gonka | Dan Schaecher | Steve J. Johnson
+Platte 2357 1366 926
+@board Director Nebraska Public Power District
+@race Subdivision Six
+@cols Ed Schrock | Steve Smith | Steve Lyne
+TOTAL 11550 6517 2907; Adams 3695 1891 764; Chase 363 566 111; Dundy 242 284 102; Franklin 576 290 83; Frontier 440 307 98; Furnas 1013 410 139; Gosper 475 166 51; Harlan 226 78 20; Hayes 119 164 53; Hitchcock 264 289 148; Kearney 1188 575 165; Phelps 2101 678 215; Red Willow 848 819 958
+@race Subdivision Eleven
+@cols Wayne E. Boyd | David P. Dowling | Cleve Stolpe
+TOTAL 6329 4877 2547; Burt 657 453 197; Cedar 166 1051 452; Cuming 748 429 163; Dakota 1330 302 228; Dixon 591 339 374; Dodge 838 645 241; Thurston 444 158 156; Washington 1002 754 204; Wayne 553 746 532
+
+@page 55
+@board Director Southern Public Power District
+@race Subdivision Three
+@cols Wendell E. Johnson | Neal Katzberg | Bill Johnson
+TOTAL 303 1038 145; Adams 303 1038 145; Clay 0 0 0
