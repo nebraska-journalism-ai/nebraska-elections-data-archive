@@ -1,0 +1,847 @@
+measure_number,jurisdiction,first_choice,second_choice,first_votes,second_votes
+1,Statewide,For,Against,322554,299849
+1,Adams,For,Against,5435,5746
+1,Antelope,For,Against,1333,1481
+1,Arthur,For,Against,90,129
+1,Banner,For,Against,172,238
+1,Blaine,For,Against,123,171
+1,Boone,For,Against,1089,1347
+1,Box Butte,For,Against,2166,2526
+1,Boyd,For,Against,398,529
+1,Brown,For,Against,660,727
+1,Buffalo,For,Against,7185,7465
+1,Burt,For,Against,1431,1504
+1,Butler,For,Against,1447,1734
+1,Cass,For,Against,4582,4634
+1,Cedar,For,Against,1729,1954
+1,Chase,For,Against,812,781
+1,Cherry,For,Against,1147,1232
+1,Cheyenne,For,Against,1813,1990
+1,Clay,For,Against,1295,1536
+1,Colfax,For,Against,1368,1434
+1,Cuming,For,Against,1706,1706
+1,Custer,For,Against,2037,2538
+1,Dakota,For,Against,2818,2729
+1,Dawes,For,Against,1620,1612
+1,Dawson,For,Against,3366,3277
+1,Deuel,For,Against,438,449
+1,Dixon,For,Against,1108,1390
+1,Dodge,For,Against,6654,6388
+1,Douglas,For,Against,91190,74921
+1,Dundy,For,Against,386,445
+1,Fillmore,For,Against,1289,1337
+1,Franklin,For,Against,704,716
+1,Frontier,For,Against,593,623
+1,Furnas,For,Against,1100,1055
+1,Gage,For,Against,4037,4182
+1,Garden,For,Against,476,539
+1,Garfield,For,Against,346,426
+1,Gosper,For,Against,454,431
+1,Grant,For,Against,163,157
+1,Greeley,For,Against,455,563
+1,Hall,For,Against,7672,8502
+1,Hamilton,For,Against,1835,2163
+1,Harlan,For,Against,780,776
+1,Hayes,For,Against,227,263
+1,Hitchcock,For,Against,637,651
+1,Holt,For,Against,2033,2354
+1,Hooker,For,Against,158,192
+1,Howard,For,Against,1073,1349
+1,Jefferson,For,Against,1597,1695
+1,Johnson,For,Against,876,909
+1,Kearney,For,Against,1345,1410
+1,Keith,For,Against,1666,1876
+1,Keya Paha,For,Against,167,228
+1,Kimball,For,Against,818,857
+1,Knox,For,Against,1720,1726
+1,Lancaster,For,Against,55330,42324
+1,Lincoln,For,Against,6380,7354
+1,Logan,For,Against,159,191
+1,Loup,For,Against,125,180
+1,Madison,For,Against,5738,5835
+1,McPherson,For,Against,99,151
+1,Merrick,For,Against,1282,1519
+1,Morrill,For,Against,809,1101
+1,Nance,For,Against,602,699
+1,Nemaha,For,Against,1524,1493
+1,Nuckolls,For,Against,989,987
+1,Otoe,For,Against,2902,3044
+1,Pawnee,For,Against,590,727
+1,Perkins,For,Against,647,646
+1,Phelps,For,Against,2080,2057
+1,Pierce,For,Against,1275,1476
+1,Platte,For,Against,5690,5268
+1,Polk,For,Against,1070,1177
+1,Red Willow,For,Against,2202,2299
+1,Richardson,For,Against,1714,1854
+1,Rock,For,Against,340,402
+1,Saline,For,Against,2276,2093
+1,Sarpy,For,Against,23009,19350
+1,Saunders,For,Against,3759,3878
+1,Scotts Bluff,For,Against,5982,6728
+1,Seward,For,Against,2984,3157
+1,Sheridan,For,Against,1017,1212
+1,Sherman,For,Against,583,774
+1,Sioux,For,Against,280,387
+1,Stanton,For,Against,1033,1151
+1,Thayer,For,Against,1174,1271
+1,Thomas,For,Against,169,153
+1,Thurston,For,Against,850,748
+1,Valley,For,Against,851,1050
+1,Washington,For,Against,3854,3834
+1,Wayne,For,Against,1740,1785
+1,Webster,For,Against,794,860
+1,Wheeler,For,Against,169,200
+1,York,For,Against,2664,2841
+2,Statewide,For,Against,257932,344052
+2,Adams,For,Against,4457,6303
+2,Antelope,For,Against,963,1637
+2,Arthur,For,Against,44,164
+2,Banner,For,Against,90,302
+2,Blaine,For,Against,75,197
+2,Boone,For,Against,791,1481
+2,Box Butte,For,Against,1618,2946
+2,Boyd,For,Against,327,610
+2,Brown,For,Against,453,866
+2,Buffalo,For,Against,5862,8307
+2,Burt,For,Against,1079,1662
+2,Butler,For,Against,1075,1908
+2,Cass,For,Against,3545,5336
+2,Cedar,For,Against,1304,2122
+2,Chase,For,Against,481,1055
+2,Cherry,For,Against,808,1457
+2,Cheyenne,For,Against,1266,2444
+2,Clay,For,Against,928,1767
+2,Colfax,For,Against,1030,1602
+2,Cuming,For,Against,1353,1814
+2,Custer,For,Against,1372,2939
+2,Dakota,For,Against,2359,3056
+2,Dawes,For,Against,1272,1880
+2,Dawson,For,Against,2409,3865
+2,Deuel,For,Against,290,564
+2,Dixon,For,Against,840,1543
+2,Dodge,For,Against,5685,6860
+2,Douglas,For,Against,77242,85758
+2,Dundy,For,Against,262,534
+2,Fillmore,For,Against,890,1533
+2,Franklin,For,Against,531,817
+2,Frontier,For,Against,430,717
+2,Furnas,For,Against,769,1276
+2,Gage,For,Against,3240,4442
+2,Garden,For,Against,284,690
+2,Garfield,For,Against,230,488
+2,Gosper,For,Against,318,501
+2,Grant,For,Against,120,175
+2,Greeley,For,Against,314,620
+2,Hall,For,Against,6180,9269
+2,Hamilton,For,Against,1290,2554
+2,Harlan,For,Against,551,940
+2,Hayes,For,Against,137,331
+2,Hitchcock,For,Against,387,847
+2,Holt,For,Against,1400,2758
+2,Hooker,For,Against,114,202
+2,Howard,For,Against,797,1478
+2,Jefferson,For,Against,1209,1906
+2,Johnson,For,Against,671,993
+2,Kearney,For,Against,1003,1584
+2,Keith,For,Against,1176,2233
+2,Keya Paha,For,Against,86,280
+2,Kimball,For,Against,584,1031
+2,Knox,For,Against,1304,1929
+2,Lancaster,For,Against,47855,47157
+2,Lincoln,For,Against,5267,7928
+2,Logan,For,Against,88,251
+2,Loup,For,Against,86,199
+2,Madison,For,Against,4192,6935
+2,McPherson,For,Against,45,194
+2,Merrick,For,Against,925,1736
+2,Morrill,For,Against,532,1296
+2,Nance,For,Against,425,775
+2,Nemaha,For,Against,1115,1764
+2,Nuckolls,For,Against,746,1106
+2,Otoe,For,Against,2246,3438
+2,Pawnee,For,Against,443,794
+2,Perkins,For,Against,372,877
+2,Phelps,For,Against,1466,2450
+2,Pierce,For,Against,942,1701
+2,Platte,For,Against,4111,6409
+2,Polk,For,Against,717,1422
+2,Red Willow,For,Against,1539,2734
+2,Richardson,For,Against,1284,2108
+2,Rock,For,Against,240,455
+2,Saline,For,Against,1683,2452
+2,Sarpy,For,Against,17252,24604
+2,Saunders,For,Against,2764,4512
+2,Scotts Bluff,For,Against,4653,7762
+2,Seward,For,Against,2246,3606
+2,Sheridan,For,Against,777,1350
+2,Sherman,For,Against,472,788
+2,Sioux,For,Against,198,456
+2,Stanton,For,Against,738,1333
+2,Thayer,For,Against,882,1411
+2,Thomas,For,Against,112,199
+2,Thurston,For,Against,757,951
+2,Valley,For,Against,587,1183
+2,Washington,For,Against,2942,4477
+2,Wayne,For,Against,1450,1977
+2,Webster,For,Against,545,991
+2,Wheeler,For,Against,88,253
+2,York,For,Against,1855,3445
+3 Part A,Statewide,For,Against,225690,365793
+3 Part A,Adams,For,Against,4222,6268
+3 Part A,Antelope,For,Against,954,1613
+3 Part A,Arthur,For,Against,70,137
+3 Part A,Banner,For,Against,150,246
+3 Part A,Blaine,For,Against,93,190
+3 Part A,Boone,For,Against,798,1462
+3 Part A,Box Butte,For,Against,1728,2788
+3 Part A,Boyd,For,Against,254,575
+3 Part A,Brown,For,Against,499,819
+3 Part A,Buffalo,For,Against,5460,8400
+3 Part A,Burt,For,Against,1062,1681
+3 Part A,Butler,For,Against,1048,1918
+3 Part A,Cass,For,Against,3402,5311
+3 Part A,Cedar,For,Against,1316,2156
+3 Part A,Chase,For,Against,605,918
+3 Part A,Cherry,For,Against,802,1405
+3 Part A,Cheyenne,For,Against,1373,2326
+3 Part A,Clay,For,Against,1145,1640
+3 Part A,Colfax,For,Against,898,1725
+3 Part A,Cuming,For,Against,1133,2036
+3 Part A,Custer,For,Against,1433,2815
+3 Part A,Dakota,For,Against,2327,2999
+3 Part A,Dawes,For,Against,1248,1859
+3 Part A,Dawson,For,Against,2351,3858
+3 Part A,Deuel,For,Against,321,529
+3 Part A,Dixon,For,Against,856,1532
+3 Part A,Dodge,For,Against,4939,7507
+3 Part A,Douglas,For,Against,60131,99800
+3 Part A,Dundy,For,Against,304,477
+3 Part A,Fillmore,For,Against,856,1522
+3 Part A,Franklin,For,Against,502,825
+3 Part A,Frontier,For,Against,403,748
+3 Part A,Furnas,For,Against,810,1214
+3 Part A,Gage,For,Against,3040,4527
+3 Part A,Garden,For,Against,378,614
+3 Part A,Garfield,For,Against,282,439
+3 Part A,Gosper,For,Against,318,500
+3 Part A,Grant,For,Against,107,184
+3 Part A,Greeley,For,Against,337,598
+3 Part A,Hall,For,Against,6197,9186
+3 Part A,Hamilton,For,Against,1341,2437
+3 Part A,Harlan,For,Against,546,906
+3 Part A,Hayes,For,Against,167,306
+3 Part A,Hitchcock,For,Against,469,790
+3 Part A,Holt,For,Against,1488,2638
+3 Part A,Hooker,For,Against,123,189
+3 Part A,Howard,For,Against,876,1387
+3 Part A,Jefferson,For,Against,1220,1845
+3 Part A,Johnson,For,Against,593,1061
+3 Part A,Kearney,For,Against,989,1578
+3 Part A,Keith,For,Against,1190,2185
+3 Part A,Keya Paha,For,Against,122,242
+3 Part A,Kimball,For,Against,604,997
+3 Part A,Knox,For,Against,1176,2029
+3 Part A,Lancaster,For,Against,37492,53966
+3 Part A,Lincoln,For,Against,5189,7928
+3 Part A,Logan,For,Against,122,207
+3 Part A,Loup,For,Against,92,191
+3 Part A,Madison,For,Against,3981,7009
+3 Part A,McPherson,For,Against,84,151
+3 Part A,Merrick,For,Against,980,1615
+3 Part A,Morrill,For,Against,627,1203
+3 Part A,Nance,For,Against,436,732
+3 Part A,Nemaha,For,Against,1057,1771
+3 Part A,Nuckolls,For,Against,720,1097
+3 Part A,Otoe,For,Against,2003,3578
+3 Part A,Pawnee,For,Against,397,815
+3 Part A,Perkins,For,Against,457,797
+3 Part A,Phelps,For,Against,1408,2454
+3 Part A,Pierce,For,Against,918,1709
+3 Part A,Platte,For,Against,3979,6318
+3 Part A,Polk,For,Against,748,1363
+3 Part A,Red Willow,For,Against,1825,2456
+3 Part A,Richardson,For,Against,1282,2086
+3 Part A,Rock,For,Against,227,456
+3 Part A,Saline,For,Against,1610,2526
+3 Part A,Sarpy,For,Against,14895,26305
+3 Part A,Saunders,For,Against,2699,4537
+3 Part A,Scotts Bluff,For,Against,4584,7641
+3 Part A,Seward,For,Against,2169,3611
+3 Part A,Sheridan,For,Against,861,1267
+3 Part A,Sherman,For,Against,472,786
+3 Part A,Sioux,For,Against,228,417
+3 Part A,Stanton,For,Against,748,1330
+3 Part A,Thayer,For,Against,792,1461
+3 Part A,Thomas,For,Against,116,191
+3 Part A,Thurston,For,Against,726,950
+3 Part A,Valley,For,Against,608,1158
+3 Part A,Washington,For,Against,2621,4803
+3 Part A,Wayne,For,Against,1208,2177
+3 Part A,Webster,For,Against,524,984
+3 Part A,Wheeler,For,Against,88,256
+3 Part A,York,For,Against,1661,3554
+3 Part B,Statewide,For,Against,388402,169580
+3 Part B,Adams,For,Against,7032,2892
+3 Part B,Antelope,For,Against,1493,902
+3 Part B,Arthur,For,Against,106,95
+3 Part B,Banner,For,Against,227,138
+3 Part B,Blaine,For,Against,156,107
+3 Part B,Boone,For,Against,1336,754
+3 Part B,Box Butte,For,Against,2884,1448
+3 Part B,Boyd,For,Against,429,318
+3 Part B,Brown,For,Against,790,437
+3 Part B,Buffalo,For,Against,9353,3595
+3 Part B,Burt,For,Against,1692,836
+3 Part B,Butler,For,Against,1630,1102
+3 Part B,Cass,For,Against,5762,2429
+3 Part B,Cedar,For,Against,2085,1097
+3 Part B,Chase,For,Against,932,579
+3 Part B,Cherry,For,Against,1425,656
+3 Part B,Cheyenne,For,Against,2317,1225
+3 Part B,Clay,For,Against,1673,792
+3 Part B,Colfax,For,Against,1540,874
+3 Part B,Cuming,For,Against,1924,991
+3 Part B,Custer,For,Against,2549,1374
+3 Part B,Dakota,For,Against,3509,1610
+3 Part B,Dawes,For,Against,2034,850
+3 Part B,Dawson,For,Against,3854,1920
+3 Part B,Deuel,For,Against,452,345
+3 Part B,Dixon,For,Against,1388,825
+3 Part B,Dodge,For,Against,8199,3559
+3 Part B,Douglas,For,Against,109155,43290
+3 Part B,Dundy,For,Against,468,285
+3 Part B,Fillmore,For,Against,1482,737
+3 Part B,Franklin,For,Against,810,422
+3 Part B,Frontier,For,Against,703,347
+3 Part B,Furnas,For,Against,1306,626
+3 Part B,Gage,For,Against,4892,2116
+3 Part B,Garden,For,Against,549,384
+3 Part B,Garfield,For,Against,403,233
+3 Part B,Gosper,For,Against,501,249
+3 Part B,Grant,For,Against,172,85
+3 Part B,Greeley,For,Against,522,323
+3 Part B,Hall,For,Against,9816,4433
+3 Part B,Hamilton,For,Against,2386,1168
+3 Part B,Harlan,For,Against,915,435
+3 Part B,Hayes,For,Against,268,156
+3 Part B,Hitchcock,For,Against,723,459
+3 Part B,Holt,For,Against,2384,1477
+3 Part B,Hooker,For,Against,204,100
+3 Part B,Howard,For,Against,1384,719
+3 Part B,Jefferson,For,Against,1949,912
+3 Part B,Johnson,For,Against,973,564
+3 Part B,Kearney,For,Against,1643,760
+3 Part B,Keith,For,Against,2066,1173
+3 Part B,Keya Paha,For,Against,194,131
+3 Part B,Kimball,For,Against,1011,538
+3 Part B,Knox,For,Against,2022,974
+3 Part B,Lancaster,For,Against,63802,22953
+3 Part B,Lincoln,For,Against,8556,3826
+3 Part B,Logan,For,Against,176,138
+3 Part B,Loup,For,Against,155,100
+3 Part B,Madison,For,Against,6870,3498
+3 Part B,McPherson,For,Against,128,79
+3 Part B,Merrick,For,Against,1537,881
+3 Part B,Morrill,For,Against,1061,670
+3 Part B,Nance,For,Against,724,363
+3 Part B,Nemaha,For,Against,1809,866
+3 Part B,Nuckolls,For,Against,1087,590
+3 Part B,Otoe,For,Against,3525,1749
+3 Part B,Pawnee,For,Against,707,432
+3 Part B,Perkins,For,Against,734,429
+3 Part B,Phelps,For,Against,2520,1095
+3 Part B,Pierce,For,Against,1555,902
+3 Part B,Platte,For,Against,6471,3098
+3 Part B,Polk,For,Against,1318,699
+3 Part B,Red Willow,For,Against,2720,1301
+3 Part B,Richardson,For,Against,2060,1143
+3 Part B,Rock,For,Against,342,274
+3 Part B,Saline,For,Against,2532,1283
+3 Part B,Sarpy,For,Against,28037,11032
+3 Part B,Saunders,For,Against,4594,2145
+3 Part B,Scotts Bluff,For,Against,8038,3691
+3 Part B,Seward,For,Against,3664,1664
+3 Part B,Sheridan,For,Against,1351,608
+3 Part B,Sherman,For,Against,759,426
+3 Part B,Sioux,For,Against,364,233
+3 Part B,Stanton,For,Against,1226,686
+3 Part B,Thayer,For,Against,1334,740
+3 Part B,Thomas,For,Against,171,106
+3 Part B,Thurston,For,Against,1054,545
+3 Part B,Valley,For,Against,1046,564
+3 Part B,Washington,For,Against,4507,2437
+3 Part B,Wayne,For,Against,2164,1011
+3 Part B,Webster,For,Against,889,507
+3 Part B,Wheeler,For,Against,188,118
+3 Part B,York,For,Against,2955,1852
+3 Part C,Statewide,For,Against,212383,356144
+3 Part C,Adams,For,Against,3944,6221
+3 Part C,Antelope,For,Against,854,1647
+3 Part C,Arthur,For,Against,68,137
+3 Part C,Banner,For,Against,122,254
+3 Part C,Blaine,For,Against,83,188
+3 Part C,Boone,For,Against,759,1400
+3 Part C,Box Butte,For,Against,1642,2744
+3 Part C,Boyd,For,Against,233,552
+3 Part C,Brown,For,Against,447,789
+3 Part C,Buffalo,For,Against,4975,8363
+3 Part C,Burt,For,Against,961,1667
+3 Part C,Butler,For,Against,1047,1799
+3 Part C,Cass,For,Against,3128,5382
+3 Part C,Cedar,For,Against,1144,2167
+3 Part C,Chase,For,Against,549,905
+3 Part C,Cherry,For,Against,771,1357
+3 Part C,Cheyenne,For,Against,1162,2399
+3 Part C,Clay,For,Against,938,1608
+3 Part C,Colfax,For,Against,866,1676
+3 Part C,Cuming,For,Against,1067,1972
+3 Part C,Custer,For,Against,1363,2717
+3 Part C,Dakota,For,Against,1926,3292
+3 Part C,Dawes,For,Against,1158,1800
+3 Part C,Dawson,For,Against,2195,3836
+3 Part C,Deuel,For,Against,261,550
+3 Part C,Dixon,For,Against,733,1562
+3 Part C,Dodge,For,Against,4714,7299
+3 Part C,Douglas,For,Against,59308,94963
+3 Part C,Dundy,For,Against,257,484
+3 Part C,Fillmore,For,Against,838,1447
+3 Part C,Franklin,For,Against,455,802
+3 Part C,Frontier,For,Against,388,698
+3 Part C,Furnas,For,Against,745,1231
+3 Part C,Gage,For,Against,2913,4326
+3 Part C,Garden,For,Against,301,641
+3 Part C,Garfield,For,Against,238,433
+3 Part C,Gosper,For,Against,296,490
+3 Part C,Grant,For,Against,83,181
+3 Part C,Greeley,For,Against,323,561
+3 Part C,Hall,For,Against,5717,9017
+3 Part C,Hamilton,For,Against,1307,2330
+3 Part C,Harlan,For,Against,538,864
+3 Part C,Hayes,For,Against,155,286
+3 Part C,Hitchcock,For,Against,421,786
+3 Part C,Holt,For,Against,1371,2568
+3 Part C,Hooker,For,Against,109,188
+3 Part C,Howard,For,Against,822,1358
+3 Part C,Jefferson,For,Against,1162,1798
+3 Part C,Johnson,For,Against,553,1040
+3 Part C,Kearney,For,Against,935,1525
+3 Part C,Keith,For,Against,1142,2169
+3 Part C,Keya Paha,For,Against,101,240
+3 Part C,Kimball,For,Against,571,989
+3 Part C,Knox,For,Against,1047,2050
+3 Part C,Lancaster,For,Against,34551,53016
+3 Part C,Lincoln,For,Against,4745,7928
+3 Part C,Logan,For,Against,100,214
+3 Part C,Loup,For,Against,79,187
+3 Part C,Madison,For,Against,3726,6910
+3 Part C,McPherson,For,Against,77,141
+3 Part C,Merrick,For,Against,893,1570
+3 Part C,Morrill,For,Against,616,1167
+3 Part C,Nance,For,Against,426,664
+3 Part C,Nemaha,For,Against,964,1769
+3 Part C,Nuckolls,For,Against,642,1056
+3 Part C,Otoe,For,Against,1970,3446
+3 Part C,Pawnee,For,Against,368,802
+3 Part C,Perkins,For,Against,424,770
+3 Part C,Phelps,For,Against,1309,2407
+3 Part C,Pierce,For,Against,860,1680
+3 Part C,Platte,For,Against,3846,5917
+3 Part C,Polk,For,Against,735,1353
+3 Part C,Red Willow,For,Against,1533,2587
+3 Part C,Richardson,For,Against,1119,2103
+3 Part C,Rock,For,Against,234,414
+3 Part C,Saline,For,Against,1520,2403
+3 Part C,Sarpy,For,Against,13886,25761
+3 Part C,Saunders,For,Against,2485,4327
+3 Part C,Scotts Bluff,For,Against,4216,7706
+3 Part C,Seward,For,Against,1942,3398
+3 Part C,Sheridan,For,Against,731,1283
+3 Part C,Sherman,For,Against,441,750
+3 Part C,Sioux,For,Against,195,418
+3 Part C,Stanton,For,Against,700,1275
+3 Part C,Thayer,For,Against,756,1344
+3 Part C,Thomas,For,Against,115,179
+3 Part C,Thurston,For,Against,629,1024
+3 Part C,Valley,For,Against,565,1109
+3 Part C,Washington,For,Against,2450,4708
+3 Part C,Wayne,For,Against,1066,2180
+3 Part C,Webster,For,Against,511,931
+3 Part C,Wheeler,For,Against,89,230
+3 Part C,York,For,Against,1663,3269
+4,Statewide,For,Against,316008,245782
+4,Adams,For,Against,5710,4338
+4,Antelope,For,Against,1230,1217
+4,Arthur,For,Against,60,133
+4,Banner,For,Against,172,201
+4,Blaine,For,Against,107,160
+4,Boone,For,Against,1007,1078
+4,Box Butte,For,Against,2239,2083
+4,Boyd,For,Against,310,454
+4,Brown,For,Against,597,644
+4,Buffalo,For,Against,7261,5946
+4,Burt,For,Against,1373,1215
+4,Butler,For,Against,1364,1369
+4,Cass,For,Against,4642,3685
+4,Cedar,For,Against,1684,1566
+4,Chase,For,Against,779,685
+4,Cherry,For,Against,1018,1088
+4,Cheyenne,For,Against,1767,1722
+4,Clay,For,Against,1239,1272
+4,Colfax,For,Against,1268,1205
+4,Cuming,For,Against,1622,1359
+4,Custer,For,Against,1920,2006
+4,Dakota,For,Against,2853,2310
+4,Dawes,For,Against,1526,1414
+4,Dawson,For,Against,3130,2759
+4,Deuel,For,Against,417,374
+4,Dixon,For,Against,1020,1218
+4,Dodge,For,Against,6800,5138
+4,Douglas,For,Against,92004,61444
+4,Dundy,For,Against,381,374
+4,Fillmore,For,Against,1175,1088
+4,Franklin,For,Against,627,619
+4,Frontier,For,Against,540,533
+4,Furnas,For,Against,983,951
+4,Gage,For,Against,3810,3383
+4,Garden,For,Against,428,509
+4,Garfield,For,Against,296,358
+4,Gosper,For,Against,396,372
+4,Grant,For,Against,118,147
+4,Greeley,For,Against,398,437
+4,Hall,For,Against,7621,6849
+4,Hamilton,For,Against,1770,1806
+4,Harlan,For,Against,708,676
+4,Hayes,For,Against,184,252
+4,Hitchcock,For,Against,568,616
+4,Holt,For,Against,1844,2081
+4,Hooker,For,Against,148,141
+4,Howard,For,Against,993,1119
+4,Jefferson,For,Against,1521,1406
+4,Johnson,For,Against,748,817
+4,Kearney,For,Against,1294,1145
+4,Keith,For,Against,1600,1662
+4,Keya Paha,For,Against,134,205
+4,Kimball,For,Against,833,724
+4,Knox,For,Against,1625,1426
+4,Lancaster,For,Against,53497,32835
+4,Lincoln,For,Against,6401,6192
+4,Logan,For,Against,147,173
+4,Loup,For,Against,121,140
+4,Madison,For,Against,5748,4755
+4,McPherson,For,Against,98,113
+4,Merrick,For,Against,1149,1227
+4,Morrill,For,Against,755,961
+4,Nance,For,Against,516,534
+4,Nemaha,For,Against,1535,1169
+4,Nuckolls,For,Against,875,813
+4,Otoe,For,Against,2915,2450
+4,Pawnee,For,Against,529,612
+4,Perkins,For,Against,572,604
+4,Phelps,For,Against,1973,1673
+4,Pierce,For,Against,1285,1205
+4,Platte,For,Against,4962,4588
+4,Polk,For,Against,1017,1011
+4,Red Willow,For,Against,2128,1976
+4,Richardson,For,Against,1619,1582
+4,Rock,For,Against,279,365
+4,Saline,For,Against,2037,1889
+4,Sarpy,For,Against,23067,16255
+4,Saunders,For,Against,3508,3133
+4,Scotts Bluff,For,Against,6188,5576
+4,Seward,For,Against,2834,2454
+4,Sheridan,For,Against,970,1025
+4,Sherman,For,Against,589,628
+4,Sioux,For,Against,249,352
+4,Stanton,For,Against,1009,936
+4,Thayer,For,Against,1069,1017
+4,Thomas,For,Against,130,155
+4,Thurston,For,Against,856,778
+4,Valley,For,Against,747,884
+4,Washington,For,Against,3788,3165
+4,Wayne,For,Against,1744,1492
+4,Webster,For,Against,680,738
+4,Wheeler,For,Against,141,176
+4,York,For,Against,2419,2372
+5,Statewide,For,Against,449656,126364
+5,Adams,For,Against,8080,2102
+5,Antelope,For,Against,1885,629
+5,Arthur,For,Against,139,64
+5,Banner,For,Against,276,106
+5,Blaine,For,Against,194,80
+5,Boone,For,Against,1590,598
+5,Box Butte,For,Against,3181,1191
+5,Boyd,For,Against,571,217
+5,Brown,For,Against,956,315
+5,Buffalo,For,Against,10766,2986
+5,Burt,For,Against,2092,637
+5,Butler,For,Against,2175,731
+5,Cass,For,Against,6624,1805
+5,Cedar,For,Against,2616,773
+5,Chase,For,Against,1132,347
+5,Cherry,For,Against,1692,473
+5,Cheyenne,For,Against,2726,827
+5,Clay,For,Against,1963,631
+5,Colfax,For,Against,1946,628
+5,Cuming,For,Against,2448,728
+5,Custer,For,Against,3101,979
+5,Dakota,For,Against,4029,1147
+5,Dawes,For,Against,2316,719
+5,Dawson,For,Against,4767,1397
+5,Deuel,For,Against,603,212
+5,Dixon,For,Against,1688,588
+5,Dodge,For,Against,9548,2435
+5,Douglas,For,Against,123021,33296
+5,Dundy,For,Against,564,195
+5,Fillmore,For,Against,1799,551
+5,Franklin,For,Against,949,313
+5,Frontier,For,Against,813,267
+5,Furnas,For,Against,1463,536
+5,Gage,For,Against,5719,1700
+5,Garden,For,Against,701,257
+5,Garfield,For,Against,506,172
+5,Gosper,For,Against,599,198
+5,Grant,For,Against,198,75
+5,Greeley,For,Against,604,268
+5,Hall,For,Against,11661,3490
+5,Hamilton,For,Against,2882,830
+5,Harlan,For,Against,1020,388
+5,Hayes,For,Against,326,123
+5,Hitchcock,For,Against,857,349
+5,Holt,For,Against,3030,949
+5,Hooker,For,Against,219,86
+5,Howard,For,Against,1601,560
+5,Jefferson,For,Against,2219,808
+5,Johnson,For,Against,1125,481
+5,Kearney,For,Against,1861,621
+5,Keith,For,Against,2453,866
+5,Keya Paha,For,Against,277,91
+5,Kimball,For,Against,1207,383
+5,Knox,For,Against,2476,721
+5,Lancaster,For,Against,73473,15794
+5,Lincoln,For,Against,9932,2920
+5,Logan,For,Against,234,93
+5,Loup,For,Against,189,89
+5,Madison,For,Against,8405,2343
+5,McPherson,For,Against,157,61
+5,Merrick,For,Against,1786,639
+5,Morrill,For,Against,1244,498
+5,Nance,For,Against,834,264
+5,Nemaha,For,Against,2136,614
+5,Nuckolls,For,Against,1370,390
+5,Otoe,For,Against,4310,1180
+5,Pawnee,For,Against,852,321
+5,Perkins,For,Against,832,352
+5,Phelps,For,Against,2894,839
+5,Pierce,For,Against,1931,637
+5,Platte,For,Against,7567,2256
+5,Polk,For,Against,1533,536
+5,Red Willow,For,Against,2988,1156
+5,Richardson,For,Against,2484,998
+5,Rock,For,Against,477,193
+5,Saline,For,Against,3068,963
+5,Sarpy,For,Against,32175,7708
+5,Saunders,For,Against,5278,1549
+5,Scotts Bluff,For,Against,8737,3123
+5,Seward,For,Against,4128,1357
+5,Sheridan,For,Against,1489,553
+5,Sherman,For,Against,876,342
+5,Sioux,For,Against,434,184
+5,Stanton,For,Against,1506,487
+5,Thayer,For,Against,1082,1011
+5,Thomas,For,Against,215,70
+5,Thurston,For,Against,1240,420
+5,Valley,For,Against,1216,474
+5,Washington,For,Against,5740,1496
+5,Wayne,For,Against,2514,801
+5,Webster,For,Against,1092,390
+5,Wheeler,For,Against,239,84
+5,York,For,Against,3745,1260
+415,Statewide,For,Against,355030,280985
+415,Adams,For,Against,6593,4898
+415,Antelope,For,Against,1625,1263
+415,Arthur,For,Against,104,121
+415,Banner,For,Against,212,208
+415,Blaine,For,Against,120,178
+415,Boone,For,Against,1439,1128
+415,Box Butte,For,Against,2319,2370
+415,Boyd,For,Against,556,401
+415,Brown,For,Against,854,556
+415,Buffalo,For,Against,8180,7007
+415,Burt,For,Against,1824,1281
+415,Butler,For,Against,1986,1434
+415,Cass,For,Against,5766,3786
+415,Cedar,For,Against,2100,1561
+415,Chase,For,Against,1043,617
+415,Cherry,For,Against,1381,1013
+415,Cheyenne,For,Against,2039,1709
+415,Clay,For,Against,1670,1183
+415,Colfax,For,Against,1746,1230
+415,Cuming,For,Against,2054,1591
+415,Custer,For,Against,2494,2233
+415,Dakota,For,Against,3379,2055
+415,Dawes,For,Against,1761,1470
+415,Dawson,For,Against,3797,3087
+415,Deuel,For,Against,429,476
+415,Dixon,For,Against,1405,1047
+415,Dodge,For,Against,7948,5454
+415,Douglas,For,Against,95461,72233
+415,Dundy,For,Against,441,407
+415,Fillmore,For,Against,1545,1164
+415,Franklin,For,Against,860,630
+415,Frontier,For,Against,583,651
+415,Furnas,For,Against,1188,1050
+415,Gage,For,Against,5122,3446
+415,Garden,For,Against,516,513
+415,Garfield,For,Against,472,337
+415,Gosper,For,Against,463,454
+415,Grant,For,Against,154,153
+415,Greeley,For,Against,602,492
+415,Hall,For,Against,9839,7139
+415,Hamilton,For,Against,2400,1733
+415,Harlan,For,Against,904,728
+415,Hayes,For,Against,274,247
+415,Hitchcock,For,Against,686,667
+415,Holt,For,Against,2801,1751
+415,Hooker,For,Against,173,173
+415,Howard,For,Against,1458,1063
+415,Jefferson,For,Against,1923,1472
+415,Johnson,For,Against,989,864
+415,Kearney,For,Against,1542,1323
+415,Keith,For,Against,1803,1760
+415,Keya Paha,For,Against,239,165
+415,Kimball,For,Against,973,690
+415,Knox,For,Against,2003,1395
+415,Lancaster,For,Against,49837,49348
+415,Lincoln,For,Against,8046,5870
+415,Logan,For,Against,166,198
+415,Loup,For,Against,163,156
+415,Madison,For,Against,6756,4967
+415,McPherson,For,Against,116,143
+415,Merrick,For,Against,1711,1235
+415,Morrill,For,Against,982,918
+415,Nance,For,Against,763,615
+415,Nemaha,For,Against,1671,1432
+415,Nuckolls,For,Against,1338,769
+415,Otoe,For,Against,3588,2546
+415,Pawnee,For,Against,731,613
+415,Perkins,For,Against,650,654
+415,Phelps,For,Against,2165,2067
+415,Pierce,For,Against,1552,1276
+415,Platte,For,Against,6701,4919
+415,Polk,For,Against,1320,1043
+415,Red Willow,For,Against,2465,2108
+415,Richardson,For,Against,2102,1514
+415,Rock,For,Against,491,323
+415,Saline,For,Against,2542,2101
+415,Sarpy,For,Against,25631,17709
+415,Saunders,For,Against,4630,3381
+415,Scotts Bluff,For,Against,6914,5644
+415,Seward,For,Against,3345,2955
+415,Sheridan,For,Against,1225,1002
+415,Sherman,For,Against,867,589
+415,Sioux,For,Against,304,372
+415,Stanton,For,Against,1274,964
+415,Thayer,For,Against,1509,1113
+415,Thomas,For,Against,152,183
+415,Thurston,For,Against,1032,770
+415,Valley,For,Against,1155,828
+415,Washington,For,Against,4778,3270
+415,Wayne,For,Against,1796,1723
+415,Webster,For,Against,1060,653
+415,Wheeler,For,Against,221,161
+415,York,For,Against,3043,2796
+416,Statewide,For,Against,477571,203667
+416,Adams,For,Against,9478,2755
+416,Antelope,For,Against,2861,438
+416,Arthur,For,Against,228,42
+416,Banner,For,Against,373,67
+416,Blaine,For,Against,305,38
+416,Boone,For,Against,2441,426
+416,Box Butte,For,Against,3744,1243
+416,Boyd,For,Against,992,177
+416,Brown,For,Against,1327,301
+416,Buffalo,For,Against,11791,4338
+416,Burt,For,Against,2457,847
+416,Butler,For,Against,3145,626
+416,Cass,For,Against,7274,2935
+416,Cedar,For,Against,3541,584
+416,Chase,For,Against,1441,314
+416,Cherry,For,Against,2384,437
+416,Cheyenne,For,Against,3262,725
+416,Clay,For,Against,2639,527
+416,Colfax,For,Against,2734,543
+416,Cuming,For,Against,3301,780
+416,Custer,For,Against,4380,843
+416,Dakota,For,Against,4377,1363
+416,Dawes,For,Against,2497,959
+416,Dawson,For,Against,5833,1492
+416,Deuel,For,Against,731,266
+416,Dixon,For,Against,2177,526
+416,Dodge,For,Against,10358,3850
+416,Douglas,For,Against,105350,72505
+416,Dundy,For,Against,806,163
+416,Fillmore,For,Against,2385,579
+416,Franklin,For,Against,1351,274
+416,Frontier,For,Against,1108,261
+416,Furnas,For,Against,1988,451
+416,Gage,For,Against,7222,2106
+416,Garden,For,Against,876,247
+416,Garfield,For,Against,799,142
+416,Gosper,For,Against,820,178
+416,Grant,For,Against,309,60
+416,Greeley,For,Against,1095,176
+416,Hall,For,Against,14304,4084
+416,Hamilton,For,Against,3709,691
+416,Harlan,For,Against,1486,325
+416,Hayes,For,Against,493,75
+416,Hitchcock,For,Against,1199,252
+416,Holt,For,Against,4278,585
+416,Hooker,For,Against,322,74
+416,Howard,For,Against,2309,460
+416,Jefferson,For,Against,3035,728
+416,Johnson,For,Against,1574,492
+416,Kearney,For,Against,2328,736
+416,Keith,For,Against,3002,744
+416,Keya Paha,For,Against,418,71
+416,Kimball,For,Against,1428,339
+416,Knox,For,Against,3212,650
+416,Lancaster,For,Against,63931,41264
+416,Lincoln,For,Against,11617,3232
+416,Logan,For,Against,357,47
+416,Loup,For,Against,282,73
+416,Madison,For,Against,10460,2218
+416,McPherson,For,Against,273,26
+416,Merrick,For,Against,2698,552
+416,Morrill,For,Against,1638,399
+416,Nance,For,Against,1313,258
+416,Nemaha,For,Against,2465,846
+416,Nuckolls,For,Against,2022,375
+416,Otoe,For,Against,4844,1701
+416,Pawnee,For,Against,1136,328
+416,Perkins,For,Against,1144,278
+416,Phelps,For,Against,3453,1067
+416,Pierce,For,Against,2719,423
+416,Platte,For,Against,10258,2258
+416,Polk,For,Against,2193,407
+416,Red Willow,For,Against,3942,1015
+416,Richardson,For,Against,3117,872
+416,Rock,For,Against,732,150
+416,Saline,For,Against,3759,1278
+416,Sarpy,For,Against,29011,15816
+416,Saunders,For,Against,6622,2060
+416,Scotts Bluff,For,Against,10481,2911
+416,Seward,For,Against,5519,1390
+416,Sheridan,For,Against,2051,426
+416,Sherman,For,Against,1388,267
+416,Sioux,For,Against,614,118
+416,Stanton,For,Against,2023,395
+416,Thayer,For,Against,2428,513
+416,Thomas,For,Against,310,69
+416,Thurston,For,Against,1500,472
+416,Valley,For,Against,1910,324
+416,Washington,For,Against,5985,2503
+416,Wayne,For,Against,2886,954
+416,Webster,For,Against,1545,349
+416,Wheeler,For,Against,382,55
+416,York,For,Against,5286,1088
