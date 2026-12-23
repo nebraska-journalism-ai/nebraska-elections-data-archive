@@ -68,8 +68,8 @@ do, apart from the source errors listed in the ERRATA.
 
 ## Ballot measures
 
-`extract_ballot_measures.py` works from a hand-maintained list of measures (`data/measures.csv`), so a missing one shows up
-as a gap in the numbering. Every table has the same two columns, so it only needs to find the 93 county names, each
+`extract_ballot_measures.py` works from a hand-maintained list of measures (`data/measures.csv`), built by
+searching every page of all 28 books. A missing initiative or referendum would also show as a gap in the numbering. Every table has the same two columns, so it only needs to find the 93 county names, each
 followed by two numbers. Measures in the scanned books were transcribed by hand and compared with OCR. The CSV is written
 only if every column adds up to its printed total and no county has more votes than ballots cast, apart from the three
 errors in the books listed in the ERRATA.

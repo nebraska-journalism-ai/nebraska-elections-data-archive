@@ -40,7 +40,7 @@ The other 10 books, all primaries (2002, 2004 and 2012 to 2026), have none.
   Legislature already passed, so `Retain` does not mean the same as `For`.
 * **There is no "passed" column.** A majority is not enough by itself: the Nebraska Constitution also requires the winning
   votes to be at least 35 percent of all votes cast in the election (Article III, section 4 for initiatives; Article XVI,
-  section 1 for amendments). The books mark the choice with more votes (bold, or a check mark from 2024) and do not say
+  section 1 for amendments). The books usually mark the choice with more votes (bold, or a check mark in later books) and do not say
   what took effect. In this file every choice that got more votes also cleared 35 percent of ballots cast.
 * **The wording is the book's**, which may not be the exact text voters saw. In 2002 it is not: the state's
   [legal notice](https://sos.nebraska.gov/sites/default/files/doc/elections/2002/constitutional_amd_02.pdf) gives the
@@ -60,6 +60,7 @@ Everything here is **kept as printed**. The printed statewide totals include the
 | 2002 general, Amendment 2 | Hamilton | 2,995 Yes and 1,595 No is 4,590 votes, but 3,526 ballots were cast. The Yes number is probably wrong. 1,295 would fit the county's turnout, but that is a guess |
 | 2016 general, Referendum 426 | Nuckolls | 860 Retain and 1,594 Repeal is 2,454 votes, but 2,236 ballots were cast. Which number is wrong is not known |
 | 2000 primary, Amendment 1 | Fillmore | 245 For and 355 Against is 42 percent of ballots cast; statewide it was 91 percent. The Against number may be missing votes |
+| 2000 general, Amendment 5 | Thayer | 1,082 For and 1,011 Against is 52 percent For. Statewide it was 78 percent, and the next lowest county was 68. The number of votes is normal for the county, and the row is close to Thayer's Amendment 4 row (1,069 and 1,017), so it may be an error in the book. The cause is not known |
 | 2000 general, Amendments 2, 3 Part A and 3 Part C | Lincoln | exactly 7,928 Against on all three, with different For votes. It may be a copying error in the book |
 
 Notes the books themselves make:
@@ -80,12 +81,20 @@ Notes the books themselves make:
 
 The script writes nothing unless all of these pass:
 
-1. The list is complete: initiatives and referendums run from 415 to 442 with no gap, and amendments run from 1 in each
-   election.
+1. Initiatives and referendums run from 415 to 442 with no gap. Amendments run from 1 in each election, but numbering
+   cannot show a missing last amendment (see below).
 2. Every measure has 93 counties and one printed total, and both columns add up to it. All 62 do.
 3. No county has more votes than ballots cast (`voting_by_method.csv`), except the three listed above.
 
-Also done once, for the 22 transcribed measures (4,092 county numbers): the pages were read by OCR in 6 to 14 settings. 3,972
+Also done once:
+
+* **Completeness.** Every page of all 28 books, contents pages included, was searched for amendments, initiatives,
+  referendums and For / Against tables (the scanned books through OCR). That search, not the numbering, is the evidence
+  that no amendment is missing.
+* **Odd splits.** Each county's share on each measure was compared with the other 92 counties. Fillmore, Thayer and
+  Hamilton, listed above, were the clear outliers.
+
+For the 22 transcribed measures (4,092 county numbers): the pages were read by OCR in 6 to 14 settings. 3,972
 numbers were found on the right county's row in at least two. The other 120 were checked on enlarged images, and none
 needed correcting.
 
