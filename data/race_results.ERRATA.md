@@ -251,7 +251,7 @@ least one cell in each is probably still misread, most likely by a few votes, an
 **1936: blotted type.** Norris's column adds up to 73 more than its printed total. The least certain cells are Nance 1,360, Pawnee 1,845, Sioux 397, Stanton 1,205, Thayer 2,829, Thomas 246,
 Thurston 1,787, Valley 1,542 and Wheeler 320. Sioux may be 307 and Thurston 1,707. They were left as read.
 
-**1928: broken type.** The last digits of Metcalfe's votes in Banner (75), Logan (203), Perkins (665), Saunders (3,815) and Sioux (388) counties are broken. These are the best readings, but his column is 30 votes under its total.
+**1928: broken type.** The last digits of Metcalfe's votes in Banner (75), Logan (203), Perkins (665), Saunders (3,815) and Sioux (388) counties are broken. These are the best readings, but the column is 30 votes under its total.
 
 **1976: the table and the certification disagree.**
 
@@ -270,9 +270,9 @@ Thurston 1,787, Valley 1,542 and Wheeler 320. Sioux may be 307 and Thurston 1,70
 
 * `party` is not printed for 1946, 1948, 1954, 1958, 1960, 1964, 1966, 1976 and 1996, or in 1952 except for Dwight Dell. I filled it in from the party that nominated each candidate.
 * The 1916 and 1924 books give some candidates two parties ("D. & P. I.", "Rep. & Prog.", "Dem. and Prog."); `party` has the first.
-* James L. Beebe (1922) is `Prohibition`. The book prints "Pro." for him but "Prog." for the Progressives running for other offices, and Wikipedia also lists him with the Prohibition Party.
+* James L. Beebe (1922) is `Prohibition`. The book prints "Pro." after this name but "Prog." for the Progressives running for other offices, and Wikipedia also gives the Prohibition Party.
 * George W. Norris ran as a Republican in 1918, 1924 and 1930, by petition in 1936 and as an independent in 1942.
-* `candidate` is Hazel Abel for the woman the 1954 book calls "Mrs. George P. Abel".
+* `candidate` is Hazel Abel where the 1954 book prints "Mrs. George P. Abel".
 
 **Winner.** The 1972, 1976, 1978, 1982, 1984, 1988, 1990 and 1994 books mark the winner with asterisks, so `winner` is filled in for those. It is empty for the others.
 

@@ -120,7 +120,7 @@ discrepancy is documented. There are three deliberate exceptions. A printed −2
 County (2006 general) is stored as 258 because the printed total and the statewide column both require it (see
 [`data/voting_by_method.ERRATA.md`](data/voting_by_method.ERRATA.md)). A printed 39,978 for Jim Esch in Sarpy County
 (2006 primary, U.S. House) is stored as 2,726, the sum of the two parts printed beside it. And John Y. McCollister's
-554 in Platte County (1976, U.S. Senate) is stored as 5,554, with his statewide total raised to match, because a certification typed on the same page corrects both (see
+554 in Platte County (1976, U.S. Senate) is stored as 5,554, with the statewide total raised to match, because a certification typed on the same page corrects both (see
 [`data/race_results.ERRATA.md`](data/race_results.ERRATA.md)).
 
 See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) for the full approach.
