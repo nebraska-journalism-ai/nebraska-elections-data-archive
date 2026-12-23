@@ -75,7 +75,8 @@ def main():
                 "source_url": m["source_url"],
                 "sha256": m["sha256"],
             })
-    rows.sort(key=lambda r: r["election_date"])
+    # books that are archived but not converted have no election_date, so sort by year and type
+    rows.sort(key=lambda r: (r["year"], ["primary", "special", "general"].index(r["election_type"])))
     with open(ROOT / "data" / "elections.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()

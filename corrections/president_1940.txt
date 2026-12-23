@@ -1,0 +1,102 @@
+# President, 1940-11-05: transcribed from the page images of pdfs/1940_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1940-11-05
+@office President and Vice-Pres.
+@page 2
+@group
+@col Franklin D. Roosevelt | Franklin D. Roosevelt & Henry A. Wallace | Democratic
+@col Wendell L. Willkie | Wendell L. Willkie & Charles L. McNary | Republican
+Adams 4311 6630
+Antelope 2155 4331
+Arthur 194 348
+Banner 226 450
+Blaine 311 454
+Boone 2014 3334
+Box Butte 2195 2942
+Boyd 1057 1734
+Brown 975 1783
+Buffalo 4060 6387
+Burt 2589 3443
+Butler 3246 2966
+Cass 3627 4704
+Cedar 2619 4397
+Chase 904 1557
+Cherry 1781 2705
+Cheyenne 1943 2394
+Clay 1763 3576
+Colfax 2361 2587
+Cuming 1595 4383
+Custer 4238 6269
+Dakota 2422 2140
+Dawes 1771 3184
+Dawson 2803 5445
+Deuel 565 1156
+Dixon 1912 3038
+Dodge 4282 7141
+Douglas 66840 53325
+Dundy 803 1441
+Fillmore 1969 3677
+Franklin 1378 2354
+Frontier 1062 2069
+Furnas 1797 3316
+Gage 5096 8156
+Garden 736 1351
+Garfield 533 1053
+Gosper 628 1001
+Grant 243 423
+Greeley 1502 1530
+Hall 4687 7412
+Hamilton 1666 3286
+Harlan 1353 2182
+Hayes 598 759
+Hitchcock 1188 1663
+Holt 3016 4840
+Hooker 147 403
+Howard 2238 1696
+Jefferson 2759 4980
+Johnson 1357 2919
+Kearney 1561 1792
+Keith 1759 2022
+Keya Paha 502 1004
+Kimball 735 1190
+Knox 3179 4352
+Lancaster 19321 27384
+Lincoln 4960 5908
+Logan 325 498
+Loup 289 539
+McPherson 164 414
+Madison 3982 7353
+Merrick 1466 2886
+Morrill 1471 2214
+Nance 1435 1963
+Nemaha 2549 3817
+Nuckolls 1873 3017
+Otoe 2927 5799
+Pawnee 1596 2643
+Perkins 1054 1413
+Phelps 1847 2512
+Pierce 1449 3271
+Platte 3862 4929
+Polk 1635 2653
+Red Willow 2481 3119
+Richardson 4105 4833
+Rock 600 1104
+Saline 4229 3673
+Sarpy 2537 2165
+Saunders 4162 4917
+Scotts Bluff 4455 7989
+Seward 2529 4117
+Sheridan 1566 3161
+Sherman 1888 1494
+Sioux 618 1072
+Stanton 1081 2074
+Thayer 2077 3893
+Thomas 277 486
+Thurston 2039 1973
+Valley 1590 2449
+Washington 2636 2922
+Wayne 1395 3209
+Webster 1329 2847
+Wheeler 427 495
+York 2200 5322
+TOTAL 263677 352201

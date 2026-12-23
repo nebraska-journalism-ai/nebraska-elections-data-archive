@@ -1,0 +1,105 @@
+# President, 1916-11-07: transcribed from the page images of pdfs/1916_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1916-11-07
+@office Presidential Electors
+@page 3-5
+@group
+@col Woodrow Wilson | Otto J. Baumann | Democratic
+@col Charles Evans Hughes | Fred H. Richards | Republican
+@col Allan L. Benson | Otis O. Moss | Socialist
+@col J. Frank Hanly | W. A. Baldwin | Prohibition
+@col Florence Armstrong (Progressive elector) | Florence Armstrong | Progressive
+Adams 2657 2041 98 64 8
+Antelope 1881 1495 32 41 1
+Arthur 286 143 9 3 4
+Banner 166 142 17 1 6
+Blaine 246 184 13 9 0
+Boone 2005 1225 35 36 7
+Box Butte 914 591 28 23 14
+Boyd 852 809 47 12 2
+Brown 901 528 42 17 16
+Buffalo 2877 2216 136 63 11
+Burt 1425 1508 23 24 16
+Butler 2332 1120 35 21 3
+Cass 2595 1927 135 61 6
+Cedar 1715 1727 21 26 2
+Chase 551 369 40 21 6
+Cherry 1734 1091 124 34 11
+Cheyenne 834 563 41 24 11
+Clay 1975 1737 69 33 7
+Colfax 1628 897 47 6 1
+Cuming 1424 1551 51 9 4
+Custer 3609 2047 227 83 12
+Dakota 1032 612 22 10 3
+Dawes 1088 751 49 16 1
+Dawson 1989 1444 60 42 9
+Deuel 340 181 16 4 3
+Dixon 1350 1208 29 28 0
+Dodge 2644 2446 160 50 6
+Douglas 24796 14557 1755 294 35
+Dundy 570 347 43 17 0
+Fillmore 1911 1561 42 35 3
+Franklin 1345 1081 38 26 10
+Frontier 1138 736 67 28 5
+Furnas 1607 1163 43 53 9
+Gage 3385 3383 83 74 20
+Garden 598 306 34 15 3
+Garfield 426 302 57 11 11
+Gosper 617 434 20 11 3
+Grant 241 157 6 3 0
+Greeley 1289 627 43 17 8
+Hall 2483 2555 159 61 6
+Hamilton 1816 1444 31 49 6
+Harlan 1267 834 95 27 2
+Hayes 382 219 39 9 8
+Hitchcock 733 435 25 9 1
+Holt 2213 1568 77 38 5
+Hooker 218 109 3 7 1
+Howard 1695 698 54 21 18
+Jefferson 1841 1813 177 38 1
+Johnson 1117 1373 14 15 5
+Kearney 1396 760 46 19 1
+Keith 544 389 46 11 6
+Keya Paha 401 316 40 13 25
+Kimball 388 223 20 13 5
+Knox 2329 1910 53 29 9
+Lancaster 9093 7042 314 232 7
+Lincoln 2192 1309 213 40 28
+Logan 283 172 25 8 2
+Loup 219 164 36 8 4
+McPherson 184 106 15 9 4
+Madison 2358 2428 47 42 22
+Merrick 1349 1178 49 50 2
+Morrill 888 470 57 12 1
+Nance 1165 930 17 18 5
+Nemaha 1658 1438 46 34 3
+Nuckolls 1732 1411 70 28 2
+Otoe 2344 2121 53 40 8
+Pawnee 1171 1228 33 41 0
+Perkins 397 210 41 5 2
+Phelps 1425 971 71 42 6
+Pierce 1030 1228 15 17 1
+Platte 2412 1918 41 27 7
+Polk 1600 1060 46 50 12
+Red Willow 1418 977 144 17 13
+Richardson 2650 2039 64 66 1
+Rock 449 375 46 7 2
+Saline 2646 1469 32 27 11
+Sarpy 1320 885 33 17 3
+Saunders 2671 1957 89 66 10
+Scotts Bluff 1587 1144 169 30 5
+Seward 1797 1855 24 22 4
+Sheridan 1158 604 74 27 4
+Sherman 1208 706 79 19 16
+Sioux 737 344 33 14 0
+Stanton 899 736 17 15 9
+Thayer 1581 1772 74 30 0
+Thomas 261 244 18 6 4
+Thurston 1255 717 26 11 0
+Valley 1388 840 51 15 11
+Washington 1555 1297 76 20 2
+Wayne 1006 1208 19 29 6
+Webster 1469 1191 61 46 4
+Wheeler 270 163 59 2 0
+York 2206 2011 48 59 27
+TOTAL 158827 117771 7141 2952 624

@@ -1,0 +1,201 @@
+# President, 1972-11-07: transcribed from the page images of pdfs/1972_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1972-11-07
+@office President Vice-President
+@page 3
+@group
+@col George McGovern | George McGovern & R. Sargent Shriver | Democratic
+@col Richard M. Nixon | Richard M. Nixon & Spiro T. Agnew | Republican*
+Adams 3358 8841
+Antelope 851 3227
+Arthur 44 234
+Banner 96 404
+Blaine 56 341
+Boone 883 2406
+Box Butte 960 3430
+Boyd 506 1419
+Brown 330 1461
+Buffalo 2988 8587
+Burt 900 2937
+Butler 1812 2301
+Cass 1805 4484
+Cedar 1807 2995
+Chase 307 1318
+Cherry 463 2610
+Cheyenne 950 3120
+Clay 861 2542
+Colfax 1107 2799
+Cuming 1018 3808
+Custer 1147 4836
+Dakota 1748 2879
+Dawes 708 2980
+Dawson 1424 6210
+Deuel 224 1001
+Dixon 941 2299
+Dodge 3826 9837
+Douglas 48194 101567
+Dundy 220 1003
+Fillmore 1270 2511
+Franklin 599 1510
+Frontier 324 1315
+Furnas 676 2282
+Gage 3588 6298
+Garden 204 1161
+Garfield 209 903
+Gosper 242 829
+Grant 69 376
+Greeley 760 1005
+Hall 4213 10982
+Hamilton 907 2960
+Harlan 539 1549
+Hayes 123 486
+Hitchcock 364 1339
+Holt 1053 4147
+Hooker 52 394
+Howard 945 1691
+Jefferson 1476 3008
+Johnson 917 1635
+Kearney 759 2203
+Keith 665 2513
+Keya Paha 145 561
+Kimball 437 1650
+Knox 1289 3318
+Lancaster 25920 42571
+Lincoln 3220 7502
+Logan 73 319
+Loup 58 345
+McPherson 42 247
+Madison 2224 8580
+Merrick 887 2418
+Morrill 520 1740
+Nance 641 1411
+Nemaha 897 2596
+Nuckolls 999 2089
+Otoe 1718 4812
+Pawnee 524 1299
+Perkins 354 1165
+Phelps 735 3354
+Pierce 653 2451
+Platte 2855 7871
+Polk 827 2050
+Red Willow 931 3699
+Richardson 1508 3662
+Rock 138 937
+Saline 2654 2828
+Sarpy 3904 11513
+Saunders 2501 4282
+Scotts Bluff 2764 8649
+Seward 2087 3707
+Sheridan 481 2386
+Sherman 811 1099
+Sioux 129 639
+Stanton 478 1662
+Thayer 978 2274
+Thomas 73 397
+Thurston 840 1565
+Valley 771 2009
+Washington 1401 4290
+Wayne 902 2659
+Webster 696 1631
+Wheeler 84 359
+York 1318 4646
+TOTAL 169955 406215
+
+@page 3
+@group New residents
+@col George McGovern | George McGovern & R. Sargent Shriver | Democratic
+@col Richard M. Nixon | Richard M. Nixon & Spiro T. Agnew | Republican
+Adams 1 0
+Antelope 0 1
+Arthur 1 2
+Banner 0 0
+Blaine 0 2
+Boone 0 0
+Box Butte 0 1
+Boyd 0 0
+Brown 0 1
+Buffalo 0 0
+Burt 0 0
+Butler 0 0
+Cass 0 19
+Cedar 0 0
+Chase 0 0
+Cherry 0 0
+Cheyenne 0 0
+Clay 0 0
+Colfax 0 0
+Cuming 1 2
+Custer 0 0
+Dakota 0 0
+Dawes 3 7
+Dawson 0 1
+Deuel 0 0
+Dixon 0 0
+Dodge 0 0
+Douglas 7 12
+Dundy 1 0
+Fillmore 0 0
+Franklin 0 0
+Frontier 0 0
+Furnas 0 0
+Gage 0 0
+Garden 0 0
+Garfield 0 0
+Gosper 0 0
+Grant 0 0
+Greeley 0 0
+Hall 5 5
+Hamilton 0 0
+Harlan 0 0
+Hayes 0 0
+Hitchcock 0 0
+Holt 0 0
+Hooker 0 0
+Howard 0 0
+Jefferson 0 0
+Johnson 0 2
+Kearney 0 0
+Keith 0 0
+Keya Paha 1 2
+Kimball 0 0
+Knox 0 0
+Lancaster 4 2
+Lincoln 0 0
+Logan 0 1
+Loup 0 0
+McPherson 0 0
+Madison 0 0
+Merrick 0 0
+Morrill 0 0
+Nance 0 2
+Nemaha 12 4
+Nuckolls 0 0
+Otoe 0 3
+Pawnee 0 0
+Perkins 0 0
+Phelps 0 2
+Pierce 0 0
+Platte 0 0
+Polk 0 0
+Red Willow 0 2
+Richardson 0 0
+Rock 0 0
+Saline 0 0
+Sarpy 0 1
+Saunders 0 0
+Scotts Bluff 0 0
+Seward 0 0
+Sheridan 0 0
+Sherman 0 0
+Sioux 0 0
+Stanton 0 0
+Thayer 0 0
+Thomas 0 0
+Thurston 0 0
+Valley 0 2
+Washington 0 0
+Wayne 0 0
+Webster 0 0
+Wheeler 0 2
+York 0 5
+TOTAL 36 83

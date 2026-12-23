@@ -2,19 +2,19 @@
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
 and every known limitation. **All 28 regular elections from 2000 to 2026, and the 2022 special election, are included, but only for statewide,
-federal and legislative offices.** The coverage section says exactly which, and why.
+federal and legislative offices. From 1916 to 1996 only the general-election vote for President is included.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 73,632 rows,
-1,357 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 82,567 rows,
+1,386 races.
 
 | column | meaning |
 |---|---|
 | `election_date`, `election_type` | as in the other datasets (`primary`, `general` or `special`) |
-| `race_id` | stable identifier for one race: date, office, district, term, party ballot, recount flag |
+| `race_id` | stable identifier for one race: date, office, district, term, party ballot, voter group, recount flag |
 | `office` | standardized office (list below) |
 | `office_level` | `federal`, `state` or `legislative` |
 | `office_as_printed` | the title line the book used |
@@ -22,16 +22,16 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `district_inferred` | `True` where the book prints no district label for a U.S. House race and I assigned the one congressional district whose counties (taken from the labelled House races in the same book) contain all of the race's counties. This affects the 2002 and 2004 primaries and some Democratic and Libertarian House primaries in 2018-2024. Treat these districts as inferred, not printed |
 | `term` | `Two Year Term`, `Four Year Term`, `Six Year Term`, `Remainder of Term` (the 2022 special), or empty when the book doesn't say |
 | `primary_ballot` | for primaries, the party whose nomination the race decides (`Republican`, `Democratic`, `Libertarian`, `Nonpartisan`); empty in general elections |
-| `voter_group` | only in the 2000, 2002, 2004, 2008 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2000, 2002 and 2008 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Natural Law voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
+| `voter_group` | `New residents` for President in 1968-1992 (see "President, 1916-1996"). Otherwise only in the 2000, 2002, 2004, 2008 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2000, 2002 and 2008 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Natural Law voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
 | `is_recount` | `True` for the separate recount table some books print (2022 primary Legislative District 18). Recounts are separate races in this file; don't add them to the original |
 | `jurisdiction` | county name, or `Total` for the race total |
 | `jurisdiction_type` | `county` or `race_total` |
 | `partial_county_precincts` | when a county is split between districts the book writes "Sarpy (57 precincts)"; this is that number |
-| `candidate` | candidate name as printed, with the party label and the winner mark removed. Presidential tickets are one candidate ("Donald J. Trump & JD Vance") |
-| `party` | the candidate's party as printed (`Republican`, `Democratic`, `Libertarian`, `By Petition`, ...); empty for nonpartisan offices (Legislature, Regents, State Board of Education) and write-ins. **In primaries, where the book prints no per-candidate party, it is set to the `primary_ballot`** |
+| `candidate` | candidate name as printed, with the party label and the winner mark removed. Presidential tickets are one candidate ("Donald J. Trump & JD Vance"). For 1916-1996 it is the presidential nominee alone |
+| `party` | the candidate's party as printed (`Republican`, `Democratic`, `Libertarian`, `By Petition`, ...); empty for nonpartisan offices (Legislature, Regents, State Board of Education) and write-ins. **In primaries, where the book prints no per-candidate party, it is set to the `primary_ballot`**. Filled in by me for some presidential elections before 2000 |
 | `candidate_as_printed` | the heading text for that column, kept so you can re-derive the above |
 | `is_write_in` | `True` for "Write-In Scatterings" rows. These are the sum of all write-in votes, not a person |
-| `winner` | `True`/`False` only in the 2022, 2024 and 2026 generals and the 2026 primary, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"**. The 2022 general was empty in this file until December 2026, because that book draws its marks as shapes instead of typing them |
+| `winner` | `True`/`False` only in the 2022, 2024 and 2026 generals, the 2026 primary, and President in 1972-1992, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"**. The 2022 general was empty in this file until December 2026, because that book draws its marks as shapes instead of typing them |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
 | `total_derived` | `True` for 434 rows where the book prints no Total row (see below) |
@@ -55,9 +55,10 @@ under that election.
 
 ## Coverage
 
-Included (every check passes, apart from the fourteen source issues listed below):
+Included (every check passes, apart from the seventeen source issues listed below):
 
-The primary and general election of every even year from 2000 to 2026: 28 elections. Also one special election.
+The primary and general election of every even year from 2000 to 2026: 28 elections. Also one special election, and President only in the 21
+presidential general elections from 1916 to 1996.
 
 ### The special election of June 28, 2022
 
@@ -73,6 +74,71 @@ on the Secretary of State's Previous Elections page, which was checked in Decemb
   either candidate (116,068 cast, 115,800 votes) are not explained in the book, which reports no write-ins. OpenElections has no file for this
   election, so there is no independent check.
 * **Not included:** the book's list of special congressional elections since 1889, which has only total votes.
+
+## President, 1916-1996
+
+The county vote for President in the 21 presidential general elections from 1916 to 1996. **President is the only office converted
+from the books before 2000.** All 84 older books (every primary and general from 1916 to 1998) are in `pdfs/`, but their other
+races, their primaries and their other tables are not in any dataset yet.
+
+**From 1968 to 1992, add two races together.** Those books count people who had just moved to Nebraska and could vote only for
+President apart from everyone else. Their votes are a separate race here, with `voter_group` `New residents` and a `race_id` ending in
+`-new-residents`. A candidate's official vote is the sum of the two. In 1980 Ronald Reagan has 419,214 + 723 = 419,937. To get
+full totals, filter on `office == "President"` and the date and sum by candidate, not on one `race_id`. The books for 1980, 1984 and 1988 list only the
+counties that had such voters, so a county missing from that race had none. Books before 1968 and the 1996 book have no such table.
+
+**How the numbers were read.** The books are images, and OCR was not reliable on them. Every county figure was typed by eye from
+enlarged page images into `corrections/president_<year>.txt`, which `extract_president.py` checks and adds to this file. `ocr_derived` is `False`.
+
+**Checks.**
+
+* All 93 counties are present in every election, and every column adds up to its printed total except three that the book itself has
+  wrong (1936 Roosevelt and Landon, 1976 Carter; see "Source inconsistencies"). For 1976 someone wrote the correct sum on the page by hand.
+* The county votes were compared with the county tables in Wikipedia's articles on each election in Nebraska. Of 6,212 county votes that could
+  be compared, 6,135 agree. Another 391 could not be compared, because the script could not read those rows. The 77 differences are in
+  1924, 1928, 1948, 1960, 1968, 1976, 1984, 1988, 1992 and 1996. Most are minor candidates whose votes sit in each other's columns there. In 1976 the article puts
+  the new residents of Gage County (6 for Carter, 7 for Ford) in Furnas and Adams County's 10 for Carter in Garden; the book page has them in Gage and Adams. In every
+  case the column here adds up to the book's total (or, for Carter in 1976, to the handwritten one). The larger ones: Coolidge in Perkins 1924 (836 here, 896 there), Hoover in Gosper 1928 (975, 875), Truman in
+  Sheridan 1948 (1,181, 1,811), Nixon in Cheyenne 1960 (3,814, 2,814), Wallace in Morrill 1968 (285, 212).
+* This is weaker evidence than the OpenElections check on later elections. Some of those articles cite the same canvass books, and a public table helped settle the cells below.
+
+**Cells settled with outside help.** I first misread these 31 cells. The column total showed that something was off, the public table showed where to look,
+and I then re-read the cell on an enlarged image. For these cells the agreement above is not independent. Many are faint, broken or blotted in print:
+
+| election | cells |
+|---|---|
+| 1916 | Hanly: Wheeler 2 |
+| 1920 | Harding: Greeley 1,345, Johnson 2,416, Thayer 3,456. Cox: Fillmore 1,549, Gage 2,477 |
+| 1928 | Hoover: Richardson 5,833, Valley 2,768, Webster 2,924. Thomas: Chase 23, Valley 23 |
+| 1936 | Roosevelt: Hayes 818 |
+| 1960 | Kennedy: Cuming 1,879. Nixon: Dawes 3,106, Gosper 854, Pierce 2,963 |
+| 1972 | McGovern: Knox 1,289. Nixon: Rock 937 |
+| 1976 | Carter: Stanton 763. Ford: Cuming 3,298. Maddox: Madison 50, Morrill 16 |
+| 1988 | Bush: Cass 4,658, Nuckolls 1,750. Dukakis: Burt 1,458, Cedar 1,759, Nemaha 1,457, Rock 198, Scotts Bluff 4,454. Fulani: Lancaster 250, Webster 8 |
+
+The least certain are Nixon in Rock County in 1972 (most of the number is worn away; 937 is what the total requires), Cox in Fillmore County in 1920 (the last
+digit is nearly gone) and Harding in Gage County in 1920
+(6,059; the digits could pass for 6,079, and the total requires 6,059). The printed new-resident total for Fulani in 1988 is a blot that I read as 3, the sum of the counties.
+
+**1916 is a vote for electors.** The book does not name the presidential candidates. It prints a vote for each elector, and electors of one party
+differ by a few votes. The figure used is the elector with the most votes statewide on each ticket, named in `candidate_as_printed` (Otto J. Baumann for Wilson).
+`candidate` is the nominee, which I filled in. The Progressive ticket lists one elector, Florence Armstrong, and no nominee, so the elector is
+the `candidate`. Don't read those 624 votes as votes for a person running for President. The book heads the two main tickets
+"Democrat and Peoples Independent" and "Republican and Progressive"; `party` has the first party of each.
+
+**Names and parties.**
+
+* `candidate` is the presidential nominee's usual name. The books shorten some (1920 prints only surnames). The ticket is in `candidate_as_printed` for most years. For 1948, 1952 and
+  1956, which print a second column for the running mate with the same numbers, and for 1996, it has only the nominee.
+* `party` is not printed for 1920, 1944, 1948, 1972, 1976 and 1996. I filled it in from the party that nominated each candidate. Elsewhere it is the book's label, spelled out ("Dem." is `Democratic`).
+  La Follette (1924) is printed "LaF. Ind." and is `Independent` here.
+* George Bush (1988, 1992) and George W. Bush are different people, and both names are as printed.
+
+**Winner.** The 1972, 1976, 1980, 1984, 1988 and 1992 books mark the winner with asterisks, so `winner` is filled in for those. It is
+empty for the others and for all new-resident races.
+
+**Scattering.** 1920 prints write-ins as a county column (90 votes, `is_write_in` `True`). Four books only mention a statewide number, which is not in the data: 4 in 1924,
+6 in 1928, 2 in 1932 and 1 in 1948. The 1916 book has scattered votes for individual electors, also left out.
 
 ## How it was built
 
@@ -337,7 +403,7 @@ There is no independent source for this election; OpenElections does not have it
 * **Summary tables** ("Totals" by voter group) are skipped; they hold no county rows.
 * **Primary `party`** is filled from the ballot, not from the book (the book prints it only in the section
   title).
-* **Winner:** see above. In the three generals, the build fails unless every race has exactly one mark, on the candidate with
+* **Winner:** see above. In the 2022, 2024 and 2026 generals, the build fails unless every race has exactly one mark, on the candidate with
   the most votes. I did not compute winners from the votes, because ranked and multi-seat rules differ.
 * **District and term labels are normalized**; `office_as_printed` keeps the title.
 * **Write-in rows** are kept as ordinary rows with `is_write_in = True`.
@@ -346,6 +412,9 @@ There is no independent source for this election; OpenElections does not have it
 
 | election | race | what the book prints |
 |---|---|---|
+| 1936 general | President, Franklin D. Roosevelt | county rows sum to 347,445, printed Total is 347,454 (two digits swapped) |
+| 1936 general | President, Alfred M. Landon | county rows sum to 247,731, printed Total is 248,731 |
+| 1976 general | President, Jimmy Carter | county rows sum to 233,293, printed Total is 233,287; a handwritten note on the page corrects it to 233,293 |
 | 2016 general | President, District 1, Jill Stein & Ajamu Baraka | county rows sum to 3,375, printed Total is 3,374 |
 | 2016 primary | President, Libertarian, John McAfee | county rows sum to 124, printed Total is 123 |
 | 2000 general | U.S. Senate, Don Stenberg | county rows sum to 337,967, printed Total is 337,977 |

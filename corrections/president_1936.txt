@@ -1,0 +1,103 @@
+# President, 1936-11-03: transcribed from the page images of pdfs/1936_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1936-11-03
+@office President and Vice President
+@page 2-3
+@group
+@col Franklin D. Roosevelt | Franklin D. Roosevelt & John N. Garner | Democratic
+@col Alfred M. Landon | Alfred M. Landon & Frank Knox | Republican
+@col William Lemke | William Lemke & Thomas C. O'Brien | Union
+Adams 6126 4094 401
+Antelope 3165 3304 203
+Arthur 235 312 3
+Banner 367 277 6
+Blaine 365 342 9
+Boone 3095 2728 202
+Box Butte 2900 1711 52
+Boyd 1555 1290 55
+Brown 1188 1419 31
+Buffalo 6002 4595 375
+Burt 3120 2710 71
+Butler 4360 2442 124
+Cass 4922 3669 54
+Cedar 3781 2394 618
+Chase 1493 1031 63
+Cherry 2010 1874 55
+Cheyenne 2950 1374 118
+Clay 2932 2856 130
+Colfax 3210 1644 221
+Cuming 3114 2275 451
+Custer 5907 5250 338
+Dakota 2741 1264 277
+Dawes 2784 2083 255
+Dawson 4021 3573 108
+Deuel 1020 747 41
+Dixon 2640 2108 122
+Dodge 6317 4561 461
+Douglas 70245 35349 1482
+Dundy 1328 1054 26
+Fillmore 3154 2858 50
+Franklin 2350 1685 130
+Frontier 1883 1576 50
+Furnas 2482 2842 100
+Gage 7227 5291 227
+Garden 986 996 25
+Garfield 697 744 35
+Gosper 1118 647 18
+Grant 321 267 2
+Greeley 1988 1107 430
+Hall 6295 5146 369
+Hamilton 2653 2748 48
+Harlan 2084 1692 38
+Hayes 818 654 10
+Hitchcock 1738 1285 22
+Holt 3902 3714 148
+Hooker 191 288 3
+Howard 3148 1223 123
+Jefferson 4526 3048 50
+Johnson 2359 2126 40
+Kearney 2445 1214 52
+Keith 2000 1094 58
+Keya Paha 556 830 7
+Kimball 1137 842 53
+Knox 4449 2949 185
+Lancaster 22366 20902 838
+Lincoln 6742 3857 197
+Logan 456 410 8
+Loup 335 438 14
+McPherson 250 326 8
+Madison 6044 5149 147
+Merrick 2401 2367 119
+Morrill 1999 1354 51
+Nance 2012 1770 49
+Nemaha 3459 2720 23
+Nuckolls 2778 2317 76
+Otoe 4173 4399 62
+Pawnee 2297 2074 33
+Perkins 1584 861 15
+Phelps 2587 1884 19
+Pierce 2357 2016 122
+Platte 6249 2850 413
+Polk 2519 2256 48
+Red Willow 3445 2078 169
+Richardson 5813 3908 37
+Rock 710 944 18
+Saline 5480 2637 89
+Sarpy 3030 1569 50
+Saunders 5514 3773 300
+Scotts Bluff 5768 4051 177
+Seward 3866 3123 50
+Sheridan 2428 1907 150
+Sherman 2701 1294 48
+Sioux 956 674 28
+Stanton 1917 1169 112
+Thayer 3418 2628 79
+Thomas 374 366 13
+Thurston 2676 1195 191
+Valley 1960 2033 102
+Washington 3426 2263 45
+Wayne 2322 2149 76
+Webster 2408 1912 48
+Wheeler 484 358 78
+York 3741 4554 120
+TOTAL 347454 248731 12847

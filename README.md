@@ -3,7 +3,7 @@
 Nebraska's Secretary of State publishes past election results as canvass-book PDFs: page after page of
 display-formatted tables, some of them scans of paper. This project archives those PDFs and converts the
 tables into **tidy, analysis-ready long CSVs**, one file per topic, with every election from 2000 to 2026
-combined into each file.
+combined into each file. The county vote for President goes back to 1916.
 
 The archive covers who was registered, how people voted, which party's primary they voted in, and who
 got how many votes in each county for statewide, federal and legislative races. It also has the county vote on
@@ -17,7 +17,7 @@ natural resources districts.
 | [`data/voter_registration.csv`](data/voter_registration.csv) | Registered voters by county and party, plus number of precincts | 28 (14 primary, 14 general) + 1 special | 15,865 |
 | [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 28 + 1 special | 13,990 |
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 14 (primaries only) | 8,366 |
-| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | 28 + 1 special | 73,632 |
+| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education. Before 2000, President only | 28 + 1 special + 21 presidential generals, 1916-1996 | 82,567 |
 | [`data/ballot_measures.csv`](data/ballot_measures.csv) | Votes by county on every statewide constitutional amendment, initiative and referendum: 62 measures | 18 (the other 10 had none) | 11,656 |
 | [`data/judicial_retention.csv`](data/judicial_retention.csv) | Yes and No votes by county on keeping each judge in office: 624 retention votes, from the Supreme Court to county courts | 14 (generals only) | 15,352 |
 | [`data/local_results.csv`](data/local_results.csv) | Votes by county and candidate for local boards: community colleges, natural resources districts, public power districts, Educational Service Units and others. 4,962 races | 28 | 32,477 |
@@ -26,7 +26,7 @@ Three lookup files sit beside them:
 
 | file | what it holds |
 |---|---|
-| [`data/elections.csv`](data/elections.csv) | One row per canvass book: date, type, the PDF, its page count and how many pages have a text layer, how many rows each dataset holds for it, and the source URL and checksum. Built by `build_elections.py` |
+| [`data/elections.csv`](data/elections.csv) | One row per canvass book: date, type, the PDF, its page count and how many pages have a text layer, how many rows each dataset holds for it, and the source URL and checksum. `election_date` is blank for the 63 older books that are archived but not converted. Built by `build_elections.py` |
 | [`data/candidates.csv`](data/candidates.csv) | **Draft, under review.** One row per candidate name in `race_results.csv`, with a `person_id` that groups spellings of the same person ("Dave Copple", "David Copple"). Rows marked `needs_review` are guesses. Built by `build_candidates.py` |
 | [`data/measures.csv`](data/measures.csv) | One row per ballot measure: type, number, the wording the book prints and its PDF pages. Join on `measure_id`. Maintained by hand |
 
@@ -34,10 +34,10 @@ Each dataset has an **ERRATA file next to it** (`data/<name>.ERRATA.md`). Read i
 data. It records the schema, the method, every judgment call, every inconsistency in the source, and every
 hand correction.
 
-**Three things to know first.** School board, city and county races are not in the state's books, so they are not here. The
+**Four things to know first.** School board, city and county races are not in the state's books, so they are not here. The
 June 2022 special election (`election_type` `special`) covers one congressional district, not the state. And some votes appear to be doubled in the books themselves: every Dixon County vote in the 2000 primary, and Boyd
 County's votes for the Lower Niobrara Natural Resources District in the 2002 general. The ERRATA files explain how to
-correct for it.
+correct for it. For President from 1968 to 1992, new residents' votes are a separate race (`voter_group` `New residents`), so sum both races to get a candidate's official vote.
 
 ### Shape of the data
 
@@ -111,7 +111,8 @@ Race results are also compared with [OpenElections](https://github.com/openelect
 collected Nebraska results separately from precinct and county data files. For the general elections from 2006 to 2020 and
 the 2016 primary, 10,936 county votes agree. Seventeen don't, and in each the canvass book has our number. Run
 `python3 check_openelections.py` after any change to the race results; it fails if anything new disagrees. The other
-elections have no independent source to check against yet.
+elections from 2000 on have no independent source to check against yet. The presidential votes from 1916 to 1996 were typed from page images
+and compared with Wikipedia's county tables, a weaker check that the ERRATA describes.
 
 Where the state's own tables disagree with themselves, the value is **kept as printed** and the
 discrepancy is documented. There are two deliberate exceptions. A printed −258 early-voting count in Kimball
@@ -125,7 +126,7 @@ See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) for the full approach.
 ## Repository layout
 
 ```
-pdfs/                      the 29 source canvass books (general and primary, 2000-2026, and the 2022 special)
+pdfs/                      the 113 source canvass books (general and primary, 1916-2026, and the 2022 special)
 manifest.csv               source URL, file size and SHA-256 of every PDF
 data/                      the tidy CSVs and their ERRATA files
   ocr_raw*/                cached OCR candidates for the scanned books
@@ -133,6 +134,7 @@ corrections/               hand transcriptions that override OCR
 download_pdfs.py           fetches the PDFs from sos.nebraska.gov
 extract_*.py               one extractor per topic; each rebuilds its CSV and prints validation
 extract_special.py         reads the 2022 special election for three of the extractors
+extract_president.py       reads the 1916-1996 presidential transcriptions for extract_races.py
 check_openelections.py     compares race_results.csv with OpenElections' Nebraska files
 race_blocks.py, race_text_tables.py   table finders used by extract_races.py (grid lines; text positions)
 ocr_*.py, build_scanned_* OCR passes and assembly for the scanned books
@@ -161,7 +163,8 @@ Each extractor prints the validation results and rewrites its CSV. Re-running th
 
 All PDFs come from the Nebraska Secretary of State's
 [Previous Elections](https://sos.nebraska.gov/previous-elections) page. `manifest.csv` lists the exact URL
-and checksum of each file. The Secretary of State's office is the authority on these numbers; this project
+and checksum of each file. The 84 books from 1916 to 1998 come from two zip files on that page, so their URL is the zip's and `link_text`
+says which file inside it. `download_pdfs.py` does not fetch them. Only their presidential general-election tables have been converted. The Secretary of State's office is the authority on these numbers; this project
 only restructures them. If you find an error, please open an issue with the election, county and page.
 
 ## License

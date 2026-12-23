@@ -1,0 +1,104 @@
+# President, 1924-11-04: transcribed from the page images of pdfs/1924_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1924-11-04
+@office President and Vice President
+@page 2
+@group
+@col John W. Davis | John W. Davis & Charles W. Bryan | Democratic
+@col Calvin Coolidge | Calvin Coolidge & Charles G. Dawes | Republican
+@col Herman P. Faris | Herman P. Faris & Marie C. Brehm | Prohibition
+@col Robert M. La Follette | Robert M. LaFollette & Burton K. Wheeler | Independent
+Adams 2353 4824 28 1331
+Antelope 1150 2598 20 1745
+Arthur 101 143 2 164
+Banner 88 245 6 153
+Blaine 132 253 1 197
+Boone 1782 2013 25 1717
+Box Butte 814 1506 9 1216
+Boyd 522 991 11 1114
+Brown 714 1104 18 616
+Buffalo 2337 4746 47 1641
+Burt 1870 2813 12 484
+Butler 2444 2435 11 544
+Cass 2352 3639 26 1327
+Cedar 1747 2441 10 1917
+Chase 570 919 8 411
+Cherry 1169 1663 7 967
+Cheyenne 555 1719 13 1034
+Clay 1716 2758 21 986
+Colfax 1293 1450 8 965
+Cuming 981 1642 10 1840
+Custer 2575 3833 43 3144
+Dakota 964 1235 6 931
+Dawes 595 1575 16 1632
+Dawson 1526 3016 24 1386
+Deuel 316 775 4 236
+Dixon 1090 2153 16 964
+Dodge 2183 3798 26 2316
+Douglas 18672 29390 94 17184
+Dundy 459 1036 9 324
+Fillmore 2156 2758 8 429
+Franklin 1331 1920 18 476
+Frontier 599 1497 23 745
+Furnas 1534 2378 15 801
+Gage 3330 5331 28 1825
+Garden 459 725 8 361
+Garfield 251 757 4 268
+Gosper 394 540 3 550
+Grant 191 260 1 82
+Greeley 1220 773 18 908
+Hall 1863 4040 58 2564
+Hamilton 1545 2935 28 722
+Harlan 1216 1845 24 604
+Hayes 288 475 5 347
+Hitchcock 633 987 7 528
+Holt 1529 2207 31 2176
+Hooker 111 176 2 151
+Howard 1434 1091 16 914
+Jefferson 1824 2752 9 1134
+Johnson 1285 2075 9 465
+Kearney 1243 1453 22 508
+Keith 602 1069 8 462
+Keya Paha 251 504 9 451
+Kimball 253 750 0 461
+Knox 1532 2405 24 2265
+Lancaster 11563 18061 90 3485
+Lincoln 1373 2857 26 2723
+Logan 165 277 7 234
+Loup 105 285 4 200
+McPherson 96 213 12 207
+Madison 1959 3537 74 3125
+Merrick 1137 2324 20 796
+Morrill 734 1153 9 623
+Nance 1130 1574 12 603
+Nemaha 1871 2378 3 604
+Nuckolls 1596 2595 13 600
+Otoe 2208 3245 19 1003
+Pawnee 1365 2147 4 328
+Perkins 493 836 5 318
+Phelps 993 1928 8 1015
+Pierce 760 1570 13 1363
+Platte 2173 2108 10 2576
+Polk 1229 2354 17 567
+Red Willow 1122 1931 12 1264
+Richardson 3089 3625 14 789
+Rock 293 585 5 353
+Saline 3123 2834 9 610
+Sarpy 1247 1411 9 964
+Saunders 2823 3499 13 1414
+Scotts Bluff 1132 3410 30 902
+Seward 1848 2797 16 1023
+Sheridan 661 1509 17 1453
+Sherman 1048 1182 19 715
+Sioux 149 480 7 697
+Stanton 596 962 8 874
+Thayer 1719 2847 15 818
+Thomas 216 206 1 158
+Thurston 1191 1210 9 829
+Valley 802 2014 9 834
+Washington 1231 1876 86 961
+Wayne 775 1840 11 879
+Webster 1207 2194 16 616
+Wheeler 145 205 5 404
+York 1778 4110 28 1091
+TOTAL 137289 218585 1594 106701

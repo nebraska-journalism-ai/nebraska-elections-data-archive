@@ -1,0 +1,105 @@
+# President, 1920-11-02: transcribed from the page images of pdfs/1920_general.pdf (December 2026). Read by extract_president.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1920-11-02
+@office President and Vice President
+@page 3
+@group
+@col Warren G. Harding | Harding & Coolidge | Republican
+@col James M. Cox | Cox & Roosevelt | Democratic
+@col Aaron S. Watkins | Watkins & Colvin | Prohibition
+@col Eugene V. Debs | Debs & Stedman | Socialist
+@col Write-in | Scattering | 
+Adams 4849 1932 109 118 0
+Antelope 3322 1154 126 83 0
+Arthur 167 94 14 18 0
+Banner 258 69 5 24 0
+Blaine 328 176 4 6 0
+Boone 3108 1461 82 60 0
+Box Butte 1630 756 52 65 0
+Boyd 1482 527 28 79 0
+Brown 1417 558 57 33 0
+Buffalo 4954 2258 168 177 0
+Burt 2969 1194 18 47 0
+Butler 2478 1918 50 40 0
+Cass 3575 2192 115 245 0
+Cedar 3906 1279 23 35 0
+Chase 976 414 52 33 0
+Cherry 1636 711 52 66 0
+Cheyenne 1857 604 45 76 0
+Clay 3392 1466 71 79 0
+Colfax 1992 957 14 42 0
+Cuming 3177 764 18 81 0
+Custer 4974 2739 263 387 24
+Dakota 1525 873 11 28 0
+Dawes 1801 900 24 63 0
+Dawson 3384 1444 160 140 0
+Deuel 684 321 15 35 0
+Dixon 2435 911 47 16 0
+Dodge 4832 1799 72 161 0
+Douglas 28543 18439 246 2116 31
+Dundy 1094 375 33 70 0
+Fillmore 2803 1549 41 26 0
+Franklin 2294 1030 43 36 0
+Frontier 1750 673 81 66 0
+Furnas 2445 1371 151 72 0
+Gage 6059 2477 144 106 0
+Garden 924 421 24 26 0
+Garfield 611 252 22 65 0
+Gosper 794 486 47 41 0
+Grant 256 141 0 2 0
+Greeley 1345 1180 35 58 0
+Hall 4719 1724 98 582 0
+Hamilton 2950 1356 59 45 0
+Harlan 1756 974 74 143 0
+Hayes 512 207 10 42 0
+Hitchcock 1127 615 30 58 0
+Holt 3163 1577 83 75 0
+Hooker 230 117 7 8 0
+Howard 1508 1311 43 109 0
+Jefferson 3488 1408 131 107 0
+Johnson 2416 909 40 24 0
+Kearney 1683 1273 39 48 0
+Keith 1050 472 23 77 0
+Keya Paha 479 218 14 29 0
+Kimball 910 339 25 25 0
+Knox 3678 1470 34 82 0
+Lancaster 15638 8435 503 382 32
+Lincoln 3342 1896 184 400 0
+Logan 312 180 17 31 0
+Loup 343 117 19 35 0
+McPherson 229 75 10 13 0
+Madison 5171 1716 71 98 0
+Merrick 2385 1075 148 55 0
+Morrill 1366 667 18 34 0
+Nance 1877 746 38 40 0
+Nemaha 2888 1512 61 50 0
+Nuckolls 2637 1337 53 89 0
+Otoe 3869 1671 107 75 0
+Pawnee 2510 972 75 35 0
+Perkins 722 387 23 48 0
+Phelps 2324 1169 109 152 0
+Pierce 2478 743 33 45 0
+Platte 4058 1367 39 29 0
+Polk 2393 1236 76 43 3
+Red Willow 1993 1133 71 188 0
+Richardson 4496 2679 63 46 0
+Rock 621 239 11 14 0
+Saline 3197 2172 60 20 0
+Sarpy 1662 1027 21 70 0
+Saunders 3733 2296 67 127 0
+Scotts Bluff 3189 969 139 162 0
+Seward 3690 1497 56 30 0
+Sheridan 1714 784 52 106 0
+Sherman 1582 848 55 110 0
+Sioux 627 252 28 58 0
+Stanton 1457 501 15 32 0
+Thayer 3456 1120 60 78 0
+Thomas 305 207 13 21 0
+Thurston 1667 925 11 29 0
+Valley 1935 912 61 78 0
+Washington 2409 1295 45 39 0
+Wayne 2312 681 43 69 0
+Webster 2599 913 94 69 0
+Wheeler 352 165 10 85 0
+York 4265 1857 116 140 0
+TOTAL 247498 119608 5947 9600 90
