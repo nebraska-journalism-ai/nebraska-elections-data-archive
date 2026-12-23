@@ -48,10 +48,13 @@ DISTINCT = {"George Bush": ["george-h-w", "bush"],  # president 1989-1993, not G
             "Tony Raimondo Jr.": ["tony-jr", "raimondo"]}  # Regents 2012, not Tony Raimondo (U.S. Senate 2008)
 # one printed name that covers two people: {name: [(first year, last year, person_id), ...]}, one row for each person
 SPLIT_NAME = {"Lee Terry": [(1976, 1976, "lee-terry-1976"), (1998, 2014, "lee-terry")],
-              "Paul Burke": [(1940, 1946, "paul-burke-1940"), (1988, 1988, "paul-burke")]}
+              "Paul Burke": [(1940, 1946, "paul-burke-1940"), (1988, 1988, "paul-burke")],
+              # District 49 in 2008; the one in District 43 in 2012 is Mike Jacobson of District 42
+              "Michael Jacobson": [(2008, 2008, "michael-jacobson"), (2012, 2012, "mike-jacobson")]}
 # groups the archive's maintainer confirmed are one person (December 2026). A new spelling that joins one of these
 # groups later is not covered, so the group goes back to needs_review
 CONFIRMED = [
+    {"Michael Jacobson", "Mike Jacobson"},  # the Michael of 2012 only: see SPLIT_NAME
     {"Adrian Petrescu", "Adrian S. Petrescu"},
     {"Amanda M. McGill", "Amanda McGill"},
     {"Ben Nelson", "Ben Nelson & Kim Robak", "Ben Nelson & Maxine Moul"},
@@ -93,7 +96,7 @@ CONFIRMED = [
 def tokens(name):
     if name in DISTINCT:
         return DISTINCT[name]
-    n = SUFFIX.sub("", name.strip())
+    n = SUFFIX.sub("", name.strip().replace("’", "'"))  # some books print curly apostrophes
     n = re.sub(r"\"[^\"]*\"|\([^)]*\)", " ", n)  # nicknames in quotes or parentheses
     parts = [p for p in re.split(r"[\s.]+", n.lower().replace(",", " ")) if p]
     return [p for p in parts if len(p) > 1]  # drops middle initials
@@ -187,10 +190,15 @@ def main():
         for c in sorted(cs):
             people = [(p, split[c, p]) for _, _, p in SPLIT_NAME[c]] if c in SPLIT_NAME else [(pid, seen[c])]
             for p, d in people:
-                rows.append({"candidate": c, "person_id": p, "display_name": display,
+                rows.append({"candidate": c, "person_id": p, "display_name": display if p == pid else c,
                              "offices": "; ".join(sorted(d["offices"])), "parties": "; ".join(sorted(d["parties"])),
                              "first_year": min(d["years"]), "last_year": max(d["years"]), "races": len(d["races"]),
                              "spellings": len(cs), "needs_review": "yes" if needs else ""})
+    names_of = defaultdict(set)
+    for r in rows:
+        names_of[r["person_id"]].add(r["candidate"])
+    for r in rows:  # a split name can leave its group, so count again for each person
+        r["spellings"] = len(names_of[r["person_id"]])
     ids = defaultdict(set)
     for r in rows:
         ids[r["person_id"]].add(r["display_name"])

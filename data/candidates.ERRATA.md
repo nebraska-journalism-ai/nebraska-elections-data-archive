@@ -5,7 +5,7 @@ Read this before using the dataset. It says how names were grouped into people a
 ## What the dataset is
 
 `race_results.csv` keeps every candidate's name as the book prints it, and the same person can be printed several
-ways. This file links those spellings: 1,583 rows for 1,487 people. It covers `race_results.csv` only, not judges or
+ways. This file links those spellings: 1,584 rows for 1,488 people. It covers `race_results.csv` only, not judges or
 local contests. Unnamed write-in rows are left out.
 
 One row per printed name, except that a name used by two people has one row for each of them.
@@ -22,8 +22,8 @@ One row per printed name, except that a name used by two people has one row for 
 
 ## Joining to `race_results.csv`
 
-**Match on the name and the year**, not the name alone. Two names, Lee Terry and Paul Burke, each belong to two
-people, and a join on the name alone would count their votes twice. Match `candidate`, and require the year of
+**Match on the name and the year**, not the name alone. Three names, Lee Terry, Paul Burke and Michael Jacobson, each
+belong to two people, and a join on the name alone would count their votes twice. Match `candidate`, and require the year of
 `election_date` to fall between `first_year` and `last_year`. Every named candidate row then matches exactly one person.
 
 ## How names were grouped
@@ -33,8 +33,9 @@ people, and a join on the name alone would count their votes twice. Match `candi
 3. Tickets for President and Governor, by the first person on the ticket. Running mates have no `person_id` of their own.
 
 Groups from rule 2, groups where only some spellings have a suffix, and groups whose spellings share no office were
-marked for review. In December 2026 the archive's maintainer confirmed 35 of those groups as one person each, from
-their own knowledge. They were not checked against outside records.
+marked for review. In December 2026 the archive's maintainer settled all of them: 36 groups are one person each, and
+the exceptions are below. The decisions were not checked against outside records. No row is marked `yes` now; a new
+spelling added later may be.
 
 ## Different people with similar names
 
@@ -42,14 +43,13 @@ their own knowledge. They were not checked against outside records.
 |---|---|
 | Lee Terry | the 1976 U.S. House candidate, and the one of 1998-2014 |
 | Paul Burke | U.S. House District 3 in 1940-1946, and 9 write-in votes in District 1 in 1988 |
+| Michael Jacobson | Legislature District 49 in 2008, and District 43 in 2012. The second is Mike Jacobson of District 42 (2022-2026) and shares that `person_id` |
 | Tony Raimondo, Tony Raimondo Jr. | U.S. Senate in 2008, and University Regents in 2012 |
 
 Other pairs kept apart are listed under `DISTINCT` in `build_candidates.py`.
 
 ## Open questions
 
-* **Michael Jacobson and Mike Jacobson** are grouped but may be two people. Michael ran for the Legislature in District 49
-  (2008) and District 43 (2012), Mike in District 42 (2022-2026). Both rows are marked `needs_review`.
 * Groups made by rule 1 where the spellings share an office were never marked for review, so two people with the same
   name could still be combined. The reverse is possible too: one person whose spellings no rule connects has two ids.
 
