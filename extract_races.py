@@ -214,6 +214,15 @@ def page_phrase_rows(page):
 SNAKED = {"2008_primary"}  # county lists that continue at the top of the right half, beside other tables
 
 
+def with_drawn_marks(page):
+    """The 2022 general draws its winner check marks as shapes, so they are not in the text. Add them as words."""
+    marks = [{"text": "\u2714", "x0": x0, "x1": x1, "top": top, "bottom": bottom}
+             for x0, top, x1, bottom in sorted({(c["x0"], c["top"], c["x1"], c["bottom"]) for c in page.curves if c["x1"] - c["x0"] < 14})]
+    plain = page.extract_words
+    page.extract_words = lambda **kw: plain(**kw) + marks
+    return page
+
+
 def collect(stem):
     """All tables of a book in reading order, annotated with office/district/term titles."""
     tables = []
@@ -231,6 +240,8 @@ def collect(stem):
                 for k, blk in enumerate(manual[pno]):
                     tables.append(synthetic_table(pno, k, blk))
                 continue
+            if stem == "2022_general":
+                page = with_drawn_marks(page)
             page.snaked = stem in SNAKED
             tabs, lines = page_tables(page)
             tabs = [t for t in tabs if any(r[0] in COUNTIES for r in t["rows"])]  # drops summary tables
@@ -968,6 +979,16 @@ def main():
         for i in issues[:4]:
             print("   ISSUE", i)
         ok &= not real and not issues
+        if any(r["winner"] for r in rows) and stem.endswith("general"):  # every race has one mark, on the top vote-getter
+            totals = defaultdict(list)
+            for r in rows:
+                if r["jurisdiction_type"] == "race_total" and not r["is_write_in"]:
+                    totals[tuple(r[k] for k in ("office", "district", "term", "is_recount"))].append(r)
+            for k, race in totals.items():
+                marked = [r for r in race if r["winner"]]
+                if len(marked) != 1 or marked[0]["votes"] != max(r["votes"] for r in race):
+                    print("   PROBLEM", stem, k, "winner mark:", [(r["candidate"], r["votes"], r["winner"]) for r in race])
+                    ok = False
         if not any(r["winner"] for r in rows):  # the book marks no winners; unknown, not "lost"
             for r in rows:
                 r["winner"] = ""
