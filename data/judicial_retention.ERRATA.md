@@ -49,9 +49,10 @@ does not apply. In this file one judge got more No than Yes votes: District Judg
 * **The Chief Justice** is filed under `Supreme Court` with a blank `district`.
 * **Districts change.** Counties have moved between judicial districts over the years, so `District 1` in 2000 is not the
   same area as `District 1` in 2026.
-* **Supreme Court and Court of Appeals districts can split a county.** Douglas County is in District 2 and District 4,
-  and in 2000 Cass County was in District 1 and District 4. There, a judge's votes in a county are from part of the
-  county, so do not divide them by the county's ballots cast. The other courts' districts are whole counties.
+* **Supreme Court and Court of Appeals districts can split a county.** Cass is in Districts 1 and 4 in
+  2000. Douglas is in Districts 2 and 4 in every map from 2002, and also partly in District 3 in 2016 and 2022. Sarpy is in
+  Districts 3 and 4 in 2016 and 2022. There, a judge's votes in a county are from part of the county, so do not divide them by
+  the county's ballots cast. The other courts' districts are whole counties.
 * **2004, Judge Kurt T. Rager (County Court)** is printed under "District Five". The seven counties in the table are
   District 6's, and the 2010 book lists Rager in District 6, so the row is stored as `District 6`. This is the only
   value in the file that differs from the book.
@@ -82,7 +83,7 @@ Everything here is **kept as printed**.
 |---|---|---|
 | 2012 | Kenneth C. Stephan, Supreme Court District 1 | The counties add up to 77,330 Yes (Lancaster 73,075 and Seward 4,255). The printed total is 77,290. Which number is wrong is not known. The `Total` row has the printed number |
 | 2012 | James Michael Fitzgerald, Workers' Compensation Court | McPherson County is printed as 1,118 Yes and 83 No, but only 295 ballots were cast there. The Yes number should almost certainly be **118**: with it, the counties add up to the printed total of 441,200 exactly |
-| 2006 | James Michael Fitzgerald and Alan L. Brodbeck | Keya Paha County shows 277 to 9 and 293 to 10, about 97 percent Yes. In other years the county is between about 60 and 75 percent. The printed totals include these numbers |
+| 2006 | James Michael Fitzgerald and Alan L. Brodbeck | Keya Paha County shows 277 to 9 and 293 to 10, about 97 percent Yes. In every other election the typical judge got between 61 and 78 percent there. The printed totals include these numbers |
 | 2008 | Mary C. Gilbride, District Court District 5 | Nance County shows 593 Yes and 593 No. Other judges there got about 660 and 460, so one number may be a copying error. The printed total includes both |
 | 2004 | Michael P. Cavel, Workers' Compensation Court | Deuel County shows 409 Yes and 377 No, 52 percent. The typical judge got 72 percent there. The cause is not known |
 
@@ -107,6 +108,9 @@ The script writes nothing unless all of these pass:
 Single-county tables have no printed total to check against, so all 132 depend on reading the right number for the right
 name. Also done once:
 
+* **Completeness.** The pages to read came from each book's table of contents and the start of the next section. The
+  script stops on any number on those pages it cannot assign to a judge. No judge's six-year cycle skips an election (see
+  "Across years"). A judge who appears only once and was missed would not show up in that check.
 * **Text-layer books:** 455 of the 503 judges were matched to their own numbers by a second reading of the PDF text in a
   different order. The other 48, all in 2008, 2010 and 2012, were not matched, because on those pages the text order
   separates names from numbers. Pages with these judges were looked at as images.
@@ -114,8 +118,10 @@ name. Also done once:
   It reads the 2000 book poorly. The other 724 rest on the column totals, or for single-county tables on a second look at
   the page image.
 * **Across years:** every judge whose name is spelled the same way in more than one election is on the same court and in the same
-  district each time, apart from six who changed courts. Repeat votes are six years apart, except where a judge changed
-  courts.
+  district each time, apart from six who changed courts. This was checked again by
+  surname, court and district, to allow for spelling changes: repeat votes are always six years apart, with no gap that would
+  suggest a missing table. One pair does not fit, George Thompson (2004) and George A. Thompson (2020 and 2026), both District
+  Court District 2. They may be two people.
 * **Odd splits:** each county's Yes share for each judge was compared with other judges on the same ballot. The oddest
   results are in the table above, or were large local swings for or against one judge.
 * **Outside sources:** Cecava's defeat is reported elsewhere with the same result, 52 percent No
