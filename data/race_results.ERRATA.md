@@ -367,7 +367,7 @@ Keith is the most doubtful: 807 would bring the county's House vote close to its
 * 1918 District 6: "Lincoln Steffins" is as printed. It is probably Lucien Stebbins, who ran in that district in 1916 and 1920.
 * Obvious misprints are corrected in `candidate` and kept in `candidate_as_printed`: Albert W. Jefferis (1918, printed "Jefferies"), C. F. Reavis (1920, "C. A. Reavis") and Marilyn Fowler (1978, handwritten, looks like "Fouller"). Victor J. McConigle (1940) is as printed; Wikipedia has McGonigle.
 * `candidate` is Virginia Smith where the 1974 book prints "Mrs. Haven Smith", Maxine Morrison where the 1968 book prints "Mrs. Frank B. Morrison" (name from the University of Minnesota's Smart Politics site), and Marie Weekes for "Mrs. Marie Weekes" (1920).
-* The Lee Terry of 1976 and the one of 1998-2014 are two people. Paul Burke in 1940-1946 and in 1988 may be too.
+* The Lee Terry of 1976 and the one of 1998-2014 are two people. So are the Paul Burke of 1940-1946 and the one of 1988. The Michael Jacobson of 2008 (Legislature District 49) is not the one of 2012 (District 43), who is Mike Jacobson (District 42, 2022-2026). `candidates.csv` gives each person a `person_id`.
 * The 1936 book lists Roy M. Harrop (Union) in District 2 with no votes for any county or in the total. Harrop is not in the data.
 
 **Winner.** The books for 1972-1994 mark the winner with asterisks, so `winner` is filled in for those. It is empty for the others.
@@ -728,8 +728,8 @@ There is no independent source for this election; OpenElections does not have it
 * **Completeness is checked by census, not proof.** I tabulated races per office per election and looked for
   gaps. A race the parser never found would not trigger a sum failure.
 * **Ballot-measure, judicial and local races are absent** (see above).
-* **Candidate identity is the printed name.** The same person can be spelled differently across years; there
-  is no candidate ID.
+* **Candidate identity is the printed name.** The same person can be spelled differently across years. This
+  file has no candidate ID; `candidates.csv` links the spellings (join on name and year).
 * **Over- and undervotes are not in the books.** These are votes for candidates only.
 
 ## Reproducing
