@@ -67,8 +67,8 @@ def main():
                 "ballot_measures_rows": counts["ballot_measures"].get(key, 0),
                 "judicial_retention_votes": counts["judicial_retention_contests"].get(key, 0),
                 "judicial_retention_rows": counts["judicial_retention"].get(key, 0),
-                "local_results_races": counts["local_results_contests"].get(key, ""),  # blank: a scanned book, not read yet
-                "local_results_rows": counts["local_results"].get(key, ""),
+                "local_results_races": counts["local_results_contests"].get(key, 0),
+                "local_results_rows": counts["local_results"].get(key, 0),
                 "voter_registration_rows": counts["voter_registration"].get(key, 0),
                 "voting_by_method_rows": counts["voting_by_method"].get(key, 0),
                 "voting_by_party_rows": counts["voting_by_party"].get(key, 0),

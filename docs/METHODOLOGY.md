@@ -90,6 +90,10 @@ place are a table. The box above the rows gives the candidates, the label above 
 gives the board. The 2016 and 2018 generals run down the left column of a page and then the right; the other books are read
 across. In the 2022 general the winners' check marks are drawn shapes, not characters, and are read from their position.
 
+The five scanned books are transcribed in `corrections/local_<book>.txt`, table by table, and go through the same checks. Many
+of their races are in one county and have no printed total, so every number was also compared with several OCR readings of the
+page, and the 2006 general with OpenElections.
+
 Totals cannot catch a table filed under the wrong seat, so seats are also compared across years, with the primary, and with
 the number of check marks. The ERRATA lists every check.
 

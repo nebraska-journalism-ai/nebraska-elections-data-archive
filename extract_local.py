@@ -5,8 +5,9 @@ Utilities District, public power, reclamation and Educational Service Units) int
     python3 extract_local.py            # check, then write data/local_results.csv
     python3 extract_local.py --list     # also print every race
 
-One row per election x race x jurisdiction x candidate, like race_results.csv. Text-layer books only so far. Nothing is
-written unless every check passes. See data/local_results.ERRATA.md.
+One row per election x race x jurisdiction x candidate, like race_results.csv. Nothing is written unless every check
+passes. See data/local_results.ERRATA.md. The five scanned books come from corrections/local_<book>.txt, transcribed from
+the page images.
 
 How a page is read: a county name followed by numbers is a row; rows stacked in one place are a table. The header above
 the rows gives the candidates, the label above the header gives the district, and the heading above that gives the board.
@@ -35,6 +36,7 @@ BOOKS = {
     "2024_general": (32, 73), "2026_primary": (40, 54), "2026_general": (40, 82),
 }
 NEWSPAPER = {"2016_general", "2018_general"}  # text runs down the left column, then down the right one
+SCANS = ("2000_primary", "2000_general", "2002_general", "2006_primary", "2006_general")
 OFFICES = [("community college", "Community College Board of Governors"), ("learning community", "Learning Community Coordinating Council"),
            ("natural resources", "Natural Resources District Board"), ("utilities district", "Metropolitan Utilities District Board"),
            ("reclamation", "Reclamation District Board"), ("educational service unit", "Educational Service Unit Board"),
@@ -42,6 +44,7 @@ OFFICES = [("community college", "Community College Board of Governors"), ("lear
 NUM = re.compile(r"^\d[\d,]*$")
 MARK = re.compile("[\u2713\u2714\uf0fc\uf050]")
 WORDS = {w: i + 1 for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve".split())}
+ORDINALS = {"first": "One", "second": "Two", "third": "Three", "fourth": "Four", "fifth": "Five"}
 N = r"(\d+|" + "|".join(WORDS) + r")"
 NAMES = {c.lower(): c for c in COUNTIES}
 DISTRICT = re.compile(r"^(?:(sub)?dis?t[ri]*ct|subdivision|subcouncil|ward)\s*" + N + r"\b|^(?:[A-Z][A-Za-z]+ ){1,2}(?:Subdivision|Subdistrict|(?<=County )District)\b|^at[ -]large\b", re.I)
@@ -296,8 +299,8 @@ def read_page(stem, pno, W, H, words, lines):
 
 def clean_board(text):
     text = re.sub(r"\s*\ufffd", "", text)
-    text = re.sub(r"^\W*(member of (the )?|member |director )?(board of governors )?", "", text, flags=re.I).strip()
-    m = re.match(r"educational service unit no\. ?(\d+)", text, re.I)
+    text = re.sub(r"^\W*(member of (the )?|member |director )?(board of governors? )?", "", text, flags=re.I).strip()
+    m = re.match(r"educational service unit (?:no\.|number) ?(\d+)", text, re.I)
     if m:
         return "Educational Service Unit No. " + m[1]
     m = re.search(r"learning community", text, re.I)
@@ -324,6 +327,7 @@ SAME = {  # one board, printed two ways
     "North Loup Public Power District": "North Loup River Public Power and Irrigation District",
     "Northwest Public Power District": "Northwest Rural Public Power District",
     "Polk Public Power District": "Polk County Rural Public Power District",
+    "Southern Nebraska Rural Public Power District": "Southern Public Power District",  # the name in 2000 and 2002
     "Stanton Public Power District": "Stanton County Public Power District",
 }
 
@@ -332,8 +336,9 @@ def label(text):
     """district, term, vote_for, seats and recount flag from the text above a table."""
     d = {"district": "", "term": "", "vote_for": "", "seats": "", "recount": bool(re.search("recount", text, re.I))}
     text = re.sub(r"SubdivisionT wo", "Subdivision Two", text)
-    text = re.sub(r"[-–(\s]*recount( conducted)?( on)?[\s:]*([A-Z][a-z]+\.? \d+, \d{4}|\d+-\d+-\d+)?\)?\s*", " ", text, flags=re.I).strip()
-    m = re.search(r"\b((?:sub)?dis?t[ri]*ct|subdivision|subcouncil|ward)\s*" + N + r"\b", text, re.I)
+    text = re.sub(r"^(first|second|third|fourth|fifth) district", lambda m: "District " + ORDINALS[m[1].lower()], text, flags=re.I)
+    text = re.sub(r"[-–(\s]*recount( conducted)?( on)?[\s:]*([A-Z][a-z]+\.? \d+, \d{4}|\d+[-/]\d+[-/]\d+)?\)?\s*", " ", text, flags=re.I).strip()
+    m = re.search(r"\b((?:sub)?dis?t[ri]*ct|subdivision|subcouncil|ward)\s*" + N + r"\b(?![- ]*y(?:ea)?r)", text, re.I)
     if m:
         d["district"] = f"{re.sub('^[Dd]is.*', 'District', m[1]).capitalize()} {number(m[2])}"
     elif re.search(r"\bat[ -]large\b", text, re.I):
@@ -429,9 +434,38 @@ def build(stem, pages):
     return races
 
 
+def transcribed(stem):
+    """Races of a scanned book from corrections/local_<stem>.txt, in the shape build() gives. In the file, "@page" gives the
+    PDF page, "@board" the heading, "@race" the label, "@cols" the candidates; then rows, "County 12 34; County 5 6"."""
+    races, page, board = [], None, None
+    for line in (ROOT / "corrections" / f"local_{stem}.txt").read_text().splitlines():
+        key, _, rest = line.partition(" ")
+        if not line or key == "#":
+            continue
+        if key == "@page":
+            page = int(rest)
+        elif key == "@board":
+            board = rest
+        elif key == "@race":
+            races.append({"pages": [page], "board": board, "label": rest, "rows": [], **label(rest)})
+        elif key == "@cols":
+            races[-1]["names"] = rest.split(" | ")
+            races[-1]["ncol"] = len(races[-1]["names"])
+        else:
+            for row in line.split("; "):
+                m = re.fullmatch(r"(\D+?)((?: \d+)+)", row)
+                if not m or (m[1] != "TOTAL" and m[1] not in COUNTIES):
+                    sys.exit(f"local_{stem}.txt, p. {page}: cannot read {row!r}")
+                races[-1]["rows"].append({"name": NAMES.get(m[1].lower(), "Total"), "nums": [{"text": x} for x in m[2].split()]})
+    return races
+
+
 # Printed totals that do not equal the sum of the printed counties. Both are kept as printed.
 # (book, board, district, candidate): (sum of the counties, printed total)
 BOOK_ERRORS = {
+    ("2000_primary", "Western Community College", "District 2", "Write In"): (1, 0),
+    ("2000_general", "Western Community College", "District 2", "Dennis W. Miller, Jr."): (6138, 6136),
+    ("2000_general", "Wheat Belt Public Power District", "North Subdivision", "Paul D. Robinson"): (542, 562),
     ("2004_general", "Northeast Community College", "District 3", "Betty J. Curry"): (7327, 8327),
     ("2004_general", "Middle Republican Natural Resources District", "At Large", "Mary J. Robinson"): (2864, 2870),
     ("2012_general", "Wheat Belt Public Power District", "South Subdivision", "Brian Zimmerman"): (1129, 1229),
@@ -457,6 +491,9 @@ def candidate(text, write_ins_only=False):
     if re.match(r"write[- ]?ins?\b|scattering", printed, re.I):
         return printed, "", printed, True, marked
     name, party = printed, ""
+    declared = re.sub(r"^declared write[- ]in - | declared write-in$", "", name, flags=re.I)
+    if declared != name:
+        return declared, "Write-In", printed, False, marked
     m = re.search(r"[\s,/\u2013(-]*\b(write[- ]?in|by petition)\)?$", name, re.I)
     if m:
         name, party = name[:m.start()], "By Petition" if "petition" in m[1].lower() else "Write-In"
@@ -489,7 +526,7 @@ def read_election(stem, pages, election):
     """Rows of one book, and everything about it that needs an explanation."""
     rows, problems, seen = [], [], Counter()
     rules, learning = section_rules(pages)
-    for t in build(stem, pages):
+    for t in transcribed(stem) if stem in SCANS else build(stem, pages):
         if not t["board"] or OTHER.search(t["board"]):
             continue  # the end of the Legislature or the Regents
         board = clean_board(t["board"])
@@ -500,7 +537,7 @@ def read_election(stem, pages, election):
         if not office or not t["district"]:
             problems.append(f"{where}: no office or no district in {t['label']!r}")
         vote_for, seats = t["vote_for"], t["seats"]
-        base = learning if "Learning" in board else rules[t["pages"][0]]
+        base = learning if "Learning" in board else rules.get(t["pages"][0], ("", ""))
         if not vote_for:
             vote_for = base[0] if not (seats and "Learning" not in board) else ""
         if not seats:
@@ -519,6 +556,8 @@ def read_election(stem, pages, election):
         votes = [(r["name"], [to_int(w["text"]) for w in r["nums"]]) for r in t["rows"]]
         if max(Counter(n for n, _ in votes).values()) > 1:
             problems.append(f"{where}: a county appears twice")
+        if stem in SCANS and (len(votes) > 1) != any(n == "Total" for n, _ in votes):
+            problems.append(f"{where}: a transcribed table of several counties has no total")
         counties = sorted((n, v) for n, v in votes if n != "Total")
         sums = [sum(v[k] for _, v in counties) for k in range(t["ncol"])]
         total, derived = next((v for n, v in votes if n == "Total"), None), False
@@ -558,7 +597,12 @@ LOOSE = {("2014_general", 59, "6"), ("2016_general", 37, "2")}  # digits inside 
 OVER_BALLOTS = {
     ("2012-11-06-nebraska-public-power-district-subdivision-11", "Wayne"),  # the book's own numbers do not fit; see the ERRATA
     ("2012-05-15-omaha-public-power-district-metropolitan-subdivision", "Douglas"),  # a vote-for-two race; the book does not say so
+    ("2000-05-09-northeast-community-college-district-3", "Dixon"),  # Dixon's votes are doubled throughout this book
+    ("2000-05-09-northeast-community-college-at-large", "Dixon"),
 }
+# Boyd's votes in all seven races of this board appear to be doubled; see the ERRATA
+OVER_BALLOTS |= {(f"2002-11-05-lower-niobrara-natural-resources-district-{d}", "Boyd")
+                 for d in ("subdistrict-1", "subdistrict-2", "subdistrict-3", "subdistrict-6", "subdistrict-7", "subdistrict-8", "at-large")}
 
 
 def check_ballots(rows):
@@ -587,7 +631,7 @@ def main():
         for pages in pool.imap(read_pages, jobs):
             by[pages[0]["stem"]] += pages
     rows, problems = [], []
-    for stem in sorted(BOOKS):
+    for stem in sorted([*BOOKS, *SCANS]):
         got, bad = read_election(stem, by[stem], elections[stem])
         rows += got
         problems += bad

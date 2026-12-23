@@ -1,0 +1,1020 @@
+# 2002 general: every local board race, transcribed from the page images (PDF pages 42-76, Dec 2026).
+# Every printed TOTAL equals the counties. Printed "Sundistrict Four" (p. 59), "Subdivison Five" (p. 66) and
+# "North Subdivison" (p. 68) are spelled right here.
+# Tables of one county have no TOTAL. Read by extract_local.py.
+
+@page 42
+@board Member of Board of Governors Central Community College
+@race District One
+@cols Diane Keller
+TOTAL 14167; Adams 6302; Clay 1788; Franklin 987; Hamilton 2677; Nuckolls 1282; Webster 1131
+@race District Two
+@cols Homer E. Pierce
+TOTAL 11821; Buffalo 984; Dawson 3750; Furnas 1569; Gosper 640; Harlan 902; Kearney 1745; Phelps 2231
+@race District Three
+@cols David A. Stubbs
+TOTAL 12195; Boone 1641; Buffalo 5911; Greeley 643; Howard 1590; Sherman 981; Valley 1429
+@race District Four
+@cols Wayne J. Sasges
+TOTAL 10378; Hall 9009; Merrick 1369
+@race District Five
+@cols Keith G. Pollard
+TOTAL 13035; Butler 1610; Colfax 1952; Nance 716; Platte 7277; Polk 1480
+@board Member of Board of Governors Metropolitan Community College
+@race District One
+@cols Ron Hug
+TOTAL 24902; Dodge 6859; Douglas 18043
+@race District Two
+@cols Rebekah Caruthers | Dave Newell
+Douglas 7970 11555
+@race District Three
+@cols Don Wagner
+TOTAL 29063; Douglas 25041; Washington 4022
+@race District Four
+@cols Gary Kiel | Paul Anderson
+Douglas 10952 10652
+@race District Five
+@cols Maria Vazquez | Kyle Long
+Sarpy 10572 12095
+@race At Large
+@cols Tim Potter | Bob Watson
+TOTAL 58372 53043; Dodge 2811 3658; Douglas 43757 37021; Sarpy 10121 10386; Washington 1683 1978
+
+@page 43
+@board Member of Board of Governors Mid-Plains Community College
+@race District One
+@cols Dale D. Poore | Roger Wilson
+TOTAL 2754 3005; Frontier 407 437; Hayes 161 198; Hitchcock 529 488; Red Willow 1657 1882
+@race District Two
+@cols Glenn Colson | Thomas E. Horobik
+TOTAL 3635 1519; Arthur 114 36; Chase 832 232; Dundy 186 501; Keith 1548 629; Perkins 955 121
+@race District Three
+@cols Jane O. Hornung
+TOTAL 4752; Blaine 234; Cherry 1330; Custer 2498; Hooker 224; Loup 179; Thomas 287
+@race District Four
+@cols Nancy Mack | Glenda L. Hasenauer
+TOTAL 2297 2601; Lincoln 2254 2518; McPherson 43 83
+@race District Five
+@cols Kent O. Miller
+TOTAL 4025; Custer 527; Lincoln 3232; Logan 266
+@board Member of Board of Governors Northeast Community College
+@race District One
+@cols Don Oelsligle
+TOTAL 7124; Antelope 1902; Boone 402; Cedar 358; Garfield 419; Pierce 1623; Wayne 2183; Wheeler 237
+@race District Two
+@cols Larry W. Poessnecker
+TOTAL 8254; Boyd 653; Brown 1016; Holt 3271; Keya Paha 327; Knox 2521; Rock 466
+@race District Three
+@cols Steven Anderson
+TOTAL 6993; Cedar 2218; Dakota 3149; Dixon 1626
+@race District Four
+@cols Kenneth J. Echtenkamp
+TOTAL 6442; Burt 1644; Cuming 2443; Stanton 1306; Thurston 1049
+@race District Five
+@cols Jack Warrick
+Madison 6637
+
+@page 44
+@board Member of Board of Governors Southeast Community College
+@race District One
+@cols Lynn Schluckebier
+TOTAL 18434; Fillmore 1506; Jefferson 2364; Lancaster 3565; Saline 2763; Seward 4032; Thayer 1491; York 2713
+@race District Two
+@cols Ed Heiden
+TOTAL 18333; Cass 4361; Johnson 1489; Nemaha 2127; Otoe 3087; Pawnee 753; Richardson 2236; Saunders 4280
+@race District Three
+@cols Darryl D. Baker
+TOTAL 17976; Gage 4882; Lancaster 13094
+@race District Four
+@cols Nancy A. Seim | Edward C. Price
+Lancaster 7111 5785
+@race District Five
+@cols Jacki Allensworth
+Lancaster 14042
+@board Member of Board of Governors Western Community College
+@race District One
+@cols Merlyn Gramberg
+TOTAL 4345; Cherry 290; Dawes 2073; Grant 191; Sheridan 1447; Sioux 344
+@race District Two
+@cols Jean E. Beyer | Jack Nelson
+TOTAL 2035 2436; Cheyenne 1168 1133; Deuel 164 535; Garden 287 354; Kimball 416 414
+@race District Three
+@cols L. Paul Leseberg
+TOTAL 4307; Box Butte 2975; Morrill 1210; Scotts Bluff 122
+@race District Four
+@cols Rick L. Ediger
+TOTAL 3901; Banner 244; Scotts Bluff 3657
+@race District Five
+@cols Patricia Crittenden
+Scotts Bluff 3179
+
+@page 45
+@board Director Central Platte Natural Resources District
+@race Subdistrict One
+@cols Bill Vasey
+TOTAL 19596; Buffalo 5750; Custer 104; Dawson 3659; Frontier 194; Hall 8065; Hamilton 127; Howard 150; Merrick 1276; Nance 24; Platte 73; Polk 174
+@race Subdistrict Two
+@cols Daryl Keiser
+TOTAL 18724; Buffalo 5470; Custer 101; Dawson 3455; Frontier 190; Hall 7728; Hamilton 125; Howard 149; Merrick 1232; Nance 25; Platte 75; Polk 174
+@race Subdistrict Three
+@cols Francis Fagot | Thomas J. Brennan
+TOTAL 6849 12734; Buffalo 2039 3949; Custer 69 42; Dawson 2166 1715; Frontier 112 76; Hall 1985 5538; Hamilton 41 80; Howard 45 115; Merrick 330 1000; Nance 12 15; Platte 9 71; Polk 41 133
+@race Subdistrict Four
+@cols Robert Schanou | Carroll Sheldon
+TOTAL 10147 11875; Buffalo 4667 2924; Custer 31 64; Dawson 1373 2085; Frontier 66 107; Hall 3360 5348; Hamilton 61 61; Howard 46 128; Merrick 463 965; Nance 5 20; Platte 29 49; Polk 46 124
+@race Subdistrict Five
+@cols Dick Mercer | Marvion E. Reichert
+TOTAL 13818 7107; Buffalo 4971 2269; Custer 65 29; Dawson 2201 1085; Frontier 120 53; Hall 5250 2999; Hamilton 72 44; Howard 119 48; Merrick 831 498; Nance 17 6; Platte 53 26; Polk 119 50
+@race Subdistrict Six
+@cols James Eriksen | Don Kelly
+TOTAL 8980 10084; Buffalo 2355 3211; Custer 31 51; Dawson 1349 1606; Frontier 73 93; Hall 4217 4191; Hamilton 66 53; Howard 68 95; Merrick 706 632; Nance 11 12; Platte 35 43; Polk 69 97
+
+@page 46
+@race Subdistrict Seven
+@cols D. Scott Woodman
+TOTAL 18044; Buffalo 5644; Custer 86; Dawson 2857; Frontier 165; Hall 7612; Hamilton 126; Howard 151; Merrick 1149; Nance 20; Platte 70; Polk 164
+@race Subdistrict Eight
+@cols James S. Foster | Phyllis Osborn
+TOTAL 9144 9943; Buffalo 2583 3055; Custer 38 56; Dawson 1430 1616; Frontier 78 89; Hall 4181 4097; Hamilton 63 57; Howard 80 80; Merrick 570 741; Nance 11 14; Platte 37 44; Polk 73 94
+@race Subdistrict Nine
+@cols Edward Kyes
+TOTAL 18078; Buffalo 5295; Custer 75; Dawson 2828; Frontier 167; Hall 7638; Hamilton 127; Howard 148; Merrick 1538; Nance 25; Platte 70; Polk 167
+@race Subdistrict Ten
+@cols Ladd M. Reeves | Brent Rainforth
+TOTAL 7707 11957; Buffalo 1988 3468; Custer 35 48; Dawson 1321 1551; Frontier 80 79; Hall 2688 6003; Hamilton 107 43; Howard 65 99; Merrick 1278 538; Nance 16 13; Platte 35 44; Polk 94 71
+@race At Large
+@cols Charles J. Bicak
+TOTAL 18174; Buffalo 5607; Custer 76; Dawson 2809; Frontier 168; Hall 7778; Hamilton 121; Howard 149; Merrick 1206; Nance 20; Platte 75; Polk 165
+
+@page 47
+@board Director Lewis and Clark Natural Resources District
+@race Subdistrict One
+@cols Mary Ann Wortmann
+TOTAL 831; Cedar 175; Knox 656
+@race Subdistrict Two
+@cols Milan L. Jensen | John Fuchtman
+Knox 525 614
+@race Subdistrict Three
+@cols William J. Christensen
+TOTAL 1137; Cedar 1054; Knox 83
+@race Subdistrict Four
+@cols Terry Wuebben | Maurice Ketter
+TOTAL 666 440; Cedar 588 386; Dixon 78 54
+@race Subdistrict Five
+@cols Leroy E. Hoesing
+Dixon 974
+@race At Large
+@cols Gary E. Howey
+TOTAL 4299; Cedar 2015; Dixon 887; Knox 1397
+@board Director Little Blue Natural Resources District
+@race Subdistrict One
+@cols Jerrad Stroh
+TOTAL 10282; Adams 5822; Clay 671; Fillmore 160; Jefferson 1578; Nuckolls 553; Thayer 1133; Webster 365
+@race Subdistrict Two
+@cols Harold M. Fleharty
+TOTAL 10133; Adams 5811; Clay 675; Fillmore 155; Jefferson 1551; Nuckolls 538; Thayer 1065; Webster 338
+@race Subdistrict Five
+@cols Richard Kahman
+TOTAL 9791; Adams 5335; Clay 781; Fillmore 153; Jefferson 1551; Nuckolls 556; Thayer 1085; Webster 330
+@race Subdistrict Six
+@cols Lyle Heinrichs
+TOTAL 10090; Adams 5324; Clay 730; Fillmore 220; Jefferson 1575; Nuckolls 556; Thayer 1356; Webster 329
+@race Subdistrict Seven
+@cols Joseph G. Hergott Sr.
+TOTAL 9910; Adams 5170; Clay 655; Fillmore 157; Jefferson 1651; Nuckolls 541; Thayer 1412; Webster 324
+@race Subdistrict Eight
+@cols Gene L. Thomas
+TOTAL 9597; Adams 5117; Clay 644; Fillmore 155; Jefferson 1681; Nuckolls 518; Thayer 1152; Webster 330
+
+@page 48
+@race At Large
+@cols Wryan Wright
+TOTAL 9615; Adams 5316; Clay 647; Fillmore 154; Jefferson 1575; Nuckolls 517; Thayer 1068; Webster 338
+@board Director Lower Big Blue Natural Resources District
+@race Subdistrict One
+@cols Orlalee M Zimmerman
+TOTAL 1508; Gage 1419; Pawnee 89
+@race Subdistrict Two
+@cols Wilmer H. Schlake
+TOTAL 1536; Gage 747; Jefferson 789
+@race Subdistrict Three
+@cols Richard Jiskra
+Saline 1658
+@race Subdistrict Four
+@cols Bob Lorenz
+Saline 1210
+@race Subdistrict Five
+@cols Michael G. Ramsey
+Gage 1459
+@race Subdistrict Six
+@cols Kenneth P. Brockman
+Gage 1680
+@race At Large
+@cols Norman L. Stokebrand | Greg Morgan
+TOTAL 6779 2651; Gage 4124 1624; Jefferson 682 191; Pawnee 55 36; Saline 1918 800
+
+@page 49
+@board Director Lower Elkhorn Natural Resources District
+@race Subdistrict One
+@cols William J. Meyer
+TOTAL 2933; Antelope 8; Cedar 307; Knox 334; Madison 367; Pierce 1700; Wayne 217
+@race Subdistrict Two
+@cols Kenneth Peitzmeier
+Madison 2666
+@race Subdistrict Three
+@cols Dallas Hoff
+Madison 2013
+@race Subdistrict Four
+@cols Cecilia Greyson
+TOTAL 2408; Madison 989; Platte 315; Stanton 1104
+@race Subdistrict Five
+@cols Garry A. Anderson
+TOTAL 3118; Cedar 485; Dakota 54; Dixon 578; Wayne 2001
+@race Subdistrict Six
+@cols Lloyd Nellor
+TOTAL 3157; Colfax 806; Cuming 1906; Dodge 206; Stanton 239
+@race Subdistrict Seven
+@cols Elden D. Wesely
+TOTAL 2984; Burt 1019; Cuming 343; Dodge 1082; Thurston 540
+@race At Large
+@cols Timothy J. Tighe | Bill Hattery
+TOTAL 10658 6994; Antelope 5 2; Burt 453 309; Cedar 402 258; Colfax 427 336; Cuming 1090 749; Dakota 44 13; Dixon 293 188; Dodge 580 504; Knox 169 108; Madison 3879 2342; Pierce 858 539; Platte 259 101; Stanton 756 456; Thurston 295 217; Wayne 1148 872
+@board Director Lower Loup Natural Resources District
+@race Subdistrict One
+@cols Allen Conner
+Custer 1679
+@race Subdistrict Two
+@cols Henry Thoene
+TOTAL 2154; Custer 745; Garfield 629; Loup 241; Rock 46; Valley 251; Wheeler 242
+@race Subdistrict Three
+@cols Bennie R. Ostrand
+TOTAL 1754; Buffalo 581; Custer 423; Howard 125; Sherman 625
+
+@page 50
+@board Director Lower Loup Natural Resources District
+@race Subdistrict Four
+@cols Dean J. Rasmussen
+TOTAL 2400; Greeley 207; Howard 356; Sherman 371; Valley 1466
+@race Subdistrict Five
+@cols N. Richard Hadenfeldt
+TOTAL 1637; Greeley 402; Howard 1132; Merrick 103
+@race Subdistrict Six
+@cols Norman J. Smith
+TOTAL 2467; Boone 2114; Platte 77; Wheeler 276
+@race Subdistrict Seven
+@cols Gary Kruse
+TOTAL 1476; Nance 647; Platte 829
+@race Subdistrict Eight
+@cols Joe Citta
+TOTAL 1367; Butler 16; Platte 1351
+@race Subdistrict Nine
+@cols John Shadle
+Platte 1652
+@race At Large
+@cols James Lightner
+TOTAL 15516; Boone 1977; Buffalo 549; Butler 15; Custer 2628; Garfield 421; Greeley 410; Howard 1346; Loup 184; Merrick 98; Nance 592; Platte 4761; Rock 39; Sherman 913; Valley 1355; Wheeler 228
+@board Director Lower Niobrara Natural Resources District
+@race Subdistrict 1
+@cols Dave Beck
+TOTAL 2436; Boyd 1154; Holt 345; Keya Paha 351; Knox 550; Rock 36
+@race Subdistrict 2
+@cols Gerald F. Reiman
+TOTAL 2378; Boyd 1252; Holt 353; Keya Paha 260; Knox 491; Rock 22
+@race Subdistrict 3
+@cols Donald Boettcher
+TOTAL 2366; Boyd 1228; Holt 338; Keya Paha 288; Knox 490; Rock 22
+@race Subdistrict Six
+@cols Dennis Hrbek
+TOTAL 2404; Boyd 1144; Holt 359; Keya Paha 238; Knox 643; Rock 20
+
+@page 51
+@race Subdistrict Seven
+@cols Gary Woita
+TOTAL 2121; Boyd 1022; Holt 369; Keya Paha 236; Knox 472; Rock 22
+@race Subdistrict Eight
+@cols Larry A. Baumeister
+TOTAL 2224; Boyd 1130; Holt 358; Keya Paha 239; Knox 474; Rock 23
+@race At Large
+@cols Sterling Schultz
+TOTAL 2153; Boyd 1100; Holt 334; Keya Paha 233; Knox 466; Rock 20
+@board Director Lower Platte North Natural Resources District
+@race Subdistrict One
+@cols Ralph E. Holstine
+TOTAL 11111; Boone 82; Butler 866; Colfax 918; Dodge 5587; Madison 166; Platte 499; Saunders 2993
+@race Subdistrict Two
+@cols Dean Johnson
+TOTAL 10936; Boone 83; Butler 834; Colfax 891; Dodge 5522; Madison 163; Platte 505; Saunders 2938
+@race Subdistrict Three
+@cols David W. Saalfeld | David H. McGath
+TOTAL 5825 5503; Boone 38 36; Butler 603 289; Colfax 782 215; Dodge 2630 3051; Madison 63 69; Platte 382 146; Saunders 1327 1697
+@race Subdistrict Four
+@cols Clint Johannes
+TOTAL 10540; Boone 82; Butler 836; Colfax 998; Dodge 5083; Madison 145; Platte 536; Saunders 2860
+@race Subdistrict Five
+@cols Ralph J. Pieke
+TOTAL 10289; Boone 99; Butler 795; Colfax 868; Dodge 4944; Madison 225; Platte 539; Saunders 2819
+@race Subdistrict Six
+@cols Annette F. Mastny
+TOTAL 10317; Boone 79; Butler 877; Colfax 908; Dodge 4980; Madison 139; Platte 476; Saunders 2858
+
+@page 52
+@race Subdistrict Seven
+@cols Donald M. Kavan
+TOTAL 10739; Boone 79; Butler 843; Colfax 902; Dodge 5133; Madison 141; Platte 473; Saunders 3168
+@race Subdistrict Eight
+@cols Daryl Reitmajer | Leon Vermeline
+TOTAL 5694 5302; Boone 34 37; Butler 384 455; Colfax 483 368; Dodge 2535 2319; Madison 70 60; Platte 253 191; Saunders 1935 1872
+@race Subdistrict Nine
+@cols Erik Alm
+TOTAL 10454; Boone 79; Butler 782; Colfax 822; Dodge 4926; Madison 138; Platte 463; Saunders 3244
+@race At Large
+@cols Chris Langemeier
+TOTAL 10724; Boone 80; Butler 830; Colfax 1025; Dodge 5078; Madison 143; Platte 488; Saunders 3080
+@board Director Lower Platte South Natural Resources District
+@race Subdistrict One
+@cols Gary L. Hellerich | David Potter
+TOTAL 2619 2698; Butler 67 145; Lancaster 2100 2052; Saunders 234 237; Seward 218 264
+@race Subdistrict Two
+@cols Theodore J. Wehrbein | David Nielsen
+TOTAL 3123 3294; Cass 2839 2890; Otoe 50 45; Saunders 234 359
+@race Subdistrict Three
+@cols Jolanda J. Junge | Ronald M. Case
+TOTAL 2470 2766; Lancaster 2312 2618; Saunders 158 148
+@race Subdistrict Four
+@cols Dean L. Petersen | Kevin Johnson
+Lancaster 3314 3056
+@race Subdistrict Five
+@cols Steven R. Larrick | Sanine Beck
+Lancaster 1768 1425
+@race Subdistrict Six
+@cols Elaine Hammer | Doug Samuelson
+Lancaster 1723 1527
+@race Subdistrict Seven
+@cols Dan Steinkruger | Margaret H. Bloom
+Lancaster 2781 2266
+@race Subdistrict Eight
+@cols Ronald D. Svoboda | Larry J. Hall
+Lancaster 4622 3013
+@race Subdistrict Nine
+@cols Robert C. Andersen
+Lancaster 5463
+
+@page 53
+@race Subdistrict Ten
+@cols Jason Hayes
+Lancaster 4716
+@race At Large
+@cols Lynn Lightner | Terry Kubicek
+TOTAL 25685 27237; Butler 37 116; Cass 2180 2443; Lancaster 22843 23608; Otoe 38 43; Saunders 428 778; Seward 159 249
+@board Director Lower Republican Natural Resources District
+@race Subdistrict One
+@cols J F Hoffman
+TOTAL 4783; Franklin 920; Furnas 1721; Harlan 925; Nuckolls 614; Webster 603
+@race Subdistrict Two
+@cols Jack Frear
+TOTAL 4687; Franklin 897; Furnas 1612; Harlan 988; Nuckolls 594; Webster 596
+@race Subdistrict Three
+@cols David A. Walton
+TOTAL 4634; Franklin 978; Furnas 1556; Harlan 903; Nuckolls 588; Webster 609
+@race Subdistrict Four
+@cols Nelson F. Trambly
+TOTAL 4716; Franklin 980; Furnas 1541; Harlan 908; Nuckolls 585; Webster 702
+@race Subdistrict Five
+@cols Roger L. Nelson
+TOTAL 4678; Franklin 918; Furnas 1565; Harlan 913; Nuckolls 655; Webster 627
+@race At Large
+@cols Terry Woollen | Brad Wulf
+TOTAL 2712 2762; Franklin 653 392; Furnas 766 860; Harlan 902 301; Nuckolls 177 506; Webster 214 703
+@board Director Middle Niobrara Natural Resources District
+@race Subdistrict Two
+@cols William Mulligan
+TOTAL 2586; Brown 1075; Cherry 1421; Keya Paha 70; Rock 20
+@race Subdistrict Four
+@cols Kenneth Marlatt | Cherryl Lovejoy
+TOTAL 1389 1670; Brown 792 410; Cherry 550 1213; Keya Paha 33 42; Rock 14 5
+
+@page 54
+@race Subdistrict Six
+@cols Martin D. Graff
+TOTAL 2541; Brown 1065; Cherry 1390; Keya Paha 63; Rock 23
+@race At Large
+@cols Robert L. Gass | Dean Jochem
+TOTAL 1394 1748; Brown 419 847; Cherry 939 836; Keya Paha 32 41; Rock 4 24
+@board Director Middle Republican Natural Resources District
+@race At Large-Vote for SIX
+@cols Duane Dodson | Donald Roberts | Kevin Fornoff | Michael Peters | Kelly J. Wertz | Dennis Hoyt | Marvin Knoll
+TOTAL 4284 4613 4257 4340 4248 4361 3754; Frontier 642 542 505 560 497 545 554; Hayes 293 294 356 287 284 308 288; Hitchcock 735 799 839 750 901 872 614; Lincoln 252 202 209 193 189 197 291; Red Willow 2362 2776 2348 2550 2377 2439 2007
+@board Director Nemaha Natural Resources District
+@race Subdistrict One
+@cols Doug Wahlstrom
+TOTAL 940; Gage 247; Lancaster 589; Otoe 104
+@race Subdistrict Two
+@cols Daniel W. Watermeier
+TOTAL 976; Cass 111; Otoe 865
+@race Subdistrict Three
+@cols Jim Wirth
+Otoe 1093
+@race Subdistrict Four
+@cols John M. Albrecht
+Otoe 709
+@race Subdistrict Five
+@cols J. Duane Sugden
+TOTAL 1458; Johnson 875; Otoe 583
+@race Subdistrict Six
+@cols James M. Rush
+TOTAL 1243; Johnson 553; Nemaha 690
+@race Subdistrict Seven
+@cols Scott Kudrna | Chuck Chase
+Nemaha 996 488
+@race Subdistrict Eight
+@cols John P. Howe | Donald L. Siske
+TOTAL 523 1162; Johnson 21 48; Nemaha 84 30; Pawnee 127 903; Richardson 291 181
+@race Subdistrict Nine
+@cols Ron Heskett
+TOTAL 1133; Nemaha 228; Richardson 905
+
+@page 55
+@race Subdistrict Ten
+@cols Nick A. Harling | Bruce H. Walker
+Richardson 476 858
+@race At Large
+@cols Gerald J. Royal
+TOTAL 10641; Cass 111; Gage 250; Johnson 1443; Lancaster 631; Nemaha 2181; Otoe 3314; Pawnee 580; Richardson 2131
+@board Director North Platte Natural Resources District
+@race Subdistrict One
+@cols Gerald L. Dillman
+TOTAL 8967; Banner 258; Garden 573; Morrill 1187; Scotts Bluff 6804; Sioux 145
+@race Subdistrict Two
+@cols Jerry Colburn | Ted C. Cannon
+TOTAL 4805 5029; Banner 142 147; Garden 341 279; Morrill 652 552; Scotts Bluff 3587 3987; Sioux 83 64
+@race Subdistrict Three
+@cols LeRoy Pieper | Gary Darnall
+TOTAL 4161 5412; Banner 216 120; Garden 226 357; Morrill 322 989; Scotts Bluff 3318 3870; Sioux 79 76
+@race Subdistrict Four
+@cols Myron P. Lembke
+TOTAL 8218; Banner 246; Garden 569; Morrill 1096; Scotts Bluff 6181; Sioux 126
+@race At Large
+@cols David Hergert
+TOTAL 8389; Banner 252; Garden 588; Morrill 1109; Scotts Bluff 6331; Sioux 109
+@board Director Papio Missouri River Natural Resources District
+@race Subdistrict 2
+@cols Fred Conley
+Douglas 6262
+@race Subdistrict 4
+@cols John Conley
+Douglas 13449
+@race Subdistrict 6
+@cols Tim Heller | Jim Thompson
+Douglas 3008 3271
+@race Subdistrict 8
+@cols Tim Fowler | Patrick Pasinski
+Douglas 5167 3999
+@race Subdistrict 10
+@cols Rich Jansen | John C. Witzel
+Sarpy 8359 4741
+
+@page 56
+@board Director South Platte Natural Resources District
+@race Subdistrict Four
+@cols Paul A. Hutchison
+Cheyenne 652
+@race Subdistrict Six
+@cols Tom R. Biggs
+Cheyenne 457
+@board Director Tri-Basin Natural Resources District
+@race Subdistrict One
+@cols Dick Helms
+TOTAL 885; Gosper 676; Phelps 209
+@race Subdistrict Three
+@cols Gary Lindstrom
+Phelps 802
+@race Subdistrict Four
+@cols Harold D. Erickson
+Phelps 750
+@race Subdistrict Five
+@cols David Nelson
+Kearney 925
+@race Subdistrict Six
+@cols David Raffety
+Kearney 952
+@race At-Large
+@cols David Olsen
+TOTAL 5023; Gosper 623; Kearney 1915; Phelps 2485
+@board Director Twin Platte Natural Resources District
+@race Subdistrict One
+@cols Eric S. Hansen
+TOTAL 1616; Arthur 161; Keith 89; Lincoln 1268; McPherson 98
+@race Subdistrict Two
+@cols Joe Wahlgren
+Lincoln 2581
+@race Subdistrict Three
+@cols Douglas L. Stack
+Lincoln 1652
+@race Subdistrict Four
+@cols Jeff L. Baldridge
+Lincoln 1824
+@race Subdistrict Five
+@cols James Meismer
+Keith 2401
+@race At Large
+@cols Jim Rubenthaler
+TOTAL 9590; Arthur 163; Keith 2221; Lincoln 7123; McPherson 83
+
+@page 57
+@board Director Upper Big Blue Natural Resources District
+@race Subdistrict One
+@cols Larry K. Moore
+TOTAL 12297; Adams 400; Butler 545; Clay 861; Fillmore 1208; Hamilton 2204; Polk 1318; Saline 79; Seward 3093; York 2589
+@race Subdistrict Two
+@cols Douglas L. Dickinson
+TOTAL 11649; Adams 394; Butler 390; Clay 828; Fillmore 1150; Hamilton 2121; Polk 1182; Saline 78; Seward 3150; York 2356
+@race Subdistrict Three
+@cols Wayne M. Hansen
+TOTAL 11350; Adams 371; Butler 381; Clay 814; Fillmore 1161; Hamilton 2130; Polk 1185; Saline 89; Seward 2874; York 2345
+@race Subdistrict Four
+@cols James K. Jackson
+TOTAL 11310; Adams 367; Butler 363; Clay 807; Fillmore 1151; Hamilton 2094; Polk 1163; Saline 75; Seward 2747; York 2543
+@race Subdistrict Five
+@cols Douglas Nuss | Michael D. Nuss
+TOTAL 5304 5714; Adams 167 174; Butler 177 190; Clay 473 549; Fillmore 577 551; Hamilton 1033 1019; Polk 526 616; Saline 36 37; Seward 1276 1325; York 1039 1253
+@race Subdistrict Six
+@cols Kenneth Regier
+TOTAL 11656; Adams 358; Butler 359; Clay 858; Fillmore 1146; Hamilton 2417; Polk 1164; Saline 73; Seward 2753; York 2528
+@race Subdistrict Seven
+@cols Vance A. Teegerstrom
+TOTAL 11208; Adams 349; Butler 349; Clay 794; Fillmore 1097; Hamilton 2069; Polk 1406; Saline 74; Seward 2675; York 2395
+@race Subdistrict Eight
+@cols Augustus M. Brown Jr.
+TOTAL 11152; Adams 352; Butler 349; Clay 796; Fillmore 1100; Hamilton 2048; Polk 1166; Saline 73; Seward 2664; York 2604
+
+@page 58
+@race At Large
+@cols Linda L. Luebbe | Ron Sedlak
+TOTAL 7933 4663; Adams 196 159; Butler 277 318; Clay 453 373; Fillmore 789 420; Hamilton 1284 864; Polk 683 581; Saline 54 28; Seward 2296 1034; York 1901 886
+@board Director Upper Elkhorn Natural Resources District
+@race Subdistrict One
+@cols James D. Keller
+TOTAL 4687; Antelope 1681; Holt 2424; Rock 552; Wheeler 30
+@race Subdistrict Two
+@cols James Dvorak
+TOTAL 4727; Antelope 1708; Holt 2578; Rock 409; Wheeler 32
+@race Subdistrict Three
+@cols Dale Wiles
+TOTAL 4544; Antelope 1651; Holt 2439; Rock 426; Wheeler 28
+@race Subdistrict Four
+@cols Jerry Childers
+TOTAL 4674; Antelope 1761; Holt 2508; Rock 368; Wheeler 37
+@race Subdistrict Five
+@cols Tim Knuth
+TOTAL 4488; Antelope 1786; Holt 2307; Rock 365; Wheeler 30
+@race Subdistrict Seven
+@cols Richard Uhrenholdt | Janet M. Koinzan
+TOTAL 1894 2985; Antelope 913 1073; Holt 827 1655; Rock 144 233; Wheeler 10 24
+@race At Large
+@cols Christopher J. Dierks
+TOTAL 4978; Antelope 1840; Holt 2709; Rock 389; Wheeler 40
+
+@page 59
+@board Director Upper Loup Natural Resources District
+@race Subdistrict One
+@cols Eric Storer
+TOTAL 1627; Blaine 229; Brown 51; Cherry 235; Grant 271; Hooker 235; Logan 273; McPherson 45; Thomas 288
+@race Subdistrict Two
+@cols Steve C. Boyer
+TOTAL 1743; Blaine 235; Brown 54; Cherry 228; Grant 260; Hooker 308; Logan 273; McPherson 40; Thomas 345
+@race Subdistrict Three
+@cols Wayne Eatinger
+TOTAL 1775; Blaine 266; Brown 66; Cherry 241; Grant 239; Hooker 256; Logan 293; McPherson 44; Thomas 370
+@race Subdistrict Four
+@cols Byron Cox
+TOTAL 1687; Blaine 299; Brown 60; Cherry 225; Grant 227; Hooker 236; Logan 272; McPherson 32; Thomas 336
+@race Subdistrict Five
+@cols Jacqueline R. Trumbull
+TOTAL 1576; Blaine 224; Brown 51; Cherry 215; Grant 211; Hooker 230; Logan 303; McPherson 41; Thomas 301
+@race At Large
+@cols Joan Marland
+TOTAL 1607; Blaine 227; Brown 49; Cherry 219; Grant 237; Hooker 272; Logan 268; McPherson 34; Thomas 301
+@board Director Upper Niobrara White Natural Resources District
+@race Subdistrict One
+@cols Jim Irwin
+TOTAL 6894; Box Butte 3272; Dawes 1923; Sheridan 1481; Sioux 218
+@race Subdistrict Two
+@cols Curtis Roth | Les Tlustos
+TOTAL 4240 2609; Box Butte 2066 800; Dawes 761 1356; Sheridan 1282 376; Sioux 131 77
+
+@page 60
+@race Subdistrict Three
+@cols David E. Kadlecek
+TOTAL 6441; Box Butte 2830; Dawes 1817; Sheridan 1613; Sioux 181
+@race Subdistrict Four
+@cols Orval L. Weyers | Tod M. Dorshorst
+TOTAL 2722 4153; Box Butte 1101 1953; Dawes 669 1271; Sheridan 859 812; Sioux 93 117
+@race Subdistrict Five Recount conducted on 12/4/02
+@cols James A. Lees | Billi Lynn Junge
+TOTAL 3416 3408; Box Butte 1721 1098; Dawes 1055 1127; Sheridan 503 1070; Sioux 137 113
+@race At Large
+@cols Steven M. Sandberg
+TOTAL 6444; Box Butte 2853; Dawes 1794; Sheridan 1583; Sioux 214
+@board Director Upper Republican Natural Resources District
+@race Subdistrict 2
+@cols Jared Stamm | Terry L. Martin
+TOTAL 1021 1783; Chase 506 712; Dundy 240 520; Perkins 275 551
+@race Subdistrict 6
+@cols Dean T. Large
+TOTAL 2585; Chase 1165; Dundy 519; Perkins 901
+@race Subdistrict 8
+@cols Michael L. Mosel
+TOTAL 2485; Chase 999; Dundy 477; Perkins 1009
+@race At Large
+@cols Jerry Kuenning | Shad T. Stamm
+TOTAL 1956 995; Chase 923 328; Dundy 238 470; Perkins 795 197
+
+@page 61
+@board Director Burt County Public Power District
+@race At Large-Vote for TWO 6 yr term
+@cols Lloyd Hurrell | Jerry C. Palmer
+TOTAL 1441 1472; Burt 689 650; Cuming 3 3; Dodge 355 348; Thurston 245 311; Washington 149 160
+@board Director Butler County Public Power District
+@race District One 6 yr term
+@cols Walter K. Crook
+Butler 381
+@race District Five 6 yr term
+@cols Gary L. Kucera
+TOTAL 379; Butler 169; Saunders 210
+@race District Six 6 yr term
+@cols Gary L. Yindrick
+TOTAL 362; Butler 302; Saunders 60
+@board Director Cedar-Knox Public Power District
+@race Subdivision One 6 yr term
+@cols Martin Kleinschmit | Ed Lammers
+TOTAL 388 566; Cedar 388 566; Dixon 0 0
+@race Subdivision Two 6 yr term
+@cols Douglas Preston | Dave Pick
+TOTAL 688 204; Cedar 687 203; Dixon 1 1; Wayne 0 0
+@race Subdivision Three 6 yr term
+@cols Terry Thunker
+TOTAL 948; Cedar 75; Knox 873
+@board Director Central Nebraska Public Power District
+@race Adams Subdivision 6 yr term
+@cols O. J. McDougal, Jr. | Gail R. Ortegren
+Adams 3404 3052
+@race Gosper Subdivision 6 yr term
+@cols Doyle Lavene | Raymond W. Geiger
+Gosper 491 362
+
+@page 62
+@race Kearney Subdivision 6 yr term
+@cols Dudley Nelson
+Kearney 1946
+@race Lincoln Subdivision 6 yr term
+@cols Robert L. Petersen | Monte L. Madsen
+Lincoln 4475 3398
+@race Phelps Subdivision 6 yr term
+@cols Roger D. Olson
+Phelps 2533
+@board Director Chimney Rock Public Power District
+@race At Large-Vote for TWO 6 yr term
+@cols Richard Kildow | Doug Kizzire | Larry Schwab | Debra Kildow
+TOTAL 544 463 385 309; Banner 1 5 3 3; Morrill 320 242 135 167; Scotts Bluff 219 216 245 135; Sioux 4 0 2 4
+@board Director Cornhusker Public Power District
+@race Subdivision Two 6 yr term
+@cols Robert Briese
+TOTAL 475; Antelope 0; Boone 475
+@race Subdivision Five 6 yr term
+@cols Glen Pfeifer
+TOTAL 306; Platte 304; Stanton 2
+@race Subdivision Ten 6 yr term
+@cols Lawrence J. Sobota
+Colfax 566
+@board Director Cuming County Public Power District
+@race Subdivision One 6 yr term
+@cols Elton Rabe
+TOTAL 880; Burt 0; Cuming 723; Stanton 4; Thurston 151; Wayne 2
+@race Subdivision Two 6 yr term
+@cols Marvin B. Kreikemeier | James Schroeder
+TOTAL 433 383; Burt 1 1; Colfax 6 4; Cuming 217 282; Dodge 207 95; Stanton 2 1
+
+@page 63
+@board Director Custer Public Power District
+@race At Large-Vote for TWO 6 yr term
+@cols Wayne V. Licking | Bradley E. Bartak | Mike Hunsberger
+TOTAL 2663 2419 1520; Blaine 238 218 67; Brown 6 7 2; Cherry 38 23 10; Custer 1053 1277 884; Hooker 238 132 100; Lincoln 78 47 31; Logan 301 184 87; Loup 126 134 80; McPherson 158 57 47; Sherman 84 135 116; Thomas 343 205 96
+@race At Large 4 yr term
+@cols James L. Ziegler | Rolf T. Glerum | Rollie Amsberry
+TOTAL 1477 450 1374; Blaine 96 157 26; Brown 2 5 1; Cherry 10 5 16; Custer 627 151 844; Hooker 111 18 83; Lincoln 34 5 30; Logan 105 29 90; Loup 265 8 14; McPherson 64 12 29; Sherman 44 6 126; Thomas 119 54 115
+@race At Large 2 yr term
+@cols Linda Abel
+TOTAL 3002; Blaine 221; Brown 6; Cherry 32; Custer 1328; Hooker 223; Lincoln 81; Logan 286; Loup 189; McPherson 162; Sherman 170; Thomas 304
+
+@page 64
+@board Director Dawson County Public Power District
+@race Buffalo Subdivision-Vote for ONE 6 yr term
+@cols Robert D. Stubblefield
+TOTAL 1688; Adams 0; Buffalo 1585; Hall 4; Sherman 99
+@race Dawson Subdivision-Vote for ONE 6 yr term
+@cols Robert Kennicutt | Lorin Bremer
+TOTAL 1310 1132; Custer 27 11; Dawson 899 753; Frontier 99 102; Gosper 281 264; Phelps 4 2
+@race Lincoln Subdivision 6 yr term
+@cols Dale Clark
+Lincoln 1905
+@board Director Elkhorn Rural Public Power District
+@race Subdivision One 6 yr term
+@cols Mark L. Miller
+TOTAL 664; Madison 374; Platte 0; Stanton 290
+@race Subdivision Two 6 yr term
+@cols Tim D. Means
+TOTAL 799; Antelope 102; Madison 440; Pierce 257
+@race Subdivision Three 6 yr term
+@cols John J. Thiele
+TOTAL 1109; Antelope 769; Holt 271; Wheeler 69
+@board Director Howard Greeley Rural Public Power District
+@race Subdivision One 6 yr term
+@cols Dan Reilly
+Greeley 306
+@race Subdivision Four 6 yr term Recount conducted on 12/4/02
+@cols Jim Hirschman | Dennis D. Sperling | Robert Dvorak
+Howard 348 291 348
+@race Subdivision Five 6 yr term
+@cols Edward Boltz
+Howard 582
+
+@page 65
+@board Director KBR Rural Public Power District
+@race Keya Paha County District 6 yr term
+@cols Rod Gierau | Stanley Tuton
+Keya Paha 273 286
+@race Rock County District 6 yr term Recount conducted on 12/4/02
+@cols Charles E. Shaw | Monte Strelow
+Rock 227 223
+@race Cherry County District 6 yr term
+@cols Jim Lee
+Cherry 528
+@board Director Loup River Public Power District
+@race Subdivision 5 6 yr term
+@cols Lavern Kracl
+Colfax 1106
+@race Subdivision 9 6 yr term
+@cols Dick Tooley | Gary Giebelhaus
+Platte 5029 1334
+@race Subdivision Ten 6 yr term
+@cols Bill Merrill | Kenneth Ebel
+Platte 4054 1781
+@board Director Loup Valleys Rural Public Power District
+@race At Large-Vote for THREE 6 yr term
+@cols Harry Walahoski | Ronald C. Jensen | Kenneth Petska | Jeff Grooms | Michael S. Fox | James Novotny
+TOTAL 1255 1160 956 714 659 1026; Custer 25 15 27 11 15 32; Garfield 235 218 137 79 84 136; Greeley 45 55 26 23 28 34; Sherman 238 211 289 107 183 203; Valley 615 530 336 436 250 534; Wheeler 97 131 141 58 99 87
+@board Director McCook Public Power District
+@race Subdivision One 6 yr term
+@cols Duane A. Dodson
+TOTAL 135; Frontier 24; Hayes 5; Lincoln 106
+@race Subdivision Six 6 yr term
+@cols Roger V. Messinger
+Red Willow 156
+@race Subdivision Seven 6 yr term
+@cols James R. Gohl
+Hitchcock 170
+
+@page 66
+@board Director Middle Loup Public Power and Irrigation District
+@race Subdivision Five 6 yr term
+@cols Terry Palu
+Sherman 416
+@board Director Nebraska Public Power District
+@race Subdivision 1 6 yr term
+@cols Dennis L. Rasmussen
+Lancaster 41457
+@race Subdivision 2 6 yr term
+@cols Mary A. Harding
+Lancaster 41185
+@race Subdivision 7 6 yr term
+@cols Ken Kunze | Ken Schmieding
+TOTAL 10561 11344; Clay 845 730; Fillmore 936 761; Hamilton 1229 1075; Merrick 978 580; Nuckolls 542 727; Saline 1074 1811; Seward 1651 2736; Thayer 635 914; Webster 536 560; York 2135 1450
+@race Subdivision 9 6 yr term
+@cols Larry G. Kuncl | Dwayne Smith
+TOTAL 15718 9032; Boone 1497 621; Butler 1428 759; Colfax 1651 619; Howard 941 756; Nance 560 362; Platte 4607 3957; Polk 1021 637; Saunders 4013 1321
+@board Director Norris Public Power District
+@race Subdivision Five 6 yr term
+@cols Allen D. Sieck | Jerald J. Pomajzl
+TOTAL 478 352; Lancaster 381 229; Saline 96 122; Seward 1 1
+@race Subdivision Six 6 yr term
+@cols Stewart Huneke
+TOTAL 845; Gage 274; Saline 571
+@race Subdivision Eight 6 yr term
+@cols Herman E. Freese | Rolan M. Knust
+TOTAL 530 472; Gage 149 103; Jefferson 200 237; Saline 181 132
+@race Subdivision Nine 6 yr term
+@cols John D. Novotny | Wayne Duis | Enola M. Dauber | Neil Meyer
+TOTAL 402 227 137 202; Gage 326 190 83 79; Jefferson 76 37 54 121; Pawnee 0 0 0 2
+@race Subdivision Ten 2 yr term
+@cols Roger J. Rada
+Saline 1000
+
+@page 67
+@board Director North Central Public Power District
+@race Subdivision Two 6 yr term
+@cols Gordon W. Fulton
+TOTAL 330; Antelope 47; Knox 169; Pierce 114
+@race Subdivision Three 6 yr term
+@cols William Jedlicka
+Knox 461
+@board Director North Loup River Public Power and Irrigation District
+@race District One 6 yr term
+@cols Charles P. Zangger
+TOTAL 193; Greeley 7; Valley 186
+@race District Two 6 yr term
+@cols R. Dean Nelson
+Valley 778
+@board Director Northeast Nebraska Public Power District
+@race Subdivision One 6 yr term
+@cols Lowell A. Birkley
+TOTAL 1513; Cedar 3; Dakota 576; Dixon 934
+@race Subdivision Three-Vote for ONE 6 yr term
+@cols Edd Riley | Robert Wingert | Larry Silhacek
+TOTAL 146 575 721; Pierce 22 389 328; Stanton 0 0 1; Wayne 124 186 392
+@board Director Northwest Rural Public Power District
+@race Subdivision Three 6 yr term
+@cols James A. Johnson
+Sheridan 462
+
+@page 68
+@board Director Omaha Public Power District
+@race Metropolitan Subdivision-Vote for TWO 6 yr term
+@cols Anne McGuire | Del D. Weber | Tom Foster | Frances Mendenhall
+Douglas 47372 42084 31522 28012
+@race North Subdivision 6 yr term
+@cols Jeff Hall | Sid Sidner
+TOTAL 13848 5933; Burt 4 2; Colfax 61 23; Dodge 1080 525; Douglas 6827 2792; Saunders 2639 1262; Washington 3237 1329
+@board Director Perennial Public Power District
+@race Subdivision One-Vote for ONE 6 yr term
+@cols Herman P. Hirschfeld
+York 1305
+@race Subdivision Two 6 yr term
+@cols Robert L. Nunns
+TOTAL 1068; Clay 2; Fillmore 1066
+@board Director Polk County Rural Public Power District
+@race Subdivision Three-Vote for TWO 6 yr term
+@cols James D. Carlson | Gene Urkoski
+TOTAL 460 465; Merrick 168 225; Nance 6 10; Polk 286 230
+@board Director Roosevelt Public Power District
+@race Subdivision One 6 yr term
+@cols Bruce Howell
+TOTAL 121; Scotts Bluff 27; Sioux 94
+@race Subdivision Three 6 yr term
+@cols Jeff Pickering | Kevin Stocker
+Scotts Bluff 149 46
+@race Subdivision Six 6 yr term
+@cols Donald L. Tripple
+TOTAL 125; Banner 0; Scotts Bluff 125
+
+@page 69
+@board Director Seward County Rural Public Power District
+@race Subdivision Two 6 yr term
+@cols Steve L. Wynegar | Fredrick Schluckebier
+TOTAL 256 402; Lancaster 0 0; Seward 256 402
+@race Subdivision Four 6 yr term
+@cols Tom Sieck
+TOTAL 459; Lancaster 0; Seward 459
+@board Director South Central Public Power District
+@race Subdivision Two 6 yr term
+@cols Robert A. VonSpreckelsen | David Hamburger
+Clay 169 194
+@race Subdivision Seven 6 yr term
+@cols Donald Strobl | Dean E. Zalman
+Webster 211 297
+@board Director Southern Nebraska Rural Public Power District
+@race Subdivision Two 6 yr term
+@cols Dirk Nickel
+Kearney 916
+@race Subdivision Five-Vote for TWO 6 yr term
+@cols Marvin L. Fishler | Larry Benson | Rick Zywiec
+Merrick 537 677 311
+@race Subdivision Six 6 yr term
+@cols Galen L. Miller | Dean Klute
+Hamilton 301 711
+@board Director Stanton County Public Power District
+@race At Large-Vote for TWO 6 yr term
+@cols Weldon Marotz | Gary Koehlmoos
+TOTAL 873 920; Cuming 0 0; Madison 2 2; Stanton 871 918
+@board Director Twin Valleys Public Power District
+@race Subdivision One 6 yr term
+@cols Bruce A. Lans
+TOTAL 782; Harlan 729; Phelps 53
+@race Subdivision Two 6 yr term
+@cols Brent A. Ballou
+TOTAL 610; Furnas 456; Red Willow 154
+@race Subdivision Three 6 yr term
+@cols Merle M. Pfeiffer
+TOTAL 569; Frontier 55; Furnas 247; Gosper 131; Red Willow 136
+
+@page 70
+@board Director Wheat Belt Public Power District
+@race North Subdivision-Vote for TWO 6 yr term
+@cols Martin E. Petersen | Jim Hass
+TOTAL 378 407; Garden 244 241; Keith 13 13; Morrill 121 153
+@board Director Southwest Public Power District
+@race Subdivision One 6 yr term
+@cols Hal D. Tecker
+TOTAL 742; Chase 152; Dundy 416; Hitchcock 174
+@race Subdistrict Two-Vote for TWO 6 yr term
+@cols Kevin Fornoff | Kenneth Ham
+TOTAL 723 727; Hayes 393 383; Hitchcock 330 344
+@board Director Loup Basin Reclamation District
+@race Subdivision One 6 yr term
+@cols Jack C. Rawlings
+Howard 996
+@race Subdivision Two 6 yr term
+@cols Eddy Krzycki
+TOTAL 334; Howard 194; Sherman 137; Valley 3
+@race Subdivision Three 6 yr term
+@cols James Davidson
+TOTAL 256; Custer 254; Valley 2
+@board Director North Central Reclamation District
+@race District One 6 yr term
+@cols Harold Frickel
+TOTAL 670; Holt 525; Keya Paha 145
+@board Director Twin Loups Reclamation District
+@race Subdivision One 6 yr term
+@cols Scott Russell
+TOTAL 50; Howard 15; Nance 35
+@race Subdivision Two 6 yr term
+@cols Raymond J. Nowak
+Howard 210
+@race Subdivision Three 6 yr term
+@cols Mervin Hornickel
+TOTAL 354; Greeley 153; Valley 201
+
+@page 71
+@board Member of Educational Service Unit No. 1
+@race At Large-Vote for FOUR
+@cols Daryl J. Wilcox | Melissa J. Kauth-Bartlett | Joe Reinert | David Dowling | Ronald M. Bartels | Leigh S. Cull
+TOTAL 7386 7445 7104 8363 8129 5190; Antelope 23 29 18 19 29 19; Cedar 1504 1386 1258 2573 1211 847; Cuming 1 0 0 1 1 1; Dakota 1775 2078 1848 1629 2690 1299; Dixon 925 961 851 903 1012 615; Knox 1379 1298 1200 1541 1429 999; Pierce 40 52 29 60 41 33; Stanton 1 1 1 1 0 0; Thurston 500 523 421 454 514 345; Wayne 1238 1117 1478 1182 1202 1032
+@board Member of Educational Service Unit No. 2
+@race At Large-Vote for THREE
+@cols Vern Gibson | Ronald O. Briggs | John Beilke
+TOTAL 12497 12444 11866; Burt 1308 1312 1240; Butler 1 1 1; Cass 156 164 155; Colfax 15 19 14; Cuming 1565 1868 1529; Dodge 5024 4678 4633; Douglas 11 10 11; Lancaster 259 245 254; Saunders 3733 3729 3623; Seward 3 1 2; Stanton 147 152 144; Thurston 62 54 54; Washington 208 206 201; Wayne 5 5 5
+@board Member of Educational Service Unit No. 3
+@race At Large-Vote for FOUR
+@cols Alan F. Moore | Ron E. Pearson | Ron Erlbacher | Jim Herfkens | Robert W. Abel | Phil Wright
+TOTAL 32544 34618 28789 25080 33615 32727; Cass 2228 2310 1873 1710 2148 2234; Dodge 13 8 11 12 11 11; Douglas 17354 18669 15498 13014 18173 17743; Otoe 4 3 3 0 3 5; Sarpy 10856 11422 9590 8838 11131 10515; Washington 2089 2206 1814 1506 2149 2219
+
+@page 72
+@board Member of Educational Service Unit No. 4
+@race At Large-Vote for THREE
+@cols Tom E. Osborne | Leslie W. Stevens | Faye Allison Hayes
+TOTAL 10868 8741 8906; Cass 139 91 94; Gage 73 58 51; Johnson 1400 1080 1076; Lancaster 271 216 226; Nemaha 2359 1760 1926; Otoe 3273 2774 2817; Pawnee 835 647 625; Richardson 2518 2115 2091
+@board Member of Educational Service Unit No. 5
+@race At Large-Vote for THREE
+@cols Debra K. Meyer | Duane W. Smith | Roger Smidt
+TOTAL 7499 7312 7015; Clay 3 3 3; Fillmore 14 14 17; Gage 3840 3911 3633; Jefferson 1898 1759 1763; Johnson 6 6 12; Lancaster 5 5 5; Nuckolls 103 87 87; Otoe 1 0 0; Pawnee 0 0 0; Saline 318 305 291; Thayer 1311 1222 1204
+@board Member of Educational Service Unit No. 6
+@race At Large-Vote for FOUR
+@cols Joan Clark | Darrel Eberspacher | David Blackburn | Jane Graff | E. James Friesen | Chuck Evans | Barb Fehringer | Alan Jacobsen | Nancy Eberle
+TOTAL 6860 9444 3430 7443 4920 6229 6238 7548 8064; Butler 39 55 21 39 18 30 32 33 49; Cass 159 167 117 184 95 156 148 158 196; Clay 5 2 1 4 2 5 5 6 8; Fillmore 710 867 322 555 533 687 465 759 809; Gage 95 132 56 135 76 75 104 101 139; Hamilton 32 28 15 11 38 6 15 25 40; Jefferson 0 0 0 0 0 0 0 0 0; Lancaster 1476 1709 916 1709 1075 1412 1426 1766 1764; Otoe 25 29 17 27 14 27 17 26 27; Polk 3 5 4 2 2 1 5 1 6; Saline 1154 1589 519 1138 762 1002 940 1313 1277; Saunders 1 3 1 3 2 1 2 2 1; Seward 1398 3113 613 2638 918 1906 1495 1969 1664; Thayer 3 3 1 5 2 2 2 2 4; York 1760 1742 827 993 1383 919 1582 1387 2080
+
+@page 73
+@board Member of Educational Service Unit No. 7
+@race At Large-Vote for FOUR
+@cols Dianne Sindelar | Duane Munson | Eric Stewart | Richard Temme | Gene Burton
+TOTAL 12398 11471 10047 10512 10303; Antelope 0 0 0 0 0; Boone 1444 1342 1102 1576 1145; Butler 1060 1032 958 829 951; Colfax 1513 1254 1243 991 1106; Cuming 17 16 11 18 15; Greeley 2 1 0 2 1; Hamilton 128 115 103 102 124; Howard 15 14 15 16 19; Merrick 919 845 829 746 902; Nance 596 514 463 486 656; Platte 5546 5200 4224 4791 4328; Polk 959 965 925 801 896; Saunders 34 29 28 28 33; Seward 14 11 12 10 12; Stanton 63 56 47 49 47; York 88 77 87 67 68
+@board Member of Educational Service Unit No. 8
+@race At Large-Vote for FOUR
+@cols Jack L. Prater | Connie Kaup | Glen W. Leffers | Bruce Hild
+TOTAL 12500 13092 12371 12441; Antelope 1435 1432 1367 1548; Boone 54 61 57 53; Boyd 383 482 380 390; Greeley 5 6 6 5; Holt 2485 2847 2450 2510; Knox 30 29 29 32; Madison 5885 5875 5874 5643; Pierce 1061 1142 1073 1124; Platte 54 55 59 51; Stanton 832 859 808 809; Wayne 89 93 84 82; Wheeler 187 211 184 194
+@board Member of Educational Service Unit No. 9
+@race At Large-Vote for THREE
+@cols Deanna K. Johnson | Susan E. Brown | Glen L. Larsen
+TOTAL 6309 6739 6571; Adams 1065 1191 1196; Clay 1536 1576 1508; Fillmore 45 48 44; Franklin 108 101 105; Hall 292 306 306; Hamilton 1361 1512 1509; Kearney 15 14 14; Nuckolls 945 965 904; Thayer 0 0 0; Webster 939 1022 982; York 3 4 3
+
+@page 74
+@board Member of Educational Service Unit No. 10
+@race At Large-Vote for FOUR
+@cols Paula Pfister | Darlene S. Boroff | William C. Ragan | Don Osborn | Gene A. Libal | Marilyn Carpenter | Yolanda E. Schudel | Lizbeth J. Dearmont
+TOTAL 12032 13332 11473 13845 8648 16291 8123 11357; Adams 2 1 1 2 1 1 0 0; Blaine 103 66 81 112 49 94 63 108; Boone 0 2 2 2 0 1 0 2; Brown 1 1 1 2 2 1 0 1; Buffalo 2825 3808 3122 3344 1821 4079 1867 2386; Custer 1107 966 1121 1466 832 1553 816 1272; Dawson 2141 1201 1349 1726 2561 1761 657 1101; Garfield 182 160 198 261 108 257 148 388; Gosper 8 5 3 5 11 5 0 3; Greeley 255 249 258 291 150 313 271 249; Hall 3685 4927 3368 4345 2034 5598 2341 3449; Holt 3 2 0 1 0 1 2 4; Howard 586 740 581 734 352 856 462 723; Kearney 46 62 59 68 29 67 21 29; Lincoln 15 13 15 23 17 17 8 14; Logan 9 3 7 9 6 10 7 10; Loup 82 77 77 92 60 98 55 101; Merrick 91 119 91 110 42 135 55 87; Nance 1 0 2 2 0 1 1 1; Phelps 9 15 10 15 13 14 3 9; Sherman 393 421 433 489 249 606 295 441; Thomas 24 13 18 20 12 23 14 22; Valley 464 481 676 726 299 800 1037 957; Wheeler 0 0 0 0 0 0 0 0
+@board Member of Educational Service Unit No. 11
+@race At Large-Vote for FOUR
+@cols Marilyn M. Winkler | Phillip R. Fahrlander | David Blessing | Kendall Moseley | Susan Perry | Hank Dicke
+TOTAL 5753 4097 5599 5531 6122 3807; Adams 0 0 0 0 0 0; Dawson 86 56 87 89 92 38; Franklin 530 439 483 431 538 341; Frontier 172 121 228 182 192 108; Furnas 975 515 1084 1152 1025 708; Gosper 442 228 631 436 412 221; Harlan 631 368 619 565 721 554; Kearney 926 1376 911 673 1011 542; Lincoln 7 8 10 4 8 2; Phelps 1978 979 1539 1989 2117 1289; Red Willow 6 7 7 10 6 4
+
+@page 75
+@board Member of Educational Service Unit No. 13
+@race At Large-Vote for FOUR
+@cols Mark Sinner | Al Williams | Marilyn Wimmer | Phyllis L. Pebley
+TOTAL 12539 12562 12836 12358; Banner 209 201 207 192; Box Butte 2547 2574 2638 2922; Dawes 1513 1524 1567 1509; Morrill 965 956 1237 958; Scotts Bluff 5918 5890 5722 5400; Sheridan 1118 1147 1211 1140; Sioux 269 270 254 237
+@board Member of Educational Service Unit No. 14
+@race At Large-Vote for THREE
+@cols Robert Davis | Larry G. Flohr | Leon Gillespie
+TOTAL 3590 3708 3561; Cheyenne 1750 1758 1772; Deuel 509 645 489; Garden 545 544 541; Kimball 786 761 759
+@board Member of Educational Service Unit No. 15
+@race At Large-Vote for FOUR
+@cols Cindy Huff | Shirley Schall | Merle Cox | Rob Spencer | Jerry L. Fries
+TOTAL 5038 4176 4370 5041 4658; Chase 729 604 710 650 657; Dundy 393 347 446 381 580; Frontier 361 332 337 368 286; Furnas 56 60 57 56 48; Hayes 215 188 328 240 193; Hitchcock 810 664 678 819 728; Lincoln 57 45 40 45 41; Red Willow 2417 1936 1774 2482 2125
+@board Member of Educational Service Unit No. 16
+@race At Large-Vote for FOUR
+@cols Jerry A. Hohnbaum | David A. Lawler | Norma Mayer | Myron A. Jasnoch | Gaylord Lacy
+TOTAL 7332 8758 8772 7952 7563; Arthur 90 140 119 130 125; Chase 5 6 5 5 6; Cherry 71 87 78 71 69; Grant 122 142 136 128 130; Hayes 2 2 1 0 2; Hooker 130 138 148 132 122; Keith 1156 1739 1629 1870 1555; Lincoln 4973 5271 5186 4560 4320; Logan 128 158 147 133 121; McPherson 74 99 81 73 71; Perkins 396 779 1032 662 865; Sheridan 28 32 34 35 29; Thomas 157 165 176 153 148
+
+@page 76
+@board Member of Educational Service Unit No. 17
+@race At Large-Vote for FOUR
+@cols Beverly C. Newport | Elwin A. Walkling | Cathie A. Belville | Janice Ganser
+TOTAL 3004 2989 3187 3225; Boyd 0 0 0 0; Brown 1026 927 957 1151; Cherry 1216 1392 1526 1328; Keya Paha 277 263 288 294; Rock 485 407 416 452
