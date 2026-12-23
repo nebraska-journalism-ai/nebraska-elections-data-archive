@@ -5,7 +5,7 @@ Read this before using the dataset. It says how names were grouped into people a
 ## What the dataset is
 
 `race_results.csv` keeps every candidate's name as the book prints it, and the same person can be printed several
-ways. This file links those spellings: 1,584 rows for 1,488 people. It covers `race_results.csv` only, not judges or
+ways. This file links those spellings: 1,584 rows for 1,487 people. It covers `race_results.csv` only, not judges or
 local contests. Unnamed write-in rows are left out.
 
 One row per printed name, except that a name used by two people has one row for each of them.
