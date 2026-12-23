@@ -1,0 +1,102 @@
+# Governor, 1930-11-04: transcribed from the page images of pdfs/1930_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1930-11-04
+@office Governor
+@page 2
+@group
+@col Arthur J. Weaver | Arthur J. Weaver | Republican
+@col Charles W. Bryan | Charles W. Bryan | Democratic
+Adams 4063 4103
+Antelope 2745 2586
+Arthur 261 260
+Banner 333 293
+Blaine 342 274
+Boone 2484 2908
+Box Butte 1882 1280
+Boyd 1430 1143
+Brown 1366 1079
+Buffalo 3838 3710
+Burt 2017 1632
+Butler 2082 3137
+Cass 2771 3315
+Cedar 2712 2981
+Chase 892 879
+Cherry 1829 1710
+Cheyenne 1603 1811
+Clay 2895 2868
+Colfax 1351 2113
+Cuming 2134 2440
+Custer 5057 4614
+Dakota 1466 1588
+Dawes 2319 1486
+Dawson 2978 2839
+Deuel 456 634
+Dixon 2110 1850
+Dodge 4066 4333
+Douglas 29852 31572
+Dundy 1088 910
+Fillmore 2409 2622
+Franklin 1745 2096
+Frontier 1607 1321
+Furnas 2416 1963
+Gage 4053 5567
+Garden 903 982
+Garfield 767 438
+Gosper 515 834
+Grant 335 216
+Greeley 1134 2010
+Hall 4740 3416
+Hamilton 2354 2331
+Harlan 1528 1771
+Hayes 733 615
+Hitchcock 1239 907
+Holt 2860 3010
+Hooker 298 197
+Howard 1352 2203
+Jefferson 2383 4111
+Johnson 1833 1913
+Kearney 1427 1645
+Keith 1022 1371
+Keya Paha 755 550
+Kimball 866 817
+Knox 2940 2974
+Lancaster 13763 11138
+Lincoln 2810 2821
+Logan 449 445
+Loup 311 240
+McPherson 222 177
+Madison 4122 3025
+Merrick 1897 2040
+Morrill 1317 1367
+Nance 1646 1438
+Nemaha 2050 2733
+Nuckolls 1920 2481
+Otoe 2786 2843
+Pawnee 1769 2038
+Perkins 649 1089
+Phelps 1704 1871
+Pierce 1724 1699
+Platte 3045 3243
+Polk 1735 2217
+Red Willow 2489 1591
+Richardson 3408 4288
+Rock 851 537
+Saline 2501 4317
+Sarpy 1591 2197
+Saunders 3305 4595
+Scotts Bluff 3680 1974
+Seward 2459 3110
+Sheridan 2057 1546
+Sherman 1346 1710
+Sioux 738 572
+Stanton 1191 1451
+Thayer 2052 2947
+Thomas 304 274
+Thurston 1338 1838
+Valley 1725 1316
+Washington 2097 2264
+Wayne 2203 1358
+Webster 1950 1890
+Wheeler 318 523
+York 3457 2730
+TOTAL 215615 222161

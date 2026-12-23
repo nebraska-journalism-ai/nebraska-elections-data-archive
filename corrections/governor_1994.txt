@@ -1,0 +1,107 @@
+# Governor, 1994-11-08: transcribed from the page images of pdfs/1994_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book has three write-in columns under one WRITE IN heading and does not say who they are for. extract_older_books.py adds them together.
+@election 1994-11-08
+@office Governor, Lt Governor
+@page 8
+@group
+@col Ben Nelson & Kim Robak | Ben Nelson/Kim Robak | Democratic*
+@col Gene Spence & Kate Witek | Gene Spence/Kate Witek | Republican
+@col Ernie Chambers | Ernie Chambers (Write in) | Write-In
+@col Write-in | Write in |
+@col Write-in | Write in |
+@col Write-in | Write in |
+Adams 7675 2394 24 15 11 3
+Antelope 2137 927 1 4 0 0
+Arthur 142 137 0 0 0 0
+Banner 247 218 0 0 0 0
+Blaine 224 206 0 0 0 0
+Boone 2084 781 3 3 0 0
+Box Butte 2852 1422 0 6 5 0
+Boyd 942 447 3 0 0 0
+Brown 1106 594 0 4 0 0
+Buffalo 9496 3386 19 15 0 0
+Burt 2488 855 2 3 5 5
+Butler 2552 589 4 9 0 1
+Cass 5854 1900 1 8 19 0
+Cedar 3527 785 4 0 0 0
+Chase 1101 625 1 1 0 0
+Cherry 1330 1159 0 0 0 0
+Cheyenne 1927 1367 0 2 0 1
+Clay 2183 835 0 9 0 0
+Colfax 2574 706 3 7 0 0
+Cuming 2888 954 0 5 0 0
+Custer 3300 1572 0 8 10 0
+Dakota 3699 1071 0 5 3 0
+Dawes 1416 1328 0 0 0 0
+Dawson 5103 2038 6 8 0 0
+Deuel 536 425 0 0 0 0
+Dixon 1807 602 0 1 6 0
+Dodge 9920 2894 10 15 16 2
+Douglas 115501 36797 437 1306 2496 173
+Dundy 619 396 0 1 0 0
+Fillmore 2242 688 9 1 0 0
+Franklin 1010 629 3 2 0 0
+Frontier 828 416 0 0 1 1
+Furnas 1621 702 1 1 0 0
+Gage 7192 1669 32 20 0 2
+Garden 612 658 0 0 0 0
+Garfield 628 321 2 0 0 0
+Gosper 681 219 0 1 0 0
+Grant 186 178 0 0 0 1
+Greeley 1060 274 4 2 1 1
+Hall 12540 3826 4 41 3 6
+Hamilton 2513 1211 0 0 11 0
+Harlan 1422 509 0 0 0 0
+Hayes 342 232 0 0 0 0
+Hitchcock 1032 394 0 1 0 0
+Holt 3006 1857 5 5 0 0
+Hooker 266 198 0 1 0 0
+Howard 1790 602 6 0 0 0
+Jefferson 2969 968 14 0 22 0
+Johnson 1423 447 0 0 9 0
+Kearney 1963 808 3 3 0 0
+Keith 2247 1374 1 0 0 0
+Keya Paha 341 236 0 0 1 0
+Kimball 971 718 0 2 0 0
+Knox 2384 1071 1 1 1 0
+Lancaster 56405 15262 1671 604 209 90
+Lincoln 8913 3731 3 0 36 0
+Logan 256 182 0 0 0 0
+Loup 174 97 0 0 0 0
+McPherson 192 127 0 0 0 0
+Madison 7165 2980 7 13 14 2
+Merrick 2358 894 0 0 0 0
+Morrill 1257 642 2 2 0 0
+Nance 1387 390 6 0 0 0
+Nemaha 2289 897 4 8 6 1
+Nuckolls 1799 557 3 5 3 0
+Otoe 4158 1385 12 12 8 0
+Pawnee 1145 385 0 10 1 0
+Perkins 965 455 2 0 0 0
+Phelps 3096 1224 13 6 0 0
+Pierce 2034 815 0 1 1 0
+Platte 8204 2475 9 15 8 2
+Polk 1809 654 1 6 2 0
+Red Willow 3354 840 4 4 7 0
+Richardson 2965 1218 1 1 0 0
+Rock 609 363 0 2 0 0
+Saline 3928 724 13 8 0 1
+Sarpy 23160 8225 37 0 0 0
+Saunders 6014 1666 9 0 11 15
+Scotts Bluff 6904 3923 33 0 0 0
+Seward 4666 1198 25 5 6 0
+Sheridan 967 1200 0 0 0 0
+Sherman 1358 393 0 2 0 0
+Sioux 378 336 0 0 0 0
+Stanton 1390 614 3 1 9 0
+Thayer 2160 700 0 0 10 0
+Thomas 255 208 0 1 0 0
+Thurston 1460 343 12 4 0 1
+Valley 1451 624 1 3 1 0
+Washington 4330 1925 14 11 10 5
+Wayne 2109 968 0 9 0 0
+Webster 1486 460 2 2 0 0
+Wheeler 311 117 0 0 2 0
+York 3910 1418 20 11 12 0
+TOTAL 423270 148230 2510 2262 2976 313

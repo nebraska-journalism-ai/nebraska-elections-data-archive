@@ -1,0 +1,103 @@
+# Governor, 1924-11-04: transcribed from the page images of pdfs/1924_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1924-11-04
+@office Governor
+@page 2
+@group
+@col J. N. Norton | J. N. Norton | Democratic
+@col Adam McMullen | Adam McMullen | Republican
+@col Dan B. Butler | Dan B. Butler | Progressive
+Adams 3256 4821 346
+Antelope 2099 2758 404
+Arthur 166 146 77
+Banner 187 218 48
+Blaine 255 246 60
+Boone 2611 2326 379
+Box Butte 1513 1692 176
+Boyd 1027 1162 310
+Brown 973 1246 125
+Buffalo 3136 4875 522
+Burt 2027 2827 121
+Butler 2783 2312 223
+Cass 3077 3744 340
+Cedar 2539 2992 360
+Chase 762 947 104
+Cherry 1507 1800 310
+Cheyenne 1019 1882 291
+Clay 2349 2765 253
+Colfax 1446 1745 348
+Cuming 1718 2078 479
+Custer 4530 3827 758
+Dakota 1183 1473 310
+Dawes 1403 1880 318
+Dawson 2403 3055 308
+Deuel 419 738 102
+Dixon 1348 2266 406
+Dodge 3230 4073 757
+Douglas 19007 33222 11439
+Dundy 644 980 148
+Fillmore 2381 2781 102
+Franklin 1610 1880 141
+Frontier 1056 1490 196
+Furnas 1950 2398 251
+Gage 4864 5133 318
+Garden 585 766 114
+Garfield 375 752 98
+Gosper 628 649 161
+Grant 195 270 38
+Greeley 1427 826 574
+Hall 2679 4471 1015
+Hamilton 2243 2743 148
+Harlan 1669 1714 173
+Hayes 399 507 120
+Hitchcock 827 1064 180
+Holt 2635 2558 504
+Hooker 156 192 68
+Howard 2021 1150 168
+Jefferson 2564 2707 241
+Johnson 1539 2115 83
+Kearney 1652 1385 113
+Keith 823 1064 172
+Keya Paha 404 588 142
+Kimball 533 718 130
+Knox 2538 2737 596
+Lancaster 13230 18545 717
+Lincoln 2471 3366 820
+Logan 236 305 88
+Loup 195 285 85
+McPherson 155 253 65
+Madison 3385 4339 633
+Merrick 1595 2366 198
+Morrill 1006 1250 155
+Nance 1545 1518 141
+Nemaha 2035 2613 125
+Nuckolls 2040 2457 146
+Otoe 2504 3416 279
+Pawnee 1502 2125 98
+Perkins 594 841 131
+Phelps 1918 1775 158
+Pierce 1391 1731 326
+Platte 3422 2463 717
+Polk 2482 1576 60
+Red Willow 1724 2081 350
+Richardson 3270 3748 187
+Rock 436 626 107
+Saline 3296 2836 171
+Sarpy 1515 1539 415
+Saunders 3873 3310 383
+Scotts Bluff 1675 3256 239
+Seward 2371 2996 192
+Sheridan 1397 1527 492
+Sherman 1566 1134 185
+Sioux 525 536 202
+Stanton 1005 1064 263
+Thayer 1918 3127 218
+Thomas 264 232 44
+Thurston 1411 1325 192
+Valley 1575 1779 209
+Washington 1668 2066 339
+Wayne 1051 2063 241
+Webster 1677 2048 195
+Wheeler 354 227 130
+York 3062 3569 230
+TOTAL 183709 229067 35594

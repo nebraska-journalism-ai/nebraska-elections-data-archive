@@ -1,0 +1,102 @@
+# Governor, 1946-11-05: transcribed from the page images of pdfs/1946_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1946-11-05
+@office Governor
+@page 2
+@group
+@col Val Peterson | Val Peterson | Republican
+@col Frank Sorrell | Frank Sorrell | Democratic
+Adams 5464 2619
+Antelope 3272 891
+Arthur 180 104
+Banner 264 70
+Blaine 221 121
+Boone 2555 805
+Box Butte 2189 860
+Boyd 1060 544
+Brown 1195 420
+Buffalo 4483 2063
+Burt 2225 672
+Butler 2041 1972
+Cass 3025 2366
+Cedar 2472 1210
+Chase 923 366
+Cherry 1623 794
+Cheyenne 2049 924
+Clay 2363 1100
+Colfax 1821 1202
+Cuming 2762 701
+Custer 3627 2030
+Dakota 1481 754
+Dawes 2199 737
+Dawson 3547 1304
+Deuel 666 211
+Dixon 1814 768
+Dodge 5004 2300
+Douglas 48731 27126
+Dundy 934 365
+Fillmore 2417 1444
+Franklin 1641 969
+Frontier 1313 519
+Furnas 2161 981
+Gage 5198 3049
+Garden 848 265
+Garfield 682 293
+Gosper 588 329
+Grant 221 104
+Greeley 915 762
+Hall 6095 2604
+Hamilton 2070 1006
+Harlan 1478 814
+Hayes 462 239
+Hitchcock 1052 536
+Holt 3054 1322
+Hooker 259 83
+Howard 1196 1660
+Jefferson 3075 1713
+Johnson 1434 1266
+Kearney 1343 811
+Keith 1321 631
+Keya Paha 621 242
+Kimball 1039 285
+Knox 2894 1218
+Lancaster 20639 12709
+Lincoln 4255 1663
+Logan 246 98
+Loup 287 189
+McPherson 230 95
+Madison 5392 1645
+Merrick 1667 737
+Morrill 1346 536
+Nance 1267 545
+Nemaha 2124 1503
+Nuckolls 1776 1012
+Otoe 2738 2915
+Pawnee 1724 929
+Perkins 771 457
+Phelps 2401 907
+Pierce 2346 743
+Platte 3684 1960
+Polk 1660 727
+Red Willow 2169 1017
+Richardson 2954 1898
+Rock 710 240
+Saline 2349 3035
+Sarpy 2177 1319
+Saunders 3799 2719
+Scotts Bluff 4634 1805
+Seward 2557 1795
+Sheridan 1899 620
+Sherman 973 1114
+Sioux 602 260
+Stanton 1347 584
+Thayer 2543 1485
+Thomas 344 153
+Thurston 1285 965
+Valley 1486 767
+Washington 2177 921
+Wayne 2173 526
+Webster 1711 956
+Wheeler 383 155
+York 3076 1119
+TOTAL 249468 131367

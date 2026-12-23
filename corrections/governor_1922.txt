@@ -1,0 +1,106 @@
+# Governor, 1922-11-07: transcribed from the page images of pdfs/1922_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints a total of 1 for James Dahlman, with no county figure. Left out here and in the CSV.
+@election 1922-11-07
+@office Governor
+@page 5
+@group
+@col Charles H. Randall | Charles H. Randall | Republican
+@col Charles W. Bryan | Charles W. Bryan | Democratic
+@col Harry C. Parmenter | Harry C. Parmenter | Progressive
+@col J. N. Norton | J. N. Norton |
+@col Write-in | Scattering |
+Adams 2972 3865 221 0 0
+Antelope 2334 2343 112 0 0
+Arthur 168 252 59 0 0
+Banner 196 189 24 0 0
+Blaine 234 358 36 0 0
+Boone 2118 2902 58 0 0
+Box Butte 1109 1509 70 1 0
+Boyd 1079 1197 131 0 0
+Brown 1111 1153 67 0 0
+Buffalo 3401 4196 118 0 0
+Burt 2175 1595 32 0 0
+Butler 1688 3114 85 0 0
+Cass 2548 2925 570 0 0
+Cedar 2168 3398 56 0 0
+Chase 624 845 26 0 0
+Cherry 1389 1550 109 0 0
+Cheyenne 1223 1396 147 0 0
+Clay 2404 2880 38 0 0
+Colfax 1141 1793 129 0 0
+Cuming 1298 2731 143 0 0
+Custer 3085 5150 314 0 0
+Dakota 854 1275 51 0 0
+Dawes 1257 1546 46 0 0
+Dawson 2106 2870 79 0 0
+Deuel 544 515 182 0 0
+Dixon 1561 1670 44 0 0
+Dodge 3054 3603 188 0 0
+Douglas 21919 23713 3994 0 0
+Dundy 716 790 78 0 0
+Fillmore 2230 2733 57 0 0
+Franklin 1388 2154 41 0 0
+Frontier 1167 1366 81 0 0
+Furnas 1745 2415 72 0 0
+Gage 3491 4985 66 0 0
+Garden 617 818 35 0 0
+Garfield 431 599 84 0 0
+Gosper 488 952 48 0 0
+Grant 226 195 9 0 0
+Greeley 665 1990 96 0 0
+Hall 2881 3418 464 0 0
+Hamilton 2270 2639 46 0 0
+Harlan 1200 1872 63 0 0
+Hayes 474 584 58 0 0
+Hitchcock 804 1008 77 0 0
+Holt 2324 3340 135 0 0
+Hooker 145 180 12 0 0
+Howard 923 2196 102 0 0
+Jefferson 1999 3376 34 0 0
+Johnson 1409 1938 35 0 0
+Kearney 1303 1866 66 0 0
+Keith 823 1062 91 0 0
+Keya Paha 519 526 42 0 0
+Kimball 612 449 73 0 0
+Knox 2193 2997 143 0 0
+Lancaster 9565 12794 152 0 1
+Lincoln 2191 2847 591 0 0
+Logan 191 421 33 0 0
+Loup 199 280 43 0 0
+McPherson 190 227 47 0 0
+Madison 3039 3709 138 0 0
+Merrick 1856 1756 104 0 0
+Morrill 999 1283 50 0 0
+Nance 1373 1543 50 0 0
+Nemaha 1951 2449 43 0 0
+Nuckolls 1823 2405 51 0 0
+Otoe 2376 2832 153 0 0
+Pawnee 1678 1867 48 0 0
+Perkins 633 914 50 0 0
+Phelps 1487 1969 46 0 0
+Pierce 1381 2152 106 0 0
+Platte 1608 4165 130 0 0
+Polk 1679 1847 62 0 0
+Red Willow 1270 2082 286 0 0
+Richardson 2779 3692 84 0 0
+Rock 589 595 76 0 0
+Saline 2156 4118 96 0 0
+Sarpy 1122 1723 136 0 0
+Saunders 2461 3645 603 0 0
+Scotts Bluff 2060 1775 108 0 0
+Seward 1922 3331 41 0 0
+Sheridan 1307 1301 107 0 0
+Sherman 966 1833 145 0 0
+Sioux 375 439 32 0 0
+Stanton 856 1178 77 0 0
+Thayer 1917 3097 36 0 0
+Thomas 249 365 18 0 0
+Thurston 1482 1422 57 0 0
+Valley 1522 1686 80 0 0
+Washington 1664 1900 92 0 0
+Wayne 1398 1604 50 0 0
+Webster 1627 2064 67 0 0
+Wheeler 249 493 26 0 0
+York 2742 3286 84 0 0
+TOTAL 163735 214070 13435 1 1

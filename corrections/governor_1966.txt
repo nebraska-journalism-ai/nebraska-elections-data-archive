@@ -1,0 +1,103 @@
+# Governor, 1966-11-08: transcribed from the page images of pdfs/1966_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1966-11-08
+@office Governor
+@page 2
+@group
+@col Norbert T. Tiemann | Norbert Tiemann | Republican
+@col Philip C. Sorensen | Philip C. Sorensen | Democratic
+@col Write-in | Scattering |
+Adams 6379 3929 2
+Antelope 2853 1134 0
+Arthur 262 74 0
+Banner 321 158 0
+Blaine 396 115 0
+Boone 1887 1178 0
+Box Butte 2330 1006 0
+Boyd 1222 631 0
+Brown 1275 506 0
+Buffalo 5672 3082 3
+Burt 2297 1055 0
+Butler 1945 2146 0
+Cass 3241 2343 0
+Cedar 2693 1875 0
+Chase 1240 529 0
+Cherry 2261 798 0
+Cheyenne 2516 1584 0
+Clay 1944 1091 0
+Colfax 2294 1464 0
+Cuming 3008 1320 0
+Custer 4012 1991 0
+Dakota 2139 1532 0
+Dawes 2349 855 0
+Dawson 4566 1907 0
+Deuel 959 316 0
+Dixon 1902 930 0
+Dodge 6942 4085 0
+Douglas 65592 47256 112
+Dundy 939 501 0
+Fillmore 2231 1532 0
+Franklin 1553 782 0
+Frontier 1046 552 0
+Furnas 2104 1088 0
+Gage 4910 3800 0
+Garden 1119 344 0
+Garfield 787 273 0
+Gosper 607 362 0
+Grant 357 105 0
+Greeley 801 902 0
+Hall 7491 4762 0
+Hamilton 2265 1137 0
+Harlan 1398 806 0
+Hayes 490 269 0
+Hitchcock 1034 551 0
+Holt 3570 1803 0
+Hooker 342 66 0
+Howard 1247 1123 0
+Jefferson 2642 2098 0
+Johnson 1660 1179 0
+Kearney 1734 1076 0
+Keith 2164 953 0
+Keya Paha 548 198 0
+Kimball 1426 657 0
+Knox 3646 1252 4
+Lancaster 30734 22452 33
+Lincoln 5167 3396 0
+Logan 285 117 0
+Loup 371 108 0
+McPherson 251 65 0
+Madison 5968 2556 0
+Merrick 1900 1016 6
+Morrill 1493 826 0
+Nance 1376 934 0
+Nemaha 2259 1261 0
+Nuckolls 1743 1455 0
+Otoe 3659 1976 0
+Pawnee 1226 925 0
+Perkins 1215 571 0
+Phelps 2619 1068 0
+Pierce 2418 830 0
+Platte 5222 3348 0
+Polk 1857 961 2
+Red Willow 2536 1445 0
+Richardson 2795 2325 0
+Rock 783 226 0
+Saline 2311 2997 0
+Sarpy 4717 3439 0
+Saunders 3634 2795 0
+Scotts Bluff 6282 3852 0
+Seward 2887 1957 0
+Sheridan 2137 622 0
+Sherman 980 995 0
+Sioux 592 207 0
+Stanton 1321 660 0
+Thayer 2448 1554 0
+Thomas 341 107 0
+Thurston 1104 1040 0
+Valley 1661 988 0
+Washington 2684 1491 0
+Wayne 2364 638 0
+Webster 1443 1054 0
+Wheeler 356 172 0
+York 3498 1495 4
+TOTAL 299245 186985 166

@@ -1,0 +1,104 @@
+# Governor, 1916-11-07: transcribed from the page images of pdfs/1916_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1916-11-07
+@office Governor
+@page 6
+@group
+@col Keith Neville | Keith Neville, D. & P. I. | Democratic
+@col Abraham L. Sutton | Abraham L. Sutton, Rep. & Prog. | Republican
+@col B. Z. Millikan | B. Z. Millikan, Soc. | Socialist
+@col J. D. Graves | J. D. Graves, Prob. | Prohibition
+Adams 2544 2304 85 66
+Antelope 1387 2054 31 66
+Arthur 285 145 17 7
+Banner 125 175 17 5
+Blaine 209 233 8 8
+Boone 1566 1737 43 54
+Box Butte 777 732 33 34
+Boyd 802 862 55 26
+Brown 695 731 36 21
+Buffalo 2508 2555 125 94
+Burt 1165 1838 27 21
+Butler 2202 1322 44 41
+Cass 2322 2390 97 65
+Cedar 1849 1594 32 76
+Chase 424 515 41 26
+Cherry 1507 1351 134 62
+Cheyenne 812 602 42 47
+Clay 1725 2052 52 48
+Colfax 1624 908 45 30
+Cuming 1774 1229 71 39
+Custer 2817 3177 209 119
+Dakota 972 670 28 51
+Dawes 824 1002 53 44
+Dawson 1763 1790 57 56
+Deuel 290 241 19 13
+Dixon 1158 1390 32 74
+Dodge 2644 2445 160 88
+Douglas 22124 17784 1549 185
+Dundy 412 519 55 28
+Fillmore 1789 1734 33 44
+Franklin 1306 1143 28 53
+Frontier 902 996 51 43
+Furnas 1234 1593 40 53
+Gage 3396 3441 109 101
+Garden 536 365 36 26
+Garfield 335 402 58 14
+Gosper 513 543 18 27
+Grant 236 166 6 6
+Greeley 1204 717 46 33
+Hall 2617 2480 126 98
+Hamilton 1547 1765 33 47
+Harlan 1043 1092 89 54
+Hayes 326 285 42 12
+Hitchcock 596 568 22 18
+Holt 1993 1846 79 72
+Hooker 197 141 4 11
+Howard 1577 854 60 51
+Jefferson 1736 1889 185 80
+Johnson 1223 1302 16 6
+Kearney 1148 1042 37 38
+Keith 567 402 39 14
+Keya Paha 311 403 46 30
+Kimball 297 321 15 16
+Knox 2246 1981 61 73
+Lancaster 7076 9257 314 277
+Lincoln 2170 1484 190 51
+Logan 260 209 21 5
+Loup 177 222 33 10
+McPherson 144 160 15 13
+Madison 2355 2439 44 49
+Merrick 1214 1380 35 36
+Morrill 698 677 57 40
+Nance 890 1237 28 31
+Nemaha 1599 1449 40 56
+Nuckolls 1538 1636 67 41
+Otoe 2430 2137 57 59
+Pawnee 1103 1373 34 31
+Perkins 321 290 40 16
+Phelps 943 1475 69 56
+Pierce 1158 1116 21 26
+Platte 2738 1616 39 43
+Polk 1275 1402 42 58
+Red Willow 1179 1164 135 32
+Richardson 2449 2358 53 68
+Rock 314 524 41 19
+Saline 2560 1626 38 44
+Sarpy 1321 988 31 20
+Saunders 2444 2299 84 59
+Scotts Bluff 1193 1498 170 77
+Seward 1973 1741 24 37
+Sheridan 956 817 71 40
+Sherman 1085 810 88 27
+Sioux 585 487 33 21
+Stanton 997 663 14 31
+Thayer 1771 1599 71 45
+Thomas 207 204 17 12
+Thurston 1161 919 27 56
+Valley 1109 1151 59 21
+Washington 1557 1373 60 19
+Wayne 1068 1192 22 30
+Webster 1233 1439 50 49
+Wheeler 223 233 45 13
+York 1909 2349 61 83
+TOTAL 143564 136811 6816 4215

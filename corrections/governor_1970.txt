@@ -1,0 +1,104 @@
+# Governor, 1970-11-03: transcribed from the page images of pdfs/1970_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1970-11-03
+@office Governor
+@page 2
+@group
+@col Norbert T. Tiemann | Norbert T. Tiemann | Republican
+@col J. J. Exon | J. J. Exon | Democratic
+@col Albert C. Walsh | Albert C. Walsh | American
+@col Write-in | Scattering |
+Adams 4014 5186 155 5
+Antelope 1255 2342 132 0
+Arthur 142 136 14 0
+Banner 192 230 4 0
+Blaine 198 189 24 0
+Boone 921 2095 68 0
+Box Butte 1582 1793 79 0
+Boyd 811 890 68 0
+Brown 514 660 53 0
+Buffalo 4051 4581 184 7
+Burt 1571 1505 48 1
+Butler 1114 2627 99 0
+Cass 2118 3058 130 0
+Cedar 1712 2455 118 0
+Chase 683 753 24 0
+Cherry 1200 1172 68 0
+Cheyenne 1439 1414 77 0
+Clay 1151 1572 136 0
+Colfax 1218 2150 61 0
+Cuming 1622 2440 96 0
+Custer 2377 2979 180 0
+Dakota 1771 2077 59 0
+Dawes 1445 1390 88 0
+Dawson 2906 2763 103 0
+Deuel 541 455 20 0
+Dixon 1264 1286 95 0
+Dodge 4729 6452 174 0
+Douglas 47719 62172 2619 79
+Dundy 379 730 36 0
+Fillmore 1330 2024 98 0
+Franklin 827 1126 32 0
+Frontier 653 815 42 0
+Furnas 1101 1565 53 0
+Gage 3288 4709 211 0
+Garden 664 637 62 0
+Garfield 535 503 26 0
+Gosper 369 457 17 0
+Grant 154 173 24 1
+Greeley 452 1144 63 0
+Hall 5330 6358 317 0
+Hamilton 1383 1472 106 0
+Harlan 768 1093 45 1
+Hayes 223 426 19 0
+Hitchcock 479 1026 39 0
+Holt 1419 3182 141 0
+Hooker 194 150 11 0
+Howard 689 1762 70 0
+Jefferson 1797 2447 130 0
+Johnson 848 1362 34 0
+Kearney 1037 1453 51 0
+Keith 1201 1284 43 0
+Keya Paha 309 268 18 0
+Kimball 902 828 47 0
+Knox 1880 1944 81 0
+Lancaster 29846 17764 823 38
+Lincoln 3592 5070 161 0
+Logan 153 213 8 0
+Loup 129 227 31 0
+McPherson 84 186 18 0
+Madison 3545 4981 209 0
+Merrick 1115 1581 77 3
+Morrill 829 1180 55 0
+Nance 676 1344 57 1
+Nemaha 1324 1637 40 0
+Nuckolls 1083 1744 66 0
+Otoe 2492 2871 107 2
+Pawnee 660 1068 43 0
+Perkins 646 843 28 0
+Phelps 1549 1859 62 0
+Pierce 1242 1815 95 0
+Platte 3301 5988 298 0
+Polk 1069 1376 54 1
+Red Willow 1078 2771 66 4
+Richardson 1686 2724 110 0
+Rock 317 429 55 0
+Saline 1704 2943 70 0
+Sarpy 4331 6023 405 11
+Saunders 2084 3793 111 0
+Scotts Bluff 3963 3847 170 0
+Seward 2136 2183 78 0
+Sheridan 1135 1216 80 0
+Sherman 549 1096 42 0
+Sioux 210 400 35 0
+Stanton 761 1106 43 0
+Thayer 1299 1743 106 0
+Thomas 210 245 16 0
+Thurston 761 1235 73 0
+Valley 1034 1313 74 0
+Washington 1883 2527 76 5
+Wayne 1362 1479 49 0
+Webster 942 1315 69 0
+Wheeler 125 292 11 0
+York 2618 2365 150 1
+TOTAL 201994 248552 10913 160

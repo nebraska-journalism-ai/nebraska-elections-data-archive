@@ -1,0 +1,104 @@
+# Governor, 1934-11-06: transcribed from the page images of pdfs/1934_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1934-11-06
+@office Governor
+@page 2
+@group
+@col R. L. Cochran | R. L. Cochran | Democratic
+@col Dwight Griswold | Dwight Griswold | Republican
+@col Ralph W. Madison | Ralph W. Madison | By Petition
+@col John J. Schefcik | John J. Schefcik | By Petition
+Adams 5082 4275 73 34
+Antelope 2859 3874 61 21
+Arthur 186 406 11 3
+Banner 274 433 5 1
+Blaine 339 464 9 4
+Boone 2936 3133 24 22
+Box Butte 1919 2056 38 232
+Boyd 1254 1575 37 126
+Brown 1090 1604 20 14
+Buffalo 4884 4946 92 43
+Burt 2619 2708 29 17
+Butler 4021 2528 48 39
+Cass 4264 3806 63 24
+Cedar 3657 3230 40 28
+Chase 1037 1355 21 16
+Cherry 2071 2366 42 16
+Cheyenne 2291 1906 37 18
+Clay 2526 3436 48 14
+Colfax 2871 2039 36 107
+Cuming 3103 2720 68 54
+Custer 4600 6450 77 66
+Dakota 2048 2026 61 16
+Dawes 1971 2566 39 16
+Dawson 3171 3764 79 20
+Deuel 903 797 26 24
+Dixon 2123 2654 81 22
+Dodge 5451 5392 93 27
+Douglas 49728 28606 699 476
+Dundy 957 1272 22 13
+Fillmore 3104 3085 25 10
+Franklin 2138 2178 44 43
+Frontier 1462 2176 37 26
+Furnas 2043 3351 49 14
+Gage 6187 5343 97 43
+Garden 782 1197 13 5
+Garfield 613 842 18 9
+Gosper 880 847 25 12
+Grant 263 412 11 2
+Greeley 2266 1288 30 23
+Hall 5316 4410 81 64
+Hamilton 2340 2990 27 16
+Harlan 1721 2167 44 12
+Hayes 535 933 18 7
+Hitchcock 1298 1695 42 16
+Holt 3680 3717 50 47
+Hooker 259 295 4 6
+Howard 2772 1365 38 49
+Jefferson 3792 3426 54 22
+Johnson 2196 2271 22 13
+Kearney 1839 1747 46 12
+Keith 1581 1279 32 6
+Keya Paha 461 873 7 6
+Kimball 1063 974 27 2
+Knox 3464 3888 63 87
+Lancaster 18593 19136 165 177
+Lincoln 5440 3658 91 30
+Logan 440 528 10 0
+Loup 264 556 8 2
+McPherson 208 430 9 2
+Madison 5315 5778 90 52
+Merrick 2015 2654 31 21
+Morrill 1575 1825 34 22
+Nance 1718 2136 24 22
+Nemaha 3106 2673 29 18
+Nuckolls 2738 2412 31 30
+Otoe 3621 4372 49 23
+Pawnee 2207 2081 32 18
+Perkins 1169 1238 20 13
+Phelps 2006 2445 49 10
+Pierce 2105 2386 60 40
+Platte 4829 4023 92 81
+Polk 2254 2494 28 17
+Red Willow 2811 2396 50 24
+Richardson 4682 3826 52 25
+Rock 609 994 19 3
+Saline 5115 2796 42 39
+Sarpy 2502 1706 39 37
+Saunders 4770 4544 68 73
+Scotts Bluff 4166 4841 72 18
+Seward 3542 3237 33 14
+Sheridan 2084 2451 54 49
+Sherman 2115 1567 54 124
+Sioux 789 937 25 12
+Stanton 1552 1725 29 81
+Thayer 3094 2873 49 15
+Thomas 281 405 13 5
+Thurston 1968 1782 85 19
+Valley 1737 2197 41 71
+Washington 2639 2464 47 17
+Wayne 1757 2675 35 13
+Webster 2069 2382 32 63
+Wheeler 513 529 23 8
+York 3407 4419 33 9
+TOTAL 284095 266707 4630 3362

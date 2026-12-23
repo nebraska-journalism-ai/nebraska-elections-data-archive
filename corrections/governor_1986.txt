@@ -1,0 +1,103 @@
+# Governor, 1986-11-04: transcribed from the page images of pdfs/1986_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1986-11-04
+@office Governor, Lt Governor
+@page 5
+@group
+@col Helen Boosalis & Donald F. McGinley | Helen Boosalis/Donald F McGinley | Democratic
+@col Kay A. Orr & Bill Nichol | Kay A Orr/Bill Nichol | Republican*
+@col Write-in | Write in |
+Adams 5083 5507 1
+Antelope 1275 2547 0
+Arthur 79 205 1
+Banner 184 313 0
+Blaine 164 325 0
+Boone 1318 1719 0
+Box Butte 2129 2720 0
+Boyd 513 1029 2
+Brown 620 1141 0
+Buffalo 5900 6972 0
+Burt 1551 1934 0
+Butler 1827 1864 0
+Cass 3630 3708 32
+Cedar 1535 2387 0
+Chase 694 1334 0
+Cherry 839 2208 1
+Cheyenne 1175 2073 0
+Clay 1569 1825 15
+Colfax 1663 2197 4
+Cuming 1458 2793 0
+Custer 1897 3408 0
+Dakota 2075 2507 3
+Dawes 1120 2197 0
+Dawson 2956 4408 0
+Deuel 362 662 0
+Dixon 1151 1837 0
+Dodge 5858 6977 17
+Douglas 67133 67738 380
+Dundy 383 812 0
+Fillmore 1584 1710 0
+Franklin 1005 1072 0
+Frontier 556 952 1
+Furnas 1129 1588 0
+Gage 4735 4175 0
+Garden 405 849 0
+Garfield 317 755 0
+Gosper 471 531 0
+Grant 79 349 0
+Greeley 795 581 0
+Hall 9182 7371 0
+Hamilton 1670 2087 0
+Harlan 897 1198 0
+Hayes 219 519 0
+Hitchcock 614 1181 0
+Holt 1606 3833 0
+Hooker 122 332 0
+Howard 1560 1321 0
+Jefferson 2099 2271 15
+Johnson 1161 1014 3
+Kearney 1505 1498 0
+Keith 1286 2412 0
+Keya Paha 175 494 0
+Kimball 584 1213 0
+Knox 1510 2584 0
+Lancaster 44044 28542 303
+Lincoln 6805 6339 42
+Logan 146 317 0
+Loup 135 277 0
+McPherson 83 266 0
+Madison 3275 6961 0
+Merrick 1660 1642 8
+Morrill 754 1328 0
+Nance 1019 915 0
+Nemaha 1478 1957 6
+Nuckolls 1353 1280 0
+Otoe 2710 3307 2
+Pawnee 859 1024 0
+Perkins 555 1008 0
+Phelps 1620 2592 0
+Pierce 941 2267 0
+Platte 4199 6123 27
+Polk 1310 1345 8
+Red Willow 1721 2845 2
+Richardson 1897 2624 0
+Rock 281 703 0
+Saline 3195 2069 0
+Sarpy 9620 12274 0
+Saunders 3363 3631 21
+Scotts Bluff 4340 6504 0
+Seward 2758 2730 0
+Sheridan 609 2053 0
+Sherman 1027 760 0
+Sioux 200 579 0
+Stanton 765 1450 12
+Thayer 1720 1730 13
+Thomas 139 345 0
+Thurston 1040 1266 4
+Valley 1070 1308 5
+Washington 2412 3634 12
+Wayne 998 2068 0
+Webster 1084 1047 0
+Wheeler 163 302 1
+York 2396 3676 0
+TOTAL 265156 298325 941

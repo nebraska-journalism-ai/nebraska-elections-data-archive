@@ -1,0 +1,103 @@
+# Governor, 1978-11-07: transcribed from the page images of pdfs/1978_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1978-11-07
+@office Gov., Lt. Gov.
+@page 4-5
+@group
+@col Gerald T. Whelan & Orval Keyes | Gerald T. Whelan/Orval Keyes | Democratic
+@col Charles Thone & Roland A. Luedtke | Charles Thone/Roland A. Luedtke | Republican*
+@col Write-in | Scattering (G) |
+Adams 5735 5179 8
+Antelope 1188 2195 0
+Arthur 113 180 0
+Banner 131 301 0
+Blaine 140 268 0
+Boone 1543 1615 0
+Box Butte 1449 2341 0
+Boyd 552 834 0
+Brown 691 1184 0
+Buffalo 5472 5598 0
+Burt 1182 1958 0
+Butler 1484 1712 0
+Cass 3080 3010 0
+Cedar 925 3432 0
+Chase 691 1047 0
+Cherry 828 1683 0
+Cheyenne 1298 2133 0
+Clay 1569 1964 0
+Colfax 1587 2395 0
+Cuming 1478 2814 0
+Custer 2198 2617 0
+Dakota 1790 2501 0
+Dawes 1050 1988 1
+Dawson 2623 3673 0
+Deuel 346 780 0
+Dixon 804 2088 0
+Dodge 4661 6748 0
+Douglas 59439 57371 126
+Dundy 443 703 0
+Fillmore 1367 2153 0
+Franklin 945 1005 0
+Frontier 540 823 0
+Furnas 1114 1541 0
+Gage 3377 4700 0
+Garden 425 799 0
+Garfield 425 604 0
+Gosper 403 443 0
+Grant 119 349 0
+Greeley 835 599 0
+Hall 6584 6658 0
+Hamilton 1437 1901 0
+Harlan 1065 1028 0
+Hayes 258 408 0
+Hitchcock 570 883 0
+Holt 1797 2741 0
+Hooker 104 252 0
+Howard 1256 1134 0
+Jefferson 1477 2475 0
+Johnson 1059 1473 0
+Kearney 1519 1340 0
+Keith 1289 1808 0
+Keya Paha 167 414 0
+Kimball 610 1329 0
+Knox 1025 3037 0
+Lancaster 21979 32545 0
+Lincoln 5635 4887 5
+Logan 196 201 0
+Loup 219 271 0
+McPherson 108 140 0
+Madison 2777 6270 0
+Merrick 1346 1625 0
+Morrill 651 1136 0
+Nance 997 970 0
+Nemaha 1196 2109 0
+Nuckolls 1476 1336 0
+Otoe 2230 3311 1
+Pawnee 652 1140 0
+Perkins 708 878 0
+Phelps 1667 2291 3
+Pierce 748 2327 3
+Platte 4774 5150 0
+Polk 1182 1479 0
+Red Willow 1364 2314 0
+Richardson 2045 2667 0
+Rock 330 573 0
+Saline 2367 2705 0
+Sarpy 7740 7417 37
+Saunders 2968 3656 4
+Scotts Bluff 3449 5227 2
+Seward 1775 3266 0
+Sheridan 661 1733 0
+Sherman 1172 757 0
+Sioux 239 522 0
+Stanton 587 1379 0
+Thayer 1107 1848 0
+Thomas 141 312 0
+Thurston 666 1125 0
+Valley 1159 1356 0
+Washington 2204 2896 6
+Wayne 855 2322 0
+Webster 1105 1057 0
+Wheeler 236 234 0
+York 1786 3832 0
+TOTAL 216754 275473 196

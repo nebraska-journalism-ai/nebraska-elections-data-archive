@@ -1,0 +1,103 @@
+# Governor, 1938-11-08: transcribed from the page images of pdfs/1938_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1938-11-08
+@office Governor
+@page 2
+@group
+@col R. L. Cochran | R. L. Cochran | Democratic
+@col Charles J. Warner | Charles J. Warner | Republican
+@col Charles W. Bryan | Charles W. Bryan | By Petition
+Adams 2483 4351 1757
+Antelope 1967 3057 853
+Arthur 215 204 65
+Banner 272 308 55
+Blaine 282 312 139
+Boone 1219 2481 1322
+Box Butte 1792 1218 455
+Boyd 1309 907 442
+Brown 1003 1001 385
+Buffalo 2398 4378 1946
+Burt 2215 1465 487
+Butler 3032 2257 750
+Cass 2612 3294 1178
+Cedar 3205 1930 761
+Chase 967 821 337
+Cherry 1935 1674 387
+Cheyenne 1963 1099 499
+Clay 1130 2980 1171
+Colfax 2303 1437 654
+Cuming 2745 1665 627
+Custer 2949 4686 2022
+Dakota 1846 1165 973
+Dawes 2253 1301 614
+Dawson 2862 2901 1182
+Deuel 696 487 281
+Dixon 2067 1433 516
+Dodge 3755 4005 1963
+Douglas 54439 17215 4950
+Dundy 1086 784 280
+Fillmore 2077 2723 623
+Franklin 953 1718 1023
+Frontier 1178 1285 425
+Furnas 1317 2628 778
+Gage 3282 5446 2200
+Garden 804 713 267
+Garfield 425 724 212
+Gosper 666 579 224
+Grant 324 236 61
+Greeley 933 1174 668
+Hall 2788 4446 2182
+Hamilton 1323 2636 758
+Harlan 952 1634 616
+Hayes 609 498 125
+Hitchcock 1378 1031 388
+Holt 3652 2329 921
+Hooker 213 229 65
+Howard 1672 1494 631
+Jefferson 2830 2861 959
+Johnson 1388 2056 423
+Kearney 1086 1552 517
+Keith 1521 916 394
+Keya Paha 575 631 119
+Kimball 743 984 144
+Knox 3101 2702 973
+Lancaster 9163 17911 7468
+Lincoln 3629 2517 1419
+Logan 343 374 166
+Loup 304 433 89
+McPherson 173 266 128
+Madison 3863 4135 1592
+Merrick 935 2184 613
+Morrill 1376 1101 360
+Nance 1054 1675 488
+Nemaha 2316 2133 776
+Nuckolls 1359 2091 759
+Otoe 2995 2849 1268
+Pawnee 1549 1720 475
+Perkins 1084 697 288
+Phelps 1076 1797 926
+Pierce 1326 1984 652
+Platte 3814 3582 1028
+Polk 1345 1877 586
+Red Willow 1778 1370 927
+Richardson 4312 2627 823
+Rock 661 700 235
+Saline 3395 2660 840
+Sarpy 2284 1052 294
+Saunders 2907 3917 1308
+Scotts Bluff 3413 3986 810
+Seward 2093 2858 1099
+Sheridan 1899 1607 600
+Sherman 1309 1622 417
+Sioux 705 490 131
+Stanton 1275 1276 507
+Thayer 1850 2387 882
+Thomas 302 243 155
+Thurston 2158 885 722
+Valley 1161 1902 491
+Washington 2056 1361 1133
+Wayne 1281 1425 961
+Webster 920 2268 548
+Wheeler 380 364 159
+York 2154 3531 1388
+TOTAL 218787 201898 76258

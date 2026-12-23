@@ -1,0 +1,102 @@
+# Governor, 1942-11-03: transcribed from the page images of pdfs/1942_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1942-11-03
+@office Governor
+@page 2
+@group
+@col Dwight Griswold | Dwight Griswold | Republican
+@col Charles W. Bryan | Charles W. Bryan | Democratic
+Adams 4504 1384
+Antelope 3009 946
+Arthur 333 68
+Banner 384 61
+Blaine 491 163
+Boone 2823 927
+Box Butte 2126 632
+Boyd 1411 617
+Brown 1235 435
+Buffalo 4656 1427
+Burt 2551 675
+Butler 3093 1021
+Cass 4079 1676
+Cedar 3403 1247
+Chase 1257 350
+Cherry 2371 879
+Cheyenne 2150 546
+Clay 2688 929
+Colfax 2630 801
+Cuming 3143 841
+Custer 5656 1737
+Dakota 1882 903
+Dawes 2291 829
+Dawson 4027 1062
+Deuel 1038 259
+Dixon 2049 754
+Dodge 5755 1653
+Douglas 45585 15604
+Dundy 1236 410
+Fillmore 3105 1012
+Franklin 1827 686
+Frontier 1656 511
+Furnas 2676 903
+Gage 5800 2027
+Garden 1234 290
+Garfield 856 171
+Gosper 811 306
+Grant 385 69
+Greeley 1303 695
+Hall 5393 1517
+Hamilton 2813 916
+Harlan 1920 629
+Hayes 786 203
+Hitchcock 1450 524
+Holt 3755 1524
+Hooker 303 67
+Howard 1843 876
+Jefferson 3568 1237
+Johnson 2526 842
+Kearney 1775 556
+Keith 1839 542
+Keya Paha 867 233
+Kimball 1238 286
+Knox 3112 1215
+Lancaster 18984 7653
+Lincoln 4727 1607
+Logan 485 128
+Loup 535 166
+McPherson 360 90
+Madison 5671 1569
+Merrick 2156 603
+Morrill 1593 511
+Nance 1762 506
+Nemaha 3141 1125
+Nuckolls 2472 900
+Otoe 4618 1144
+Pawnee 2513 715
+Perkins 1345 388
+Phelps 2201 772
+Pierce 2456 678
+Platte 4378 1776
+Polk 2376 788
+Red Willow 2438 914
+Richardson 4385 1726
+Rock 1068 243
+Saline 3825 1804
+Sarpy 2126 771
+Saunders 4567 1742
+Scotts Bluff 4745 1002
+Seward 3166 1345
+Sheridan 2481 605
+Sherman 1368 747
+Sioux 839 206
+Stanton 1523 424
+Thayer 2810 947
+Thomas 381 119
+Thurston 1679 855
+Valley 1994 658
+Washington 2816 891
+Wayne 2377 546
+Webster 2100 699
+Wheeler 445 163
+York 3668 1032
+TOTAL 283271 95231

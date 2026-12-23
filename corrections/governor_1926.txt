@@ -1,0 +1,103 @@
+# Governor, 1926-11-02: transcribed from the page images of pdfs/1926_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1926-11-02
+@office Governor
+@page 2
+@group
+@col Adam McMullen | Adam McMullen | Republican
+@col Charles W. Bryan | Charles W. Bryan | Democratic
+@col Roy M. Harrop | Roy M. Harrop | Progressive
+Adams 3093 4399 147
+Antelope 2418 2412 92
+Arthur 214 294 7
+Banner 253 239 4
+Blaine 260 342 12
+Boone 2170 2999 48
+Box Butte 1525 967 22
+Boyd 1344 977 56
+Brown 1211 1069 28
+Buffalo 4023 3466 86
+Burt 2612 1699 23
+Butler 2215 2402 28
+Cass 3052 3107 53
+Cedar 2470 2203 32
+Chase 992 971 9
+Cherry 1688 1451 49
+Cheyenne 1915 1307 31
+Clay 2465 2736 45
+Colfax 1328 1738 46
+Cuming 2472 2307 66
+Custer 4092 5074 93
+Dakota 1470 1242 26
+Dawes 1854 1049 36
+Dawson 2647 2888 35
+Deuel 790 608 16
+Dixon 2086 1776 49
+Dodge 3904 3060 69
+Douglas 28041 22314 1447
+Dundy 964 819 17
+Fillmore 2373 2431 31
+Franklin 1711 2171 23
+Frontier 1324 1505 19
+Furnas 2172 2190 51
+Gage 4338 4752 63
+Garden 654 747 23
+Garfield 700 434 35
+Gosper 546 917 12
+Grant 273 211 6
+Greeley 977 1952 22
+Hall 3740 3083 88
+Hamilton 2357 2624 21
+Harlan 1391 1788 17
+Hayes 528 630 17
+Hitchcock 1275 1023 27
+Holt 2855 3462 87
+Hooker 178 161 3
+Howard 1111 2241 25
+Jefferson 2612 2991 31
+Johnson 1439 2132 44
+Kearney 1316 1616 22
+Keith 901 993 32
+Keya Paha 545 590 14
+Kimball 907 578 23
+Knox 2735 2997 96
+Lancaster 14178 13486 154
+Lincoln 2651 3041 89
+Logan 299 410 5
+Loup 307 317 28
+McPherson 205 277 10
+Madison 4090 2468 63
+Merrick 2033 1825 30
+Morrill 1345 1216 38
+Nance 1576 1648 23
+Nemaha 2165 2414 25
+Nuckolls 2080 2412 27
+Otoe 3118 2597 65
+Pawnee 1769 1799 16
+Perkins 720 1015 16
+Phelps 1576 2010 12
+Pierce 1852 1221 49
+Platte 2525 3895 66
+Polk 1942 1994 17
+Red Willow 2180 1701 44
+Richardson 3200 3046 20
+Rock 628 470 18
+Saline 2769 4339 37
+Sarpy 1427 1758 51
+Saunders 3662 4123 50
+Scotts Bluff 3169 1529 77
+Seward 2184 2645 28
+Sheridan 1692 1389 32
+Sherman 1273 1947 37
+Sioux 513 517 14
+Stanton 1353 1163 23
+Thayer 2693 2493 32
+Thomas 243 266 5
+Thurston 1321 1834 33
+Valley 1885 1313 40
+Washington 1906 1517 48
+Wayne 1617 1063 18
+Webster 1634 1956 31
+Wheeler 309 478 14
+York 3505 2962 48
+TOTAL 206120 202688 4937

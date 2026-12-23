@@ -1,0 +1,104 @@
+# Governor, 1956-11-06: transcribed from the page images of pdfs/1956_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1956-11-06
+@office Governor
+@page 2
+@group
+@col Victor E. Anderson | Victor E. Anderson | Republican
+@col Frank Sorrell | Frank Sorrell | Democratic
+@col George Morris | George Morris | By Petition
+@col Write-in | Scattering |
+Adams 6536 4976 509 0
+Antelope 2876 1800 184 0
+Arthur 196 96 16 0
+Banner 280 188 29 0
+Blaine 314 197 33 0
+Boone 2117 1641 460 0
+Box Butte 2732 1456 122 0
+Boyd 1017 1091 113 0
+Brown 1343 653 90 0
+Buffalo 5767 3997 541 1
+Burt 2827 1806 260 0
+Butler 2152 2629 244 0
+Cass 3799 3211 395 0
+Cedar 3199 2297 212 0
+Chase 1164 792 100 0
+Cherry 2022 1060 149 0
+Cheyenne 3409 2237 236 0
+Clay 2352 1710 231 0
+Colfax 2333 1741 200 0
+Cuming 3468 1625 318 0
+Custer 4645 3054 440 0
+Dakota 2204 2217 144 0
+Dawes 2273 1005 162 0
+Dawson 5147 2931 349 1
+Deuel 979 383 58 0
+Dixon 1886 1921 259 0
+Dodge 7474 4928 733 0
+Douglas 66451 48502 5835 2
+Dundy 1028 575 65 0
+Fillmore 2253 2021 340 0
+Franklin 1589 1064 88 0
+Frontier 1291 777 98 1
+Furnas 2269 1533 165 0
+Gage 5923 4501 600 0
+Garden 968 415 73 1
+Garfield 762 363 37 0
+Gosper 662 422 36 0
+Grant 381 115 15 0
+Greeley 897 1093 110 0
+Hall 7761 5841 653 0
+Hamilton 2585 1433 227 0
+Harlan 1530 1030 100 0
+Hayes 542 421 44 0
+Hitchcock 1233 907 116 0
+Holt 3286 2303 345 0
+Hooker 308 92 27 0
+Howard 1196 1805 95 0
+Jefferson 3383 2335 200 0
+Johnson 1298 1861 129 0
+Kearney 1685 1474 142 0
+Keith 2036 1283 175 0
+Keya Paha 567 276 27 0
+Kimball 1304 807 74 0
+Knox 3193 2418 205 0
+Lancaster 26282 21243 6691 0
+Lincoln 5617 5483 555 0
+Logan 239 256 18 0
+Loup 362 176 30 0
+McPherson 200 149 15 0
+Madison 6432 3703 497 0
+Merrick 2883 1444 177 0
+Morrill 1607 1062 138 0
+Nance 1378 993 118 0
+Nemaha 2442 1920 158 0
+Nuckolls 2101 1862 134 0
+Otoe 3048 4229 228 0
+Pawnee 1465 1232 100 0
+Perkins 1012 845 81 0
+Phelps 2900 1679 204 0
+Pierce 2314 1441 126 0
+Platte 5077 3761 540 0
+Polk 1895 1536 149 0
+Red Willow 3109 2009 253 0
+Richardson 3972 2592 227 0
+Rock 755 363 58 0
+Saline 2340 3685 523 0
+Sarpy 3266 2749 239 0
+Saunders 3524 4032 578 0
+Scotts Bluff 7162 4704 588 2
+Seward 2761 2294 490 0
+Sheridan 2157 1109 180 0
+Sherman 1096 1415 84 0
+Sioux 432 260 53 0
+Stanton 1377 1061 113 0
+Thayer 2479 2015 258 0
+Thomas 320 171 33 0
+Thurston 1481 1340 142 1
+Valley 1969 1277 146 0
+Washington 3100 1789 267 0
+Wayne 2580 1361 196 0
+Webster 1872 1196 142 0
+Wheeler 280 284 36 0
+York 4115 2019 410 0
+TOTAL 308293 228048 31583 9

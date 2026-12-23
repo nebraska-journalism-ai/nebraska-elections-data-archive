@@ -1,0 +1,103 @@
+# Governor, 1998-11-03: transcribed from the page images of pdfs/1998_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1998-11-03
+@office Governor/Lt. Governor
+@page 3
+@group
+@col Bill Hoppner & Pam Bataillon | Bill Hoppner/Pam Bataillon | Democratic
+@col Mike Johanns & Dave Maurstad | Mike Johanns/Dave Maurstad | Republican
+@col Write-in | write in |
+Adams 4541 5665 6
+Antelope 1437 1764 0
+Arthur 79 131 0
+Banner 105 298 0
+Blaine 104 215 0
+Boone 1430 1302 0
+Box Butte 1668 2391 0
+Boyd 494 634 0
+Brown 513 1055 0
+Buffalo 5386 7028 12
+Burt 1661 1495 0
+Butler 1721 1941 0
+Cass 3672 4128 9
+Cedar 1867 1828 1
+Chase 591 1091 0
+Cherry 734 1530 0
+Cheyenne 936 2294 0
+Clay 1195 1536 0
+Colfax 1209 1640 3
+Cuming 1891 1878 3
+Custer 1760 2651 0
+Dakota 2443 2341 2
+Dawes 856 1856 4
+Dawson 2725 3694 0
+Deuel 354 528 0
+Dixon 1297 1072 1
+Dodge 5002 5853 9
+Douglas 61119 69891 253
+Dundy 373 559 0
+Fillmore 1428 1382 1
+Franklin 841 697 0
+Frontier 531 629 0
+Furnas 933 1242 0
+Gage 4615 3738 0
+Garden 349 749 0
+Garfield 337 382 1
+Gosper 381 479 0
+Grant 86 254 0
+Greeley 776 466 0
+Hall 7327 9076 19
+Hamilton 1614 2103 1
+Harlan 773 900 1
+Hayes 191 327 3
+Hitchcock 577 807 3
+Holt 1849 2958 9
+Hooker 156 270 0
+Howard 1391 1303 1
+Jefferson 1612 1585 2
+Johnson 1126 856 7
+Kearney 1208 1377 0
+Keith 1053 2117 0
+Keya Paha 167 376 0
+Kimball 470 1117 2
+Knox 1971 1732 3
+Lancaster 42660 37099 138
+Lincoln 5744 6123 13
+Logan 135 245 0
+Loup 112 148 0
+McPherson 92 172 0
+Madison 4100 5790 13
+Merrick 1379 1685 3
+Morrill 591 1242 0
+Nance 903 753 0
+Nemaha 1307 1783 0
+Nuckolls 1209 1006 1
+Otoe 2472 2797 3
+Pawnee 751 735 0
+Perkins 593 810 0
+Phelps 1691 2500 10
+Pierce 1081 1516 0
+Platte 3394 6425 9
+Polk 982 1268 0
+Red Willow 1558 2521 1
+Richardson 1264 1743 0
+Rock 286 525 0
+Saline 2707 1719 4
+Sarpy 12161 18039 47
+Saunders 3547 3941 17
+Scotts Bluff 3938 7851 13
+Seward 2829 2904 3
+Sheridan 549 1491 0
+Sherman 901 686 1
+Sioux 185 510 1
+Stanton 894 1212 1
+Thayer 1432 1334 0
+Thomas 139 220 0
+Thurston 1611 403 1
+Valley 875 1216 1
+Washington 2805 4364 0
+Wayne 1473 1579 6
+Webster 927 819 3
+Wheeler 221 228 0
+York 2255 3297 5
+TOTAL 250678 293910 650

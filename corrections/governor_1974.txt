@@ -1,0 +1,104 @@
+# Governor, 1974-11-05: transcribed from the page images of pdfs/1974_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1974-11-05
+@office Governor
+@page 2
+@group
+@col J. J. Exon & Gerald T. Whelan | J. J. Exon/Gerald T. Whelan | Democratic*
+@col Richard D. Marvel & Anne S. Batchelder | Richard D. Marvel/Anne S. Batchelder | Republican
+@col Ernest W. Chambers | Ernest W. Chambers | By Petition
+@col Write-in | Scattering |
+Adams 3977 5129 411 5
+Antelope 1815 1395 82 0
+Arthur 141 120 8 0
+Banner 217 248 10 2
+Blaine 231 204 17 0
+Boone 1827 1131 66 0
+Box Butte 1570 1404 86 0
+Boyd 939 604 20 0
+Brown 971 736 37 0
+Buffalo 5413 3568 560 0
+Burt 1796 1334 63 3
+Butler 2586 779 85 0
+Cass 3335 1731 162 0
+Cedar 2350 1139 135 0
+Chase 1016 736 38 0
+Cherry 1182 1107 30 0
+Cheyenne 1616 1309 64 0
+Clay 1559 1373 88 0
+Colfax 2515 1026 98 0
+Cuming 2251 1323 77 0
+Custer 2715 2187 154 0
+Dakota 2732 1164 70 0
+Dawes 1384 1194 61 0
+Dawson 2864 2761 146 0
+Deuel 560 492 20 0
+Dixon 1587 949 52 0
+Dodge 6668 3813 416 0
+Douglas 67309 31076 8667 169
+Dundy 550 464 19 0
+Fillmore 2075 1207 88 0
+Franklin 1079 776 68 0
+Frontier 738 626 37 0
+Furnas 1440 1085 79 0
+Gage 4827 2396 276 0
+Garden 662 558 15 0
+Garfield 601 433 32 0
+Gosper 392 314 22 0
+Grant 163 164 9 0
+Greeley 1128 469 23 0
+Hall 6706 4298 414 0
+Hamilton 1693 1289 105 0
+Harlan 1115 847 46 0
+Hayes 307 267 19 0
+Hitchcock 758 573 33 0
+Holt 2691 1669 52 0
+Hooker 183 197 12 0
+Howard 1722 635 70 0
+Jefferson 2323 1568 96 0
+Johnson 1448 798 59 1
+Kearney 1573 876 86 0
+Keith 1893 1243 124 0
+Keya Paha 316 328 18 0
+Kimball 877 717 22 0
+Knox 2155 1349 87 0
+Lancaster 25689 16212 6379 0
+Lincoln 5966 3162 293 0
+Logan 238 177 11 0
+Loup 241 168 20 0
+McPherson 177 123 3 0
+Madison 4543 3466 274 0
+Merrick 1657 1071 87 0
+Morrill 836 808 45 7
+Nance 1158 553 53 0
+Nemaha 1628 1093 83 0
+Nuckolls 1710 1030 76 0
+Otoe 2913 1921 145 3
+Pawnee 1052 625 54 0
+Perkins 786 592 17 0
+Phelps 1882 1484 138 2
+Pierce 1669 1151 59 0
+Platte 5630 2775 250 0
+Polk 1587 900 65 0
+Red Willow 2116 1289 85 0
+Richardson 3150 1567 116 0
+Rock 520 398 18 0
+Saline 2979 1141 186 0
+Sarpy 8176 3703 550 0
+Saunders 3705 1816 190 0
+Scotts Bluff 4118 4277 287 0
+Seward 3048 1699 348 0
+Sheridan 1082 1242 69 0
+Sherman 1378 549 48 0
+Sioux 355 322 16 1
+Stanton 1192 674 34 0
+Thayer 1755 1006 66 0
+Thomas 260 226 6 0
+Thurston 1274 553 78 1
+Valley 1469 1006 47 0
+Washington 2878 1630 188 0
+Wayne 1545 1183 104 0
+Webster 1277 960 52 0
+Wheeler 278 168 9 0
+York 2554 1882 137 0
+TOTAL 267012 159780 24320 194

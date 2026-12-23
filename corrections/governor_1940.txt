@@ -1,0 +1,102 @@
+# Governor, 1940-11-05: transcribed from the page images of pdfs/1940_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1940-11-05
+@office Governor
+@page 2
+@group
+@col Terry Carpenter | Terry Carpenter | Democratic
+@col Dwight Griswold | Dwight Griswold | Republican
+Adams 4002 6601
+Antelope 2055 4311
+Arthur 179 347
+Banner 378 290
+Blaine 239 516
+Boone 2011 3265
+Box Butte 2271 2786
+Boyd 992 1725
+Brown 813 1874
+Buffalo 3710 6586
+Burt 1976 3859
+Butler 2580 3432
+Cass 3265 4899
+Cedar 2844 3937
+Chase 678 1742
+Cherry 1499 2881
+Cheyenne 1954 2302
+Clay 1947 3220
+Colfax 2068 2748
+Cuming 1946 3947
+Custer 3429 6970
+Dakota 1983 2376
+Dawes 1759 3072
+Dawson 2189 5618
+Deuel 491 1220
+Dixon 1664 3137
+Dodge 4583 6707
+Douglas 48860 66671
+Dundy 738 1527
+Fillmore 1886 3622
+Franklin 1441 2222
+Frontier 1125 1980
+Furnas 1719 3313
+Gage 5097 7897
+Garden 740 1305
+Garfield 378 998
+Gosper 604 1017
+Grant 242 415
+Greeley 1476 1489
+Hall 4287 7602
+Hamilton 1647 3262
+Harlan 1200 2313
+Hayes 476 865
+Hitchcock 1068 1715
+Holt 2681 4959
+Hooker 121 421
+Howard 1725 2102
+Jefferson 2911 4634
+Johnson 1621 2569
+Kearney 1223 2096
+Keith 1439 2268
+Keya Paha 438 1028
+Kimball 920 974
+Knox 2908 4419
+Lancaster 17304 28889
+Lincoln 3555 7125
+Logan 280 526
+Loup 214 608
+McPherson 160 404
+Madison 3911 7185
+Merrick 1460 2930
+Morrill 1938 1743
+Nance 1230 2074
+Nemaha 2420 3753
+Nuckolls 1768 3051
+Otoe 3164 5393
+Pawnee 1399 2667
+Perkins 917 1528
+Phelps 1477 2834
+Pierce 1510 3069
+Platte 4225 4360
+Polk 1445 2795
+Red Willow 2241 3239
+Richardson 3528 4989
+Rock 532 1105
+Saline 3729 3915
+Sarpy 2231 2351
+Saunders 3630 5289
+Scotts Bluff 7216 5106
+Seward 2905 3636
+Sheridan 1595 3080
+Sherman 1565 1746
+Sioux 787 889
+Stanton 1037 2070
+Thayer 2342 3532
+Thomas 286 476
+Thurston 1570 2181
+Valley 1277 2620
+Washington 2318 3095
+Wayne 1331 3174
+Webster 1542 2554
+Wheeler 297 593
+York 2355 5013
+TOTAL 235167 365638

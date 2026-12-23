@@ -1,4 +1,4 @@
-# President, 1976-11-02: transcribed from the page images of pdfs/1976_general.pdf (December 2026). Read by extract_president.py.
+# President, 1976-11-02: transcribed from the page images of pdfs/1976_general.pdf (December 2026). Read by extract_older_books.py.
 # @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
 @election 1976-11-02
 @office For President

@@ -1,4 +1,4 @@
-# President, 1960-11-08: transcribed from the page images of pdfs/1960_general.pdf (December 2026). Read by extract_president.py.
+# President, 1960-11-08: transcribed from the page images of pdfs/1960_general.pdf (December 2026). Read by extract_older_books.py.
 # @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
 @election 1960-11-08
 @office President - Vice President
