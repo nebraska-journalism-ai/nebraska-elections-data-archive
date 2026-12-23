@@ -68,6 +68,7 @@ KNOWN_SOURCE_ISSUES = {
     ("house", "1920 District 6", "Thomas C. Grimes"): 20790,  # printed 2,790; the printed total lost a digit
     ("house", "1922 District 2", "Roy M. Harrop"): 3078,  # printed 3,048
     ("house", "1922 District 4", "M. O. McLaughlin"): 29942,  # printed 29,743
+    ("house", "1922 District 6", "John A. Smith"): 3672,  # printed 8,672; the first digit of the printed total is probably wrong
     ("house", "1922_vacancy District 6", "A. R. Humphrey"): 40116,  # printed 40,079
     ("house", "1922_vacancy District 6", "Will M. Maupin"): 32326,  # printed 32,348
     ("house", "1922_vacancy District 6", "B. J. Minort"): 6920,  # printed 6,916

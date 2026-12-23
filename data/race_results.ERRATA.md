@@ -304,16 +304,17 @@ The counties listed for a race are the district. In 1982-1998 Cass County is spl
 **Checks.**
 
 * In every year the districts together hold all 93 counties once, except Cass in 1982-1998.
-* Every column adds up to its printed total in 157 of the 172 contests. In the other 15, 18 columns do not (see "Source inconsistencies"). Those columns were read again at higher magnification.
+* Every column adds up to its printed total in 156 of the 172 contests. In the other 16, 19 columns do not (see "Source inconsistencies"). Those columns were read again at higher magnification.
   In the ones from 1980, 1986 and 1988 the type is worn or smudged, so **a county figure there may be a misreading** (details below).
 * **There is no independent check by county.** I found no other source with county tables for these races.
-* District totals were compared with Wikipedia's articles, which probably rely on these same books or reports based on them. For the regular contests in the years where the articles give votes, 326 of 334 totals agree. The other eight:
-  1920 Thomas C. Grimes (20,790 there, which is what the counties add up to), 1922 James H. Hanley (25,251 in the book, 25,257 there), 1924 Jesse Gandy (5,467; 5,362), 1962 Ralph F. Beermann (85,559; 83,559),
-  1966 Clair A. Callan (89,373; 89,363), 1966 John Homan (43,520; 42,920), 1994 Gil Chapin (41,943; 41,983) and 1998 Jerry Hickman (27,278; 22,278). In those seven after Grimes, the counties add up to the book's total.
+* District totals were compared with Wikipedia's articles, which probably rely on these same books or reports based on them. For the regular contests in the years where the articles give votes, 325 of 334 totals agree. The other nine:
+  1920 Thomas C. Grimes (2,790 in the book, 20,790 there) and 1922 John A. Smith (8,672, 3,672), where the articles have what the counties add up to; and 1922 James H. Hanley (25,251 in the book, 25,257 there), 1924 Jesse Gandy (5,467; 5,362), 1962 Ralph F. Beermann (85,559; 83,559),
+  1966 Clair A. Callan (89,373; 89,363), 1966 John Homan (43,520; 42,920), 1994 Gil Chapin (41,943; 41,983) and 1998 Jerry Hickman (27,278; 22,278). For those last seven, the counties add up to the book's total.
   For 1932 and 1974-1988 the articles used give only percentages, and those agree. The two 1922 vacancy contests and a few people with very few votes are not in the articles.
-* A total cannot reveal two counties' rows being swapped, or two errors that cancel out. To look for those, each county's votes were compared with its votes for President or Governor in the same book. These large gaps were
+* A total cannot reveal two counties' rows being swapped, or two errors that cancel out. To look for those, each county's votes were compared with its votes for President or Governor in the same book. These gaps were
   checked on the page and are as printed: Banner in 1930 (826 votes for House, 626 for Governor), Dodge in 1940 (6,904 for House, 11,423 for President), Saunders in 1944 (8,230, 10,814), Clay in 1966 (3,581, 3,035), Harlan in 1966 (1,800, 2,204),
-  Thomas in 1980 (504, 402), and Dundy (249, 932), Thomas (402, 359) and Garfield (781, 720) in 1998. Treat those counties with care: the book may be wrong. In Dundy, Bill Barrett has only 162 votes.
+  Perkins in 1978 (1,320, 1,586), Madison in 1980 (10,012, 12,320), Thomas in 1980 (504, 402), and Dundy (249, 932), Thomas (402, 359) and Garfield (781, 720) in 1998. Treat those counties with care: the book may be wrong. In Dundy, Bill Barrett has only 162 votes.
+  Smaller gaps, and gaps in some small counties (Thomas in 1916, Logan in 1944, Deuel in 1946), were not looked at again.
 * In the years when the book prints a total vote for each county, the House votes are higher than that in 12 county rows: Boone, Keith and Nemaha in 1918; Banner in 1930; Nemaha in 1932; Boone in 1934; Polk in 1942; Buffalo, Custer and Deuel in 1958;
   Burt in 1960; and Clay in 1966. The largest gaps are Custer in 1958 (6,139 votes, 4,826 printed) and Polk in 1942 (2,979, 2,229).
 
@@ -365,7 +366,7 @@ Keith is the most doubtful: 807 would bring the county's House vote close to its
 * 1922 District 1: the book labels E. Luella Barton "Prog" and Abraham Lincoln Tidd "Pro.". The labels look reversed. Wikipedia has them the other way round, and the 1924 book calls Barton "Proh." and Tidd, running for another office, "Rep. and Prog.". They are stored as printed.
 * 1918 District 6: "Lincoln Steffins" is as printed. It is probably Lucien Stebbins, who ran in that district in 1916 and 1920.
 * Obvious misprints are corrected in `candidate` and kept in `candidate_as_printed`: Albert W. Jefferis (1918, printed "Jefferies"), C. F. Reavis (1920, "C. A. Reavis") and Marilyn Fowler (1978, handwritten, looks like "Fouller"). Victor J. McConigle (1940) is as printed; Wikipedia has McGonigle.
-* `candidate` is Virginia Smith where the 1974 book prints "Mrs. Haven Smith", Maxine Morrison where the 1968 book prints "Mrs. Frank B. Morrison", and Marie Weekes for "Mrs. Marie Weekes" (1920).
+* `candidate` is Virginia Smith where the 1974 book prints "Mrs. Haven Smith", Maxine Morrison where the 1968 book prints "Mrs. Frank B. Morrison" (name from the University of Minnesota's Smart Politics site), and Marie Weekes for "Mrs. Marie Weekes" (1920).
 * The Lee Terry of 1976 and the one of 1998-2014 are two people. Paul Burke in 1940-1946 and in 1988 may be too.
 * The 1936 book lists Roy M. Harrop (Union) in District 2 with no votes for any county or in the total. Harrop is not in the data.
 
@@ -680,6 +681,7 @@ There is no independent source for this election; OpenElections does not have it
 | 1920 general | U.S. House District 6, Thomas C. Grimes | county rows sum to 20,790, printed Total is 2,790 (the printed total lost a digit) |
 | 1922 general | U.S. House District 2, Roy M. Harrop | county rows sum to 3,078, printed Total is 3,048 |
 | 1922 general | U.S. House District 4, M. O. McLaughlin | county rows sum to 29,942, printed Total is 29,743 |
+| 1922 general | U.S. House District 6, John A. Smith | county rows sum to 3,672, printed Total is 8,672 (the printed total is probably wrong) |
 | 1922 general | U.S. House District 6, to fill vacancy, A. R. Humphrey | county rows sum to 40,116, printed Total is 40,079 |
 | 1922 general | U.S. House District 6, to fill vacancy, Will M. Maupin | county rows sum to 32,326, printed Total is 32,348 |
 | 1922 general | U.S. House District 6, to fill vacancy, B. J. Minort | county rows sum to 6,920, printed Total is 6,916 |
