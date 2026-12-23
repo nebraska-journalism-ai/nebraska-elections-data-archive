@@ -31,7 +31,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `party` | the candidate's party as printed (`Republican`, `Democratic`, `Libertarian`, `By Petition`, ...); empty for nonpartisan offices (Legislature, Regents, State Board of Education) and write-ins. **In primaries, where the book prints no per-candidate party, it is set to the `primary_ballot`** |
 | `candidate_as_printed` | the heading text for that column, kept so you can re-derive the above |
 | `is_write_in` | `True` for "Write-In Scatterings" rows. These are the sum of all write-in votes, not a person |
-| `winner` | `True`/`False` only in the 2024 general and the 2026 primary and general, books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"**. The 2022 general book also marks winners, but as drawn shapes that this extractor does not read, so `winner` is empty there too |
+| `winner` | `True`/`False` only in the 2022, 2024 and 2026 generals and the 2026 primary, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"**. The 2022 general was empty in this file until December 2026, because that book draws its marks as shapes instead of typing them |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
 | `total_derived` | `True` for 434 rows where the book prints no Total row (see below) |
@@ -320,7 +320,8 @@ There is no independent source for this election; OpenElections does not have it
 * **Summary tables** ("Totals" by voter group) are skipped; they hold no county rows.
 * **Primary `party`** is filled from the ballot, not from the book (the book prints it only in the section
   title).
-* **Winner:** see above. I did not compute winners from the votes, because ranked and multi-seat rules differ.
+* **Winner:** see above. In the three generals, the build fails unless every race has exactly one mark, on the candidate with
+  the most votes. I did not compute winners from the votes, because ranked and multi-seat rules differ.
 * **District and term labels are normalized**; `office_as_printed` keeps the title.
 * **Write-in rows** are kept as ordinary rows with `is_write_in = True`.
 
