@@ -1,0 +1,126 @@
+# U.S. House, 1946-11-05: transcribed from the page images of pdfs/1946_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1946-11-05
+@office Congressman
+
+@page 4
+@district 1
+@group
+@col Carl T. Curtis | Carl T. Curtis | Republican
+@col Wm. H. Meier | Wm. H. Meier | Democratic
+Adams 5308 2676
+Chase 991 283
+Clay 2539 851
+Dundy 1042 264
+Fillmore 2610 1176
+Franklin 1723 892
+Frontier 1413 404
+Furnas 2301 797
+Gage 5220 2723
+Gosper 641 264
+Harlan 1627 639
+Hayes 559 142
+Hitchcock 1099 413
+Jefferson 3298 1358
+Johnson 1776 739
+Kearney 1039 1164
+Lancaster 19268 12359
+Nemaha 2350 981
+Nuckolls 1833 932
+Pawnee 1746 743
+Phelps 2456 843
+Red Willow 2389 796
+Richardson 2956 1683
+Saline 2783 2339
+Thayer 2668 1181
+Webster 1967 638
+TOTAL 73602 37280
+
+@page 4
+@district 2
+@group
+@col Howard Buffett | Howard Buffett | Republican
+@col Frank A. Jelen | Frank A. Jelen | Democratic
+Cass 3377 1719
+Douglas 41947 32609
+Otoe 3930 1442
+Sarpy 2071 1415
+Washington 2073 940
+TOTAL 53398 38125
+
+@page 4
+@district 3
+@group
+@col Karl Stefan | Karl Stefan | Republican
+@col Hans O. Jensen | Hans O. Jensen | Democratic
+@col Paul Burke | Paul Burke (by Petition) | By Petition
+Antelope 3216 750 195
+Boone 2547 653 170
+Burt 2222 509 124
+Butler 2615 1165 187
+Cedar 2884 780 229
+Colfax 1896 963 222
+Cuming 2761 570 216
+Dakota 1468 536 225
+Dixon 1831 566 178
+Dodge 5141 1810 382
+Hamilton 1984 984 71
+Knox 3074 940 242
+Madison 5045 1627 330
+Merrick 1849 448 108
+Nance 1274 375 83
+Pierce 2513 655 154
+Platte 4067 1532 242
+Polk 1821 526 92
+Saunders 4622 1434 303
+Seward 2932 1079 185
+Stanton 1419 459 92
+Thurston 1580 574 129
+Wayne 2152 405 145
+York 3103 821 212
+TOTAL 64016 20161 4516
+
+@page 4
+@district 4
+@group
+@col A. L. Miller | A. L. Miller | Republican
+@col Stanley D. Long | Stanley D. Long | Democratic
+Arthur 200 64
+Banner 298 46
+Blaine 250 88
+Box Butte 2208 702
+Boyd 1064 451
+Brown 1185 359
+Buffalo 4415 1901
+Cherry 1608 678
+Cheyenne 2307 721
+Custer 3739 1449
+Dawes 2102 655
+Dawson 3538 1089
+Deuel 787 169
+Garden 840 219
+Garfield 714 191
+Grant 216 77
+Greeley 952 647
+Hall 5110 3364
+Holt 3042 1119
+Hooker 254 46
+Howard 1420 1232
+Keith 1339 533
+Keya Paha 619 194
+Kimball 1179 189
+Lincoln 4140 1657
+Logan 245 81
+Loup 330 106
+McPherson 264 56
+Morrill 1484 417
+Perkins 846 315
+Rock 689 203
+Scotts Bluff 4622 1709
+Sheridan 1819 507
+Sherman 1041 915
+Sioux 640 206
+Thomas 339 107
+Valley 1523 632
+Wheeler 340 140
+TOTAL 57708 23234

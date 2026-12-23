@@ -1,0 +1,126 @@
+# U.S. House, 1948-11-02: transcribed from the page images of pdfs/1948_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints Scattering totals with no county figures, left out here and in the CSV: District 1 3.
+@election 1948-11-02
+@office Congressman
+
+@page 5
+@district 1
+@group
+@col Carl T. Curtis | Carl T. Curtis | Republican
+@col Frank B. Morrison | Frank B. Morrison | Democratic
+Adams 5548 4325
+Chase 1046 588
+Clay 2563 1389
+Dundy 965 541
+Fillmore 2731 1585
+Franklin 1585 1154
+Frontier 1033 1141
+Furnas 2089 1464
+Gage 5178 3497
+Gosper 718 379
+Harlan 1516 1039
+Hayes 561 326
+Hitchcock 1141 861
+Jefferson 3314 1813
+Johnson 1735 1114
+Kearney 1514 1281
+Lancaster 20694 18709
+Nemaha 2309 1321
+Nuckolls 2149 1473
+Pawnee 1737 971
+Phelps 2650 1397
+Red Willow 2208 2496
+Richardson 3551 2914
+Saline 2936 2773
+Thayer 2744 1489
+Webster 2144 991
+TOTAL 76359 57031
+
+@page 5
+@district 2
+@group
+@col Howard H. Buffett | Howard H. Buffett | Republican
+@col Eugene D. O'Sullivan | Eugene D. O'Sullivan | Democratic
+Cass 3301 2851
+Douglas 43350 49139
+Otoe 3809 2335
+Sarpy 2408 2417
+Washington 2331 1701
+TOTAL 55199 58443
+
+@page 5
+@district 3
+@group
+@col Karl Stefan | Karl Stefan | Republican
+@col Duane K. Peterson | Duane K. Peterson | Democratic
+Antelope 3186 1426
+Boone 2787 1163
+Burt 2985 1323
+Butler 2795 1676
+Cedar 3270 1748
+Colfax 2314 1419
+Cuming 3247 1196
+Dakota 1715 1708
+Dixon 2052 1412
+Dodge 6740 3635
+Hamilton 2443 1262
+Knox 2965 2327
+Madison 5366 3223
+Merrick 2346 832
+Nance 1573 615
+Pierce 1973 1239
+Platte 4488 2463
+Polk 2093 1148
+Saunders 4577 2632
+Seward 3229 1688
+Stanton 1460 711
+Thurston 1599 1179
+Wayne 2419 986
+York 3891 1835
+TOTAL 71513 38846
+
+@page 5
+@district 4
+@group
+@col A. L. Miller | A. L. Miller | Republican
+@col C. Edgar Leafdale | C. Edgar Leafdale | Democratic
+Arthur 203 104
+Banner 369 155
+Blaine 262 188
+Box Butte 2426 1613
+Boyd 1246 619
+Brown 1172 534
+Buffalo 5249 2612
+Cherry 2136 956
+Cheyenne 2260 1922
+Custer 4683 2263
+Dawes 2275 1121
+Dawson 4298 1814
+Deuel 1052 329
+Garden 924 407
+Garfield 806 296
+Grant 263 99
+Greeley 936 887
+Hall 5797 3727
+Holt 3466 1655
+Hooker 242 67
+Howard 1328 1436
+Keith 1667 792
+Keya Paha 543 252
+Kimball 1206 460
+Lincoln 4521 3537
+Logan 283 147
+Loup 306 163
+McPherson 224 75
+Morrill 1702 955
+Perkins 962 596
+Rock 788 301
+Scotts Bluff 5617 3660
+Sheridan 2137 854
+Sherman 1104 1164
+Sioux 723 376
+Thomas 342 135
+Valley 1716 1041
+Wheeler 315 199
+TOTAL 65549 37511

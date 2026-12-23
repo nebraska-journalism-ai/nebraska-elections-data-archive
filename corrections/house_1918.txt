@@ -1,0 +1,141 @@
+# U.S. House, 1918-11-05: transcribed from the page images of pdfs/1918_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1918-11-05
+@office Congress
+
+@page 6
+@district 1
+@group
+@col Frank A. Peterson | Frank A. Peterson (D) | Democratic
+@col C. F. Reavis | C. F. Reavis (R) | Republican
+Cass 1544 2275
+Johnson 650 1548
+Lancaster 4270 6584
+Nemaha 1033 1683
+Otoe 1272 2225
+Pawnee 737 1367
+Richardson 1439 2415
+TOTAL 10945 18097
+
+@page 6
+@district 2
+@group
+@col Charles Lobeck | Charles Lobeck (D) | Democratic
+@col Albert W. Jefferis | Albert W. Jefferies (R) | Republican
+Douglas 10852 10860
+Sarpy 779 1107
+Washington 1208 1335
+TOTAL 12839 13302
+
+@page 6
+@district 3
+@group
+@col Dan V. Stephens | Dan V. Stephens (D) | Democratic
+@col Robert E. Evans | Robert E. Evans (R) | Republican
+Antelope 1315 1461
+Boone 1442 1303
+Burt 1056 1382
+Cedar 1361 1540
+Colfax 1173 823
+Cuming 920 1542
+Dakota 763 569
+Dixon 1004 1045
+Dodge 2021 2101
+Knox 1557 1545
+Madison 1422 1999
+Merrick 1038 1061
+Nance 872 840
+Pierce 787 1132
+Platte 1783 1540
+Stanton 645 788
+Thurston 1000 907
+Wayne 744 1076
+TOTAL 20903 22654
+
+@page 6
+@district 4
+@group
+@col William H. Smith | William H. Smith (D) | Democratic
+@col M. O. McLaughlin | M. O. McLaughlin (R) | Republican
+@col Th. C. Birmingham | Th. C. Birmingham (P) | Prohibition
+Butler 1593 1186 14
+Fillmore 1259 1650 0
+Gage 1809 3271 68
+Hamilton 947 1752 35
+Jefferson 1081 1932 43
+Polk 936 1257 61
+Saline 1729 1747 25
+Saunders 1914 2074 57
+Seward 1255 2074 26
+Thayer 1075 1689 30
+York 1165 2409 34
+TOTAL 14763 21041 393
+
+@page 6
+@district 5
+@group
+@col Ashton C. Shallenberger | Ashton C. Shallenberger (D) | Democratic
+@col William E. Andrews | William E. Andrews (R) | Republican
+Adams 1775 2240
+Chase 529 391
+Clay 1536 1681
+Dundy 459 459
+Franklin 935 1022
+Frontier 800 788
+Furnas 1285 1263
+Gosper 555 307
+Hall 1661 2118
+Harlan 892 885
+Hayes 245 240
+Hitchcock 562 561
+Kearney 1129 839
+Nuckolls 1334 1270
+Perkins 422 257
+Phelps 1085 1158
+Red Willow 1037 1021
+Webster 1027 1319
+TOTAL 17268 17819
+
+@page 6
+@district 6
+@group
+@col Charles W. Pool | Charles W. Pool (D) | Democratic
+@col M. P. Kinkaid | M. P. Kinkaid (R) | Republican
+@col Lincoln Steffins | Lincoln Steffins (P) | Prohibition
+Arthur 108 162 0
+Banner 57 238 7
+Blaine 120 245 3
+Box Butte 355 713 15
+Boyd 429 947 0
+Brown 378 691 9
+Buffalo 1552 2494 52
+Cherry 703 1092 8
+Cheyenne 588 913 24
+Custer 2107 3070 88
+Dawes 397 968 6
+Dawson 1200 1676 78
+Deuel 254 387 12
+Garden 333 520 8
+Garfield 181 389 10
+Grant 75 141 0
+Greeley 859 749 0
+Holt 1016 2076 28
+Hooker 97 169 0
+Howard 1036 916 21
+Keith 370 572 15
+Keya Paha 235 364 8
+Kimball 200 429 11
+Lincoln 1118 1760 88
+Logan 141 242 6
+Loup 103 206 0
+McPherson 59 172 1
+Morrill 395 724 19
+Rock 207 532 1
+Scotts Bluff 530 1315 29
+Sheridan 618 899 14
+Sherman 729 765 30
+Sioux 278 455 4
+Thomas 108 237 2
+Valley 724 1078 19
+Wheeler 160 257 3
+TOTAL 17820 28563 619

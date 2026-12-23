@@ -1,0 +1,121 @@
+# U.S. House, 1972-11-07: transcribed from the page images of pdfs/1972_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1972-11-07
+@office Representative in Congress
+
+@page 4
+@district 1
+@group
+@col Darrel E. Berg | Darrel E. Berg | Democratic
+@col Charles Thone | Charles Thone | Republican*
+@col Write-in | Scattering |
+Butler 1547 2423 0
+Cedar 1147 3584 0
+Colfax 1035 2770 0
+Cuming 1024 3638 0
+Dakota 1684 2903 0
+Dixon 939 2255 0
+Dodge 4587 8894 0
+Fillmore 1366 2402 0
+Gage 4029 5788 0
+Jefferson 1628 2864 1
+Johnson 1066 1468 0
+Knox 1242 3241 0
+Lancaster 28385 39751 76
+Madison 2603 8099 0
+Nemaha 1093 2374 0
+Otoe 1915 4514 0
+Pawnee 607 1233 0
+Pierce 657 2418 0
+Richardson 1635 3417 0
+Saline 2609 2791 0
+Saunders 2727 4065 0
+Seward 2241 3520 0
+Stanton 524 1602 0
+Thayer 1141 2110 0
+Thurston 880 1490 0
+Wayne 971 2561 0
+York 1288 4614 0
+TOTAL 70570 126789 77
+
+@page 4
+@district 2
+@group
+@col Patrick L. Cooney | Patrick L. Cooney | Democratic
+@col John Y. McCollister | John Y. McCollister | Republican*
+@col Write-in | Scattering |
+Burt 910 2934 0
+Cass 1965 4311 0
+Douglas 55420 92898 20
+Sarpy 4938 10351 0
+Washington 1463 4175 2
+TOTAL 64696 114669 22
+
+@page 4
+@district 3
+@group
+@col Warren Fitzgerald | Warren Fitzgerald | Democratic
+@col Dave Martin | Dave Martin | Republican*
+@col Write-in | Scattering |
+Adams 4209 7832 7
+Antelope 966 2912 0
+Arthur 40 234 0
+Banner 139 354 0
+Blaine 97 308 0
+Boone 847 2381 0
+Box Butte 1192 3192 0
+Boyd 465 1390 0
+Brown 435 1344 0
+Buffalo 4649 6859 19
+Chase 440 1169 0
+Cherry 573 2429 0
+Cheyenne 1194 2785 0
+Clay 1021 2300 0
+Custer 1516 4408 0
+Dawes 874 2695 0
+Dawson 2009 5639 0
+Deuel 321 902 0
+Dundy 252 945 0
+Franklin 676 1398 0
+Frontier 432 1178 0
+Furnas 762 2139 0
+Garden 264 1060 0
+Garfield 194 886 0
+Gosper 279 725 0
+Grant 66 377 0
+Greeley 726 981 1
+Hall 4978 9714 0
+Hamilton 1159 2652 0
+Harlan 645 1378 0
+Hayes 174 427 0
+Hitchcock 464 1203 0
+Holt 1257 3861 0
+Hooker 75 366 0
+Howard 931 1600 0
+Kearney 1028 1934 0
+Keith 919 2213 0
+Keya Paha 158 527 0
+Kimball 550 1524 0
+Lincoln 3754 6785 0
+Logan 100 289 0
+Loup 96 285 0
+McPherson 52 233 0
+Merrick 1092 2161 2
+Morrill 648 1617 0
+Nance 697 1288 0
+Nuckolls 1170 1899 0
+Perkins 456 1030 0
+Phelps 1032 2964 1
+Platte 3207 6972 1
+Polk 889 1907 0
+Red Willow 1223 3328 6
+Rock 230 824 0
+Scotts Bluff 3441 7715 1
+Sheridan 546 2299 0
+Sherman 812 1058 0
+Sioux 142 611 0
+Thomas 98 364 0
+Valley 811 1944 0
+Webster 820 1480 0
+Wheeler 86 333 0
+TOTAL 58378 133607 38

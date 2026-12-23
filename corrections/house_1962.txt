@@ -1,0 +1,122 @@
+# U.S. House, 1962-11-06: transcribed from the page images of pdfs/1962_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1962-11-06
+@office Representatives in Congress
+
+@page 6
+@district 1
+@group
+@col Clair A. Callan | Clair A. Callan | Democratic
+@col Ralph F. Beermann | Ralph F. Beermann | Republican
+@col George C. Menkens | George C. Menkens (By Petition) | By Petition
+@col Write-in | Scattering |
+Burt 1150 2086 138 0
+Butler 2113 1744 178 0
+Cedar 1782 2127 288 0
+Colfax 1150 2000 163 0
+Cuming 926 2606 130 0
+Dakota 1757 2238 133 0
+Dixon 1163 1558 450 0
+Dodge 3185 6437 447 0
+Fillmore 1492 1633 233 0
+Gage 4743 2470 334 0
+Jefferson 2205 1665 234 0
+Johnson 1279 1351 126 0
+Knox 1363 2464 357 0
+Lancaster 22699 18240 2007 36
+Madison 2520 5473 336 0
+Nemaha 1415 1957 95 0
+Otoe 2160 3587 192 0
+Pawnee 988 972 93 0
+Pierce 874 1956 129 0
+Platte 2639 3644 401 0
+Polk 972 1424 177 0
+Richardson 2327 3017 182 0
+Saline 2570 1366 312 0
+Saunders 2211 3086 269 0
+Seward 1957 1819 299 0
+Stanton 540 1079 95 0
+Thayer 1766 1701 312 0
+Thurston 1082 989 96 0
+Wayne 860 1980 179 0
+York 1880 2890 409 0
+TOTAL 73768 85559 8794 36
+
+@page 6
+@district 2
+@group
+@col Thomas N. Bonner | Thomas N. Bonner | Democratic
+@col Glenn Cunningham | Glenn Cunningham | Republican
+@col Write-in | Scattering |
+Cass 2129 3636 0
+Douglas 31140 72161 11
+Sarpy 2182 4547 0
+Washington 1126 2795 0
+TOTAL 36577 83139 11
+
+@page 6
+@district 3
+@group
+@col John A. Hoffman | John A. Hoffman | Democratic
+@col Dave Martin | Dave Martin | Republican
+@col Write-in | Scattering |
+Adams 3452 5901 2
+Antelope 1572 1963 0
+Arthur 67 222 0
+Banner 140 294 0
+Blaine 116 336 0
+Boone 1246 1805 0
+Box Butte 1300 2442 0
+Boyd 562 990 0
+Brown 436 1424 0
+Buffalo 2590 5182 5
+Chase 542 1149 0
+Cherry 663 1773 0
+Cheyenne 1578 2891 0
+Clay 1015 1789 0
+Custer 1620 4015 0
+Dawes 922 2376 0
+Dawson 1439 3998 0
+Deuel 340 1123 0
+Dundy 362 888 0
+Franklin 717 1263 0
+Frontier 381 1018 0
+Furnas 766 1834 0
+Garden 339 1074 0
+Garfield 195 615 0
+Gosper 252 583 0
+Grant 148 381 0
+Greeley 714 753 0
+Hall 4096 6792 0
+Hamilton 926 2027 0
+Harlan 683 1203 0
+Hayes 228 549 0
+Hitchcock 511 1062 0
+Holt 1714 2985 0
+Hooker 51 330 0
+Howard 1028 1120 0
+Kearney 1006 1536 0
+Keith 1031 2142 0
+Keya Paha 151 499 0
+Kimball 604 1550 0
+Lincoln 3184 5237 0
+Logan 124 316 0
+Loup 133 367 0
+McPherson 48 192 0
+Merrick 1055 1770 2
+Morrill 740 1371 0
+Nance 698 1043 0
+Nuckolls 1205 1636 0
+Perkins 470 1076 0
+Phelps 1083 2570 0
+Red Willow 1249 2575 0
+Rock 218 839 0
+Scotts Bluff 4359 6411 2
+Sheridan 693 2387 0
+Sherman 979 1013 0
+Sioux 272 574 0
+Thomas 87 296 0
+Valley 857 1576 0
+Webster 922 1615 0
+Wheeler 179 338 0
+TOTAL 54058 103079 11

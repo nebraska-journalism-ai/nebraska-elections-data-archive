@@ -1,0 +1,123 @@
+# U.S. House, 1998-11-03: transcribed from the page images of pdfs/1998_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1998-11-03
+@office Representative in Congress
+
+@page 11
+@district 1
+@group
+@col Don Eret | Don Eret | Democratic
+@col Doug Bereuter | Doug Bereuter | Republican
+@col Write-in | Write in |
+Burt 757 2236 0
+Butler 861 2598 0
+Cass 1454 3749 7
+Cedar 766 2844 3
+Colfax 475 2281 2
+Cuming 420 3216 8
+Dakota 1473 3224 7
+Dixon 486 1790 1
+Dodge 2493 8072 27
+Gage 2140 6006 0
+Johnson 517 1383 2
+Lancaster 23071 54031 190
+Madison 1590 8081 30
+Nemaha 723 2265 2
+Otoe 1247 3889 16
+Pawnee 374 1059 0
+Richardson 745 2176 0
+Saline 2041 2307 4
+Saunders 1894 5272 19
+Seward 1463 4205 9
+Stanton 294 1762 1
+Thurston 611 1299 0
+Washington 1533 5304 0
+Wayne 500 2485 10
+York 898 4524 5
+TOTAL 48826 136058 343
+
+@page 11
+@district 2
+@group
+@col Michael Scott | Michael Scott | Democratic
+@col Lee Terry | Lee Terry | Republican
+@col Write-in | Write in |
+Cass 860 1449 4
+Douglas 45526 84573 447
+Sarpy 9336 20760 48
+TOTAL 55722 106782 499
+
+@page 11
+@district 3
+@group
+@col Bill Barrett | Bill Barrett | Republican
+@col Jerry Hickman | Jerry Hickman | Libertarian
+@col George P. Remmenga | George P. Remmenga |
+@col Write-in | Write in |
+Adams 7974 1649 38 35
+Antelope 2574 328 2 0
+Arthur 180 22 0 0
+Banner 339 54 0 0
+Blaine 272 22 0 0
+Boone 2166 248 0 0
+Box Butte 3173 668 0 0
+Boyd 848 212 9 0
+Brown 1324 133 0 0
+Buffalo 9775 1964 6 49
+Chase 1409 192 0 0
+Cherry 1872 218 0 0
+Cheyenne 2761 371 1 0
+Clay 2103 346 54 0
+Custer 3623 532 7 6
+Dawes 2153 410 0 7
+Dawson 5151 1053 5 9
+Deuel 697 116 0 0
+Dundy 162 85 0 2
+Fillmore 2245 309 2 0
+Franklin 1142 278 4 1
+Frontier 959 150 2 2
+Furnas 1695 267 0 56
+Garden 912 105 0 0
+Garfield 672 109 0 0
+Gosper 656 144 2 0
+Grant 310 13 0 0
+Greeley 899 249 0 0
+Hall 12723 2845 10 27
+Hamilton 3071 471 12 1
+Harlan 1218 275 2 5
+Hayes 438 61 0 0
+Hitchcock 1096 192 0 3
+Holt 3610 650 20 4
+Hooker 368 46 1 0
+Howard 1980 492 2 8
+Jefferson 2430 472 0 2
+Kearney 1964 435 8 3
+Keith 2583 456 1 2
+Keya Paha 447 54 0 0
+Kimball 1361 176 0 2
+Knox 2753 524 0 5
+Lincoln 9024 2175 4 28
+Logan 318 39 0 1
+Loup 213 30 1 0
+McPherson 187 53 0 1
+Merrick 2421 407 5 5
+Morrill 1416 324 0 0
+Nance 1158 262 0 0
+Nuckolls 1622 352 6 3
+Perkins 1136 192 1 0
+Phelps 3250 718 8 2
+Pierce 2157 220 0 0
+Platte 8201 939 0 17
+Polk 1786 237 1 2
+Red Willow 3329 451 3 5
+Rock 697 56 1 0
+Scotts Bluff 9630 1760 0 29
+Sheridan 1772 235 1 0
+Sherman 1120 345 0 1
+Sioux 606 59 0 0
+Thayer 2191 291 0 0
+Thomas 363 39 0 0
+Valley 1549 394 1 1
+Webster 1311 243 10 1
+Wheeler 351 61 0 0
+TOTAL 149896 27278 230 325

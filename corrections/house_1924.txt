@@ -1,0 +1,144 @@
+# U.S. House, 1924-11-04: transcribed from the page images of pdfs/1924_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints Scattering totals with no county figures, left out here and in the CSV: District 1 4, District 3 1.
+@election 1924-11-04
+@office Congressman
+
+@page 4
+@district 1
+@group
+@col John H. Morehead | John H. Morehead Dem. and Prog. | Democratic
+@col R. H. Thorpe | R. H. Thorpe Rep. | Republican
+@col E. Luella Barton | E. Luella Barton Proh. | Prohibition
+Cass 3668 3266 154
+Johnson 1957 1739 52
+Lancaster 15554 15599 913
+Nemaha 2706 1966 114
+Otoe 3541 2535 92
+Pawnee 1888 1770 85
+Richardson 4270 2880 145
+TOTAL 33584 29755 1555
+
+@page 4
+@district 2
+@group
+@col William N. Jamieson | William N. Jamieson Dem. | Democratic
+@col Willis G. Sears | Willis G. Sears Rep. | Republican
+@col Roy M. Harrop | Roy M. Harrop Prog. | Progressive
+Douglas 22161 34469 5277
+Sarpy 1375 1698 328
+Washington 1220 2215 454
+TOTAL 24756 38382 6059
+
+@page 4
+@district 3
+@group
+@col Edgar Howard | Edgar Howard Dem. and Prog. | Democratic
+@col E. C. Houston | E. C. Houston Rep. | Republican
+Antelope 2251 2608
+Boone 2988 2116
+Burt 2417 2504
+Cedar 3359 2312
+Colfax 2212 1211
+Cuming 2536 1539
+Dakota 1550 1290
+Dixon 1846 1993
+Dodge 4340 3330
+Knox 3159 2466
+Madison 4723 3266
+Merrick 1891 2030
+Nance 1788 1236
+Pierce 1826 1565
+Platte 5151 1429
+Stanton 1331 888
+Thurston 1752 1117
+Wayne 1511 1641
+TOTAL 46631 34541
+
+@page 4
+@district 4
+@group
+@col E. E. Placek | E. E. Placek Dem. | Democratic
+@col M. O. McLaughlin | M. O. McLaughlin Rep. | Republican
+@col John O. Schmidt | John O. Schmidt Prog. | Progressive
+Butler 3073 1999 178
+Fillmore 2525 2524 136
+Gage 3990 5282 572
+Hamilton 1794 2897 270
+Jefferson 2211 2799 327
+Polk 2118 1629 226
+Saline 3702 2352 208
+Saunders 3164 3255 1179
+Seward 1960 3035 511
+Thayer 2192 2650 284
+York 2233 3813 672
+TOTAL 28962 32235 4563
+
+@page 4
+@district 5
+@group
+@col Ashton C. Shallenberger | Ashton C. Shallenberger Dem. and Prog. | Democratic
+@col William E. Andrews | William E. Andrews Rep. | Republican
+Adams 3898 4479
+Chase 1260 551
+Clay 2813 2485
+Dundy 823 866
+Franklin 1914 1673
+Frontier 1403 1296
+Furnas 2404 2071
+Gosper 960 430
+Hall 3923 3990
+Harlan 2256 1301
+Hayes 565 441
+Hitchcock 1144 877
+Kearney 1814 1283
+Nuckolls 2412 2143
+Perkins 945 584
+Phelps 2004 1731
+Red Willow 2215 1826
+Webster 2013 1844
+TOTAL 37766 29871
+
+@page 4
+@district 6
+@group
+@col Charles W. Beal | Charles W. Beal Dem. | Democratic
+@col Robert G. Simmons | Robert G. Simmons Rep. | Republican
+@col Jesse Gandy | Jesse Gandy Prog. | Progressive
+Arthur 150 174 50
+Banner 132 281 32
+Blaine 197 320 42
+Box Butte 1407 1805 126
+Boyd 789 1416 260
+Brown 825 1355 98
+Buffalo 2477 5385 382
+Cherry 1240 2002 213
+Cheyenne 786 2049 244
+Custer 3826 4671 540
+Dawes 1310 1909 258
+Dawson 1721 3602 218
+Deuel 276 876 70
+Garden 424 935 62
+Garfield 309 804 57
+Grant 174 286 24
+Greeley 1468 1040 160
+Holt 2240 2961 321
+Hooker 148 217 40
+Howard 1627 1397 160
+Keith 658 1237 109
+Keya Paha 319 660 105
+Kimball 300 926 91
+Lincoln 1934 3888 574
+Logan 141 417 64
+Loup 130 357 51
+McPherson 126 301 43
+Morrill 812 1485 87
+Rock 345 694 79
+Scotts Bluff 947 4170 116
+Sheridan 985 2046 256
+Sherman 1212 1392 154
+Sioux 345 774 130
+Thomas 218 287 32
+Valley 1027 2228 138
+Wheeler 250 339 81
+TOTAL 31275 54686 5467

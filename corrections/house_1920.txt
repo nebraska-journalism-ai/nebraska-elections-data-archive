@@ -1,0 +1,146 @@
+# U.S. House, 1920-11-02: transcribed from the page images of pdfs/1920_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1920-11-02
+@office Congressman
+
+@page 6
+@district 1
+@group
+@col C. F. Reavis | C. A. Reavis | Republican
+@col Frank A. Peterson | Frank A. Peterson | Democratic
+@col Write-in | Scattering |
+Cass 3616 2129 0
+Johnson 2371 845 0
+Lancaster 15569 7830 1
+Nemaha 2893 1327 0
+Otoe 3745 1579 0
+Pawnee 2496 850 0
+Richardson 4603 2320 0
+TOTAL 35293 16880 1
+
+@page 6
+@district 2
+@group
+@col Albert W. Jefferis | Albert W. Jefferis | Republican
+@col James O'Hara | James O'Hara | Democratic
+@col Write-in | Scattering |
+Douglas 29187 16232 0
+Sarpy 1653 939 0
+Washington 2356 1175 5
+TOTAL 33196 18346 5
+
+@page 7
+@district 3
+@group
+@col Robert E. Evans | Robert E. Evans | Republican
+@col Webb Rice | Webb Rice | Democratic
+@col Marie Weekes | Mrs. Marie Weekes |
+Antelope 2472 1043 1032
+Boone 2135 1138 1103
+Burt 2733 1101 237
+Cedar 2650 1127 1257
+Colfax 1331 822 741
+Cuming 1778 817 1280
+Dakota 1338 754 105
+Dixon 2249 745 279
+Dodge 3741 1561 1242
+Knox 2516 1107 1470
+Madison 3838 1642 1535
+Merrick 1818 919 770
+Nance 1379 585 619
+Pierce 1642 568 989
+Platte 2452 1459 1567
+Stanton 1000 465 496
+Thurston 1474 773 192
+Wayne 1824 545 602
+TOTAL 38370 17171 15516
+
+@page 7
+@district 4
+@group
+@col M. O. McLaughlin | M. O. McLaughlin | Republican
+@col Albert P. Sprague | Albert P. Sprague | Democratic
+@col Write-in | Scattering |
+Butler 2252 1904 0
+Fillmore 2616 1585 0
+Gage 5416 2701 0
+Hamilton 2591 1585 0
+Jefferson 3012 1646 0
+Polk 2189 1323 0
+Saline 2999 2031 0
+Saunders 3305 2435 2
+Seward 3361 1606 0
+Thayer 2987 1368 0
+York 3656 2478 0
+TOTAL 34384 20662 2
+
+@page 7
+@district 5
+@group
+@col William E. Andrews | William E. Andrews | Republican
+@col Harry S. Dungan | Harry S. Dungan | Democratic
+@col Write-in | Scattering |
+Adams 4011 2819 0
+Chase 881 502 0
+Clay 3012 1774 0
+Dundy 899 503 0
+Franklin 1804 1380 0
+Frontier 1508 815 0
+Furnas 2152 1606 0
+Gosper 605 606 0
+Hall 4178 2273 0
+Harlan 1454 1287 0
+Hayes 446 244 0
+Hitchcock 997 670 0
+Kearney 1294 1656 0
+Nuckolls 2391 1401 1
+Perkins 607 447 1
+Phelps 1836 1759 0
+Red Willow 1686 1334 0
+Webster 1934 1587 0
+TOTAL 31695 22663 2
+
+@page 7
+@district 6
+@group
+@col Moses P. Kinkaid | Moses P. Kinkaid | Republican
+@col Thomas C. Grimes | Thomas C. Grimes | Democratic
+@col Lucien Stebbins | Lucien Stebbins |
+@col Write-in | Scattering |
+Arthur 167 66 44 0
+Banner 265 43 32 1
+Blaine 390 114 15 0
+Box Butte 1618 622 93 0
+Boyd 1469 423 169 0
+Brown 1465 376 42 0
+Buffalo 4598 2006 485 0
+Cherry 1716 499 140 0
+Cheyenne 1756 505 192 0
+Custer 4406 2917 811 2
+Dawes 1790 792 46 0
+Dawson 2716 1568 646 0
+Deuel 665 247 67 0
+Garden 1002 278 42 0
+Garfield 686 152 53 0
+Grant 296 80 2 0
+Greeley 1377 906 169 0
+Holt 3456 1107 184 0
+Hooker 264 73 4 0
+Howard 1437 1002 537 0
+Keith 900 454 196 0
+Keya Paha 499 133 51 0
+Kimball 933 253 52 0
+Lincoln 2957 1939 561 0
+Logan 369 123 38 1
+Loup 368 73 38 0
+McPherson 142 90 63 0
+Morrill 1462 463 65 0
+Rock 631 171 34 0
+Scotts Bluff 3133 795 307 0
+Sheridan 1746 559 189 0
+Sherman 1325 751 347 0
+Sioux 622 159 99 0
+Thomas 375 135 22 0
+Valley 1746 796 313 0
+Wheeler 375 120 74 0
+TOTAL 49122 2790 6222 4

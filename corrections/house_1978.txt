@@ -1,0 +1,121 @@
+# U.S. House, 1978-11-07: transcribed from the page images of pdfs/1978_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1978-11-07
+@office Representative in Congress
+
+@page 2-3
+@district 1
+@group
+@col Hess Dyas | Hess Dyas | Democratic
+@col Doug Bereuter | Doug Bereuter | Republican*
+@col Write-in | Scattering |
+Butler 1622 1589 0
+Cedar 1776 2468 0
+Colfax 1885 2024 0
+Cuming 1540 2654 0
+Dakota 1954 2261 0
+Dixon 1107 1793 0
+Dodge 4927 6368 0
+Fillmore 1465 1975 0
+Gage 3645 4414 0
+Jefferson 1640 2297 0
+Johnson 1107 1425 0
+Knox 1602 2458 0
+Lancaster 23963 30939 0
+Madison 2948 6063 0
+Nemaha 1367 1866 0
+Otoe 2326 3174 0
+Pawnee 824 953 0
+Pierce 1040 2002 0
+Richardson 1932 2854 0
+Saline 2661 2383 0
+Saunders 3373 3210 5
+Seward 1538 3532 0
+Stanton 778 1157 0
+Thayer 1178 1751 0
+Thurston 872 940 0
+Wayne 989 2158 0
+York 1252 4305 0
+TOTAL 71311 99013 5
+
+@page 2-3
+@district 2
+@group
+@col John J. Cavanaugh | John J. Cavanaugh | Democratic*
+@col Hal Daub | Hal Daub | Republican
+@col Write-in | Scattering |
+Burt 1199 1972 0
+Cass 3002 3129 0
+Douglas 62790 54950 86
+Sarpy 7993 7252 5
+Washington 2151 3006 1
+TOTAL 77135 70309 92
+
+@page 2-3
+@district 3
+@group
+@col Marilyn Fowler | Marilyn Fouller | Democratic
+@col Virginia Smith | Virginia Smith | Republican*
+@col Write-in | Scattering |
+Adams 2857 8062 1
+Antelope 652 2737 0
+Arthur 41 262 0
+Banner 23 414 0
+Blaine 68 354 0
+Boone 754 2427 0
+Box Butte 637 3178 0
+Boyd 374 1071 0
+Brown 260 1657 0
+Buffalo 2698 8429 0
+Chase 213 1557 0
+Cherry 264 2388 0
+Cheyenne 573 3047 0
+Clay 837 2709 0
+Custer 817 4015 0
+Dawes 536 2550 1
+Dawson 1055 5317 0
+Deuel 116 1034 0
+Dundy 210 1042 0
+Franklin 362 1594 0
+Frontier 194 1183 0
+Furnas 528 2164 0
+Garden 157 1120 0
+Garfield 229 796 0
+Gosper 139 710 0
+Grant 54 425 0
+Greeley 375 1050 0
+Hall 2796 10499 0
+Hamilton 667 2693 0
+Harlan 487 1631 0
+Hayes 50 636 0
+Hitchcock 253 1225 0
+Holt 1052 3558 0
+Hooker 35 325 0
+Howard 514 1911 0
+Kearney 648 2239 0
+Keith 424 2724 0
+Keya Paha 75 531 0
+Kimball 228 1761 0
+Lincoln 2486 8203 0
+Logan 37 364 0
+Loup 160 331 0
+McPherson 10 238 0
+Merrick 555 2411 0
+Morrill 274 1571 0
+Nance 484 1489 0
+Nuckolls 862 1928 0
+Perkins 141 1179 0
+Phelps 692 3248 0
+Platte 2101 7840 0
+Polk 570 2088 0
+Red Willow 707 3004 0
+Rock 213 717 0
+Scotts Bluff 1564 7367 3
+Sheridan 281 2175 0
+Sherman 649 1330 0
+Sioux 81 692 0
+Thomas 50 415 0
+Valley 631 1912 0
+Webster 459 1710 0
+Wheeler 112 360 0
+TOTAL 35371 141597 5

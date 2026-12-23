@@ -1,0 +1,122 @@
+# U.S. House, 1966-11-08: transcribed from the page images of pdfs/1966_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# Some rows are printed one or more lines below their county name from Sherman on; assigned by order.
+@election 1966-11-08
+@office Representative in Congress
+
+@page 5
+@district 1
+@group
+@col Robert V. Denney | Robert V. Denney | Republican
+@col Clair A. Callan | Clair A. Callan | Democratic
+@col Write-in | Scattering |
+Burt 1957 1330 0
+Butler 1561 2297 0
+Cedar 2078 2272 0
+Colfax 1879 1697 0
+Cuming 2380 1707 0
+Dakota 1964 1669 0
+Dixon 1602 1188 0
+Dodge 6324 4353 0
+Fillmore 1988 1724 0
+Gage 3476 4919 0
+Jefferson 2079 2584 0
+Johnson 1368 1407 0
+Knox 2677 1962 0
+Lancaster 24610 27799 6
+Madison 5173 3175 0
+Nemaha 2046 1366 0
+Otoe 3312 2138 0
+Pawnee 1043 1080 0
+Pierce 1845 1199 0
+Platte 4141 4071 0
+Polk 1571 1184 0
+Richardson 2550 2408 0
+Saline 1817 3392 0
+Saunders 2930 3201 0
+Seward 2270 2515 0
+Stanton 1133 758 0
+Thayer 2013 1872 0
+Thurston 855 1135 0
+Wayne 1960 1095 0
+York 3026 1876 0
+TOTAL 93628 89373 6
+
+@page 5
+@district 2
+@group
+@col Glenn Cunningham | Glenn Cunningham | Republican
+@col Richard Fellman | Richard Fellman | Democratic
+@col Write-in | Scattering |
+Cass 3586 1855 0
+Douglas 71492 40548 11
+Sarpy 5103 2768 0
+Washington 2901 1064 0
+TOTAL 83082 46235 11
+
+@page 5
+@district 3
+@group
+@col Dave Martin | Dave Martin | Republican
+@col John Homan | John Homan | Democratic
+@col Write-in | Scattering |
+Adams 6680 3144 4
+Antelope 2771 874 0
+Arthur 271 43 0
+Banner 362 93 0
+Blaine 397 75 0
+Boone 1884 963 0
+Box Butte 2398 867 0
+Boyd 1281 429 0
+Brown 1372 340 0
+Buffalo 5974 2586 0
+Chase 1235 426 0
+Cherry 2377 565 0
+Cheyenne 2918 1081 0
+Clay 2801 780 0
+Custer 4380 1401 0
+Dawes 2349 665 0
+Dawson 4686 1345 2
+Deuel 922 254 0
+Dundy 1052 265 0
+Franklin 1563 594 0
+Frontier 1174 315 0
+Furnas 2285 715 0
+Garden 1138 237 0
+Garfield 838 146 0
+Gosper 644 205 0
+Grant 379 76 0
+Greeley 863 742 0
+Hall 8350 3665 0
+Hamilton 2453 812 0
+Harlan 1133 667 0
+Hayes 537 180 0
+Hitchcock 1070 397 0
+Holt 3891 1170 0
+Hooker 337 53 0
+Howard 1363 820 0
+Kearney 1708 838 0
+Keith 2141 771 0
+Keya Paha 581 131 0
+Kimball 1545 494 0
+Lincoln 5427 2810 0
+Logan 307 71 0
+Loup 385 64 0
+McPherson 251 35 0
+Merrick 2045 729 1
+Morrill 1657 539 0
+Nance 1403 645 0
+Nuckolls 1930 1114 0
+Perkins 1259 400 0
+Phelps 2697 787 0
+Red Willow 2721 1053 0
+Rock 818 154 0
+Scotts Bluff 6789 3007 0
+Sheridan 2186 503 0
+Sherman 1116 690 0
+Sioux 634 128 0
+Thomas 354 74 0
+Valley 1816 701 0
+Webster 1617 685 0
+Wheeler 378 107 0
+TOTAL 115893 43520 7

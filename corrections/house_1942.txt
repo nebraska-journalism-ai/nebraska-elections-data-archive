@@ -1,0 +1,127 @@
+# U.S. House, 1942-11-03: transcribed from the page images of pdfs/1942_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1942-11-03
+@office Congressman
+
+@page 4
+@district 1
+@group
+@col Carl T. Curtis | Carl T. Curtis | Republican
+@col Ralph G. Brooks | Ralph G. Brooks | Democratic
+@col Claude C. Earley | Claude C. Earley | Independent
+Adams 4183 1396 153
+Chase 1188 263 56
+Clay 2538 818 115
+Dundy 1177 311 37
+Fillmore 2623 1234 88
+Franklin 1674 679 66
+Frontier 1602 397 51
+Furnas 2410 852 84
+Gage 4168 3145 175
+Gosper 732 245 28
+Harlan 1834 561 69
+Hayes 724 150 27
+Hitchcock 1368 417 51
+Jefferson 3072 1172 122
+Johnson 1950 920 95
+Kearney 1452 721 60
+Lancaster 15362 8038 1239
+Nemaha 2436 1170 117
+Nuckolls 2107 909 121
+Pawnee 1934 842 83
+Phelps 2104 687 96
+Red Willow 2265 814 97
+Richardson 3072 2141 209
+Saline 3091 2012 146
+Thayer 2520 972 98
+Webster 2065 556 51
+TOTAL 69651 31422 3534
+
+@page 4
+@district 2
+@group
+@col Howard Buffett | Howard Buffett | Republican
+@col Charles F. McLaughlin | Charles F. McLaughlin | Democratic
+Cass 3061 2146
+Douglas 30757 28848
+Otoe 3599 1702
+Sarpy 1404 1392
+Washington 1825 1655
+TOTAL 40646 35743
+
+@page 4
+@district 3
+@group
+@col Karl Stefan | Karl Stefan | Republican
+@col George Hally | George Hally | Democratic
+@col Paul Burke | Paul Burke | Independent
+Antelope 2738 1123 94
+Boone 2564 1011 151
+Burt 1997 982 126
+Butler 2417 1327 223
+Cedar 3124 1374 173
+Colfax 1709 1685 87
+Cuming 2743 1033 140
+Dakota 1791 768 143
+Dixon 1827 739 155
+Dodge 5065 1935 264
+Hamilton 2265 1126 0
+Knox 2857 1306 168
+Madison 4407 2529 138
+Merrick 1959 580 91
+Nance 1588 532 95
+Pierce 2222 870 76
+Platte 3462 2398 164
+Polk 2003 838 138
+Saunders 4134 1529 343
+Seward 2887 917 394
+Stanton 1292 612 57
+Thurston 1444 947 109
+Wayne 2142 580 97
+York 3176 967 306
+TOTAL 61813 27208 3732
+
+@page 4
+@district 4
+@group
+@col A. L. Miller | A. L. Miller | Republican
+@col Tom Lanigan | Tom Lanigan | Democratic
+Arthur 242 79
+Banner 370 68
+Blaine 399 187
+Box Butte 1898 733
+Boyd 1111 677
+Brown 1047 414
+Buffalo 3919 1929
+Cherry 1745 846
+Cheyenne 1827 742
+Custer 4459 1985
+Dawes 2034 771
+Dawson 3157 1373
+Deuel 918 266
+Garden 1039 325
+Garfield 655 316
+Grant 289 109
+Greeley 757 1199
+Hall 4135 2554
+Holt 3155 1566
+Hooker 233 86
+Howard 1212 1299
+Keith 1362 761
+Keya Paha 689 254
+Kimball 1139 378
+Lincoln 3746 2250
+Logan 391 149
+Loup 462 113
+McPherson 257 137
+Morrill 1427 548
+Perkins 1025 486
+Rock 823 309
+Scotts Bluff 4053 1197
+Sheridan 2054 684
+Sherman 947 1040
+Sioux 683 227
+Thomas 330 124
+Valley 1590 977
+Wheeler 335 248
+TOTAL 55914 27406

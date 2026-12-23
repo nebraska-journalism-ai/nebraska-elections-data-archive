@@ -1,0 +1,147 @@
+# U.S. House, 1916-11-07: transcribed from the page images of pdfs/1916_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints Scattering totals with no county figures, left out here and in the CSV: District 1 1, District 2 33, District 4 1, District 5 1.
+@election 1916-11-07
+@office Congressman
+
+@page 10
+@district 1
+@group
+@col John A. Maguire | John A. Maguire, D. & P. I. | Democratic
+@col C. F. Reavis | C. F. Reavis, Rep. & Prog. | Republican
+@col Glen H. Abel | Glen H. Abel, Soc. | Socialist
+Cass 2385 2305 126
+Johnson 971 1461 17
+Lancaster 6904 9181 368
+Nemaha 1371 1633 41
+Otoe 2188 2193 59
+Pawnee 997 1498 29
+Richardson 2078 2750 53
+TOTAL 16894 21021 693
+
+@page 10
+@district 2
+@group
+@col Charles O. Lobeck | Charles O. Lobeck, D. & P. I. | Democratic
+@col Benjamin S. Baker | Benjamin S. Baker, Rep. | Republican
+@col G. C. Porter | G. C. Porter, Soc. | Socialist
+Douglas 22760 15419 2789
+Sarpy 1350 908 38
+Washington 1507 1251 95
+TOTAL 25617 17578 2922
+
+@page 10
+@district 3
+@group
+@col Dan V. Stephens | Dan. V. Stephens, D. & P. I. | Democratic
+@col Wm. P. Warner | Wm. P. Warner, Rep. & Prog. | Republican
+@col J. M. Woodcock | J. M. Woodcock, Soc. | Socialist
+Antelope 1790 1578 41
+Boone 1890 1250 38
+Burt 1394 1540 29
+Cedar 1618 1911 32
+Colfax 1666 850 55
+Cuming 1388 1462 88
+Dakota 831 851 35
+Dixon 1215 1310 26
+Dodge 2813 2252 131
+Knox 2273 2040 60
+Madison 2225 2357 0
+Merrick 1389 1206 43
+Nance 1104 954 21
+Pierce 1131 1148 28
+Platte 2171 1992 41
+Stanton 928 745 22
+Thurston 1218 899 34
+Wayne 1011 1196 24
+TOTAL 28055 25541 748
+
+@page 11
+@district 4
+@group
+@col William L. Stark | William L. Stark, D. & P. I. | Democratic
+@col Charles H. Sloan | Charles H. Sloan, Rep. & Prog. | Republican
+@col John Ittner | John Ittner, Soc. | Socialist
+Butler 1740 1649 35
+Fillmore 1303 2263 24
+Gage 2554 3807 82
+Hamilton 1629 1577 34
+Jefferson 1621 1942 166
+Polk 1315 1339 51
+Saline 1810 2417 29
+Saunders 2175 2555 78
+Seward 1467 2116 28
+Thayer 1378 1992 75
+York 1806 2397 78
+TOTAL 18798 24054 680
+
+@page 11
+@district 5
+@group
+@col Ashton C. Shallenberger | Ashton C. Shallenberger, D. & P. I. & Prog. | Democratic
+@col Silas R. Barton | Silas R. Barton, Rep. | Republican
+@col W. C. Elliott | W. C. Elliott, Soc. | Socialist
+Adams 2676 1996 108
+Chase 608 343 37
+Clay 1963 1706 77
+Dundy 526 425 44
+Franklin 1375 1078 28
+Frontier 1001 921 48
+Furnas 1541 1291 43
+Gosper 645 410 14
+Hall 2317 2889 152
+Harlan 1326 797 67
+Hayes 335 284 33
+Hitchcock 666 501 25
+Kearney 1393 853 36
+Nuckolls 1717 1398 64
+Perkins 344 267 42
+Phelps 1389 962 60
+Red Willow 1374 1006 130
+Webster 1490 1166 54
+TOTAL 22686 18293 1062
+
+@page 11
+@district 6
+@group
+@col Ed. B. McDermott | Ed. B. McDermott, D. & P. I. | Democratic
+@col Moses P. Kinkaid | Moses P. Kinkaid, Rep. & Prog. | Republican
+@col John Canright | John Canright, Soc. | Socialist
+@col Lucien Stebbins | Lucien Stebbins by Petition | By Petition
+Arthur 123 272 0 0
+Banner 54 254 15 2
+Blaine 152 280 12 2
+Box Butte 590 860 39 24
+Boyd 585 1062 46 4
+Brown 514 895 45 4
+Buffalo 2073 2969 151 56
+Cherry 960 1855 119 10
+Cheyenne 548 752 45 13
+Custer 2293 3125 241 49
+Dawes 559 1257 42 5
+Dawson 1260 2059 72 121
+Deuel 198 321 21 3
+Garden 342 559 32 4
+Garfield 213 518 62 4
+Grant 140 253 27 1
+Greeley 1027 884 68 6
+Holt 1503 2334 67 11
+Hooker 119 203 4 3
+Howard 1404 1001 78 12
+Keith 326 602 44 8
+Keya Paha 268 477 47 3
+Kimball 180 448 21 9
+Lincoln 1385 2044 211 61
+Logan 152 309 26 2
+Loup 143 253 28 0
+McPherson 87 213 15 1
+Morrill 504 879 42 6
+Rock 255 570 53 3
+Scotts Bluff 944 1749 164 14
+Sheridan 650 1052 85 7
+Sherman 960 885 89 7
+Sioux 455 619 28 6
+Thomas 127 297 16 3
+Valley 1026 1188 70 7
+Wheeler 198 261 46 3
+TOTAL 22317 33559 2171 474

@@ -1,0 +1,122 @@
+# U.S. House, 1992-11-03: transcribed from the page images of pdfs/1992_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1992-11-03
+@office Representative in Congress
+
+@page 8
+@district 1
+@group
+@col Gerry Finnegan | Gerry Finnegan | Democratic
+@col Doug Bereuter | Doug Bereuter | Republican*
+@col Write-in | Write in |
+Burt 1239 2428 0
+Butler 1497 2503 0
+Cass 2316 4165 8
+Cedar 1358 3030 0
+Colfax 1288 2645 0
+Cuming 1067 3465 5
+Dakota 2136 4046 0
+Dixon 895 2078 0
+Dodge 5328 10520 16
+Gage 4535 5267 0
+Johnson 949 1247 1
+Lancaster 47361 54101 0
+Madison 4266 9137 15
+Nemaha 1230 2438 2
+Otoe 2191 3649 4
+Pawnee 770 1002 0
+Richardson 1735 2830 2
+Saline 2940 2722 0
+Saunders 3206 5630 12
+Seward 2635 4121 6
+Stanton 761 1723 0
+Thurston 749 1380 2
+Washington 2275 5468 0
+Wayne 1086 2789 0
+York 2496 4329 13
+TOTAL 96309 142713 86
+
+@page 8
+@district 2
+@group
+@col Peter Hoagland | Peter Hoagland | Democratic*
+@col Ronald L. Staskiewicz | Ronald L Staskiewicz | Republican
+@col Write-in | Write in |
+Cass 1634 1369 32
+Douglas 99309 92082 0
+Sarpy 18569 20377 0
+TOTAL 119512 113828 32
+
+@page 9
+@district 3
+@group
+@col Lowell Fisher | Lowell Fisher | Democratic
+@col Bill Barrett | Bill Barrett | Republican*
+@col Write-in | Write in |
+Adams 3512 9317 18
+Antelope 1303 2331 0
+Arthur 34 224 0
+Banner 101 372 0
+Blaine 66 378 0
+Boone 868 2174 0
+Box Butte 2321 3262 0
+Boyd 900 649 0
+Brown 355 1437 0
+Buffalo 3961 13165 0
+Chase 465 1543 0
+Cherry 598 2295 0
+Cheyenne 988 3158 0
+Clay 944 2543 1
+Custer 1313 4443 0
+Dawes 1003 2839 1
+Dawson 1818 6934 0
+Deuel 236 818 1
+Dundy 289 850 0
+Fillmore 997 2311 0
+Franklin 560 1342 0
+Frontier 289 1248 0
+Furnas 647 2039 0
+Garden 254 979 0
+Garfield 247 809 0
+Gosper 218 825 0
+Grant 78 357 0
+Greeley 436 929 0
+Hall 6444 13776 0
+Hamilton 1168 3270 0
+Harlan 672 1362 0
+Hayes 112 494 0
+Hitchcock 409 1203 0
+Holt 2029 3526 0
+Hooker 60 395 0
+Howard 1151 1636 0
+Jefferson 1556 2767 0
+Kearney 829 2360 0
+Keith 832 2974 0
+Keya Paha 142 456 0
+Kimball 341 1401 0
+Knox 2156 1968 0
+Lincoln 4883 10516 10
+Logan 73 374 0
+Loup 84 296 0
+McPherson 60 263 0
+Merrick 981 2742 0
+Morrill 599 1841 0
+Nance 619 1235 0
+Nuckolls 1082 1790 0
+Perkins 351 1252 0
+Phelps 1074 3753 0
+Pierce 1376 2007 0
+Platte 3630 9554 3
+Polk 751 2032 4
+Red Willow 1286 3927 3
+Rock 160 794 0
+Scotts Bluff 3754 10875 0
+Sheridan 513 2383 0
+Sherman 623 1224 0
+Sioux 143 634 0
+Thayer 1012 2276 0
+Thomas 72 388 0
+Valley 775 1757 0
+Webster 718 1474 0
+Wheeler 136 311 0
+TOTAL 67457 170857 41

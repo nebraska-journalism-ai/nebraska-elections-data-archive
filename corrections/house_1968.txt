@@ -1,0 +1,122 @@
+# U.S. House, 1968-11-05: transcribed from the page images of pdfs/1968_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1968-11-05
+@office Representative in Congress
+
+@page 3
+@district 1
+@group
+@col Robert V. Denney | Robert V. Denney | Republican
+@col Clair A. Callan | Clair A. Callan | Democratic
+@col Harry Bruce Hamilton | Harry Bruce Hamilton (First Dist. New Party) | New Party
+@col Write-in | Scattering |
+Butler 1475 1854 53 0
+Cedar 2654 1810 48 0
+Colfax 2087 1256 54 0
+Cuming 3003 1316 42 0
+Dakota 2419 1627 65 0
+Dixon 1927 1140 24 0
+Dodge 7945 4107 204 0
+Fillmore 1925 1733 36 0
+Gage 3872 5612 221 0
+Jefferson 2363 2233 44 0
+Johnson 1331 1097 38 0
+Knox 2913 1557 58 0
+Lancaster 27184 28799 2611 17
+Madison 6778 3001 130 0
+Nemaha 2132 1343 86 0
+Otoe 3661 1903 101 0
+Pawnee 1019 932 39 0
+Pierce 2255 937 36 0
+Richardson 3023 2000 97 0
+Saline 1809 3294 93 0
+Saunders 3027 2641 123 0
+Seward 2467 2199 118 0
+Stanton 1351 580 23 0
+Thayer 2005 1506 29 0
+Thurston 1146 1106 22 0
+Wayne 2421 1058 40 0
+York 3505 1733 99 0
+TOTAL 97697 78374 4534 17
+
+@page 3
+@district 2
+@group
+@col Glenn Cunningham | Glenn Cunningham | Republican
+@col Maxine Morrison | Mrs. Frank B. Morrison | Democratic
+@col Write-in | Scattering |
+Burt 2185 1602 0
+Cass 3120 2275 0
+Douglas 73303 60461 40
+Sarpy 6327 4954 0
+Washington 2748 1962 0
+TOTAL 87683 71254 40
+
+@page 3
+@district 3
+@group
+@col Dave Martin | Dave Martin | Republican
+@col J. B. Dean | J. B. Dean | Democratic
+@col Write-in | Scattering |
+Adams 6972 4016 1
+Antelope 2971 927 0
+Arthur 227 43 0
+Banner 313 157 0
+Blaine 352 68 0
+Boone 2434 815 0
+Box Butte 2812 1151 0
+Boyd 1352 411 0
+Brown 1274 505 0
+Buffalo 6408 3661 4
+Chase 1219 435 0
+Cherry 2230 644 0
+Cheyenne 2728 1184 0
+Clay 2292 1012 0
+Custer 4269 1671 0
+Dawes 2568 931 0
+Dawson 4317 2788 0
+Deuel 999 285 0
+Dundy 1018 311 0
+Franklin 1420 604 0
+Frontier 1062 581 0
+Furnas 2173 770 0
+Garden 1101 265 0
+Garfield 819 172 0
+Gosper 613 322 0
+Grant 328 82 0
+Greeley 946 729 0
+Hall 8045 5287 0
+Hamilton 2518 1033 0
+Harlan 1404 671 0
+Hayes 451 226 0
+Hitchcock 1125 518 0
+Holt 3475 1362 0
+Hooker 343 38 0
+Howard 1231 956 0
+Kearney 1778 980 0
+Keith 2040 881 0
+Keya Paha 536 127 0
+Kimball 1487 540 0
+Lincoln 5925 4122 0
+Logan 361 153 0
+Loup 329 89 0
+McPherson 230 68 0
+Merrick 2051 943 1
+Morrill 1652 569 0
+Nance 1373 682 0
+Nuckolls 1905 1193 0
+Perkins 1059 529 0
+Phelps 2785 1052 0
+Platte 5818 2993 0
+Polk 1848 696 0
+Red Willow 3064 1365 0
+Rock 798 177 0
+Scotts Bluff 7054 3296 0
+Sheridan 2327 542 0
+Sherman 1071 866 0
+Sioux 594 190 0
+Thomas 341 97 0
+Valley 1811 829 0
+Webster 1427 995 0
+Wheeler 365 123 0
+TOTAL 123838 58728 6

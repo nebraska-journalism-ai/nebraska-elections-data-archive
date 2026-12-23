@@ -1,0 +1,122 @@
+# U.S. House, 1976-11-02: transcribed from the page images of pdfs/1976_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1976-11-02
+@office For Representative In Congress
+
+@page 4
+@district 1
+@group
+@col Pauline F. Anderson | Pauline F. Anderson | Democratic
+@col Charles Thone | Charles Thone | Republican*
+@col Write-in | Scattering |
+Butler 1174 2726 0
+Cedar 763 3910 0
+Colfax 1092 2999 0
+Cuming 837 3843 0
+Dakota 1662 3326 0
+Dixon 698 2625 0
+Dodge 3768 10440 0
+Fillmore 891 2778 1
+Gage 2625 7123 0
+Jefferson 1250 3567 0
+Johnson 698 1787 1
+Knox 1056 3577 0
+Lancaster 19884 46901 0
+Madison 2454 9017 3
+Nemaha 928 2610 0
+Otoe 1882 4407 1
+Pawnee 454 1411 0
+Pierce 504 2734 0
+Richardson 1700 3764 2
+Saline 1849 3705 0
+Saunders 2343 5085 2
+Seward 1496 4264 0
+Stanton 446 1835 0
+Thayer 746 2631 0
+Thurston 708 1629 0
+Wayne 715 2951 0
+York 1076 4913 1
+TOTAL 53699 146558 11
+
+@page 4
+@district 2
+@group
+@col John J. Cavanaugh | John J. Cavanaugh | Democratic*
+@col Lee Terry | Lee Terry | Republican
+@col Write-in | Scattering |
+Burt 1415 2594 1
+Cass 3088 4041 0
+Douglas 89208 68503 114
+Sarpy 9908 9780 10
+Washington 2677 3434 2
+TOTAL 106296 88352 127
+
+@page 4
+@district 3
+@group
+@col James Thomas Hansen | James Thomas Hansen | Democratic
+@col Virginia Smith | Virginia Smith | Republican*
+@col William W. Steen | William W. Steen |
+@col Write-in | Scattering |
+Adams 4117 8565 226 2
+Antelope 812 3040 75 0
+Arthur 33 227 5 0
+Banner 107 408 4 0
+Blaine 40 365 21 0
+Boone 859 2478 55 0
+Box Butte 1065 3436 76 0
+Boyd 443 1236 56 0
+Brown 310 1519 33 0
+Buffalo 3594 8740 323 3
+Chase 309 1603 26 0
+Cherry 528 2552 59 0
+Cheyenne 982 2903 74 0
+Clay 995 2591 88 0
+Custer 1022 4552 634 0
+Dawes 794 2945 126 0
+Dawson 1597 5964 146 0
+Deuel 170 1039 8 0
+Dundy 183 1014 18 0
+Franklin 507 1628 35 0
+Frontier 271 1367 24 0
+Furnas 641 2328 53 0
+Garden 270 1132 33 0
+Garfield 212 771 113 0
+Gosper 161 816 14 0
+Grant 44 389 7 0
+Greeley 603 1015 42 0
+Hall 4879 11451 404 0
+Hamilton 1058 3012 80 0
+Harlan 564 1620 42 0
+Hayes 82 599 11 0
+Hitchcock 317 1383 30 0
+Holt 1102 4055 159 0
+Hooker 52 365 9 0
+Howard 958 1718 78 0
+Kearney 869 2187 82 0
+Keith 756 2909 65 0
+Keya Paha 99 544 12 0
+Kimball 483 1509 27 0
+Lincoln 3403 9359 181 0
+Logan 58 428 8 0
+Loup 90 295 73 0
+McPherson 35 286 4 0
+Merrick 998 2580 84 0
+Morrill 594 1766 28 0
+Nance 646 1342 44 0
+Nuckolls 1051 2104 39 0
+Perkins 229 1412 19 0
+Phelps 934 3444 76 1
+Platte 2764 8080 218 2
+Polk 813 2146 48 0
+Red Willow 871 3798 76 0
+Rock 200 745 42 0
+Scotts Bluff 3736 8128 257 0
+Sheridan 433 2439 57 0
+Sherman 626 1339 85 0
+Sioux 173 711 13 0
+Thomas 51 424 14 0
+Valley 712 1823 235 0
+Webster 612 1796 30 0
+Wheeler 95 320 21 0
+TOTAL 51012 150720 5025 8

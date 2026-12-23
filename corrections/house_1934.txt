@@ -1,0 +1,138 @@
+# U.S. House, 1934-11-06: transcribed from the page images of pdfs/1934_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints Scattering totals with no county figures, left out here and in the CSV: District 3 1.
+@election 1934-11-06
+@office Congressman
+
+@page 4
+@district 1
+@group
+@col Henry C. Luckey | Henry C. Luckey | Democratic
+@col Marcus L. Poteet | Marcus L. Poteet | Republican
+@col Wilber E. Sanford | Wilber E. Sanford | By Petition
+Butler 3871 1985 142
+Cass 4563 2910 235
+Gage 5996 4323 329
+Johnson 2144 1942 123
+Lancaster 17174 17030 2466
+Nemaha 3021 2247 125
+Otoe 3746 3688 181
+Pawnee 2047 1917 160
+Richardson 4555 3236 258
+Saunders 5145 3180 437
+Seward 3635 2600 206
+TOTAL 55897 45058 4662
+
+@page 4
+@district 2
+@group
+@col Charles F. McLaughlin | Charles F. McLaughlin | Democratic
+@col Herbert Rhoades | Herbert Rhoades | Republican
+@col Ed S. Burdick | Ed S. Burdick | By Petition
+@col Hugh W. Thomas | Hugh W. Thomas | By Petition
+Douglas 41574 33034 1806 850
+Sarpy 2597 1465 58 38
+Washington 2619 2244 65 49
+TOTAL 46790 36743 1929 937
+
+@page 4
+@district 3
+@group
+@col Edgar Howard | Edgar Howard | Democratic
+@col Karl Stefan | Karl Stefan | Republican
+Antelope 2327 4565
+Boone 2703 3709
+Boyd 1264 1625
+Burt 2690 2639
+Cedar 3306 3661
+Colfax 1851 3157
+Cuming 2028 4012
+Dakota 2092 2030
+Dixon 1844 2971
+Dodge 5294 5570
+Greeley 1891 1640
+Holt 3263 4063
+Knox 2861 4717
+Madison 4508 6896
+Merrick 1862 2731
+Nance 1579 2310
+Pierce 1609 3117
+Platte 4014 5191
+Stanton 1266 2171
+Thurston 1950 2033
+Wayne 1554 3011
+Wheeler 505 555
+TOTAL 52261 72374
+
+@page 4
+@district 4
+@group
+@col C. G. Binderup | C. G. Binderup | Democratic
+@col James W. Hammond | James W. Hammond | Republican
+Adams 5695 3616
+Chase 1333 802
+Clay 3185 2650
+Dundy 1080 950
+Fillmore 3361 2522
+Franklin 2589 1722
+Frontier 1790 1538
+Furnas 2815 2321
+Gosper 1052 643
+Hall 5969 3405
+Hamilton 2896 2300
+Harlan 2126 1656
+Hayes 748 542
+Hitchcock 1636 1185
+Jefferson 4145 2610
+Kearney 2178 1562
+Nuckolls 2957 1964
+Perkins 1415 771
+Phelps 1731 2763
+Polk 2651 1797
+Red Willow 2997 1847
+Saline 4925 2517
+Thayer 3617 2119
+Webster 2485 1856
+York 3899 3699
+TOTAL 69275 49357
+
+@page 4
+@district 5
+@group
+@col Harry B. Coffee | Harry B. Coffee | Democratic
+@col Albert N. Mathers | Albert N. Mathers | Republican
+@col Herold B. Applegate | Herold B. Applegate | By Petition
+@col Burt Sell | Burt Sell | By Petition
+Arthur 237 337 14 6
+Banner 382 311 6 3
+Blaine 405 367 11 6
+Box Butte 2399 1753 32 60
+Brown 1408 1231 20 13
+Buffalo 5261 4424 73 69
+Cherry 2478 1667 31 14
+Cheyenne 2475 1499 67 39
+Custer 4861 6138 55 129
+Dawes 2730 1880 15 15
+Dawson 3319 3422 65 42
+Deuel 1012 659 14 37
+Garden 902 1032 22 13
+Garfield 675 723 18 19
+Grant 450 222 2 5
+Hooker 338 204 8 1
+Howard 2803 1223 36 59
+Keith 1588 1140 147 8
+Keya Paha 585 714 11 4
+Kimball 1290 737 19 3
+Lincoln 4888 3994 192 46
+Logan 524 406 0 0
+Loup 257 487 13 10
+McPherson 271 355 8 4
+Morrill 1662 1750 27 14
+Rock 739 812 5 4
+Scotts Bluff 3814 5331 41 14
+Sheridan 2562 1929 19 62
+Sherman 2180 1401 23 264
+Sioux 1032 704 24 5
+Thomas 391 287 5 5
+Valley 1791 2022 21 146
+TOTAL 55709 49161 1044 1119

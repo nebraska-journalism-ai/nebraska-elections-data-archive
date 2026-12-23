@@ -2,14 +2,14 @@
 
 Read this before using the dataset. It records the schema, what is and is not covered, every judgment call
 and every known limitation. **All 28 regular elections from 2000 to 2026, and the 2022 special election, are included, but only for statewide,
-federal and legislative offices. Before 2000, only the general-election votes for President (1916-1996), Governor (1916-1998) and U.S. Senate (1916-1996) are included.** The coverage section says exactly which, and why.
+federal and legislative offices. Before 2000, only the general-election votes for President (1916-1996), Governor (1916-1998), U.S. Senate (1916-1996) and U.S. House (1916-1998) are included.** The coverage section says exactly which, and why.
 
 ## What the dataset is
 
 County-level results for each race, from the "Federal Offices" and "State Offices" sections of the Secretary
 of State canvass books (archived in `pdfs/`). The books print each race as a wide table with candidates as
-column headings; this file has one row per election × race × jurisdiction × candidate. 102,307 rows,
-1,452 races.
+column headings; this file has one row per election × race × jurisdiction × candidate. 114,242 rows,
+1,624 races.
 
 | column | meaning |
 |---|---|
@@ -20,7 +20,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `office_as_printed` | the title line the book used |
 | `district` | `District 3`, or empty for statewide offices. Words and leading zeros are normalized ("District Three", "District 03" → `District 3`). For `President`, a district value means the by-congressional-district tabulation |
 | `district_inferred` | `True` where the book prints no district label for a U.S. House race and I assigned the one congressional district whose counties (taken from the labelled House races in the same book) contain all of the race's counties. This affects the 2002 and 2004 primaries and some Democratic and Libertarian House primaries in 2018-2024. Treat these districts as inferred, not printed |
-| `term` | Before 2000, empty except in some U.S. Senate contests (see "U.S. Senate, 1916-1996"). `Two Year Term`, `Four Year Term`, `Six Year Term`, `Remainder of Term` (the 2022 special), or empty when the book doesn't say |
+| `term` | Before 2000, empty except in some U.S. Senate and U.S. House contests (see those sections). `Two Year Term`, `Four Year Term`, `Six Year Term`, `Remainder of Term` (the 2022 special), or empty when the book doesn't say |
 | `primary_ballot` | for primaries, the party whose nomination the race decides (`Republican`, `Democratic`, `Libertarian`, `Nonpartisan`); empty in general elections |
 | `voter_group` | `New residents` for President in 1968-1992 (see "President, 1916-1996"). Otherwise only in the 2000, 2002, 2004, 2008 and 2012 primaries, which print each partisan race once for registered party voters and again for nonpartisans who took that party's ballot (in 2000, 2002 and 2008 only U.S. Senate and U.S. House are printed this way; the state offices print one table per party ballot and have no `voter_group`): `Republican voters`, `Democratic voters`, `Libertarian voters`, `Green voters`, `Nebraska Party voters`, `Natural Law voters`, `Nonpartisan voters (Republican ballot)`, and so on. **These are separate tables of the same race; a candidate's full vote is the sum of the two groups** (the book prints no combined county table). Empty everywhere else |
 | `is_recount` | `True` for the separate recount table some books print (2022 primary Legislative District 18). Recounts are separate races in this file; don't add them to the original |
@@ -31,7 +31,7 @@ column headings; this file has one row per election × race × jurisdiction × c
 | `party` | the candidate's party as printed (`Republican`, `Democratic`, `Libertarian`, `By Petition`, ...); empty for nonpartisan offices (Legislature, Regents, State Board of Education) and write-ins. **In primaries, where the book prints no per-candidate party, it is set to the `primary_ballot`**. Filled in by me for some elections before 2000 |
 | `candidate_as_printed` | the heading text for that column, kept so you can re-derive the above |
 | `is_write_in` | `True` for "Write-In Scatterings" rows. These are the sum of all write-in votes, not a person |
-| `winner` | `True`/`False` only in the 2022, 2024 and 2026 generals, the 2026 primary, President in 1972-1992, Governor in 1974-1994 and U.S. Senate in 1972-1994, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"**. The 2022 general was empty in this file until December 2026, because that book draws its marks as shapes instead of typing them |
+| `winner` | `True`/`False` only in the 2022, 2024 and 2026 generals, the 2026 primary, President in 1972-1992, Governor in 1974-1994, U.S. Senate in 1972-1994 and U.S. House in 1972-1994, the books that mark winners (a check mark; in a primary it marks every candidate who advances). **Empty in every other election; empty means unknown, not "lost"**. The 2022 general was empty in this file until December 2026, because that book draws its marks as shapes instead of typing them |
 | `votes` | votes |
 | `ocr_derived` | `True` for a cell in a scanned book whose value was not the main OCR reading: it was repaired from another OCR reading or a high-resolution re-read of that one cell, or solved as the one unknown in a column whose Total is known. In every case the column then adds up to the printed Total. 17 cells in the 2006 general |
 | `total_derived` | `True` for 434 rows where the book prints no Total row (see below) |
@@ -57,9 +57,9 @@ under that election.
 
 Included (every check passes, apart from the source issues listed below):
 
-The primary and general election of every even year from 2000 to 2026: 28 elections. Also one special election, and from the older books only three offices:
-President in the 21 presidential general elections from 1916 to 1996, Governor in the 34 elections for that office from 1916 to 1998, and U.S. Senate in 32 contests
-at 28 general elections from 1916 to 1996.
+The primary and general election of every even year from 2000 to 2026: 28 elections. Also one special election, and from the older books only four offices:
+President in the 21 presidential general elections from 1916 to 1996, Governor in the 34 elections for that office from 1916 to 1998, U.S. Senate in 32 contests
+at 28 general elections from 1916 to 1996, and U.S. House in 172 contests at the 42 general elections from 1916 to 1998.
 
 ### The special election of June 28, 2022
 
@@ -78,7 +78,7 @@ on the Secretary of State's Previous Elections page, which was checked in Decemb
 
 ## President, 1916-1996
 
-The county vote for President in the 21 presidential general elections from 1916 to 1996. **President, Governor and U.S. Senate (next two sections) are the only offices converted
+The county vote for President in the 21 presidential general elections from 1916 to 1996. **President, Governor, U.S. Senate and U.S. House (next three sections) are the only offices converted
 from the books before 2000.** All 84 older books (every primary and general from 1916 to 1998) are in `pdfs/`, but their other
 races, their primaries and their other tables are not in any dataset yet.
 
@@ -290,6 +290,95 @@ Thurston 1,787, Valley 1,542 and Wheeler 320. Sioux may be 307 and Thurston 1,70
 * People named in a column of their own have a row with `is_write_in` `False`. The book marks E. D. O'Sullivan (1934) "Write In". It prints no label for Robert Simmons (1922, one vote),
   Philip C. Sorensen (1966, one vote), Tom Rehorn (1966, 830 votes) and Lenore Etchison (1976, 58 votes), so their `party` is empty; they were probably write-ins too.
 * Votes printed only as a statewide number are not in the data: 14 scattered votes in 1924, 1 in 1928, 7 in 1930, 44 and 24 in 1934 (full term and vacancy) and 261 in 1948.
+
+## U.S. House, 1916-1998
+
+The county vote for U.S. House in every district at the general elections from 1916 to 1998, typed by eye from enlarged page images into `corrections/house_<year>.txt`:
+172 contests, 170 of them regular and two in 1922 (Districts 1 and 6) to finish a term. `ocr_derived` is `False` for all of these rows.
+
+**Districts change.** Nebraska had six districts through 1930, five in 1932-1940, four in 1942-1960 and three from 1962. The lines also moved in 1968, 1982 and 1992, so "District 3" is not the same place in different years.
+The counties listed for a race are the district. In 1982-1998 Cass County is split between Districts 1 and 2 and has a row in each, holding only that part's votes. The tables do not say how many precincts are in each part, so `partial_county_precincts` is empty.
+
+**Terms.** The two 1922 contests to finish a term have `term` `To Fill Vacancy` and were held on the same day as the regular ones, so filter on `race_id` or `term`. In 1990 and 1994 `term` is `Two Year Term` (printed "2 YR", "2 YR TERM"). It is empty for the others.
+
+**Checks.**
+
+* In every year the districts together hold all 93 counties once, except Cass in 1982-1998.
+* Every column adds up to its printed total in 156 of the 172 contests. In the other 16, 19 columns do not (see "Source inconsistencies"). Those columns were read again at higher magnification.
+  In the ones from 1980, 1986 and 1988 the type is worn or smudged, so **a county figure there may be a misreading** (details below).
+* **There is no independent check by county.** I found no other source with county tables for these races.
+* District totals were compared with Wikipedia's articles, which probably rely on these same books or reports based on them. For the regular contests in the years where the articles give votes, 325 of 334 totals agree. The other nine:
+  1920 Thomas C. Grimes (2,790 in the book, 20,790 there) and 1922 John A. Smith (8,672, 3,672), where the articles have what the counties add up to; and 1922 James H. Hanley (25,251 in the book, 25,257 there), 1924 Jesse Gandy (5,467; 5,362), 1962 Ralph F. Beermann (85,559; 83,559),
+  1966 Clair A. Callan (89,373; 89,363), 1966 John Homan (43,520; 42,920), 1994 Gil Chapin (41,943; 41,983) and 1998 Jerry Hickman (27,278; 22,278). For those last seven, the counties add up to the book's total.
+  For 1932 and 1974-1988 the articles used give only percentages, and those agree. The two 1922 vacancy contests and a few people with very few votes are not in the articles.
+* A total cannot reveal two counties' rows being swapped, or two errors that cancel out. To look for those, each county's votes were compared with its votes for President or Governor in the same book. These gaps were
+  checked on the page and are as printed: Banner in 1930 (826 votes for House, 626 for Governor), Dodge in 1940 (6,904 for House, 11,423 for President), Saunders in 1944 (8,230, 10,814), Clay in 1966 (3,581, 3,035), Harlan in 1966 (1,800, 2,204),
+  Perkins in 1978 (1,320, 1,586), Madison in 1980 (10,012, 12,320), Thomas in 1980 (504, 402), and Dundy (249, 932), Thomas (402, 359) and Garfield (781, 720) in 1998. Treat those counties with care: the book may be wrong. In Dundy, Bill Barrett has only 162 votes.
+  Smaller gaps, and gaps in some small counties (Thomas in 1916, Logan in 1944, Deuel in 1946), were not looked at again.
+* In the years when the book prints a total vote for each county, the House votes are higher than that in 12 county rows: Boone, Keith and Nemaha in 1918; Banner in 1930; Nemaha in 1932; Boone in 1934; Polk in 1942; Buffalo, Custer and Deuel in 1958;
+  Burt in 1960; and Clay in 1966. The largest gaps are Custer in 1958 (6,139 votes, 4,826 printed) and Polk in 1942 (2,979, 2,229).
+
+**1988: smudged type.** 5, 6 and 8 are often hard to tell apart on these pages. I compared the digits by shape with clearer ones from the same printer on the presidential page of that book, a method that got 94 percent of the digits on that page right.
+
+| group | cells |
+|---|---|
+| changed because the shapes clearly fit another digit better | Corky Jones: Thurston 888. John D. Racek: Hitchcock 316, Thomas 84 |
+| weaker evidence from shape; chosen with help from the column total | Doug Bereuter: Wayne 2,840 |
+
+Districts 1 and 2 add up. In District 3, Virginia Smith's column is 173 votes under its total and Racek's is 50 over, so some cells are probably misread. In these cells the shapes favored another digit, but too weakly to change what I had read:
+
+| candidate | stored, and what the shapes favored |
+|---|---|
+| Smith | Blaine 378 (278), Frontier 1,259 (1,269), Scotts Bluff 10,698 (10,898), Thayer 2,583 (2,553), Thomas 321 (221), Valley 1,915 (1,916) |
+| Racek | Arthur 35 (26), Box Butte 1,433 (1,423), Dawes 686 (666), Frontier 225 (228), Garfield 145 (146), Gosper 275 (276), Kearney 683 (662), Keith 643 (642), Red Willow 813 (613) |
+
+Smith's vote in Custer County (4,642) could also be 4,842. That, or 10,898 in Scotts Bluff, would close most of the gap in Smith's column.
+
+**1986: worn type.** Scott E. Sidwell's column in District 3 is 312 votes under its total. The least certain cells are Antelope 987, Frontier 362, Garden 286, Hayes 205, Keith 307, Platte 3,316, Thayer 1,140 and Webster 968.
+Keith is the most doubtful: 807 would bring the county's House vote close to its vote for Governor, but the digit looks more like a 3. Comparing shapes, as for 1988, did not settle any of them.
+
+**Other doubtful cells.**
+
+* 1960 District 3: Ralph F. Beermann's vote in Burt County is crossed by pen lines and reads 3,647. The printed total and the county's total vote (5,028) both point to 2,647, but it is stored as it reads.
+* 1976 District 3: Virginia Smith's vote in Platte County reads 8,080. The first digit is broken. 8,060 would make the column add up, but the third digit looks like an 8.
+* 1980 District 3: the type is worn. Stan Ditus's vote in Hayes County (86) has a broken first digit; 20 more votes somewhere in the column are needed to reach the total.
+* 1974 District 2: Washington County is stored as printed, 2,701 for Daniel C. Lynch and 1,867 for John Y. McCollister. The two may be reversed.
+
+**Cells changed after the first reading.**
+
+| group | cells |
+|---|---|
+| read again on an enlarged image | 1916 Kinkaid: Kimball 448. 1918 Kinkaid: Banner 238. 1922 Simmons: Garfield 455. 1960 Whelan: Furnas 1,206. 1974 Smith: Keith 1,595 |
+| broken digit, settled with the column total | 1922 Havekost: Colfax 134. 1954 Harrison: Polk 1,838. 1958 Miller: Howard 1,116. 1972 Thone: Dodge 8,894. 1972 Fitzgerald: Platte 3,207 (the two from 1972 also fit those counties' votes for President) |
+
+**Rows out of line with their labels.** These were assigned by order:
+
+* 1922 District 2 prints its second row beside "Richardson" and leaves out Sarpy. It is stored as Sarpy; Richardson is in District 1.
+* In 1966, from Sherman down, District 3's figures are printed one line low, and District 2's figures for Washington are on Wayne's line.
+* In the lower half of the 1974 table the figures sit about one line above the county names.
+
+**Names and parties.**
+
+* `party` is not printed for 1920, 1944-1966, 1976, 1996 and 1998, except where the book says "By Petition". I filled it in from the party that nominated each candidate.
+* `party` is empty for candidates with no printed label whom no party is known to have nominated: Marie Weekes and Lucien Stebbins (1920), Andy Gump and H. B. Cummings (1922), three people in the 1922 District 6 vacancy contest, Paul Burke and Charles G. Binderup (1940),
+  W. E. Chili Brazda and Willis B. Furman (1944), William W. Steen (1976; Wikipedia says American Party) and George P. Remmenga (1998).
+* Some books give a candidate two parties ("D. & P. I.", "Rep. & Prog.", "Dem. and Prog.", "Dem. LaF. Ind.", "By petition and Union"); `party` has the first.
+* 1922 District 1: the book labels E. Luella Barton "Prog" and Abraham Lincoln Tidd "Pro.". The labels look reversed. Wikipedia has them the other way round, and the 1924 book calls Barton "Proh." and Tidd, running for another office, "Rep. and Prog.". They are stored as printed.
+* 1918 District 6: "Lincoln Steffins" is as printed. It is probably Lucien Stebbins, who ran in that district in 1916 and 1920.
+* Obvious misprints are corrected in `candidate` and kept in `candidate_as_printed`: Albert W. Jefferis (1918, printed "Jefferies"), C. F. Reavis (1920, "C. A. Reavis") and Marilyn Fowler (1978, handwritten, looks like "Fouller"). Victor J. McConigle (1940) is as printed; Wikipedia has McGonigle.
+* `candidate` is Virginia Smith where the 1974 book prints "Mrs. Haven Smith", Maxine Morrison where the 1968 book prints "Mrs. Frank B. Morrison" (name from the University of Minnesota's Smart Politics site), and Marie Weekes for "Mrs. Marie Weekes" (1920).
+* The Lee Terry of 1976 and the one of 1998-2014 are two people. Paul Burke in 1940-1946 and in 1988 may be too.
+* The 1936 book lists Roy M. Harrop (Union) in District 2 with no votes for any county or in the total. Harrop is not in the data.
+
+**Winner.** The books for 1972-1994 mark the winner with asterisks, so `winner` is filled in for those. It is empty for the others.
+
+**Write-ins.**
+
+* A "Scattering" or "Write in" column is a `Write-in` row (`is_write_in` `True`).
+* People named in a column of their own have a row with `is_write_in` `False`. The books mark Paul Burke (1988, 9 votes) and Jess Pritchett (1990, 1 vote) as write-ins. Several with very few votes in 1922 were probably write-ins too.
+* 1960 District 2 has 4,382 scattered votes, all in Douglas County, as printed.
+* Votes printed only as a district total are not in the data: scattered votes in 1916 (Districts 1, 2, 4 and 5: 1, 33, 1 and 1), 1924 (Districts 1 and 3: 4 and 1), 1926 (Districts 3, 5 and 6: 2, 1 and 1), 1934 (District 3: 1) and 1948 (District 1: 3),
+  and 1 for B. J. Minort in 1922 (District 6). The 1930 page also has "Scattering—Third District, 1", which may be for Congress.
 
 ## How it was built
 
@@ -589,6 +678,25 @@ There is no independent source for this election; OpenElections does not have it
 | 1976 general | U.S. Senate, Lenore Etchison | county rows sum to 53, printed Total is 58 |
 | 1988 general | U.S. Senate, Bob Kerrey | county rows sum to 378,698, printed Total is 378,717 (smudged type; some counties may be misread) |
 | 1988 general | U.S. Senate, Ernie Chambers | county rows sum to 10,381, printed Total is 10,372 (smudged type; some counties may be misread) |
+| 1920 general | U.S. House District 6, Thomas C. Grimes | county rows sum to 20,790, printed Total is 2,790 (the printed total lost a digit) |
+| 1922 general | U.S. House District 2, Roy M. Harrop | county rows sum to 3,078, printed Total is 3,048 |
+| 1922 general | U.S. House District 4, M. O. McLaughlin | county rows sum to 29,942, printed Total is 29,743 |
+| 1922 general | U.S. House District 6, John A. Smith | county rows sum to 3,672, printed Total is 8,672 (the printed total is probably wrong) |
+| 1922 general | U.S. House District 6, to fill vacancy, A. R. Humphrey | county rows sum to 40,116, printed Total is 40,079 |
+| 1922 general | U.S. House District 6, to fill vacancy, Will M. Maupin | county rows sum to 32,326, printed Total is 32,348 |
+| 1922 general | U.S. House District 6, to fill vacancy, B. J. Minort | county rows sum to 6,920, printed Total is 6,916 |
+| 1924 general | U.S. House District 5, Ashton C. Shallenberger | county rows sum to 34,766, printed Total is 37,766 |
+| 1940 general | U.S. House District 4, R. O. Canady | county rows sum to 29,291, printed Total is 29,311 |
+| 1942 general | U.S. House District 3, George Hally | county rows sum to 27,708, printed Total is 27,208 |
+| 1944 general | U.S. House District 4, Tom Lanigan | county rows sum to 34,484, printed Total is 34,394 |
+| 1952 general | U.S. House District 3, R. D. Harrison | county rows sum to 89,879, printed Total is 89,379 |
+| 1960 general | U.S. House District 1, Phil Weaver | county rows sum to 89,276, printed Total is 89,376 |
+| 1960 general | U.S. House District 3, Ralph F. Beermann | county rows sum to 68,129, printed Total is 67,129 (Burt County is probably 1,000 too high) |
+| 1976 general | U.S. House District 3, Virginia Smith | county rows sum to 150,740, printed Total is 150,720 (Platte County could be 8,060, not 8,080) |
+| 1980 general | U.S. House District 3, Stan Ditus | county rows sum to 34,947, printed Total is 34,967 (worn type; a county may be misread) |
+| 1986 general | U.S. House District 3, Scott E. Sidwell | county rows sum to 58,870, printed Total is 59,182 (worn type; some counties may be misread) |
+| 1988 general | U.S. House District 3, Virginia Smith | county rows sum to 170,129, printed Total is 170,302 (smudged type; some counties may be misread) |
+| 1988 general | U.S. House District 3, John D. Racek | county rows sum to 45,233, printed Total is 45,183 (smudged type; some counties may be misread) |
 | 1976 general | President, Jimmy Carter | county rows sum to 233,293, printed Total is 233,287; a handwritten note on the page corrects it to 233,293 |
 | 2016 general | President, District 1, Jill Stein & Ajamu Baraka | county rows sum to 3,375, printed Total is 3,374 |
 | 2016 primary | President, Libertarian, John McAfee | county rows sum to 124, printed Total is 123 |
