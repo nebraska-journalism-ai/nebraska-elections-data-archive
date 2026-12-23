@@ -1,0 +1,103 @@
+# U.S. Senate, 1948-11-02: transcribed from the page images of pdfs/1948_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints a Scattering total of 261, with no county figures. Left out here and in the CSV.
+@election 1948-11-02
+@office United States Senator
+@page 2
+@group
+@col Kenneth S. Wherry | Kenneth S. Wherry | Republican
+@col Terry Carpenter | Terry Carpenter | Democratic
+Adams 5340 4661
+Antelope 3097 1457
+Arthur 213 117
+Banner 261 266
+Blaine 276 212
+Boone 2414 1464
+Box Butte 2015 2186
+Boyd 1172 834
+Brown 1227 595
+Buffalo 4878 3468
+Burt 2808 1550
+Butler 2301 2252
+Cass 3615 2687
+Cedar 3041 1844
+Chase 1123 646
+Cherry 2186 1235
+Cheyenne 2025 2196
+Clay 2552 1480
+Colfax 2098 1590
+Cuming 3264 1160
+Custer 4507 2925
+Dakota 1564 1909
+Dawes 2183 1593
+Dawson 4389 2234
+Deuel 1021 404
+Dixon 2074 1357
+Dodge 5893 4477
+Douglas 46407 46124
+Dundy 1003 528
+Fillmore 2792 1645
+Franklin 1654 1124
+Frontier 1403 691
+Furnas 2365 1289
+Gage 5213 3977
+Garden 874 523
+Garfield 784 411
+Gosper 713 417
+Grant 272 133
+Greeley 925 1076
+Hall 5671 4329
+Hamilton 2398 1433
+Harlan 1567 1066
+Hayes 584 345
+Hitchcock 1263 780
+Holt 3439 2113
+Hooker 230 100
+Howard 1279 1655
+Jefferson 3337 2027
+Johnson 1944 1114
+Kearney 1584 1195
+Keith 1565 1069
+Keya Paha 582 397
+Kimball 931 739
+Knox 3133 2054
+Lancaster 21214 18727
+Lincoln 4540 3802
+Logan 278 190
+Loup 325 206
+McPherson 227 76
+Madison 5505 2948
+Merrick 2141 1089
+Morrill 1384 1378
+Nance 1426 820
+Nemaha 2527 1413
+Nuckolls 2107 1621
+Otoe 4106 2211
+Pawnee 2105 871
+Perkins 1020 696
+Phelps 2627 1558
+Pierce 2089 1085
+Platte 4084 2809
+Polk 2055 1248
+Red Willow 2756 1955
+Richardson 4029 2982
+Rock 831 370
+Saline 2703 3226
+Sarpy 2595 2266
+Saunders 3943 3436
+Scotts Bluff 3726 5941
+Seward 3007 2040
+Sheridan 2158 1151
+Sherman 1100 1396
+Sioux 610 530
+Stanton 1427 749
+Thayer 2723 1683
+Thomas 330 196
+Thurston 1389 1358
+Valley 1758 1189
+Washington 2521 1631
+Wayne 2450 914
+Webster 2003 1238
+Wheeler 311 260
+York 3996 1908
+TOTAL 267575 204320

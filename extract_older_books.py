@@ -1,12 +1,13 @@
-"""Read general elections before 2000 (President 1916-1996, Governor 1916-1998) from hand transcriptions of the scanned books.
+"""Read general elections before 2000 (President 1916-1996, Governor 1916-1998, U.S. Senate 1916-1996) from hand transcriptions of the scanned books.
 
     python3 extract_older_books.py    # check the transcriptions and print what they hold; writes nothing
 
 extract_races.py adds these rows to data/race_results.csv. The books are images with no usable text, so the numbers in
-corrections/<office>_<year>.txt were typed from the page images:
+corrections/<office>_<contest>.txt (the contest is the year, or "1934_vacancy" for a second one that day) were typed from the page images:
 
     @election 1976-11-02
     @office For President                 the heading as printed
+    @term Full Term                       only where the book prints a term
     @page 3
     @group                                blank, or the voters a separate table covers ("New residents")
     @col candidate | as printed | party   one per column; "*" after the party = the book marks this candidate as winner
@@ -21,11 +22,15 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-OFFICES = {  # file name in corrections/: office, office level, election years
+SENATE = [1916, 1918, 1922, 1924, 1928, 1930, 1934, "1934_vacancy", 1936, 1940, 1942, 1946, 1948, 1952, "1952_vacancy",
+          1954, "1954_vacancy_1955", "1954_vacancy_1959", 1958, 1960, 1964, 1966, 1970, 1972, 1976, 1978, 1982, 1984, 1988,
+          1990, 1994, 1996]  # "vacancy": elected to finish a term, on the same day as a regular race
+OFFICES = {  # file name in corrections/: office, office level, contests (the year, or the year and a suffix)
     "president": ("President", "federal", range(1916, 2000, 4)),
     "governor": ("Governor", "state", [*range(1916, 1966, 2), *range(1966, 2000, 4)]),  # four-year terms from 1966
+    "senate": ("U.S. Senate", "federal", SENATE),
 }
-# (office, year, candidate): what the counties add up to, where the book prints a different total. Printed totals are kept.
+# (office, contest, candidate): what the counties add up to, where the book prints a different total. Printed totals are kept.
 KNOWN_SOURCE_ISSUES = {
     ("president", 1936, "Franklin D. Roosevelt"): 347445,  # printed 347,454
     ("president", 1936, "Alfred M. Landon"): 247731,  # printed 248,731
@@ -40,6 +45,19 @@ KNOWN_SOURCE_ISSUES = {
     ("governor", 1962, "Fred A. Seaton"): 221869,  # printed 221,885; broken type, a county may be misread
     ("governor", 1964, "Frank B. Morrison"): 347006,  # printed 347,026; Dixon could be 1,987 instead of 1,967
     ("governor", 1986, "Helen Boosalis & Donald F. McGinley"): 265151,  # printed 265,156; worn type
+    ("senate", 1918, "John H. Morehead"): 99696,  # printed 99,690
+    ("senate", 1918, "George W. Norris"): 119486,  # printed 120,086
+    ("senate", 1922, "R. B. Howell"): 220355,  # printed 220,350
+    ("senate", 1928, "Richard L. Metcalfe"): 204707,  # printed 204,737; broken type, a county may be misread
+    ("senate", 1936, "Terry Carpenter"): 108390,  # printed 108,391
+    ("senate", 1936, "George W. Norris"): 258773,  # printed 258,700; blotted column, some counties may be misread
+    ("senate", 1942, "George W. Norris"): 108901,  # printed 108,851
+    ("senate", "1952_vacancy", "Dwight Griswold"): 369843,  # printed 369,841
+    ("senate", 1960, "Robert B. Conrad"): 245837,  # printed 245,807, corrected by hand on the page to 245,837
+    ("senate", 1976, "Write-in"): 168,  # printed 163; Gage's 5 is printed in this column but fits the next one
+    ("senate", 1976, "Lenore Etchison"): 53,  # printed 58
+    ("senate", 1988, "Bob Kerrey"): 378698,  # printed 378,717; smudged type, some counties may be misread
+    ("senate", 1988, "Ernie Chambers"): 10381,  # printed 10,372; smudged type, some counties may be misread
 }
 COUNTIES = 93
 
@@ -49,10 +67,11 @@ def check(ok, message):
         sys.exit(f"older books: {message}")
 
 
-def read(key, year):
-    """(election date, office as printed, tables); a table is {"page", "group", "cols", "rows"}."""
-    f = ROOT / "corrections" / f"{key}_{year}.txt"
+def read(key, contest):
+    """(election date, office as printed, term, tables); a table is {"page", "group", "cols", "rows"}."""
+    f = ROOT / "corrections" / f"{key}_{contest}.txt"
     date = office = None
+    term = ""
     tables = []
     for line in f.read_text().splitlines():
         line = line.strip()
@@ -64,6 +83,8 @@ def read(key, year):
             date = rest
         elif key == "@office":
             office = rest
+        elif key == "@term":
+            term = rest
         elif key == "@page":
             tables.append({"page": rest, "group": "", "cols": [], "rows": {}})
         elif key == "@group":
@@ -77,16 +98,17 @@ def read(key, year):
             check(m, f"{f.name}: cannot read {line!r}")
             check(m[1] not in tables[-1]["rows"], f"{f.name}: {m[1]} appears twice")
             tables[-1]["rows"][m[1]] = [int(v) for v in m[2].split()]
-    check(date and date.startswith(str(year)) and office and tables, f"{f.name}: incomplete")
-    return date, office, tables
+    check(date and date.startswith(str(contest)[:4]) and office and tables, f"{f.name}: incomplete")
+    return date, office, term, tables
 
 
 def race_rows():
     out, names, used = [], None, set()
-    for key, (office_name, level, years) in OFFICES.items():
-        for year in years:
-            date, office, tables = read(key, year)
-            label = f"{key} {year}"
+    for key, (office_name, level, contests) in OFFICES.items():
+        for contest in contests:
+            date, office, term, tables = read(key, contest)
+            label = f"{key} {contest}"
+            race = {"senate": "u-s-senate"}.get(key, key) + ("-" + term.lower().replace(" ", "-") if term else "")
             allowed = ([""], ["", "New residents"]) if key == "president" else ([""],)
             check([t["group"] for t in tables] in allowed, f"{label}: unexpected tables")
             for t in tables:
@@ -104,9 +126,9 @@ def race_rows():
                     total = t["rows"]["TOTAL"][k]
                     s = sum(t["rows"][c][k] for c in counties)
                     if s != total:
-                        check(not t["group"] and KNOWN_SOURCE_ISSUES.get((key, year, candidate)) == s,
+                        check(not t["group"] and KNOWN_SOURCE_ISSUES.get((key, contest, candidate)) == s,
                               f"{label} {t['group']} {candidate}: counties sum to {s}, printed total {total}")
-                        used.add((key, year, candidate))
+                        used.add((key, contest, candidate))
                     if party.endswith("*"):
                         check(total == max(t["rows"]["TOTAL"]), f"{label}: winner mark is not on the top vote-getter")
                     votes = {n: t["rows"][n][k] for n in ["TOTAL", *counties]}
@@ -119,9 +141,9 @@ def race_rows():
                     for name, v in votes.items():
                         out.append({
                             "election_date": date, "election_type": "general",
-                            "race_id": f"{date}-{key}" + ("-new-residents" if t["group"] else ""),
+                            "race_id": f"{date}-{race}" + ("-new-residents" if t["group"] else ""),
                             "office": office_name, "office_level": level, "office_as_printed": office, "district": "",
-                            "district_inferred": False, "term": "", "primary_ballot": "", "voter_group": t["group"],
+                            "district_inferred": False, "term": term, "primary_ballot": "", "voter_group": t["group"],
                             "is_recount": False, "jurisdiction": "Total" if name == "TOTAL" else name,
                             "jurisdiction_type": "race_total" if name == "TOTAL" else "county",
                             "partial_county_precincts": "", "candidate": candidate, "party": party.rstrip("*"),

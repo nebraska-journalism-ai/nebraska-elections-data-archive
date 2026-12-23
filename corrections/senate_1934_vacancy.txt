@@ -1,0 +1,104 @@
+# U.S. Senate, 1934-11-06: transcribed from the page images of pdfs/1934_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# The book also prints a Scattering total of 24, with no county figures. Left out here and in the CSV.
+@election 1934-11-06
+@office U. S. Senator To Fill Vacancy
+@term To Fill Vacancy
+@page 2
+@group
+@col Richard C. Hunter | Richard C. Hunter | Democratic
+@col J. H. Kemp | J. H. Kemp | Republican
+Adams 5083 3661
+Antelope 3031 2962
+Arthur 212 283
+Banner 323 296
+Blaine 364 340
+Boone 3170 2547
+Box Butte 2264 1496
+Boyd 1504 1050
+Brown 1189 1168
+Buffalo 5363 3713
+Burt 2825 2115
+Butler 3995 1980
+Cass 4359 3132
+Cedar 3650 2609
+Chase 1143 916
+Cherry 2136 1702
+Cheyenne 2439 1338
+Clay 2645 2892
+Colfax 2954 1565
+Cuming 3002 2165
+Custer 4881 5182
+Dakota 2135 1626
+Dawes 2145 1862
+Dawson 3223 3011
+Deuel 924 580
+Dixon 2213 2007
+Dodge 5725 3749
+Douglas 47709 25360
+Dundy 966 953
+Fillmore 2939 2817
+Franklin 2248 1649
+Frontier 1548 1530
+Furnas 2235 2492
+Gage 5498 4707
+Garden 846 851
+Garfield 612 642
+Gosper 881 606
+Grant 328 218
+Greeley 2131 1116
+Hall 5093 3970
+Hamilton 2347 2549
+Harlan 1855 1595
+Hayes 580 651
+Hitchcock 1394 1271
+Holt 3635 2958
+Hooker 245 201
+Howard 2643 1150
+Jefferson 3369 2861
+Johnson 2048 1982
+Kearney 2042 1199
+Keith 1573 1046
+Keya Paha 526 609
+Kimball 1123 587
+Knox 3798 2897
+Lancaster 16068 18097
+Lincoln 4691 3267
+Logan 429 361
+Loup 255 421
+McPherson 232 288
+Madison 5680 4269
+Merrick 1985 2319
+Morrill 1668 1346
+Nance 975 2774
+Nemaha 2929 2184
+Nuckolls 2528 2125
+Otoe 3830 3381
+Pawnee 1938 1799
+Perkins 1261 851
+Phelps 1959 1964
+Pierce 2178 1775
+Platte 4920 2842
+Polk 2185 2102
+Red Willow 2889 1861
+Richardson 4380 3145
+Rock 654 734
+Saline 4853 2346
+Sarpy 2634 1270
+Saunders 5358 3086
+Scotts Bluff 4131 4106
+Seward 3325 2846
+Sheridan 2159 1735
+Sherman 2200 1182
+Sioux 846 862
+Stanton 1843 1177
+Thayer 2979 2456
+Thomas 346 275
+Thurston 1943 1288
+Valley 1650 1856
+Washington 2719 1774
+Wayne 1719 2249
+Webster 2084 1952
+Wheeler 506 404
+York 3383 3923
+TOTAL 281421 217106

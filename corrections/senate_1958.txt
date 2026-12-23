@@ -1,0 +1,103 @@
+# U.S. Senate, 1958-11-04: transcribed from the page images of pdfs/1958_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1958-11-04
+@office United States Senator
+@page 2
+@group
+@col Roman L. Hruska | Roman L. Hruska | Republican
+@col Frank B. Morrison | Frank B. Morrison | Democratic
+@col Write-in | Scattering |
+Adams 4163 3592 0
+Antelope 2202 1352 0
+Arthur 226 66 0
+Banner 219 194 0
+Blaine 298 193 0
+Boone 2078 1325 0
+Box Butte 1562 1313 0
+Boyd 1051 710 0
+Brown 1018 635 0
+Buffalo 3866 2770 0
+Burt 1887 1210 0
+Butler 2126 1959 0
+Cass 2739 2407 0
+Cedar 2382 2051 0
+Chase 1041 745 0
+Cherry 1672 945 0
+Cheyenne 2251 2171 0
+Clay 1632 1124 0
+Colfax 2021 1349 0
+Cuming 2723 1251 0
+Custer 3720 2409 0
+Dakota 1828 2022 0
+Dawes 1876 1311 0
+Dawson 3336 1961 0
+Deuel 934 402 0
+Dixon 1816 1505 0
+Dodge 4849 3515 0
+Douglas 46240 40891 3
+Dundy 788 487 0
+Fillmore 1874 1439 0
+Franklin 1322 1057 0
+Frontier 802 613 0
+Furnas 1683 1100 0
+Gage 4508 3615 0
+Garden 1007 435 0
+Garfield 586 297 0
+Gosper 337 270 0
+Grant 354 138 0
+Greeley 559 767 0
+Hall 5330 4067 0
+Hamilton 1713 1116 0
+Harlan 1159 825 0
+Hayes 566 340 0
+Hitchcock 958 724 0
+Holt 2412 1626 0
+Hooker 236 90 0
+Howard 1236 1193 0
+Jefferson 2776 1758 0
+Johnson 1225 1074 0
+Kearney 1243 1223 0
+Keith 1887 1099 0
+Keya Paha 466 225 0
+Kimball 1119 773 0
+Knox 2432 1656 0
+Lancaster 20044 20609 0
+Lincoln 3970 3551 0
+Logan 248 164 0
+Loup 331 196 0
+McPherson 217 73 0
+Madison 5740 3016 0
+Merrick 1591 1036 0
+Morrill 1259 1149 1
+Nance 1200 828 0
+Nemaha 1987 1371 0
+Nuckolls 1418 1408 0
+Otoe 3343 2202 0
+Pawnee 1263 864 0
+Perkins 887 663 0
+Phelps 1943 1501 0
+Pierce 1828 1052 0
+Platte 4344 3118 0
+Polk 1358 1040 0
+Red Willow 2213 1822 0
+Richardson 3061 2204 0
+Rock 628 306 0
+Saline 2080 2942 0
+Sarpy 2451 2311 0
+Saunders 3041 2537 0
+Scotts Bluff 4831 5602 2
+Seward 2040 1832 0
+Sheridan 1755 1047 0
+Sherman 952 1062 0
+Sioux 557 382 0
+Stanton 1386 815 0
+Thayer 2126 1412 0
+Thomas 293 132 0
+Thurston 1020 1186 0
+Valley 1676 922 0
+Washington 1908 1330 0
+Wayne 1978 1078 0
+Webster 1542 1155 0
+Wheeler 286 204 0
+York 3098 1645 0
+TOTAL 232227 185152 6

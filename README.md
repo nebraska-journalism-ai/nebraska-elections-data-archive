@@ -3,7 +3,7 @@
 Nebraska's Secretary of State publishes past election results as canvass-book PDFs: page after page of
 display-formatted tables, some of them scans of paper. This project archives those PDFs and converts the
 tables into **tidy, analysis-ready long CSVs**, one file per topic, with every election from 2000 to 2026
-combined into each file. The county votes for President and Governor go back to 1916.
+combined into each file. The county votes for President, Governor and U.S. Senate go back to 1916.
 
 The archive covers who was registered, how people voted, which party's primary they voted in, and who
 got how many votes in each county for statewide, federal and legislative races. It also has the county vote on
@@ -17,7 +17,7 @@ natural resources districts.
 | [`data/voter_registration.csv`](data/voter_registration.csv) | Registered voters by county and party, plus number of precincts | 28 (14 primary, 14 general) + 1 special | 15,865 |
 | [`data/voting_by_method.csv`](data/voting_by_method.csv) | Ballots cast by county and method (polling place, early/absentee, mail, provisional, military/overseas, new/former resident) | 28 + 1 special | 13,990 |
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 14 (primaries only) | 8,366 |
-| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education. Before 2000, President and Governor only | 28 + 1 special + general elections back to 1916 (21 for President, 34 for Governor) | 92,625 |
+| [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education. Before 2000, President, Governor and U.S. Senate only | 28 + 1 special + general elections back to 1916 (21 for President, 34 for Governor, 28 for U.S. Senate) | 102,307 |
 | [`data/ballot_measures.csv`](data/ballot_measures.csv) | Votes by county on every statewide constitutional amendment, initiative and referendum: 62 measures | 18 (the other 10 had none) | 11,656 |
 | [`data/judicial_retention.csv`](data/judicial_retention.csv) | Yes and No votes by county on keeping each judge in office: 624 retention votes, from the Supreme Court to county courts | 14 (generals only) | 15,352 |
 | [`data/local_results.csv`](data/local_results.csv) | Votes by county and candidate for local boards: community colleges, natural resources districts, public power districts, Educational Service Units and others. 4,962 races | 28 | 32,477 |
@@ -113,13 +113,14 @@ the 2016 primary, 10,936 county votes agree. Seventeen don't, and in each the ca
 `python3 check_openelections.py` after any change to the race results; it fails if anything new disagrees. The other
 elections from 2000 on have no independent source to check against yet. The votes before 2000 were typed from page images. The presidential
 votes were compared with Wikipedia's county tables, a weaker check that the ERRATA describes. The votes for Governor have almost no outside check by county, because
-Wikipedia has a usable table only for 1978 and seven counties in 1970.
+Wikipedia has a usable table only for 1978 and seven counties in 1970. For U.S. Senate it has one only for 1970, and all 93 counties agree.
 
 Where the state's own tables disagree with themselves, the value is **kept as printed** and the
-discrepancy is documented. There are two deliberate exceptions. A printed −258 early-voting count in Kimball
+discrepancy is documented. There are three deliberate exceptions. A printed −258 early-voting count in Kimball
 County (2006 general) is stored as 258 because the printed total and the statewide column both require it (see
 [`data/voting_by_method.ERRATA.md`](data/voting_by_method.ERRATA.md)). A printed 39,978 for Jim Esch in Sarpy County
-(2006 primary, U.S. House) is stored as 2,726, the sum of the two parts printed beside it (see
+(2006 primary, U.S. House) is stored as 2,726, the sum of the two parts printed beside it. And John Y. McCollister's
+554 in Platte County (1976, U.S. Senate) is stored as 5,554, with his statewide total raised to match, because a certification typed on the same page corrects both (see
 [`data/race_results.ERRATA.md`](data/race_results.ERRATA.md)).
 
 See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) for the full approach.
@@ -135,7 +136,7 @@ corrections/               hand transcriptions that override OCR
 download_pdfs.py           fetches the PDFs from sos.nebraska.gov
 extract_*.py               one extractor per topic; each rebuilds its CSV and prints validation
 extract_special.py         reads the 2022 special election for three of the extractors
-extract_older_books.py     reads the President and Governor transcriptions (before 2000) for extract_races.py
+extract_older_books.py     reads the President, Governor and U.S. Senate transcriptions (before 2000) for extract_races.py
 check_openelections.py     compares race_results.csv with OpenElections' Nebraska files
 race_blocks.py, race_text_tables.py   table finders used by extract_races.py (grid lines; text positions)
 ocr_*.py, build_scanned_* OCR passes and assembly for the scanned books
@@ -165,7 +166,7 @@ Each extractor prints the validation results and rewrites its CSV. Re-running th
 All PDFs come from the Nebraska Secretary of State's
 [Previous Elections](https://sos.nebraska.gov/previous-elections) page. `manifest.csv` lists the exact URL
 and checksum of each file. The 84 books from 1916 to 1998 come from two zip files on that page, so their URL is the zip's and `link_text`
-says which file inside it. `download_pdfs.py` does not fetch them. Only their general-election tables for President and Governor have been converted. The Secretary of State's office is the authority on these numbers; this project
+says which file inside it. `download_pdfs.py` does not fetch them. Only their general-election tables for President, Governor and U.S. Senate have been converted. The Secretary of State's office is the authority on these numbers; this project
 only restructures them. If you find an error, please open an issue with the election, county and page.
 
 ## License

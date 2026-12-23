@@ -1,0 +1,103 @@
+# U.S. Senate, 1978-11-07: transcribed from the page images of pdfs/1978_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1978-11-07
+@office United States Senator
+@page 2-3
+@group
+@col J. J. Exon | J. J. Exon | Democratic*
+@col Don Shasteen | Don Shasteen | Republican
+@col Write-in | Scattering |
+Adams 7172 3802 0
+Antelope 1981 1402 0
+Arthur 165 133 0
+Banner 275 159 0
+Blaine 237 176 0
+Boone 2189 984 0
+Box Butte 2432 1374 0
+Boyd 851 606 0
+Brown 1031 888 0
+Buffalo 7392 3694 0
+Burt 1934 1213 1
+Butler 2550 742 0
+Cass 4426 1672 0
+Cedar 2890 1555 0
+Chase 1113 627 0
+Cherry 1457 1167 0
+Cheyenne 1750 1818 0
+Clay 2288 1253 0
+Colfax 2879 1098 0
+Cuming 2856 1428 0
+Custer 3017 1776 0
+Dakota 2862 1295 0
+Dawes 1758 1317 0
+Dawson 3572 2609 0
+Deuel 574 558 0
+Dixon 1742 1173 0
+Dodge 8112 3395 0
+Douglas 82546 34393 243
+Dundy 755 473 0
+Fillmore 2466 1037 0
+Franklin 1259 714 0
+Frontier 829 546 0
+Furnas 1719 976 0
+Gage 5725 2442 0
+Garden 730 519 0
+Garfield 619 419 0
+Gosper 550 297 0
+Grant 267 204 0
+Greeley 1064 389 0
+Hall 9036 4321 0
+Hamilton 2165 1179 0
+Harlan 1401 683 0
+Hayes 424 264 0
+Hitchcock 926 551 0
+Holt 2650 1949 0
+Hooker 181 172 0
+Howard 1736 680 1
+Jefferson 2634 1317 0
+Johnson 1731 808 0
+Kearney 1987 907 0
+Keith 1869 1233 0
+Keya Paha 332 262 0
+Kimball 1162 728 0
+Knox 2504 1591 0
+Lancaster 38787 15513 0
+Lincoln 7457 3098 1
+Logan 240 155 0
+Loup 337 166 0
+McPherson 148 99 0
+Madison 5360 3724 0
+Merrick 1967 1028 0
+Morrill 1028 775 0
+Nance 1443 539 0
+Nemaha 2174 1097 0
+Nuckolls 1879 927 0
+Otoe 3832 1711 2
+Pawnee 1229 565 0
+Perkins 1025 575 0
+Phelps 2598 1324 1
+Pierce 1753 1310 1
+Platte 7485 2552 0
+Polk 1875 815 0
+Red Willow 2308 1394 0
+Richardson 3273 1569 0
+Rock 564 366 0
+Saline 3907 1145 0
+Sarpy 10640 4478 28
+Saunders 4866 1858 3
+Scotts Bluff 5211 3672 3
+Seward 3678 1353 0
+Sheridan 1287 1163 0
+Sherman 1458 503 0
+Sioux 426 351 0
+Stanton 1272 690 1
+Thayer 1950 1003 0
+Thomas 269 184 0
+Thurston 1213 596 1
+Valley 1562 992 0
+Washington 3617 1561 0
+Wayne 1760 1381 0
+Webster 1398 750 0
+Wheeler 335 144 0
+York 3893 1712 0
+TOTAL 334276 159806 286

@@ -1,0 +1,103 @@
+# U.S. Senate, 1972-11-07: transcribed from the page images of pdfs/1972_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1972-11-07
+@office United States Senator
+@page 3
+@group
+@col Terry Carpenter | Terry Carpenter | Democratic
+@col Carl T. Curtis | Carl T. Curtis | Republican*
+@col Write-in | Scattering |
+Adams 5516 6586 49
+Antelope 1427 2603 0
+Arthur 60 217 0
+Banner 226 281 0
+Blaine 176 231 0
+Boone 1320 1971 0
+Box Butte 1690 2720 0
+Boyd 598 1316 0
+Brown 595 1200 0
+Buffalo 5032 6415 53
+Burt 1523 2307 12
+Butler 2291 1770 0
+Cass 3052 3207 22
+Cedar 1991 2818 0
+Chase 564 1055 0
+Cherry 812 2251 0
+Cheyenne 1466 2665 0
+Clay 1418 1954 0
+Colfax 1763 2073 0
+Cuming 1924 2833 0
+Custer 2289 3735 0
+Dakota 2161 2462 0
+Dawes 1104 2565 0
+Dawson 2906 4681 0
+Deuel 414 809 0
+Dixon 1204 2034 0
+Dodge 6302 7140 0
+Douglas 78158 68115 360
+Dundy 372 834 3
+Fillmore 1849 1941 0
+Franklin 844 1273 0
+Frontier 582 1037 5
+Furnas 950 1996 0
+Gage 5393 4351 0
+Garden 403 949 0
+Garfield 340 757 0
+Gosper 435 639 0
+Grant 105 345 0
+Greeley 895 864 1
+Hall 6629 8414 0
+Hamilton 1572 2297 0
+Harlan 819 1274 0
+Hayes 220 386 0
+Hitchcock 604 1108 0
+Holt 1542 3685 0
+Hooker 133 309 3
+Howard 1314 1341 0
+Jefferson 2283 2219 9
+Johnson 1289 1265 1
+Kearney 1102 1880 0
+Keith 1195 1977 0
+Keya Paha 190 513 0
+Kimball 773 1323 0
+Knox 1535 3014 0
+Lancaster 35048 30629 166
+Lincoln 5067 5507 0
+Logan 148 245 0
+Loup 153 245 0
+McPherson 88 200 0
+Madison 3687 6906 0
+Merrick 1402 1936 9
+Morrill 1175 1113 1
+Nance 931 1114 3
+Nemaha 1494 1969 0
+Nuckolls 1474 1630 0
+Otoe 2643 3821 14
+Pawnee 836 1004 0
+Perkins 588 930 0
+Phelps 1361 2647 24
+Pierce 999 2087 0
+Platte 4776 5854 22
+Polk 1311 1567 3
+Red Willow 1564 3027 7
+Richardson 2114 3017 0
+Rock 327 743 0
+Saline 3354 2065 0
+Sarpy 7807 7413 0
+Saunders 3675 3084 0
+Scotts Bluff 6139 5255 6
+Seward 2837 2911 0
+Sheridan 693 2176 0
+Sherman 1046 864 0
+Sioux 259 502 0
+Stanton 825 1300 5
+Thayer 1465 1796 0
+Thomas 178 294 0
+Thurston 1004 1404 2
+Valley 1170 1653 0
+Washington 2520 3094 26
+Wayne 1188 2356 0
+Webster 1027 1320 0
+Wheeler 161 276 0
+York 2038 3882 11
+TOTAL 265922 301841 817

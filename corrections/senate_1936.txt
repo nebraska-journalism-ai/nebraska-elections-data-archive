@@ -1,0 +1,103 @@
+# U.S. Senate, 1936-11-03: transcribed from the page images of pdfs/1936_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1936-11-03
+@office United States Senator
+@page 2-3
+@group
+@col Terry Carpenter | Terry Carpenter | Democratic
+@col Robert G. Simmons | Robert G. Simmons | Republican
+@col George W. Norris | George W. Norris | By Petition
+Adams 1416 3233 5794
+Antelope 1042 3032 2297
+Arthur 81 291 163
+Banner 387 179 73
+Blaine 109 324 280
+Boone 999 2646 2146
+Box Butte 1632 1435 1544
+Boyd 433 1181 1230
+Brown 408 1251 900
+Buffalo 2029 4259 4400
+Burt 857 2390 2404
+Butler 1267 2217 3167
+Cass 1290 3338 3743
+Cedar 1072 2207 3215
+Chase 410 875 1177
+Cherry 735 1722 1377
+Cheyenne 1519 1193 1654
+Clay 666 2565 2616
+Colfax 1174 1706 2038
+Cuming 1058 2140 2431
+Custer 1780 4642 4609
+Dakota 1016 1066 1927
+Dawes 1263 1831 1850
+Dawson 1331 3311 2897
+Deuel 353 659 755
+Dixon 669 1819 2133
+Dodge 2415 4153 4363
+Douglas 23098 32681 48276
+Dundy 341 966 995
+Fillmore 752 2770 2427
+Franklin 655 1371 2023
+Frontier 344 1367 1740
+Furnas 597 2522 2217
+Gage 1778 4704 5922
+Garden 403 885 630
+Garfield 271 595 560
+Gosper 166 445 1140
+Grant 107 257 206
+Greeley 866 1083 1468
+Hall 2327 5033 4221
+Hamilton 618 2523 2172
+Harlan 357 1440 1921
+Hayes 183 584 674
+Hitchcock 364 1143 1454
+Holt 1050 3312 3092
+Hooker 74 253 143
+Howard 846 1243 2355
+Jefferson 889 2643 3758
+Johnson 484 1919 2011
+Kearney 327 900 2391
+Keith 801 1018 1245
+Keya Paha 138 766 427
+Kimball 851 630 522
+Knox 1205 2655 3479
+Lancaster 4176 19440 19803
+Lincoln 2353 3732 4607
+Logan 191 345 315
+Loup 81 375 311
+McPherson 103 306 155
+Madison 2133 4661 4168
+Merrick 991 2401 1371
+Morrill 1348 1077 951
+Nance 658 1654 1360
+Nemaha 910 2406 2704
+Nuckolls 725 2022 2310
+Otoe 1162 4016 3113
+Pawnee 448 1924 1845
+Perkins 416 765 1206
+Phelps 290 1375 2749
+Pierce 867 1788 1640
+Platte 2203 2526 4403
+Polk 502 2047 2132
+Red Willow 753 1755 3078
+Richardson 1391 3371 4510
+Rock 275 843 512
+Saline 1254 2370 4285
+Sarpy 967 1324 2168
+Saunders 1843 3274 4179
+Scotts Bluff 5066 3069 1713
+Seward 815 2860 3129
+Sheridan 1252 1761 1358
+Sherman 599 1170 2216
+Sioux 681 574 397
+Stanton 718 1126 1205
+Thayer 776 2361 2829
+Thomas 143 330 246
+Thurston 990 1009 1787
+Valley 654 1787 1542
+Washington 1179 2050 2275
+Wayne 522 1936 1917
+Webster 491 1618 2147
+Wheeler 191 363 320
+York 970 4092 3165
+TOTAL 108391 223276 258700

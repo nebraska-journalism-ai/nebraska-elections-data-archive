@@ -1,0 +1,104 @@
+# U.S. Senate, 1952-11-04: transcribed from the page images of pdfs/1952_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1952-11-04
+@office U. S. Senator (Two-Year Term) To Fill Vacancy
+@term Two Year Term
+@page 2
+@group
+@col Dwight Griswold | Dwight Griswold | Republican
+@col William Ritchie | William Ritchie | Democratic
+@col Write-in | Scattering |
+Adams 7989 4254 0
+Antelope 3738 1604 0
+Arthur 282 69 0
+Banner 467 134 0
+Blaine 371 198 0
+Boone 2969 1607 0
+Box Butte 3245 1629 0
+Boyd 1442 859 0
+Brown 1797 601 0
+Buffalo 7283 3129 0
+Burt 3639 1536 0
+Butler 2851 2366 0
+Cass 4309 3044 0
+Cedar 3939 1900 0
+Chase 1700 595 0
+Cherry 2723 1182 0
+Cheyenne 3719 2314 0
+Clay 3027 1555 0
+Colfax 2772 1818 0
+Cuming 4022 1477 0
+Custer 6297 2677 0
+Dakota 2417 1868 0
+Dawes 2906 1510 0
+Dawson 6551 2101 0
+Deuel 1195 355 0
+Dixon 2693 1333 0
+Dodge 8322 4326 0
+Douglas 65653 53698 6
+Dundy 1490 494 0
+Fillmore 2965 1730 0
+Franklin 2145 958 0
+Frontier 1779 633 1
+Furnas 2981 1278 0
+Gage 7303 3788 2
+Garden 1302 400 0
+Garfield 943 311 0
+Gosper 916 352 0
+Grant 376 154 1
+Greeley 1247 1105 0
+Hall 9196 5352 0
+Hamilton 3077 1469 0
+Harlan 1991 957 0
+Hayes 798 252 0
+Hitchcock 1718 834 0
+Holt 4378 2091 0
+Hooker 368 108 0
+Howard 1769 1562 0
+Jefferson 4202 2014 0
+Johnson 2386 1201 0
+Kearney 2096 1130 0
+Keith 2491 900 0
+Keya Paha 687 237 0
+Kimball 1420 622 0
+Knox 4190 1908 0
+Lancaster 32676 20320 0
+Lincoln 7507 4044 0
+Logan 430 157 0
+Loup 461 121 0
+McPherson 112 86 0
+Madison 7109 3085 0
+Merrick 2817 1201 0
+Morrill 2237 1046 0
+Nance 1692 999 0
+Nemaha 3312 1658 0
+Nuckolls 2760 1615 0
+Otoe 5245 2468 0
+Pawnee 2098 997 0
+Perkins 1460 598 0
+Phelps 3285 1498 0
+Pierce 2833 1167 0
+Platte 5365 3548 0
+Polk 2527 1277 0
+Red Willow 3864 2003 0
+Richardson 5068 2609 0
+Rock 1032 373 0
+Saline 3586 2959 0
+Sarpy 3318 2697 0
+Saunders 4689 3552 0
+Scotts Bluff 9204 3776 0
+Seward 3635 2182 0
+Sheridan 2746 1368 0
+Sherman 1473 1332 0
+Sioux 987 366 0
+Stanton 1757 783 0
+Thayer 3324 1653 1
+Thomas 432 156 0
+Thurston 1696 1144 0
+Valley 2399 1134 0
+Washington 3382 1820 0
+Wayne 2944 1119 0
+Webster 2446 1099 0
+Wheeler 402 255 0
+York 5001 2054 0
+TOTAL 369841 211898 11
