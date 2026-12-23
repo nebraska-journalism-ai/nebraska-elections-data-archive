@@ -1,0 +1,122 @@
+# U.S. House, 1984-11-06: transcribed from the page images of pdfs/1984_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1984-11-06
+@office Representative in Congress
+
+@page 6
+@district 1
+@group
+@col Monica Bauer | Monica Bauer | Democratic
+@col Doug Bereuter | Doug Bereuter | Republican*
+@col Write-in | Write in |
+Butler 1007 2721 0
+Cass 576 1346 3
+Cedar 843 3500 0
+Colfax 896 3049 1
+Cuming 738 3910 0
+Dakota 1983 3905 0
+Dixon 717 2487 0
+Dodge 3407 10872 8
+Fillmore 792 2752 0
+Gage 2400 6825 0
+Jefferson 1196 3324 0
+Johnson 693 1672 0
+Knox 938 3442 0
+Lancaster 24250 57358 0
+Madison 2175 9768 0
+Nemaha 756 2947 1
+Otoe 1587 4936 2
+Pawnee 481 1340 0
+Pierce 544 3019 0
+Richardson 1076 3935 0
+Saline 1874 3520 0
+Saunders 2291 5640 1
+Seward 1188 4748 4
+Stanton 491 1986 0
+Thurston 828 1554 0
+Wayne 794 3182 0
+York 987 5098 0
+TOTAL 55508 158836 20
+
+@page 6
+@district 2
+@group
+@col Thomas F. Cavanaugh | Thomas F Cavanaugh | Democratic
+@col Hal Daub | Hal Daub | Republican*
+@col Write-in | Write in |
+Burt 1004 2768 0
+Cass 2048 4023 4
+Douglas 62526 108695 253
+Sarpy 7877 19071 32
+Washington 1755 4827 0
+TOTAL 75210 139384 289
+
+@page 7
+@district 3
+@group
+@col Tom Vickers | Tom Vickers | Democratic
+@col Virginia Smith | Virginia Smith | Republican*
+@col Write-in | Write in |
+Adams 2244 10565 1
+Antelope 601 3110 0
+Arthur 24 259 0
+Banner 35 492 0
+Blaine 37 378 0
+Boone 563 2703 0
+Box Butte 1065 4641 0
+Boyd 324 1175 0
+Brown 185 1562 0
+Buffalo 2646 11904 0
+Chase 293 1797 0
+Cherry 289 2908 0
+Cheyenne 520 3527 0
+Clay 592 3201 0
+Custer 870 5089 0
+Dawes 565 3617 0
+Dawson 1393 7154 0
+Deuel 114 1067 0
+Dundy 142 1024 0
+Franklin 352 1818 0
+Frontier 312 1306 0
+Furnas 540 2444 0
+Garden 164 1206 0
+Garfield 166 949 0
+Gosper 184 838 0
+Grant 39 440 0
+Greeley 282 1176 0
+Hall 2826 14819 0
+Hamilton 653 3622 0
+Harlan 513 1724 0
+Hayes 104 581 0
+Hitchcock 290 1458 0
+Holt 740 4789 0
+Hooker 57 456 0
+Howard 535 2313 0
+Kearney 542 2721 0
+Keith 440 3624 0
+Keya Paha 77 549 0
+Kimball 224 1883 0
+Lincoln 3152 12192 10
+Logan 44 438 0
+Loup 97 312 0
+McPherson 35 321 0
+Merrick 616 2954 0
+Morrill 275 2171 0
+Nance 375 1544 0
+Nuckolls 636 2492 0
+Perkins 215 1536 0
+Phelps 631 3866 0
+Platte 2649 9473 2
+Polk 485 2278 0
+Red Willow 1104 4114 1
+Rock 186 841 0
+Scotts Bluff 2118 11675 0
+Sheridan 236 2875 0
+Sherman 441 1425 0
+Sioux 76 794 0
+Thayer 787 2804 0
+Thomas 39 339 0
+Valley 563 2302 0
+Webster 502 1892 0
+Wheeler 95 374 0
+TOTAL 36899 183901 14

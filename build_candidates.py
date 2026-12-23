@@ -9,7 +9,7 @@ This is a DRAFT for a person to review. Grouping rules, most certain first:
      and at least one office in common.
   3. Presidential and governor tickets ("A & B", "A and B") are grouped by the first person on the ticket.
 Groups made by rule 2, groups where only some spellings carry a suffix, and groups whose spellings share no
-office get needs_review = yes. Write-in rows are not people and are left out.
+office get needs_review = yes, and so do the names in SAME_NAME. Write-in rows are not people and are left out.
 """
 import csv
 import re
@@ -40,7 +40,13 @@ SUFFIX = re.compile(r",?\s+(jr|sr|ii|iii|iv)\.?$", re.I)
 DISTINCT = {"George Bush": ["george-h-w", "bush"],  # president 1989-1993, not George W. Bush
             "John W. Davis": ["john-w", "davis"],  # nominee in 1924, not John T. Davis (State Board of Education, 2000)
             "John L. Kennedy": ["john-l", "kennedy"],  # U.S. Senate 1916, not John F. Kennedy
-            "John Y. McCollister": ["john-y", "mccollister"]}  # U.S. Senate 1976, not John S. McCollister (2008-2018)
+            "John Y. McCollister": ["john-y", "mccollister"],  # Congress 1970-1976, not John S. McCollister (2008-2018)
+            "Thomas C. Osborne": ["thomas-c", "osborne"],  # U.S. House 1926, not Tom Osborne (2000-2006)
+            "Daniel Hill": ["daniel-1932", "hill"],  # U.S. House 1932, not Dan Hill (2010)
+            "John J. Cavanaugh": ["john-j", "cavanaugh"]}  # U.S. House 1976-1978, not John Cavanaugh (2020-2026)
+# one printed name that covers two people, or may: one row here, always marked for review
+SAME_NAME = {"Lee Terry",  # the 1976 candidate is not the one of 1998-2014
+             "Paul Burke"}  # 1940-1946 and 1988: probably two people
 
 
 def tokens(name):
@@ -125,7 +131,7 @@ def main():
             rows.append({"candidate": c, "person_id": pid, "display_name": display,
                          "offices": "; ".join(sorted(d["offices"])), "parties": "; ".join(sorted(d["parties"])),
                          "first_year": min(d["years"]), "last_year": max(d["years"]), "races": len(d["races"]),
-                         "spellings": len(cs), "needs_review": "yes" if root in review and len(cs) > 1 else ""})
+                         "spellings": len(cs), "needs_review": "yes" if (root in review and len(cs) > 1) or cs & SAME_NAME else ""})
     ids = defaultdict(set)
     for r in rows:
         ids[r["person_id"]].add(r["display_name"])

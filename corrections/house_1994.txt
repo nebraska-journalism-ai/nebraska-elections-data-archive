@@ -1,0 +1,123 @@
+# U.S. House, 1994-11-08: transcribed from the page images of pdfs/1994_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1994-11-08
+@office Representative in Congress
+@term Two Year Term
+
+@page 6
+@district 1
+@group
+@col Patrick Combs | Patrick Combs | Democratic
+@col Doug Bereuter | Doug Bereuter | Republican*
+@col Write-in | Write in |
+Burt 1003 2231 0
+Butler 1121 1968 0
+Cass 1826 3216 4
+Cedar 1245 3042 0
+Colfax 1014 2228 0
+Cuming 752 3014 7
+Dakota 1832 2930 2
+Dixon 631 1759 8
+Dodge 4163 8482 12
+Gage 3806 5098 0
+Johnson 862 1007 1
+Lancaster 31238 42741 139
+Madison 3282 6881 5
+Nemaha 1139 2018 2
+Otoe 2004 3520 5
+Pawnee 635 907 0
+Richardson 1407 2777 0
+Saline 2332 2311 0
+Saunders 2799 4779 9
+Seward 2033 3895 3
+Stanton 577 1409 1
+Thurston 650 1108 0
+Washington 1612 4492 10
+Wayne 768 2326 0
+York 1638 3828 6
+TOTAL 70369 117967 214
+
+@page 6
+@district 2
+@group
+@col Peter Hoagland | Peter Hoagland | Democratic
+@col Jon Christensen | Jon Christensen | Republican*
+@col Write-in | Write in |
+Cass 1198 1260 23
+Douglas 76219 73814 2021
+Sarpy 13333 17442 0
+TOTAL 90750 92516 2044
+
+@page 7
+@district 3
+@group
+@col Gil Chapin | Gil Chapin | Democratic
+@col Bill Barrett | Bill Barrett | Republican*
+@col Write-in | Write in |
+Adams 2621 7388 9
+Antelope 591 2362 0
+Arthur 32 246 0
+Banner 72 399 0
+Blaine 59 377 0
+Boone 580 2149 0
+Box Butte 1138 3143 0
+Boyd 505 793 0
+Brown 249 1459 0
+Buffalo 2362 10446 0
+Chase 251 1462 1
+Cherry 355 2144 0
+Cheyenne 551 2795 0
+Clay 690 2285 0
+Custer 812 4077 0
+Dawes 555 2190 0
+Dawson 1217 6031 0
+Deuel 154 798 1
+Dundy 155 849 0
+Fillmore 735 2089 1
+Franklin 385 1215 0
+Frontier 216 1038 0
+Furnas 438 1876 0
+Garden 156 1086 0
+Garfield 161 815 0
+Gosper 140 773 0
+Grant 38 339 0
+Greeley 370 898 0
+Hall 4202 12013 8
+Hamilton 746 2969 0
+Harlan 476 1421 0
+Hayes 78 506 0
+Hitchcock 275 1135 0
+Holt 966 3792 0
+Hooker 61 413 0
+Howard 668 1678 0
+Jefferson 1115 2744 0
+Kearney 578 2180 0
+Keith 441 3193 0
+Keya Paha 96 487 0
+Kimball 276 1444 1
+Knox 758 2381 2
+Lincoln 3209 9629 8
+Logan 49 392 0
+Loup 34 221 0
+McPherson 46 271 0
+Merrick 715 2498 0
+Morrill 346 1559 0
+Nance 441 1222 0
+Nuckolls 669 1639 0
+Perkins 185 1238 0
+Phelps 716 3597 0
+Pierce 524 2156 0
+Platte 2188 8224 10
+Polk 570 1817 0
+Red Willow 832 3334 0
+Rock 104 861 0
+Scotts Bluff 2333 8755 0
+Sheridan 304 1865 0
+Sherman 445 1256 0
+Sioux 93 608 0
+Thayer 643 2182 0
+Thomas 52 416 0
+Valley 496 1580 0
+Webster 544 1383 0
+Wheeler 81 338 0
+TOTAL 41943 154919 41

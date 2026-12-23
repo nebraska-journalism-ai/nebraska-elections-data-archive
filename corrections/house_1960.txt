@@ -1,0 +1,128 @@
+# U.S. House, 1960-11-08: transcribed from the page images of pdfs/1960_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1960-11-08
+@office Representatives in Congress
+
+@page 5
+@district 1
+@group
+@col Gerald T. Whelan | Gerald T. Whelan | Democratic
+@col Phil Weaver | Phil Weaver | Republican
+@col Write-in | Scattering |
+Adams 6381 5684 0
+Chase 816 1219 0
+Clay 1716 2458 0
+Dundy 594 978 0
+Fillmore 2076 2402 0
+Franklin 1105 1517 0
+Frontier 849 1175 0
+Furnas 1206 2473 0
+Gage 5231 5912 0
+Gosper 440 689 0
+Harlan 1046 1458 0
+Hayes 316 601 0
+Hitchcock 741 1388 0
+Jefferson 2476 3072 0
+Johnson 1616 1412 0
+Kearney 1598 1583 0
+Lancaster 26530 30582 5
+Nemaha 1318 2837 0
+Nuckolls 1800 2052 0
+Pawnee 939 1655 0
+Phelps 1912 2936 0
+Red Willow 2035 3554 0
+Richardson 2064 4842 0
+Saline 3631 2467 0
+Thayer 1876 2661 0
+Webster 1314 1669 0
+TOTAL 71626 89376 5
+
+@page 5
+@district 2
+@group
+@col Joseph V. Benesch | Joseph V. Benesch | Democratic
+@col Glenn Cunningham | Glenn Cunningham | Republican
+@col Write-in | Scattering |
+Cass 2373 4459 0
+Douglas 42001 83348 4382
+Otoe 2243 4729 23
+Sarpy 2692 5263 0
+Washington 1459 3548 79
+TOTAL 50768 101347 4484
+
+@page 5
+@district 3
+@group
+@col Larry Brock | Larry Brock | Democratic
+@col Ralph F. Beermann | Ralph F. Beermann | Republican
+Antelope 2140 2752
+Boone 2157 2042
+Burt 2135 3647
+Butler 2939 1700
+Cedar 3402 2337
+Colfax 2394 1763
+Cuming 2597 2862
+Dakota 2315 2798
+Dixon 2246 1758
+Dodge 6157 7664
+Hamilton 1743 2541
+Knox 2830 2922
+Madison 4635 6540
+Merrick 1653 2106
+Nance 1268 1277
+Pierce 1829 2107
+Platte 5289 4821
+Polk 1694 1729
+Saunders 4426 3515
+Seward 2912 2533
+Stanton 1312 1167
+Thurston 1738 1213
+Wayne 1755 2480
+York 2272 3855
+TOTAL 63838 67129
+
+@page 5
+@district 4
+@group
+@col Donald F. McGinley | Donald F. McGinley | Democratic
+@col Dave Martin | Dave Martin | Republican
+@col Write-in | Scattering |
+Arthur 174 173 0
+Banner 285 311 0
+Blaine 186 335 0
+Box Butte 2512 2328 0
+Boyd 932 1044 0
+Brown 459 1697 0
+Buffalo 5217 5905 0
+Cherry 1367 2243 0
+Cheyenne 3559 2676 0
+Custer 3466 4063 0
+Dawes 1910 2293 0
+Dawson 3564 5045 0
+Deuel 710 922 0
+Garden 794 962 0
+Garfield 433 830 0
+Grant 218 311 0
+Greeley 1203 893 0
+Hall 7384 7410 0
+Holt 2750 3355 0
+Hooker 164 335 0
+Howard 1815 1154 0
+Keith 2374 1414 0
+Keya Paha 258 554 0
+Kimball 1312 1708 0
+Lincoln 6345 5736 0
+Logan 248 295 0
+Loup 240 298 0
+McPherson 143 204 0
+Morrill 1694 1461 1
+Perkins 1230 748 0
+Rock 373 855 0
+Scotts Bluff 7697 6400 0
+Sheridan 1750 2071 0
+Sherman 1441 980 0
+Sioux 555 571 0
+Thomas 257 274 0
+Valley 1414 1571 0
+Wheeler 266 329 0
+TOTAL 66699 69754 1

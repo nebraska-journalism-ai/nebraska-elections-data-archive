@@ -1,0 +1,121 @@
+# U.S. House, 1982-11-02: transcribed from the page images of pdfs/1982_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1982-11-02
+@office Representative in Congress
+
+@page 3
+@district 1
+@group
+@col Doug Bereuter | Doug Bereuter | Republican*
+@col Curt Donaldson | Curt Donaldson | Democratic
+@col Write-in | Write in |
+Butler 2425 950 0
+Cass 1124 577 1
+Cedar 3109 876 0
+Colfax 2960 826 1
+Cuming 3195 558 0
+Dakota 2801 1660 0
+Dixon 2052 666 1
+Dodge 8470 2952 6
+Fillmore 2723 700 0
+Gage 6440 1659 0
+Jefferson 3183 965 1
+Johnson 1810 556 0
+Knox 3108 921 1
+Lancaster 48802 18968 3
+Madison 7684 1536 0
+Nemaha 2614 746 0
+Otoe 4506 1320 0
+Pawnee 1351 405 0
+Pierce 2428 469 0
+Richardson 3590 1121 0
+Saline 3399 1658 1
+Saunders 4885 2099 0
+Seward 4675 983 2
+Stanton 1786 406 0
+Thurston 1356 808 0
+Wayne 2644 512 0
+York 4555 779 0
+TOTAL 137675 45676 17
+
+@page 3
+@district 2
+@group
+@col Hal Daub | Hal Daub | Republican*
+@col Richard M. Fellman | Richard M Fellman | Democratic
+@col Write-in | Write in |
+Burt 2337 1075 0
+Cass 3199 2212 2
+Douglas 72084 58048 246
+Sarpy 11449 7311 28
+Washington 3570 1785 3
+TOTAL 92639 70431 279
+
+@page 4
+@district 3
+@group
+@col Virginia Smith | Virginia Smith | Republican*
+@col Write-in | Write in |
+Adams 8945 2
+Antelope 3357 8
+Arthur 255 0
+Banner 456 0
+Blaine 477 0
+Boone 2935 0
+Box Butte 3929 23
+Boyd 1385 2
+Brown 1820 0
+Buffalo 10309 94
+Chase 1630 0
+Cherry 2702 0
+Cheyenne 3275 0
+Clay 3022 5
+Custer 4681 2
+Dawes 3141 0
+Dawson 6687 13
+Deuel 1110 0
+Dundy 999 2
+Franklin 1956 4
+Frontier 1350 0
+Furnas 2456 2
+Garden 1127 0
+Garfield 875 0
+Gosper 837 0
+Grant 412 0
+Greeley 1112 0
+Hall 12730 5
+Hamilton 3703 3
+Harlan 1937 8
+Hayes 596 0
+Hitchcock 1410 0
+Holt 4565 0
+Hooker 499 1
+Howard 2268 21
+Kearney 2995 7
+Keith 3209 1
+Keya Paha 609 0
+Kimball 1670 1
+Lincoln 10995 138
+Logan 470 0
+Loup 353 13
+McPherson 345 0
+Merrick 2849 27
+Morrill 2099 7
+Nance 1502 5
+Nuckolls 2508 1
+Perkins 1599 4
+Phelps 3666 0
+Platte 8891 34
+Polk 2396 3
+Red Willow 3729 45
+Rock 844 0
+Scotts Bluff 9462 10
+Sheridan 2430 0
+Sherman 1669 4
+Sioux 772 2
+Thayer 2842 10
+Thomas 470 0
+Valley 2056 0
+Webster 2008 0
+Wheeler 467 4
+TOTAL 171853 511

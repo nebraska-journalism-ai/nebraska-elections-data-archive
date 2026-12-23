@@ -1,0 +1,130 @@
+# U.S. House, 1956-11-06: transcribed from the page images of pdfs/1956_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1956-11-06
+@office Representatives in Congress
+
+@page 5
+@district 1
+@group
+@col Phil Weaver | Phil Weaver | Republican
+@col Samuel Freeman | Samuel Freeman | Democratic
+@col Write-in | Scattering |
+Adams 7441 4126 1
+Chase 1288 603 0
+Clay 2801 1366 0
+Dundy 1041 490 0
+Fillmore 2979 1409 0
+Franklin 1688 890 0
+Frontier 1394 563 0
+Furnas 2612 1074 1
+Gage 7204 3102 0
+Gosper 744 281 0
+Harlan 1672 805 0
+Hayes 625 277 0
+Hitchcock 1449 665 0
+Jefferson 4011 1517 3
+Johnson 2052 947 1
+Kearney 1922 1180 0
+Lancaster 33562 18110 0
+Nemaha 2964 1225 0
+Nuckolls 2449 1436 0
+Pawnee 1779 821 0
+Phelps 3167 1366 0
+Red Willow 3487 1598 0
+Richardson 5111 1550 0
+Saline 3245 2824 0
+Thayer 3244 1242 0
+Webster 2081 884 0
+TOTAL 102012 50351 6
+
+@page 5
+@district 2
+@group
+@col Glenn Cunningham | Glenn Cunningham | Republican
+@col Joseph V. Benesch | Joseph V. Benesch | Democratic
+@col Al Misegadis | Al Misegadis (By Petition) | By Petition
+@col Write-in | Scattering |
+Cass 4128 2831 156 0
+Douglas 62974 54988 1341 12
+Otoe 3652 2799 741 0
+Sarpy 3403 2669 70 0
+Washington 3096 1752 81 0
+TOTAL 77253 65039 2389 12
+
+@page 5
+@district 3
+@group
+@col R. D. Harrison | R. D. Harrison | Republican
+@col Lawrence Brock | Lawrence Brock | Democratic
+@col Write-in | Scattering |
+Antelope 2442 2331 0
+Boone 1952 2092 0
+Burt 2647 1998 1
+Butler 1995 2630 0
+Cedar 2409 2906 0
+Colfax 1830 2220 0
+Cuming 2769 2386 0
+Dakota 1819 2605 0
+Dixon 1555 2535 0
+Dodge 6821 5913 0
+Hamilton 2626 1358 0
+Knox 2764 2908 0
+Madison 5489 5235 0
+Merrick 2201 1398 0
+Nance 1187 1170 0
+Pierce 1622 2235 0
+Platte 3998 5070 0
+Polk 1869 1514 0
+Saunders 3661 3955 0
+Seward 2955 2283 0
+Stanton 876 1605 0
+Thurston 1089 1764 0
+Wayne 1910 2180 0
+York 4159 2108 0
+TOTAL 62645 62399 1
+
+@page 5
+@district 4
+@group
+@col A. L. Miller | A. L. Miller | Republican
+@col Carlton W. Laird | Carlton W. Laird | Democratic
+@col Write-in | Scattering |
+Arthur 231 62 0
+Banner 341 164 0
+Blaine 355 165 0
+Box Butte 2859 1392 0
+Boyd 1303 737 0
+Brown 1539 390 0
+Buffalo 5956 3823 0
+Cherry 2079 1015 0
+Cheyenne 3526 2201 0
+Custer 5694 2276 0
+Dawes 2310 965 0
+Dawson 5897 2152 1
+Deuel 1010 337 0
+Garden 1006 415 0
+Garfield 807 244 0
+Grant 412 71 0
+Greeley 1088 910 0
+Hall 8737 5022 0
+Holt 4077 1647 0
+Hooker 356 61 0
+Howard 1670 1284 0
+Keith 2374 977 0
+Keya Paha 600 204 0
+Kimball 1600 584 0
+Lincoln 6738 4568 0
+Logan 341 161 0
+Loup 406 119 0
+McPherson 272 89 0
+Morrill 1796 996 2
+Perkins 1282 612 0
+Rock 863 246 0
+Scotts Bluff 7068 5186 5
+Sheridan 2526 812 0
+Sherman 1408 1076 0
+Sioux 464 265 0
+Thomas 366 136 0
+Valley 2065 971 0
+Wheeler 309 248 0
+TOTAL 81731 42583 8

@@ -1,0 +1,140 @@
+# U.S. House, 1936-11-03: transcribed from the page images of pdfs/1936_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# District 2 also lists Roy M. Harrop (Union), with no votes printed for any county or the Total; left out.
+@election 1936-11-03
+@office Congressman
+
+@page 10
+@district 1
+@group
+@col Henry C. Luckey | Henry C. Luckey | Democratic
+@col Ernest B. Perry | Ernest B. Perry | Republican
+@col Isaac B. Flint | Isaac B. Flint | By Petition
+Butler 4276 2202 48
+Cass 4458 3414 118
+Gage 6743 5015 138
+Johnson 2163 2049 0
+Lancaster 20199 21146 582
+Nemaha 3266 2514 35
+Otoe 3892 3997 60
+Pawnee 2037 1972 38
+Richardson 5298 3448 69
+Saunders 5181 3500 254
+Seward 3591 2880 62
+TOTAL 61104 52137 1404
+
+@page 10
+@district 2
+@group
+@col Charles F. McLaughlin | Charles F. McLaughlin | Democratic
+@col Jackson B. Chase | Jackson B. Chase | Republican
+@col U. S. Renne | U. S. Renne | By Petition
+@col Henry Hoffman | Henry Hoffman | By Petition
+Douglas 61186 34993 671 1502
+Sarpy 2716 1529 34 61
+Washington 2931 1989 102 51
+TOTAL 66833 38511 807 1614
+
+@page 10
+@district 3
+@group
+@col John Havekost | John Havekost | Democratic
+@col Karl Stefan | Karl Stefan | Republican
+@col Raymond W. McNamara | Raymond W. McNamara | Union
+Antelope 1244 5130 77
+Boone 1337 4399 95
+Boyd 802 1952 47
+Burt 1702 3644 50
+Cedar 1725 3967 816
+Colfax 1227 3574 117
+Cuming 1803 3873 137
+Dakota 1408 2203 216
+Dixon 1320 3175 117
+Dodge 3969 6647 261
+Greeley 860 2225 126
+Holt 1701 5407 138
+Knox 1698 5305 132
+Madison 2672 8184 177
+Merrick 1174 3107 78
+Nance 869 2629 40
+Pierce 803 3478 81
+Platte 2807 5792 157
+Stanton 605 2462 33
+Thurston 1169 2321 82
+Wayne 912 3424 54
+Wheeler 160 689 15
+TOTAL 31967 83587 3046
+
+@page 10
+@district 4
+@group
+@col Charles Binderup | Charles Binderup | Democratic
+@col Arthur J. Denney | Arthur J. Denney | Republican
+@col Bert W. Harris | Bert W. Harris | By Petition
+Adams 5927 3912 246
+Chase 1482 804 59
+Clay 2831 2650 141
+Dundy 1200 927 47
+Fillmore 2934 2716 110
+Franklin 2353 1503 92
+Frontier 1879 1303 75
+Furnas 2526 2461 75
+Gosper 1165 475 0
+Hall 5121 5624 316
+Hamilton 2663 2450 61
+Harlan 2077 1423 69
+Hayes 745 531 29
+Hitchcock 1565 1156 48
+Jefferson 3380 3767 108
+Kearney 2546 994 61
+Nuckolls 2579 2164 72
+Perkins 1377 705 55
+Phelps 2709 1440 62
+Polk 2409 1916 93
+Red Willow 3174 1919 102
+Saline 4790 2620 163
+Thayer 3183 2443 85
+Webster 2452 1548 79
+York 3696 4073 153
+TOTAL 66763 51524 2401
+
+@page 11
+@district 5
+@group
+@col Harry B. Coffee | Harry B. Coffee | Democratic
+@col Cullen N. Wright | Cullen N. Wright | Republican
+@col Frank Brown | Frank Brown By petition and Union | By Petition
+@col Austin E. Jay | Austin E. Jay | By Petition
+Arthur 274 229 11 3
+Banner 405 186 40 1
+Blaine 374 297 20 2
+Box Butte 2711 1509 256 28
+Brown 1313 1065 102 17
+Buffalo 5877 3640 862 33
+Cherry 2232 1344 153 13
+Cheyenne 2839 1050 361 14
+Custer 5674 4169 990 32
+Dawes 2789 1091 1131 7
+Dawson 3946 2768 371 33
+Deuel 1024 540 141 5
+Garden 987 799 59 13
+Garfield 709 560 105 12
+Grant 311 227 6 4
+Hooker 264 184 8 1
+Howard 2695 1282 197 31
+Keith 1850 857 248 14
+Keya Paha 585 720 13 3
+Kimball 1156 658 132 11
+Lincoln 6537 2921 497 105
+Logan 489 295 26 4
+Loup 380 316 11 7
+McPherson 303 208 16 5
+Morrill 2007 1060 146 51
+Rock 720 747 91 6
+Scotts Bluff 5484 3168 943 105
+Sheridan 2495 1121 560 10
+Sherman 2681 1076 83 25
+Sioux 1130 419 83 9
+Thomas 411 278 18 4
+Valley 2062 1612 232 8
+TOTAL 62714 36396 7912 616

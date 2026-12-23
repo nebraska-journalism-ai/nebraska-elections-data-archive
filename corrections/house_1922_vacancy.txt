@@ -1,0 +1,66 @@
+# U.S. House, 1922-11-07: transcribed from the page images of pdfs/1922_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1922-11-07
+@office Congressman (To Fill Vacancy)
+@term To Fill Vacancy
+
+@page 9
+@district 1
+@group
+@col R. H. Thorpe | R. H. Thorpe, R. | Republican
+@col W. C. Parriott | W. C. Parriott, D. | Democratic
+Cass 2919 2411
+Johnson 1906 1258
+Lancaster 11340 9564
+Nemaha 1578 2543
+Otoe 2993 1995
+Pawnee 2124 1255
+Richardson 3006 2986
+TOTAL 25866 22012
+
+@page 10
+@district 6
+@group
+@col A. R. Humphrey | A. R. Humphrey, R. | Republican
+@col Will M. Maupin | Will M. Maupin, D. | Democratic
+@col B. J. Minort | B. J. Minort, Pro. | Prohibition
+@col Ross Amspoker | Ross Amspoker |
+@col C. W. Beal | C. W. Beal |
+@col Robert G. Simmons | Robert G. Simmons |
+Arthur 216 174 59 0 5 0
+Banner 201 146 35 0 0 0
+Blaine 352 214 37 0 0 0
+Box Butte 994 782 712 0 0 0
+Boyd 1269 761 214 0 0 0
+Brown 1258 799 174 1 0 0
+Buffalo 3781 2879 528 0 0 0
+Cherry 1560 1160 138 0 0 0
+Cheyenne 1281 1135 215 0 0 0
+Custer 5010 2437 581 0 0 0
+Dawes 1110 864 726 0 0 0
+Dawson 2245 1834 321 0 0 0
+Deuel 680 369 142 0 0 0
+Garden 616 621 74 0 0 0
+Garfield 536 365 114 0 0 0
+Grant 237 182 21 0 0 0
+Greeley 888 1443 104 0 0 0
+Holt 2843 2340 240 0 0 0
+Hooker 213 97 16 0 0 0
+Howard 1168 1711 120 0 0 0
+Keith 956 710 130 0 0 0
+Keya Paha 597 369 76 0 0 0
+Kimball 613 386 82 0 0 0
+Lincoln 2422 2019 591 0 0 0
+Logan 357 188 40 0 0 0
+Loup 265 138 90 0 2 0
+McPherson 263 115 47 0 0 0
+Morrill 911 1117 250 0 0 0
+Rock 698 367 75 0 0 0
+Scotts Bluff 1398 2146 142 0 1 1
+Sheridan 1281 959 281 0 0 0
+Sherman 1212 1335 191 0 0 0
+Sioux 359 375 74 0 2 0
+Thomas 352 195 80 0 0 0
+Valley 1651 1259 138 0 0 0
+Wheeler 323 335 62 0 0 0
+TOTAL 40079 32348 6916 1 10 1

@@ -1,0 +1,135 @@
+# U.S. House, 1938-11-08: transcribed from the page images of pdfs/1938_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1938-11-08
+@office Congressman
+
+@page 4
+@district 1
+@group
+@col Henry C. Luckey | Henry C. Luckey | Democratic
+@col Geo. H. Heinke | Geo. H. Heinke | Republican
+@col Catherine F. McGerr | Catherine F. McGerr | By Petition
+Butler 3065 2305 375
+Cass 3337 3108 334
+Gage 4623 5350 464
+Johnson 1559 1923 208
+Lancaster 14791 16157 2612
+Nemaha 2692 2251 157
+Otoe 3201 3580 259
+Pawnee 1552 1882 204
+Richardson 3768 2885 658
+Saunders 3840 3376 524
+Seward 2750 2710 358
+TOTAL 45178 45527 6153
+
+@page 4
+@district 2
+@group
+@col Charles F. McLaughlin | Charles F. McLaughlin | Democratic
+@col M. F. Mulvaney | M. F. Mulvaney | Republican
+@col James Levi Nelson | James Levi Nelson | By Petition
+Douglas 42661 29544 1950
+Sarpy 1961 1442 108
+Washington 2305 1699 186
+TOTAL 46927 32685 2244
+
+@page 5
+@district 3
+@group
+@col Edgar Howard | Edgar Howard | Democratic
+@col Karl Stefan | Karl Stefan | Republican
+Antelope 1071 4743
+Boone 1040 3895
+Boyd 600 1987
+Burt 1288 2756
+Cedar 1731 4123
+Colfax 828 3539
+Cuming 1086 3870
+Dakota 1147 2636
+Dixon 1057 2863
+Dodge 2326 6926
+Greeley 563 2102
+Holt 1578 5089
+Knox 1670 5010
+Madison 2183 6900
+Merrick 861 2844
+Nance 669 2500
+Pierce 808 3119
+Platte 2669 5641
+Stanton 527 2454
+Thurston 1277 2327
+Wayne 732 2754
+Wheeler 151 687
+TOTAL 25862 78765
+
+@page 5
+@district 4
+@group
+@col Charles G. Binderup | Charles G. Binderup | Democratic
+@col Carl T. Curtis | Carl T. Curtis | Republican
+Adams 3014 5284
+Chase 967 1141
+Clay 1946 3078
+Dundy 875 1160
+Fillmore 2305 2823
+Franklin 1485 1925
+Frontier 1213 1534
+Furnas 1531 2898
+Gosper 720 691
+Hall 3104 5905
+Hamilton 1725 2805
+Harlan 1175 1884
+Hayes 615 583
+Hitchcock 1049 1441
+Jefferson 2840 3364
+Kearney 1643 1449
+Nuckolls 1761 2245
+Perkins 1164 802
+Phelps 1514 2075
+Polk 1486 2093
+Red Willow 1255 2591
+Saline 3223 3230
+Thayer 2424 2459
+Webster 1408 2098
+York 2515 4236
+TOTAL 42957 59794
+
+@page 5
+@district 5
+@group
+@col Harry B. Coffee | Harry B. Coffee | Democratic
+@col Wm. E. Shuman | Wm. E. Shuman | Republican
+@col Milford Flood | Milford Flood | By Petition
+Arthur 311 143 14
+Banner 428 180 17
+Blaine 450 230 21
+Box Butte 2261 951 154
+Brown 1502 727 46
+Buffalo 4576 3446 519
+Cherry 2768 1001 62
+Cheyenne 2332 961 104
+Custer 5190 3690 330
+Dawes 2744 1322 48
+Dawson 3542 2477 218
+Deuel 816 546 25
+Garden 957 567 57
+Garfield 684 511 30
+Grant 502 107 0
+Hooker 369 108 7
+Howard 2303 1090 184
+Keith 1686 920 84
+Keya Paha 779 455 36
+Kimball 1191 598 25
+Lincoln 4009 2933 353
+Logan 510 370 25
+Loup 464 259 22
+McPherson 342 181 11
+Morrill 1779 747 127
+Rock 888 543 33
+Scotts Bluff 5399 2413 301
+Sheridan 2711 1186 90
+Sherman 2199 918 70
+Sioux 998 290 40
+Thomas 492 153 25
+Valley 2010 1202 128
+TOTAL 57192 31225 3206

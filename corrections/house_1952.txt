@@ -1,0 +1,127 @@
+# U.S. House, 1952-11-04: transcribed from the page images of pdfs/1952_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1952-11-04
+@office Representative to Congress
+
+@page 5
+@district 1
+@group
+@col Carl T. Curtis | Carl T. Curtis | Republican
+@col Samuel Freeman | Samuel Freeman | Democratic
+Adams 8434 3588
+Chase 1784 459
+Clay 3446 1072
+Dundy 1552 384
+Fillmore 3389 1187
+Franklin 2134 868
+Frontier 1918 485
+Furnas 3231 888
+Gage 8415 2766
+Gosper 894 250
+Harlan 2158 726
+Hayes 891 181
+Hitchcock 1882 628
+Jefferson 4648 1403
+Johnson 2617 826
+Kearney 2129 1090
+Lancaster 34935 16607
+Nemaha 3550 1248
+Nuckolls 3125 1207
+Pawnee 2265 714
+Phelps 3640 1024
+Red Willow 4259 1546
+Richardson 5388 2106
+Saline 4187 2322
+Thayer 3857 1077
+Webster 2608 871
+TOTAL 117336 45523
+
+@page 5
+@district 2
+@group
+@col Roman L. Hruska | Roman L. Hruska | Republican
+@col James A. Hart | James A. Hart | Democratic
+@col Write-in | Scattering |
+Cass 4483 2581 0
+Douglas 64746 54538 1
+Otoe 5320 2153 0
+Sarpy 3355 2528 0
+Washington 3281 1685 0
+TOTAL 81185 63485 1
+
+@page 5
+@district 3
+@group
+@col R. D. Harrison | R. D. Harrison | Republican
+@col Alan A. Dusatko | Alan A. Dusatko | Democratic
+Antelope 4040 928
+Boone 3165 1110
+Burt 3805 1002
+Butler 2513 2423
+Cedar 3992 1226
+Colfax 2163 2480
+Cuming 4248 975
+Dakota 2355 1642
+Dixon 2705 1057
+Dodge 8437 3421
+Hamilton 3170 958
+Knox 4415 1541
+Madison 8217 2308
+Merrick 2772 797
+Nance 1801 644
+Pierce 3102 878
+Platte 5670 2840
+Polk 2609 876
+Saunders 4796 2881
+Seward 3829 1549
+Stanton 1716 815
+Thurston 1659 884
+Wayne 3297 649
+York 5403 1329
+TOTAL 89379 35213
+
+@page 5
+@district 4
+@group
+@col A. L. Miller | A. L. Miller | Republican
+@col Francis D. Lee | Francis D. Lee | Democratic
+@col Write-in | Scattering |
+Arthur 293 40 0
+Banner 497 103 0
+Blaine 400 142 0
+Box Butte 3470 1238 0
+Boyd 1618 605 0
+Brown 1830 499 0
+Buffalo 7778 2391 0
+Cherry 2839 887 0
+Cheyenne 3985 2132 0
+Custer 6585 1964 0
+Dawes 3397 942 0
+Dawson 6723 1641 0
+Deuel 1280 233 0
+Garden 1356 301 0
+Garfield 951 239 0
+Grant 421 87 1
+Greeley 1357 943 0
+Hall 9355 4385 0
+Holt 4193 2190 0
+Hooker 374 68 0
+Howard 1989 1236 0
+Keith 2595 653 0
+Keya Paha 696 172 0
+Kimball 1658 411 0
+Lincoln 7825 3515 0
+Logan 425 122 0
+Loup 462 92 0
+McPherson 331 64 0
+Morrill 2522 767 0
+Perkins 1569 423 0
+Rock 1089 250 0
+Scotts Bluff 8896 3774 0
+Sheridan 3197 713 0
+Sherman 1668 980 0
+Sioux 1031 278 0
+Thomas 440 118 0
+Valley 2504 847 0
+Wheeler 433 183 0
+TOTAL 98032 35628 1

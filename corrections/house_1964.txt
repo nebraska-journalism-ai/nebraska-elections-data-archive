@@ -1,0 +1,121 @@
+# U.S. House, 1964-11-03: transcribed from the page images of pdfs/1964_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1964-11-03
+@office Representative in Congress
+
+@page 5
+@district 1
+@group
+@col Clair A. Callan | Clair A. Callan | Democratic
+@col Ralph F. Beermann | Ralph F. Beermann | Republican
+@col Write-in | Scattering |
+Burt 1783 2449 0
+Butler 2590 1663 0
+Cedar 2527 2660 0
+Colfax 1704 2240 0
+Cuming 1807 3304 0
+Dakota 2291 2167 0
+Dixon 1757 1929 0
+Dodge 5580 7589 0
+Fillmore 2268 2038 0
+Gage 6800 3425 0
+Jefferson 2871 2086 0
+Johnson 1441 1321 0
+Knox 2081 3054 0
+Lancaster 33613 22952 8
+Madison 4003 6267 0
+Nemaha 1755 2038 0
+Otoe 2807 3611 0
+Pawnee 1082 1107 0
+Pierce 1351 2133 0
+Platte 4393 4934 0
+Polk 1541 1695 0
+Richardson 2700 2985 0
+Saline 3868 1807 0
+Saunders 3510 3607 0
+Seward 2932 2450 0
+Stanton 930 1314 0
+Thayer 2089 2181 0
+Thurston 1645 1114 0
+Wayne 1449 2454 0
+York 2515 3539 0
+TOTAL 107683 102113 8
+
+@page 5
+@district 2
+@group
+@col Richard Swenson | Richard Swenson | Democratic
+@col Glenn Cunningham | Glenn Cunningham | Republican
+@col Write-in | Scattering |
+Cass 3249 3460 0
+Douglas 61840 70228 4
+Sarpy 4760 5021 0
+Washington 2154 2951 0
+TOTAL 72003 81660 4
+
+@page 5
+@district 3
+@group
+@col William E. Colwell | William E. Colwell | Democratic
+@col Dave Martin | Dave Martin | Republican
+@col Write-in | Scattering |
+Adams 6112 5757 0
+Antelope 1674 2521 0
+Arthur 132 228 0
+Banner 202 318 0
+Blaine 153 345 0
+Boone 1720 1867 0
+Box Butte 2217 2367 0
+Boyd 816 1037 0
+Brown 607 1448 0
+Buffalo 5621 5142 0
+Chase 979 954 0
+Cherry 1228 2276 0
+Cheyenne 2666 2983 0
+Clay 1792 1945 0
+Custer 3061 4051 0
+Dawes 1827 2166 0
+Dawson 3393 4724 0
+Deuel 504 931 0
+Dundy 552 935 0
+Franklin 1251 1241 0
+Frontier 711 1130 0
+Furnas 1667 1859 0
+Garden 530 1065 0
+Garfield 389 784 0
+Gosper 511 495 0
+Grant 167 330 0
+Greeley 1224 746 0
+Hall 7501 7159 0
+Hamilton 1908 1980 0
+Harlan 1170 1192 0
+Hayes 389 453 0
+Hitchcock 884 1075 0
+Holt 2444 3148 0
+Hooker 111 352 0
+Howard 1852 1087 0
+Kearney 1803 1256 0
+Keith 1672 1932 0
+Keya Paha 244 529 0
+Kimball 1195 1445 0
+Lincoln 5556 5451 0
+Logan 232 301 0
+Loup 165 334 0
+McPherson 93 227 0
+Merrick 1634 1785 0
+Morrill 1266 1580 0
+Nance 1164 1132 0
+Nuckolls 1998 1613 0
+Perkins 785 985 0
+Phelps 2351 2145 0
+Red Willow 2395 2614 0
+Rock 293 819 0
+Scotts Bluff 5910 6989 1
+Sheridan 1407 2107 0
+Sherman 1391 858 0
+Sioux 349 681 0
+Thomas 174 333 0
+Valley 1405 1668 0
+Webster 1551 1199 0
+Wheeler 238 306 0
+TOTAL 93236 104380 1

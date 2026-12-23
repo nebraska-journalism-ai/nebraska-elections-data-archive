@@ -1,0 +1,139 @@
+# U.S. House, 1930-11-04: transcribed from the page images of pdfs/1930_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1930-11-04
+@office Congressmen
+
+@page 6
+@district 1
+@group
+@col Ralph S. Moseley | Ralph S. Moseley Rep. | Republican
+@col John H. Morehead | John H. Morehead Dem. | Democratic
+Cass 1956 3905
+Johnson 1061 2523
+Lancaster 10689 13313
+Nemaha 1200 3298
+Otoe 1525 3800
+Pawnee 1164 2369
+Richardson 1994 5454
+TOTAL 19589 34662
+
+@page 6
+@district 2
+@group
+@col Malcolm Baldrige | Malcolm Baldrige Rep. | Republican
+@col Edward R. Burke | Edward R. Burke Dem. | Democratic
+Douglas 30505 29445
+Sarpy 1635 1876
+Washington 1974 1955
+TOTAL 34114 33276
+
+@page 6
+@district 3
+@group
+@col H. Halderson | H. Halderson Rep. | Republican
+@col Edgar Howard | Edgar Howard Dem. | Democratic
+Antelope 1795 2978
+Boone 1629 3468
+Burt 1299 2140
+Cedar 1673 3627
+Colfax 659 2638
+Cuming 1147 3009
+Dakota 917 1858
+Dixon 1310 2284
+Dodge 2490 5185
+Knox 1512 4013
+Madison 2677 4153
+Merrick 1063 2558
+Nance 744 2089
+Pierce 960 2174
+Platte 1324 4855
+Stanton 618 1782
+Thurston 617 2346
+Wayne 1165 2064
+TOTAL 23599 53221
+
+@page 6
+@district 4
+@group
+@col Charles H. Sloan | Charles H. Sloan Rep. | Republican
+@col J. N. Norton | J. N. Norton Dem. | Democratic
+Butler 2241 2750
+Fillmore 2504 2490
+Gage 4754 4360
+Hamilton 1831 2728
+Jefferson 2586 3467
+Polk 862 3027
+Saline 2674 3921
+Saunders 3072 4453
+Seward 2372 2993
+Thayer 2227 2609
+York 3073 3014
+TOTAL 28196 35812
+
+@page 6
+@district 5
+@group
+@col Fred G. Johnson | Fred G. Johnson Rep. | Republican
+@col Ashton C. Shallenberger | Ashton C. Shallenberger Dem. | Democratic
+Adams 4279 3718
+Chase 636 1043
+Clay 2470 3067
+Dundy 857 932
+Franklin 1438 2271
+Frontier 1320 1438
+Furnas 2012 2184
+Gosper 398 886
+Hall 3621 4076
+Harlan 1250 1991
+Hayes 541 715
+Hitchcock 769 1287
+Kearney 1174 1748
+Nuckolls 1852 2366
+Perkins 632 972
+Phelps 1523 1938
+Red Willow 1539 2225
+Webster 1621 2058
+TOTAL 27932 34915
+
+@page 6
+@district 6
+@group
+@col Robert G. Simmons | Robert G. Simmons Rep. | Republican
+@col John McCoy | John McCoy Dem. | Democratic
+Arthur 379 113
+Banner 348 478
+Blaine 458 120
+Box Butte 2134 938
+Boyd 1731 604
+Brown 1618 562
+Buffalo 4986 2041
+Cherry 2389 880
+Cheyenne 2106 1002
+Custer 6986 2150
+Dawes 2663 946
+Dawson 4209 1234
+Deuel 703 303
+Garden 1267 459
+Garfield 940 171
+Grant 366 150
+Greeley 1427 1425
+Holt 3562 1933
+Hooker 369 91
+Howard 2032 1211
+Keith 1507 715
+Keya Paha 952 257
+Kimball 1164 362
+Lincoln 3857 1358
+Logan 598 221
+Loup 443 74
+McPherson 347 44
+Morrill 1917 619
+Rock 1020 212
+Scotts Bluff 4758 825
+Sheridan 2526 821
+Sherman 1890 907
+Sioux 992 242
+Thomas 419 117
+Valley 2180 697
+Wheeler 523 237
+TOTAL 65766 24519

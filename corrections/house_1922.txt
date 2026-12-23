@@ -1,0 +1,152 @@
+# U.S. House, 1922-11-07: transcribed from the page images of pdfs/1922_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+# District 1: the book labels Barton "Prog" and Tidd "Pro."; stored as printed, but the two labels look swapped.
+# District 2: the second row is printed on the Richardson line and Sarpy is not listed; read as Sarpy.
+# District 6: B. J. Minort has 1 vote in the Total row and none in any county; left out.
+@election 1922-11-07
+@office Congressman
+
+@page 9
+@district 1
+@group
+@col Walter L. Anderson | Walter L. Anderson, R. | Republican
+@col John H. Morehead | John H. Morehead, D. | Democratic
+@col E. Luella Barton | E. Luella Barton, Prog | Progressive
+@col Abraham Lincoln Tidd | Abraham Lincoln Tidd, Pro. | Prohibition
+@col Write-in | Scattering |
+Cass 2421 2524 123 855 0
+Johnson 1379 1833 55 81 0
+Lancaster 11026 9939 623 386 2
+Nemaha 1846 2395 98 48 0
+Otoe 2351 2610 129 133 0
+Pawnee 1675 1746 69 32 0
+Richardson 2377 4032 127 72 0
+TOTAL 23075 25079 1224 1607 2
+
+@page 9
+@district 2
+@group
+@col Willis G. Sears | Willis G. Sears, R. | Republican
+@col James H. Hanley | James H. Hanley, D. | Democratic
+@col Roy M. Harrop | Roy M. Harrop, Prog. | Progressive
+Douglas 23338 22136 2810
+Sarpy 1315 1501 121
+Washington 1655 1614 147
+TOTAL 26308 25251 3048
+
+@page 9
+@district 3
+@group
+@col Robert E. Evans | Robert E. Evans, R. | Republican
+@col Edgar Howard | Edgar Howard, D. | Democratic
+@col John Havekost | John Havekost, Prog. | Progressive
+Antelope 2424 1707 388
+Boone 2287 2446 136
+Burt 2203 1360 115
+Cedar 2254 2700 339
+Colfax 1209 1609 134
+Cuming 1481 2007 496
+Dakota 998 1252 66
+Dixon 1920 1255 119
+Dodge 2992 2713 766
+Knox 2311 2389 365
+Madison 3093 3193 289
+Merrick 1744 1535 190
+Nance 1205 1451 89
+Pierce 1530 1723 229
+Platte 1448 4244 130
+Stanton 913 864 239
+Thurston 1412 1197 0
+Wayne 1506 1198 162
+TOTAL 32930 34843 4252
+
+@page 9
+@district 4
+@group
+@col M. O. McLaughlin | M. O. McLaughlin, R. | Republican
+@col H. B. Cummins | H. B. Cummins, D. | Democratic
+@col John O. Schmidt | John O. Schmidt, Prog. | Progressive
+@col Andy Gump | Andy Gump |
+Butler 1989 2495 151 0
+Fillmore 2506 2191 102 0
+Gage 4359 3360 256 0
+Hamilton 2594 1901 142 0
+Jefferson 2689 2008 216 0
+Polk 1766 1428 164 0
+Saline 2893 2777 172 0
+Saunders 2685 2362 1304 1
+Seward 2566 2628 95 0
+Thayer 2742 1890 154 0
+York 3153 2464 278 4
+TOTAL 29743 25504 3034 5
+
+@page 9
+@district 5
+@group
+@col W. E. Andrews | W. E. Andrews, R. | Republican
+@col Ashton C. Shallenberger | Ashton C. Shallenberger, D. | Democratic
+@col S. J. Franklin | S. J. Franklin, Prog. | Progressive
+Adams 3166 3252 518
+Chase 497 962 49
+Clay 2691 2351 179
+Dundy 658 729 144
+Franklin 1528 1801 156
+Frontier 1098 1079 377
+Furnas 1596 1918 618
+Gosper 410 702 316
+Hall 3056 2696 852
+Harlan 1152 1584 341
+Hayes 494 461 182
+Hitchcock 773 791 278
+Kearney 1362 1499 301
+Nuckolls 1911 1900 255
+Perkins 661 688 117
+Phelps 1435 1428 561
+Red Willow 1207 1607 712
+Webster 1761 1475 294
+TOTAL 25456 26923 6250
+
+@page 10
+@district 6
+@group
+@col Robert G. Simmons | Robert G. Simmons, R. | Republican
+@col Charles W. Beal | Charles W. Beal, D. | Democratic
+@col John A. Smith | John A. Smith, Prog. | Progressive
+@col H. B. Cummings | H. B. Cummings |
+Arthur 218 217 15 0
+Banner 233 122 36 0
+Blaine 258 310 21 0
+Box Butte 1337 1156 74 0
+Boyd 1318 805 168 0
+Brown 1224 898 68 0
+Buffalo 3986 3087 265 0
+Cherry 1584 1125 119 0
+Cheyenne 1426 983 161 0
+Custer 3480 4480 278 0
+Dawes 1429 1227 86 0
+Dawson 2396 2144 213 0
+Deuel 629 470 71 0
+Garden 747 534 64 0
+Garfield 455 502 54 0
+Grant 223 149 30 0
+Greeley 814 1513 147 0
+Holt 2911 2417 198 0
+Hooker 179 98 44 0
+Howard 1091 1689 148 0
+Keith 1001 813 105 0
+Keya Paha 587 390 51 0
+Kimball 632 389 40 0
+Lincoln 2547 2571 271 0
+Logan 284 252 50 0
+Loup 190 251 36 1
+McPherson 198 204 29 0
+Morrill 1428 826 77 0
+Rock 643 505 35 0
+Scotts Bluff 2878 996 69 0
+Sheridan 1519 887 198 0
+Sherman 1110 1377 232 0
+Sioux 547 244 54 0
+Thomas 268 279 54 0
+Valley 1523 1467 69 0
+Wheeler 265 407 42 0
+TOTAL 41558 35784 3672 1

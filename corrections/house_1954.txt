@@ -1,0 +1,126 @@
+# U.S. House, 1954-11-02: transcribed from the page images of pdfs/1954_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1954-11-02
+@office Representatives in Congress
+
+@page 5
+@district 1
+@group
+@col Phil Weaver | Phil Weaver | Republican
+@col Frank B. Morrison | Frank B. Morrison | Democratic
+Adams 4390 3105
+Chase 971 654
+Clay 1950 1096
+Dundy 958 655
+Fillmore 2079 1493
+Franklin 1482 1062
+Frontier 995 923
+Furnas 1852 1341
+Gage 4341 2498
+Gosper 470 411
+Harlan 1220 966
+Hayes 539 366
+Hitchcock 972 780
+Jefferson 2925 1682
+Johnson 1668 963
+Kearney 1297 1423
+Lancaster 20963 15317
+Nemaha 2208 1078
+Nuckolls 1461 1153
+Pawnee 1438 781
+Phelps 2192 1652
+Red Willow 1950 1869
+Richardson 4048 1763
+Saline 2203 2935
+Thayer 2435 1535
+Webster 1556 956
+TOTAL 68563 48457
+
+@page 5
+@district 2
+@group
+@col Jackson B. Chase | Jackson B. Chase | Republican
+@col James A. Hart | James A. Hart | Democratic
+@col Write-in | Scattering |
+Cass 3095 2268 2
+Douglas 41473 39102 0
+Otoe 3663 1975 0
+Sarpy 2155 2015 0
+Washington 2085 1269 0
+TOTAL 52471 46629 2
+
+@page 5
+@district 3
+@group
+@col Robert D. Harrison | Robert D. Harrison | Republican
+@col Ernest M. Luther | Ernest M. Luther | Democratic
+Antelope 2724 1118
+Boone 2265 1086
+Burt 2384 1010
+Butler 2301 2068
+Cedar 2487 1205
+Colfax 1928 1106
+Cuming 2579 874
+Dakota 1803 1680
+Dixon 1937 1160
+Dodge 5240 2814
+Hamilton 2096 973
+Knox 2974 1617
+Madison 5509 2345
+Merrick 1954 799
+Nance 1240 629
+Pierce 1741 921
+Platte 4023 2379
+Polk 1838 930
+Saunders 3329 2520
+Seward 2497 1511
+Stanton 1452 835
+Thurston 1189 1015
+Wayne 2249 755
+York 3385 1212
+TOTAL 61124 32562
+
+@page 5
+@district 4
+@group
+@col A. L. Miller | A. L. Miller | Republican
+@col Carlton W. Laird | Carlton W. Laird | Democratic
+Arthur 228 45
+Banner 405 146
+Blaine 428 119
+Box Butte 2300 1098
+Boyd 1062 478
+Brown 1361 348
+Buffalo 5181 2173
+Cherry 2086 823
+Cheyenne 2511 1348
+Custer 4741 1666
+Dawes 2382 929
+Dawson 4380 1161
+Deuel 1093 303
+Garden 1031 271
+Garfield 772 213
+Grant 266 63
+Greeley 933 601
+Hall 6349 2905
+Holt 3492 1406
+Hooker 280 41
+Howard 1481 973
+Keith 1983 681
+Keya Paha 556 168
+Kimball 1305 357
+Lincoln 4858 2851
+Logan 376 126
+Loup 421 101
+McPherson 286 52
+Morrill 1443 639
+Perkins 1166 447
+Rock 847 209
+Scotts Bluff 5445 3229
+Sheridan 2345 686
+Sherman 1227 806
+Sioux 627 272
+Thomas 313 108
+Valley 1852 708
+Wheeler 377 145
+TOTAL 68189 28695

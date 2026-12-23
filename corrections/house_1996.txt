@@ -1,0 +1,124 @@
+# U.S. House, 1996-11-05: transcribed from the page images of pdfs/1996_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1996-11-05
+@office Representative in Congress
+
+@page 8
+@district 1
+@group
+@col Patrick J. Combs | Patrick J. Combs | Democratic
+@col Doug Bereuter | Doug Bereuter | Republican
+@col Write-in | Write in |
+Burt 956 2353 2
+Butler 937 2619 1
+Cass 1960 4289 9
+Cedar 897 3141 5
+Colfax 796 2643 4
+Cuming 610 3358 0
+Dakota 2155 3676 3
+Dixon 672 2086 3
+Dodge 3855 10462 18
+Gage 2860 6742 12
+Johnson 647 1417 0
+Lancaster 33146 62519 161
+Madison 2433 10011 27
+Nemaha 1004 2503 1
+Otoe 1599 4685 9
+Pawnee 395 1127 0
+Richardson 1143 2962 0
+Saline 1967 3075 7
+Saunders 2455 5841 15
+Seward 1754 4907 3
+Stanton 464 1910 5
+Thurston 689 1291 3
+Washington 1859 5390 0
+Wayne 684 2883 7
+York 1215 5218 8
+TOTAL 67152 157108 303
+
+@page 8
+@district 2
+@group
+@col James Martin Davis | James Martin Davis | Democratic
+@col Jon Christensen | Jon Christensen | Republican
+@col Phillip E. Torrison | Phillip E. Torrison | Libertarian
+@col Patricia A. Dunn | Patricia A. Dunn | Natural Law
+@col Write-in | Write in |
+Cass 1083 1821 39 62 11
+Douglas 74773 97459 1620 3524 323
+Sarpy 12591 25921 262 783 52
+TOTAL 88447 125201 1921 4369 386
+
+@page 8
+@district 3
+@group
+@col John Webster | John Webster | Democratic
+@col Bill Barrett | Bill Barrett | Republican
+@col Write-in | Write in |
+Adams 3111 8961 16
+Antelope 586 2598 1
+Arthur 21 225 0
+Banner 45 353 0
+Blaine 47 316 0
+Boone 594 2149 0
+Box Butte 1422 3459 0
+Boyd 366 869 1
+Brown 251 1350 0
+Buffalo 3222 12242 22
+Chase 293 1469 0
+Cherry 416 2231 0
+Cheyenne 747 3171 4
+Clay 661 2524 0
+Custer 908 4334 0
+Dawes 837 2643 3
+Dawson 1517 6364 11
+Deuel 175 791 0
+Dundy 177 841 0
+Fillmore 647 2317 0
+Franklin 415 1216 0
+Frontier 226 1146 1
+Furnas 455 1884 0
+Garden 194 1047 0
+Garfield 179 754 0
+Gosper 208 806 1
+Grant 53 336 0
+Greeley 333 880 0
+Hall 5706 13303 15
+Hamilton 768 3352 2
+Harlan 441 1364 0
+Hayes 87 469 0
+Hitchcock 338 1188 0
+Holt 921 4143 2
+Hooker 87 390 0
+Howard 779 1715 1
+Jefferson 1098 2755 2
+Kearney 632 2310 1
+Keith 593 3065 0
+Keya Paha 67 431 0
+Kimball 348 1428 0
+Knox 885 2797 5
+Lincoln 4191 10112 26
+Logan 59 372 0
+Loup 71 239 0
+McPherson 46 265 0
+Merrick 686 2653 2
+Morrill 422 1724 1
+Nance 375 1205 2
+Nuckolls 595 1746 6
+Perkins 256 1215 0
+Phelps 825 3716 6
+Pierce 633 2310 5
+Platte 2245 9609 12
+Polk 534 1891 1
+Red Willow 980 3859 3
+Rock 128 751 0
+Scotts Bluff 3154 10120 12
+Sheridan 431 2207 0
+Sherman 476 1127 0
+Sioux 97 638 0
+Thayer 574 2282 0
+Thomas 52 355 0
+Valley 544 1723 1
+Webster 513 1355 1
+Wheeler 90 298 0
+TOTAL 48833 167758 166

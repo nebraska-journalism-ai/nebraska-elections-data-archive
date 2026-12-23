@@ -1,0 +1,125 @@
+# U.S. House, 1950-11-07: transcribed from the page images of pdfs/1950_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1950-11-07
+@office Congressman
+
+@page 4
+@district 1
+@group
+@col Carl T. Curtis | Carl T. Curtis | Republican
+@col Clarence G. Miles | Clarence G. Miles | Democratic
+Adams 4303 3843
+Chase 1271 553
+Clay 2175 1350
+Dundy 1189 470
+Fillmore 2245 1481
+Franklin 1579 1139
+Frontier 1207 700
+Furnas 2273 1106
+Gage 3819 3965
+Gosper 606 306
+Harlan 1385 1043
+Hayes 662 251
+Hitchcock 1361 751
+Jefferson 3138 1803
+Johnson 1865 1172
+Kearney 1196 1453
+Lancaster 16345 19115
+Nemaha 2488 1455
+Nuckolls 1897 1358
+Pawnee 1555 1096
+Phelps 2074 1512
+Red Willow 2342 1712
+Richardson 3151 2735
+Saline 2636 2904
+Thayer 2593 1578
+Webster 1809 1121
+TOTAL 67164 55972
+
+@page 4
+@district 2
+@group
+@col Howard Buffett | Howard Buffett | Republican
+@col Eugene D. O'Sullivan | Eugene D. O'Sullivan | Democratic
+Cass 3887 1900
+Douglas 56868 34801
+Otoe 4935 1597
+Sarpy 2882 1478
+Washington 2554 1163
+TOTAL 71126 40939
+
+@page 4
+@district 3
+@group
+@col Karl Stefan | Karl Stefan | Republican
+@col Duane K. Peterson | Duane K. Peterson | Democratic
+Antelope 3085 1410
+Boone 3020 1094
+Burt 2821 1060
+Butler 2774 1472
+Cedar 3071 1574
+Colfax 1842 1392
+Cuming 3513 1218
+Dakota 2071 1402
+Dixon 2069 1178
+Dodge 5546 3072
+Hamilton 2227 1211
+Knox 3015 2052
+Madison 5353 2800
+Merrick 2466 847
+Nance 1472 570
+Pierce 2127 1183
+Platte 4309 2386
+Polk 2045 859
+Saunders 4410 2105
+Seward 2980 1348
+Stanton 1264 737
+Thurston 1556 932
+Wayne 2169 803
+York 3684 1312
+TOTAL 68889 34017
+
+@page 4
+@district 4
+@group
+@col A. L. Miller | A. L. Miller | Republican
+@col Hans J. Holtorf, Jr. | Hans J. Holtorf, Jr. | Democratic
+Arthur 225 55
+Banner 343 162
+Blaine 312 134
+Box Butte 2365 1350
+Boyd 1269 565
+Brown 1247 408
+Buffalo 5155 2554
+Cherry 2016 782
+Cheyenne 2214 1005
+Custer 4352 2174
+Dawes 2206 778
+Dawson 4416 1581
+Deuel 1071 285
+Garden 879 337
+Garfield 735 203
+Grant 292 106
+Greeley 1102 714
+Hall 5566 3336
+Holt 3600 1535
+Hooker 287 74
+Howard 1309 1474
+Keith 1771 756
+Keya Paha 602 165
+Kimball 1339 358
+Lincoln 4333 3346
+Logan 309 113
+Loup 354 107
+McPherson 232 62
+Morrill 1541 882
+Perkins 1169 500
+Rock 897 242
+Scotts Bluff 4601 4501
+Sheridan 2163 611
+Sherman 1097 821
+Sioux 720 326
+Thomas 373 146
+Valley 1853 853
+Wheeler 346 161
+TOTAL 64661 33562

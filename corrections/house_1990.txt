@@ -1,0 +1,124 @@
+# U.S. House, 1990-11-06: transcribed from the page images of pdfs/1990_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1990-11-06
+@office Representative in Congress
+@term Two Year Term
+
+@page 4
+@district 1
+@group
+@col Doug Bereuter | Doug Bereuter | Republican*
+@col Larry Hall | Larry Hall | Democratic
+@col Write-in | Write in |
+Butler 2026 1431 0
+Cass 1079 812 2
+Cedar 2693 1283 0
+Colfax 2339 1145 1
+Cuming 3056 669 2
+Dakota 2572 1967 3
+Dixon 1834 782 1
+Dodge 8894 4142 9
+Fillmore 1997 1152 0
+Gage 5056 3878 0
+Jefferson 2458 1735 0
+Johnson 1099 1137 1
+Knox 2743 1047 0
+Lancaster 50735 30451 100
+Madison 7820 2209 6
+Nemaha 2412 1260 2
+Otoe 3784 2057 1
+Pawnee 998 711 0
+Pierce 2346 648 1
+Richardson 2774 1482 0
+Saline 2542 2484 3
+Saunders 4829 2682 5
+Seward 4113 1787 0
+Stanton 1526 547 0
+Thurston 1244 737 1
+Wayne 2520 753 0
+York 4165 1599 2
+TOTAL 129654 70587 140
+
+@page 4
+@district 2
+@group
+@col Ally Milder | Ally Milder | Republican
+@col Peter Hoagland | Peter Hoagland | Democratic*
+@col Write-in | Write in |
+@col Jess Pritchett | Jess Pritchett Write in | Write-In
+Burt 1391 2054 2 0
+Cass 2262 3377 19 0
+Douglas 62405 87765 642 1
+Sarpy 11913 15154 0 0
+Washington 2874 3553 9 0
+TOTAL 80845 111903 672 1
+
+@page 5
+@district 3
+@group
+@col Bill Barrett | Bill Barrett | Republican*
+@col Sandra K. Scofield | Sandra K Scofield | Democratic
+@col Write-in | Write in |
+Adams 5568 5224 19
+Antelope 1869 1339 0
+Arthur 107 93 0
+Banner 191 266 0
+Blaine 234 195 0
+Boone 1525 1204 0
+Box Butte 1548 3371 0
+Boyd 626 1022 0
+Brown 1211 500 0
+Buffalo 7806 6495 0
+Chase 1009 915 0
+Cherry 1357 1200 0
+Cheyenne 1787 1776 5
+Clay 1711 1577 18
+Custer 2572 2230 0
+Dawes 1307 2161 2
+Dawson 4082 3007 0
+Deuel 539 405 0
+Dundy 553 551 0
+Franklin 902 985 0
+Frontier 757 603 0
+Furnas 1348 1055 0
+Garden 638 676 0
+Garfield 564 322 0
+Gosper 439 441 0
+Grant 187 192 0
+Greeley 515 569 0
+Hall 8417 8303 25
+Hamilton 1990 1890 0
+Harlan 1214 951 0
+Hayes 310 222 0
+Hitchcock 744 714 0
+Holt 2843 1882 0
+Hooker 206 244 0
+Howard 1049 1359 0
+Kearney 1419 1466 0
+Keith 1964 1443 0
+Keya Paha 319 279 0
+Kimball 845 740 0
+Lincoln 5641 7205 4
+Logan 272 190 0
+Loup 186 127 0
+McPherson 154 112 0
+Merrick 1584 1469 0
+Morrill 1021 1293 0
+Nance 809 911 0
+Nuckolls 1247 1459 1
+Perkins 845 604 0
+Phelps 2397 1809 0
+Platte 5919 4528 6
+Polk 1419 1112 19
+Red Willow 2602 1930 4
+Rock 580 268 0
+Scotts Bluff 5185 6730 0
+Sheridan 1365 1249 0
+Sherman 694 933 0
+Sioux 300 379 0
+Thayer 1619 1521 0
+Thomas 220 186 0
+Valley 1138 968 0
+Webster 908 1179 0
+Wheeler 230 205 0
+TOTAL 98607 94234 103

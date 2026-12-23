@@ -1,0 +1,122 @@
+# U.S. House, 1986-11-04: transcribed from the page images of pdfs/1986_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1986-11-04
+@office Representative in Congress
+
+@page 3
+@district 1
+@group
+@col Steve Burns | Steve Burns | Democratic
+@col Doug Bereuter | Doug Bereuter | Republican*
+@col Write-in | Write in |
+Butler 1286 2012 0
+Cass 711 1049 1
+Cedar 1276 2443 0
+Colfax 1211 2470 0
+Cuming 914 3030 0
+Dakota 1991 2588 2
+Dixon 1004 1904 0
+Dodge 4272 8309 7
+Fillmore 1122 2122 0
+Gage 2765 5943 0
+Jefferson 1523 2743 0
+Johnson 921 1201 0
+Knox 1122 2749 0
+Lancaster 28084 43306 66
+Madison 2556 7118 0
+Nemaha 1066 2240 0
+Otoe 1914 3927 1
+Pawnee 673 1134 0
+Pierce 751 2340 0
+Richardson 1451 2955 0
+Saline 2298 2831 0
+Saunders 2812 4023 0
+Seward 1577 3933 0
+Stanton 617 1551 0
+Thurston 927 1274 0
+Wayne 817 2175 0
+York 1476 4402 0
+TOTAL 67137 121772 77
+
+@page 3
+@district 2
+@group
+@col Walter M. Calinger | Walter M Calinger | Democratic
+@col Hal Daub | Hal Daub | Republican*
+@col Write-in | Write in |
+Burt 1596 1884 0
+Cass 2307 3189 2
+Douglas 56544 76658 324
+Sarpy 7613 14141 0
+Washington 2312 3697 0
+TOTAL 70372 99569 326
+
+@page 4
+@district 3
+@group
+@col Scott E. Sidwell | Scott E Sidwell | Democratic
+@col Virginia Smith | Virginia Smith | Republican*
+@col Write-in | Write in |
+Adams 3481 6923 0
+Antelope 987 2889 0
+Arthur 52 232 0
+Banner 132 366 0
+Blaine 81 409 0
+Boone 918 2101 0
+Box Butte 1893 2969 0
+Boyd 490 1007 0
+Brown 370 1383 0
+Buffalo 4465 8403 0
+Chase 529 1472 0
+Cherry 460 2584 0
+Cheyenne 823 2437 0
+Clay 1054 2336 1
+Custer 1374 3866 0
+Dawes 937 2384 0
+Dawson 2017 4758 0
+Deuel 225 811 0
+Dundy 259 924 0
+Franklin 718 1342 0
+Frontier 362 1140 1
+Furnas 682 2017 0
+Garden 286 971 0
+Garfield 282 784 0
+Gosper 291 711 0
+Grant 63 370 0
+Greeley 495 831 0
+Hall 5218 11376 0
+Hamilton 1364 2392 0
+Harlan 700 1365 0
+Hayes 205 533 0
+Hitchcock 461 1332 0
+Holt 1272 4135 0
+Hooker 84 369 0
+Howard 1025 1810 0
+Kearney 1035 1959 0
+Keith 307 2893 0
+Keya Paha 112 541 0
+Kimball 435 1375 0
+Lincoln 4683 8520 11
+Logan 102 368 0
+Loup 146 259 0
+McPherson 65 281 0
+Merrick 1115 2222 2
+Morrill 541 1497 0
+Nance 707 1189 0
+Nuckolls 992 1611 0
+Perkins 367 1217 0
+Phelps 914 2819 0
+Platte 3316 6883 0
+Polk 942 1689 1
+Red Willow 1157 3394 0
+Rock 267 714 0
+Scotts Bluff 3142 8180 0
+Sheridan 443 2192 0
+Sherman 741 1042 0
+Sioux 163 630 0
+Thayer 1140 2232 1
+Thomas 98 387 0
+Valley 785 1564 0
+Webster 968 1263 0
+Wheeler 132 332 0
+TOTAL 59182 136985 17

@@ -1,0 +1,122 @@
+# U.S. House, 1980-11-04: transcribed from the page images of pdfs/1980_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1980-11-04
+@office Representative in Congress
+
+@page 5
+@district 1
+@group
+@col Doug Bereuter | Doug Bereuter | Republican*
+@col Rex S. Story | Rex S Story | Democratic
+@col Write-in | Write in |
+Butler 2781 922 0
+Cedar 3731 847 0
+Colfax 3506 722 0
+Cuming 4051 634 0
+Dakota 3708 1504 2
+Dixon 2627 596 0
+Dodge 10936 2853 1
+Fillmore 2977 665 1
+Gage 7421 1586 0
+Jefferson 3724 748 1
+Johnson 1814 471 0
+Knox 3743 880 0
+Lancaster 54830 18785 0
+Madison 8748 1264 0
+Nemaha 3074 636 0
+Otoe 5034 1237 0
+Pawnee 1510 400 0
+Pierce 3045 442 0
+Richardson 4005 1086 0
+Saline 3843 1345 0
+Saunders 5568 1989 21
+Seward 4857 1020 2
+Stanton 1998 356 1
+Thayer 2943 608 2
+Thurston 1632 529 0
+Wayne 3294 549 0
+York 5305 931 0
+TOTAL 160705 43605 31
+
+@page 5
+@district 2
+@group
+@col Hal Daub | Hal Daub | Republican*
+@col Richard M. Fellman | Richard M Fellman | Democratic
+@col Susan K. Putney | Susan K Putney | Libertarian
+@col Write-in | Write in |
+Burt 2693 1091 77 0
+Cass 4627 2808 260 3
+Douglas 82860 73920 5080 198
+Sarpy 13458 8825 658 23
+Washington 4098 2199 172 0
+TOTAL 107736 88843 6247 224
+
+@page 6
+@district 3
+@group
+@col Virginia Smith | Virginia Smith | Republican*
+@col Stan Ditus | Stan Ditus | Democratic
+@col Write-in | Write in |
+Adams 10236 2222 0
+Antelope 3420 577 0
+Arthur 272 34 0
+Banner 518 20 0
+Blaine 412 37 0
+Boone 2939 619 0
+Box Butte 4620 888 0
+Boyd 1356 353 0
+Brown 1901 188 0
+Buffalo 11278 2820 9
+Chase 1852 241 0
+Cherry 2869 265 0
+Cheyenne 3681 476 0
+Clay 3254 564 1
+Custer 5289 815 0
+Dawes 3693 574 0
+Dawson 7518 1091 0
+Deuel 1083 132 0
+Dundy 1222 153 0
+Franklin 1936 318 0
+Frontier 1483 198 0
+Furnas 2712 442 0
+Garden 1452 134 0
+Garfield 983 213 0
+Gosper 905 126 0
+Grant 420 43 0
+Greeley 1271 340 0
+Hall 13618 2894 0
+Hamilton 3578 665 0
+Harlan 1882 435 0
+Hayes 638 86 0
+Hitchcock 1652 296 0
+Holt 4818 869 0
+Hooker 422 50 0
+Howard 2367 597 0
+Kearney 2736 664 0
+Keith 3744 563 0
+Keya Paha 599 69 0
+Kimball 1952 192 0
+Lincoln 11504 2868 1
+Logan 473 55 0
+Loup 339 112 0
+McPherson 307 24 0
+Merrick 3044 621 0
+Morrill 2264 294 1
+Nance 1759 374 0
+Nuckolls 2503 766 0
+Perkins 1557 200 0
+Phelps 3804 626 0
+Platte 9531 2215 1
+Polk 2465 445 0
+Red Willow 4215 1004 3
+Rock 857 213 0
+Scotts Bluff 11299 1946 0
+Sheridan 2923 242 0
+Sherman 1540 417 0
+Sioux 850 73 0
+Thomas 461 43 0
+Valley 2327 613 0
+Webster 1905 431 0
+Wheeler 379 102 0
+TOTAL 182887 34967 16

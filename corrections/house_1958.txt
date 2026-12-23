@@ -1,0 +1,127 @@
+# U.S. House, 1958-11-04: transcribed from the page images of pdfs/1958_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1958-11-04
+@office Representatives in Congress
+
+@page 4
+@district 1
+@group
+@col Phil Weaver | Phil Weaver | Republican
+@col Clair A. Callan | Clair A. Callan | Democratic
+Adams 3890 3575
+Chase 1018 756
+Clay 1616 1101
+Dundy 753 503
+Fillmore 1877 1374
+Franklin 1252 1083
+Frontier 829 535
+Furnas 1620 1098
+Gage 3443 4702
+Gosper 349 249
+Harlan 1075 863
+Hayes 533 324
+Hitchcock 925 703
+Jefferson 2197 2292
+Johnson 1242 993
+Kearney 1125 1309
+Lancaster 20651 19945
+Nemaha 2072 1135
+Nuckolls 1384 1398
+Pawnee 1299 789
+Phelps 1845 1502
+Red Willow 2320 1639
+Richardson 3857 1562
+Saline 1978 2735
+Thayer 2074 1427
+Webster 1546 1113
+TOTAL 62770 54705
+
+@page 4
+@district 2
+@group
+@col Glenn Cunningham | Glenn Cunningham | Republican
+@col Francis M. Casey | Francis M. Casey | Democratic
+@col Write-in | Scattering |
+Cass 2721 2414 0
+Douglas 56905 29416 3
+Otoe 3120 2214 0
+Sarpy 2830 1722 0
+Washington 2084 1076 0
+TOTAL 67660 36842 3
+
+@page 4
+@district 3
+@group
+@col R. D. Harrison | R. D. Harrison | Republican
+@col Lawrence Brock | Lawrence Brock | Democratic
+Antelope 1690 1926
+Boone 1431 2048
+Burt 1517 1574
+Butler 1487 2490
+Cedar 1605 2943
+Colfax 1396 1954
+Cuming 1899 2186
+Dakota 1667 2252
+Dixon 1366 2050
+Dodge 3864 4434
+Hamilton 1419 1352
+Knox 1868 2239
+Madison 4612 4157
+Merrick 1371 1209
+Nance 842 1079
+Pierce 1196 1773
+Platte 3250 4218
+Polk 1034 1341
+Saunders 2319 3095
+Seward 1527 2296
+Stanton 877 1361
+Thurston 882 1467
+Wayne 1492 1527
+York 2625 2062
+TOTAL 43236 53033
+
+@page 4
+@district 4
+@group
+@col A. L. Miller | A. L. Miller | Republican
+@col Donald F. McGinley | Donald F. McGinley | Democratic
+@col Write-in | Scattering |
+Arthur 161 162 0
+Banner 203 219 0
+Blaine 237 259 0
+Box Butte 1337 1539 0
+Boyd 941 789 0
+Brown 1203 492 0
+Buffalo 3164 3569 1
+Cherry 1325 1342 0
+Cheyenne 1649 2834 0
+Custer 3185 2954 0
+Dawes 1570 1708 0
+Dawson 2778 2514 0
+Deuel 671 692 0
+Garden 735 775 0
+Garfield 557 338 0
+Grant 262 255 0
+Greeley 496 824 0
+Hall 4807 4633 0
+Holt 2257 1760 0
+Hooker 177 158 0
+Howard 1116 1303 0
+Keith 889 2162 0
+Keya Paha 466 235 0
+Kimball 1158 783 0
+Lincoln 3345 4230 0
+Logan 219 207 0
+Loup 275 271 0
+McPherson 182 122 0
+Morrill 1118 1332 0
+Perkins 569 1020 0
+Rock 638 312 0
+Scotts Bluff 4080 6267 2
+Sheridan 1614 1454 0
+Sherman 871 1138 0
+Sioux 443 521 0
+Thomas 205 217 0
+Valley 1353 1220 0
+Wheeler 218 260 0
+TOTAL 46474 50870 3

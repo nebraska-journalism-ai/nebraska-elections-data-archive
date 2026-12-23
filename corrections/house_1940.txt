@@ -1,0 +1,134 @@
+# U.S. House, 1940-11-05: transcribed from the page images of pdfs/1940_general.pdf (December 2026). Read by extract_older_books.py.
+# @col fields: candidate | as printed | party (a * after the party = the book marks this candidate as the winner)
+@election 1940-11-05
+@office Congressman
+
+@page 4
+@district 1
+@group
+@col Henry C. Luckey | Henry C. Luckey | Democratic
+@col Oren S. Copeland | Oren S. Copeland | Republican
+Butler 3468 2280
+Cass 3705 4116
+Gage 5744 6620
+Johnson 1520 2442
+Lancaster 17596 27766
+Nemaha 2905 2993
+Otoe 3370 4755
+Pawnee 1537 2317
+Richardson 4072 3913
+Saunders 4392 4070
+Seward 3215 3159
+TOTAL 51524 64431
+
+@page 4
+@district 2
+@group
+@col Charles F. McLaughlin | Charles F. McLaughlin | Democratic
+@col Theodore W. Metcalfe | Theodore W. Metcalfe | Republican
+Douglas 63785 48262
+Sarpy 2432 1968
+Washington 2543 2439
+TOTAL 68760 52669
+
+@page 4
+@district 3
+@group
+@col Victor J. McConigle | Victor J. McConigle | Democratic
+@col Karl Stefan | Karl Stefan | Republican
+@col Paul Burke | Paul Burke |
+Antelope 810 5238 139
+Boone 799 4134 167
+Boyd 432 2112 110
+Burt 1172 4248 184
+Cedar 1047 5446 211
+Colfax 772 3801 163
+Cuming 599 5095 146
+Dakota 1425 2610 144
+Dixon 937 3615 0
+Dodge 1870 4685 349
+Greeley 597 2140 106
+Holt 1207 5891 264
+Knox 1121 5950 209
+Madison 1599 9166 243
+Merrick 646 3316 174
+Nance 496 2577 116
+Pierce 459 4072 88
+Platte 1508 6754 245
+Stanton 369 2627 89
+Thurston 755 2632 161
+Wayne 521 3754 119
+Wheeler 112 698 34
+TOTAL 19253 90561 3461
+
+@page 4
+@district 4
+@group
+@col R. O. Canady | R. O. Canady | Democratic
+@col Carl T. Curtis | Carl T. Curtis | Republican
+@col Charles G. Binderup | Charles G. Binderup |
+Adams 3376 5433 1458
+Chase 482 1368 439
+Clay 1102 3063 1011
+Dundy 540 1199 307
+Fillmore 1254 3185 857
+Franklin 842 2048 682
+Frontier 600 1883 492
+Furnas 1099 3169 531
+Gosper 409 866 275
+Hall 2897 6953 1518
+Hamilton 1070 2980 717
+Harlan 797 2047 559
+Hayes 307 708 233
+Hitchcock 732 1484 422
+Jefferson 1557 4010 1423
+Kearney 861 1763 735
+Nuckolls 1069 2528 1123
+Perkins 532 1141 574
+Phelps 1085 2403 732
+Polk 900 2397 678
+Red Willow 1653 2900 661
+Saline 2753 3434 973
+Thayer 1148 3096 1417
+Webster 834 2470 687
+York 1392 4438 1303
+TOTAL 29311 66966 19807
+
+@page 4
+@district 5
+@group
+@col Harry B. Coffee | Harry B. Coffee | Democratic
+@col Bert Howard | Bert Howard | Republican
+Arthur 280 227
+Banner 360 292
+Blaine 400 323
+Box Butte 3068 1812
+Brown 1446 1157
+Buffalo 5610 4314
+Cherry 2658 1527
+Cheyenne 2596 1454
+Custer 5402 4683
+Dawes 2829 1876
+Dawson 3986 3642
+Deuel 884 750
+Garden 1011 903
+Garfield 740 650
+Grant 430 191
+Hooker 301 216
+Howard 2275 1320
+Keith 2090 1460
+Keya Paha 745 634
+Kimball 1186 633
+Lincoln 5873 4043
+Logan 411 358
+Loup 436 325
+McPherson 285 257
+Morrill 2011 1525
+Rock 818 733
+Scotts Bluff 6354 5467
+Sheridan 2857 1621
+Sherman 2137 980
+Sioux 1111 539
+Thomas 416 313
+Valley 2019 1323
+TOTAL 63025 45548
