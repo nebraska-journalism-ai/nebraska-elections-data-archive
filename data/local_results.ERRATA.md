@@ -67,12 +67,15 @@ One row per candidate × jurisdiction, 32,477 rows.
   race in 2006.
 * **The word for a seat is kept as printed.** The same board's seats can be a "Subdivision" in one book and a "District" or
   "Subdistrict" in another. This happens for Butler, McCook, Middle Loup, Norris, North Loup River, Northeast Nebraska,
-  Northwest Rural, Polk County, Roosevelt, South Central and Southwest power districts, the North Central Reclamation District,
+  Northwest Rural, Polk County, Roosevelt, Seward County, South Central and Southwest power districts, the North Central Reclamation District,
   and the Learning Community ("Subcouncil" in 2026). Compare the numbers, not the words, when you follow a seat over time.
   The exceptions are KBR ("Rock County District", "Rock District") and Wheat Belt ("South Subdistrict"), whose seats are
   always stored as `Rock Subdivision`, `South Subdivision` and so on.
 * **Districts are redrawn.** Norris Public Power District's Subdivision 6, for example, covers Gage, Saline and Seward
-  counties in 2008, Lancaster in 2016 and Thayer in 2022.
+  counties in 2008, Lancaster in 2016 and Thayer in 2022. Howard Greeley's seats have different numbers in 2000 and 2006: Dale
+  Kluthe holds Subdivision 1 in 2000 and Subdivision 2 in 2006.
+* **Seward County Rural Public Power District, 2006 general:** the book's label is "District Five - At Large". It is stored as
+  `District 5`; OpenElections calls it at large.
 * **`term` is filled only when it is printed with the race.** Some books state the usual term once, for a board or a whole
   section ("Six Year Term", "Term Length: Four years, unless otherwise stated"). That is not copied to each race. One board can
   have two races for the same seat in one election, a full term and a two-year vacancy.
@@ -219,7 +222,8 @@ I also made these checks once:
 
 * **An independent source, 2006 general.** All 2,199 county votes that
   [OpenElections](https://github.com/openelections/openelections-sources-ne)' copy of the state's precinct file has for these
-  races, added up by county, equal the transcribed numbers. Twelve more are zeros with no row in that file.
+  races, added up by county, equal the transcribed numbers. The seats match too, apart from the Seward County label above. Twelve
+  more are zeros with no row in that file.
 * **An independent source, 2008 general.** All 1,767 county votes were compared with
   [OpenElections](https://github.com/openelections/openelections-data-ne)' precinct file, added up by county and matched on board,
   seat and candidate. 1,738 agree. In 28 the book prints a zero and OpenElections has no row. One differs, by one vote
@@ -230,19 +234,20 @@ I also made these checks once:
   have no printed total to add up to: 266 of the 892. They rest on that double reading alone, except the 89 in the 2006 general,
   which OpenElections confirms. Weakly read ones were looked at a second time. Names were compared with the OCR and with other years.
 * **Repeated pages.** The PDFs for 2000 hold three copies of each book. The copies are identical, and only the first is used.
-* **Completeness.** Every board in each general book's contents list has races here, or the book prints that nobody filed (six
+* **Completeness.** Every board in each general book's contents list, except the 2000 book's, has races here, or the book prints that nobody filed (six
   cases, looked up on the page). Many boards in the primary contents have no races here. No numbers on those pages were left
-  unread, so they had no vote tables.
+  unread, so they had no vote tables. I found no contents list in the 2000 general book; every page of its local section (PDF pages
+  38 to 92) has races here.
 * **Primary against general.** In 183 seats with votes in both, the general election candidates all come from the primary, apart
   from one spelling, one changed surname and two boards that had a two-year and a four-year race for the same seat.
   In the 111 seats that involve a scanned book, there are two surprises: Keith Harvey (2000, Northeast Community
   College, District 2, a declared write-in) was not in the primary, and in Lower Platte South NRD Subdistrict 8 (2000), Dale Flowerday ran alone although
   Dale Watermeier had led the primary.
-* **District labels.** Each seat's counties were compared with the elections before and after it. Thirteen had no county in
+* **District labels.** Each seat's counties were compared with the elections before and after it. Twelve had no county in
   common with their neighbors. I looked at those: the labels match what the book prints, and only Perennial's looks like
   the book's mistake.
 * **Page images.** Every table on three pages (2008 general p. 48, 2010 general p. 58, 2020 general p. 64), and the Norris
-  and ESU 1 tables on ten more, were compared with the finished data by eye. All match. The seven mismatched totals were also
+  and ESU 1 tables on ten more, were compared with the finished data by eye. All match. The ten mismatched totals were also
   confirmed on the page.
 
 A wrong district label or candidate name that breaks none of these would not have been caught.
