@@ -68,11 +68,20 @@ do, apart from the source errors listed in the ERRATA.
 
 ## Ballot measures
 
-`extract_ballot_measures.py` works from a hand-maintained list of measures (`data/measures.csv`), built by
-searching every page of all 28 books. A missing initiative or referendum would also show as a gap in the numbering. Every table has the same two columns, so it only needs to find the 93 county names, each
-followed by two numbers. Measures in the scanned books were transcribed by hand and compared with OCR. The CSV is written
-only if every column adds up to its printed total and no county has more votes than ballots cast, apart from the three
-errors in the books listed in the ERRATA.
+`extract_ballot_measures.py` works from a hand-maintained list of measures (`data/measures.csv`), built by searching
+every page of all 28 books. A missing initiative or referendum would also show as a gap in the numbering. Every table has
+the same two columns, so it only needs to find the 93 county names, each followed by two numbers. Measures in the scanned
+books were transcribed by hand and compared with OCR. The CSV is written only if every column adds up to its printed total
+and no county has more votes than ballots cast, apart from the three errors in the books listed in the ERRATA.
+
+## Judicial retention
+
+Every retention table is a judge's name over county, Yes and No columns, but the tables are packed several to a page in
+one or two columns and run on from page to page. `extract_judicial_retention.py` reads each page by word position in the
+order that book uses, and carries the court, district and judge forward until a new heading appears. Column sums cannot
+show that a judge was filed under the wrong heading, so the script also checks that all judges in one trial-court district
+have the same counties. The scanned books were transcribed by hand. As with ballot measures, nothing is written if a total
+or the ballots-cast check fails, apart from the errors in the 2012 book listed in the ERRATA.
 
 ## Scanned PDFs
 

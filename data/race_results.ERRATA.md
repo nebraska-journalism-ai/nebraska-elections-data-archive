@@ -47,9 +47,10 @@ Public Accounts`, `State Treasurer`, `Attorney General`, `Public Service Commiss
 `State Board of Education`, `University Regents`. (Governor and Lieutenant Governor are one ticket in the
 books, so there are no `Lieutenant Governor` rows.)
 
-**Not included:** judicial retention, community college boards, school and Educational Service Unit boards,
+**Not included:** community college boards, school and Educational Service Unit boards,
 Natural Resources Districts, public power and utility districts, reclamation districts, learning community
-boards, and ballot measures (statewide measures are in `ballot_measures.csv`). Special elections are not in the archive at all.
+boards, judicial retention (in `judicial_retention.csv`) and
+ballot measures (statewide measures are in `ballot_measures.csv`). Special elections are not in the archive at all.
 
 ## Coverage
 
@@ -271,8 +272,8 @@ Governor) were checked by eye against the images but not exhaustively.
   District 12).
 * **University Regents District 4** is headed "Six Year Term" in the primary book and "Four Year Term" in the general
   book. Both are kept as printed, so the two `race_id` values differ in the term.
-* Judicial retention and local contests are not extracted. The ballot measures (Amendment 1, Initiatives 440-442) are in
-  `ballot_measures.csv`.
+* Local contests are not extracted. The ballot measures (Amendment 1, Initiatives 440-442) are in `ballot_measures.csv`,
+  and judicial retention is in `judicial_retention.csv`.
 * New party labels in the general: `Nebraska Working People` and `America First`.
 * Each book's "Reported Problems" page describes ballot-style errors in local contests (general: ESU 7 District 7 in
   Butler County and the Upper Republican NRD At Large seat in Dundy County; primary: Learning Community Subcouncil 1

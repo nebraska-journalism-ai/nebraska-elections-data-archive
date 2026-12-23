@@ -7,7 +7,7 @@ combined into each file.
 
 The archive covers who was registered, how people voted, which party's primary they voted in, and who
 got how many votes in each county for statewide, federal and legislative races. It also has the county vote on
-every statewide ballot measure.
+every statewide ballot measure and on whether to keep each judge in office.
 
 ## The datasets
 
@@ -18,6 +18,7 @@ every statewide ballot measure.
 | [`data/voting_by_party.csv`](data/voting_by_party.csv) | Ballots cast in each primary, by county and party category | 14 (primaries only) | 8,366 |
 | [`data/race_results.csv`](data/race_results.csv) | Votes by county and candidate for President, U.S. Senate and House, statewide offices, the Legislature, Regents and the State Board of Education | 28 | 73,606 |
 | [`data/ballot_measures.csv`](data/ballot_measures.csv) | Votes by county on every statewide constitutional amendment, initiative and referendum: 62 measures | 18 (the other 10 had none) | 11,656 |
+| [`data/judicial_retention.csv`](data/judicial_retention.csv) | Yes and No votes by county on keeping each judge in office: 624 retention votes, from the Supreme Court to county courts | 14 (generals only) | 15,352 |
 
 Three lookup files sit beside them:
 
@@ -31,7 +32,7 @@ Each dataset has an **ERRATA file next to it** (`data/<name>.ERRATA.md`). Read i
 data. It records the schema, the method, every judgment call, every inconsistency in the source, and every
 hand correction.
 
-**Some contests are not in the archive yet.** Judicial retention and local contests are not included. In the
+**Some contests are not in the archive yet.** Local contests are not included. In the
 2000 primary, Dixon County's votes appear to be doubled in the state's book, in both the race results and the
 ballot measure; the ERRATA files explain how to correct for it.
 
@@ -60,10 +61,12 @@ Common columns:
 
 Race results add `race_id`, `office`, `district`, `candidate`, `party` and `votes`, with the race total as a
 `Total` row (`jurisdiction_type == "race_total"`). Ballot measures use `measure_id`, `choice` (`For`/`Against`,
-`Yes`/`No` or `Retain`/`Repeal`, as printed) and `votes`. Per-dataset columns and caveats are in the ERRATA files. The two rules that apply everywhere:
+`Yes`/`No` or `Retain`/`Repeal`, as printed) and `votes`. Judicial retention uses `retention_id`, `court`, `district`, `judge`,
+`choice` (`Yes`/`No`) and `votes`, with a `Total` row like race results. Per-dataset columns and caveats are in the ERRATA
+files. The two rules that apply everywhere:
 
 * **Don't sum across `party` or `method` without excluding `Total`.**
-* **Don't sum across `jurisdiction` without excluding `Statewide`.**
+* **Don't sum across `jurisdiction` without excluding `Statewide` (or `Total`).**
 
 ### Examples
 
@@ -141,6 +144,7 @@ python3 extract_voting_by_method.py
 python3 extract_voting_by_party.py
 python3 extract_races.py --write
 python3 extract_ballot_measures.py      # needs pdftotext (poppler) and voting_by_method.csv
+python3 extract_judicial_retention.py   # needs voting_by_method.csv
 python3 check_openelections.py          # compare race results with an independent source
 ```
 
@@ -156,7 +160,7 @@ only restructures them. If you find an error, please open an issue with the elec
 
 ## Roadmap
 
-* Judicial retention and local contests.
+* Local contests: community colleges, school boards, natural resources and power districts, and others.
 * Special elections, which this project does not yet cover.
 
 ## License

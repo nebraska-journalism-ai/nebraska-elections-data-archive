@@ -2,7 +2,7 @@
 
     python3 build_elections.py
 
-Reads manifest.csv, the PDFs in pdfs/ and the five datasets in data/. Needs pdfinfo and pdftotext (poppler).
+Reads manifest.csv, the PDFs in pdfs/ and the six datasets in data/. Needs pdfinfo and pdftotext (poppler).
 """
 import csv
 import subprocess
@@ -11,7 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATES = {}  # (year, type) -> election date, taken from the datasets themselves
-IDS = {"race_results": "race_id", "ballot_measures": "measure_id"}  # datasets where contests are counted too
+IDS = {"race_results": "race_id", "ballot_measures": "measure_id",
+       "judicial_retention": "retention_id"}  # datasets where contests are counted too
 
 
 def pdf_pages(path):
@@ -31,7 +32,8 @@ def text_pages(path, pages):
 
 def main():
     counts = {}
-    for name in ["race_results", "ballot_measures", "voter_registration", "voting_by_method", "voting_by_party"]:
+    for name in ["race_results", "ballot_measures", "judicial_retention", "voter_registration", "voting_by_method",
+                 "voting_by_party"]:
         c = Counter()
         races = {}
         with open(ROOT / "data" / f"{name}.csv", newline="") as f:
@@ -63,6 +65,8 @@ def main():
                 "race_results_rows": counts["race_results"].get(key, 0),
                 "ballot_measures": counts["measure_id"].get(key, 0),
                 "ballot_measures_rows": counts["ballot_measures"].get(key, 0),
+                "judicial_retention_votes": counts["retention_id"].get(key, 0),
+                "judicial_retention_rows": counts["judicial_retention"].get(key, 0),
                 "voter_registration_rows": counts["voter_registration"].get(key, 0),
                 "voting_by_method_rows": counts["voting_by_method"].get(key, 0),
                 "voting_by_party_rows": counts["voting_by_party"].get(key, 0),
